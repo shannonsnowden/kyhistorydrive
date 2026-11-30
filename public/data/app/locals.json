@@ -1249,8 +1249,7 @@
     "website": "https://lacocinademamaky.com/",
     "sources": [
       "https://lacocinademamaky.com/about-us/",
-      "https://lacocinademamaky.com/contact/",
-      "https://www.louisvillehotbytes.com/enchiladas-cocina-mama"
+      "https://lacocinademamaky.com/contact/"
     ],
     "yelp_rating": null,
     "google_rating": null,
@@ -2126,10 +2125,7 @@
     "category": "restaurant",
     "cuisine_or_type": "Italian & pizza",
     "history": "Market House Square brick-oven independent\u2014Paducah creative-district staple.",
-    "website": "https://www.maxsbrickovencafe.com/",
-    "sources": [
-      "https://www.maxsbrickovencafe.com/"
-    ],
+    "sources": [],
     "yelp_rating": null,
     "google_rating": 4.5,
     "combined_rating": 4.5,
