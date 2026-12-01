@@ -6583,27 +6583,35 @@
       "id": "sweet-breeze",
       "name": "Sweet Breeze",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/sweet-breeze__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/sweet-breeze__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "william-wells-the-beargrass-boy-who-became-blacksnake"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "solomon-brandenburg",
       "name": "Solomon Brandenburg",
       "dates": "1777–1845",
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/solomon-brandenburg__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/solomon-brandenburg__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "brandenburg-from-falling-springs-tavern-to-county-seat"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "john-james-audubon",
@@ -6627,53 +6635,69 @@
       "id": "j-w-dant",
       "name": "J. W. Dant",
       "dates": "1820–1902",
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/j-w-dant__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/j-w-dant__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "j-w-dant-runs-it-on-a-log-1836"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "hendrick-banta",
       "name": "Hendrick Banta",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/hendrick-banta__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/hendrick-banta__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "low-dutch-station-and-the-low-dutch-tract"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "abraham-banta",
       "name": "Abraham Banta",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/abraham-banta__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/abraham-banta__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "low-dutch-station-and-the-low-dutch-tract"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "richard-beard",
       "name": "Richard Beard",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/richard-beard__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/richard-beard__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "low-dutch-station-and-the-low-dutch-tract"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "pontiac",

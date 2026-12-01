@@ -3982,6 +3982,7 @@
         }
       ],
       "portraits": [
+        "solomon-brandenburg",
         "aaron-burr",
         "james-wilkinson",
         "john-james-audubon",
@@ -4039,9 +4040,12 @@
         }
       ],
       "portraits": [
+        "hendrick-banta",
         "john-floyd",
         "squire-boone",
-        "isaac-hite"
+        "abraham-banta",
+        "isaac-hite",
+        "richard-beard"
       ]
     },
     "pontiacs-war-and-the-proclamation-line-of-1763": {
@@ -4125,6 +4129,7 @@
         }
       ],
       "portraits": [
+        "sweet-breeze",
         "little-turtle",
         "josiah-harmar",
         "arthur-st-clair",
