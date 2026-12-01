@@ -3076,27 +3076,35 @@
       "id": "richard-radford",
       "name": "Richard Radford",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/richard-radford__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/richard-radford__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "bagdad-how-a-shelby-county-rail-stop-took-over-consolation"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "reuben-w-hawkins",
       "name": "Reuben W. Hawkins",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/reuben-w-hawkins__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/reuben-w-hawkins__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "bagdad-how-a-shelby-county-rail-stop-took-over-consolation"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "martha-layne-collins",

@@ -4202,12 +4202,13 @@
       "timing": null,
       "image": null,
       "sourcePage": null,
-      "license": null,
+      "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "freeToUse": false,
       "verified": false,
-      "notes": "First postmaster of Bagdad when the Christiansburg post office moved to the Louisville and Frankfort station on Oct 12, 1861 (Rennick, Post Offices of Shelby County). Life dates not found. Not the Richard Radford b. c.1792 of Owsley/Jackson Co., and not the Richard Radford who died in Shelby Co. in 1806. No Wikipedia article or Commons likeness found; Studio AI portrait pending."
+      "notes": "First postmaster of Bagdad when the Christiansburg post office moved to the Louisville and Frankfort station on Oct 12, 1861 (Rennick, Post Offices of Shelby County). Life dates not found. Not the Richard Radford b. c.1792 of Owsley/Jackson Co., and not the Richard Radford who died in Shelby Co. in 1806. No Wikipedia article or Commons likeness found. No known likeness. Studio AI portrait v1 (Bagdad expansion; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
     },
     {
       "id": "reuben-w-hawkins",
@@ -4223,12 +4224,13 @@
       "timing": null,
       "image": null,
       "sourcePage": null,
-      "license": null,
+      "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "freeToUse": false,
       "verified": false,
-      "notes": "Consolation post office established Sept 17, 1849 with Reuben W. Hawkins as postmaster; closed Oct 12, 1861 (Rennick, Post Offices of Shelby County; Rennick Shelby place-name files, citing National Archives PO records). Life dates not found. Not james-hawkins or john-hawkins-craig. No known likeness; Studio AI portrait pending."
+      "notes": "Consolation post office established Sept 17, 1849 with Reuben W. Hawkins as postmaster; closed Oct 12, 1861 (Rennick, Post Offices of Shelby County; Rennick Shelby place-name files, citing National Archives PO records). Life dates not found. Not james-hawkins or john-hawkins-craig. No known likeness. Studio AI portrait v1 (Bagdad expansion; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
     },
     {
       "id": "martha-layne-collins",

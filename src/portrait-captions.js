@@ -184,6 +184,9 @@ export const PORTRAIT_ALTS = {
   'daniel-dugger': 'Illustrated portrait of Daniel Dugger, Brunswick County, Virginia, breeder of Wagner, in a brown coat before a pasture with a chestnut colt; no known likeness exists',
   'john-campbell-baltimore': 'Illustrated portrait of John Campbell of Baltimore, owner of Wagner in 1839, in a black coat and red waistcoat in a city drawing room; no known likeness exists',
   'stephen-welch': 'Illustrated portrait of Stephen Welch, the jockey who rode Grey Eagle at Oakland in 1839, in a blue silk cap and jacket; no known likeness exists',
+  // Dec 1 2026 Bagdad expansion. AI portraits v1, History CLEAR + Design PASS. None-known.
+  'richard-radford': "Richard Radford, Bagdad's first postmaster in 1861, imagined on the depot platform beside stacked grain sacks; no known likeness exists",
+  'reuben-w-hawkins': "Reuben W. Hawkins, Consolation's first postmaster in 1849, imagined at the counter of a crossroads store and post office; no known likeness exists",
 }
 
 export function portraitAlt(person) {
