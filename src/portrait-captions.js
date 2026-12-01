@@ -187,6 +187,15 @@ export const PORTRAIT_ALTS = {
   // Dec 1 2026 Bagdad expansion. AI portraits v1, History CLEAR + Design PASS. None-known.
   'richard-radford': "Richard Radford, Bagdad's first postmaster in 1861, imagined on the depot platform beside stacked grain sacks; no known likeness exists",
   'reuben-w-hawkins': "Reuben W. Hawkins, Consolation's first postmaster in 1849, imagined at the counter of a crossroads store and post office; no known likeness exists",
+  // Dec 1 2026 portrait/source fix-up (PR #445). AI portraits, History CLEAR + Design PASS. None-known.
+  'robert-moore': "Robert Moore, a founder of Bowling Green who gave land for its first courthouse in 1798, imagined in a settler's coat; no known likeness exists",
+  'george-moore': "George Moore, who with his brother Robert gave Bowling Green its courthouse ground, imagined in shirtsleeves and waistcoat; no known likeness exists",
+  'william-trent': "William Trent, a Pennsylvania trader with a storehouse at Lower Shawneetown, imagined in a mid-1700s frock coat; no known likeness exists",
+  'jacob-drennon': "Jacob Drennon, who claimed Drennon's Lick in 1773, imagined in a long hunter's shirt; no known likeness exists",
+  'matthew-bracken': "Matthew Bracken, Jacob Drennon's companion at the lick in 1773, imagined in frontier dress; no known likeness exists",
+  'william-dudley-col': "Col. William Dudley, the Kentucky militia colonel at Fort Meigs in 1813, imagined in an officer's coat; no known likeness exists",
+  'sally-lewis-clay': "Sally Lewis, who married Green Clay in 1795 and kept house at Clermont, imagined in a high-waisted gown; no known likeness exists",
+  'valentine-stone': "Valentine Stone, who opened the Kentucky River crossing later called Clay's Ferry, imagined as a river settler; no known likeness exists",
 }
 
 export function portraitAlt(person) {

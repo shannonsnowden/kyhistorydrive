@@ -892,12 +892,12 @@
     {
       "id": "cornstalk",
       "name": "Cornstalk",
-      "dates": null,
+      "dates": "d. 1777",
       "image": {
         "webp": "/people/portraits/cornstalk-512.webp",
         "jpg": "/people/portraits/cornstalk-512.jpg"
       },
-      "credit": "Imagined posthumous portrait. John Frost, L.L. D. is the author of the book; illustrator is not identified. · Public domain · via Wikimedia Commons",
+      "credit": "Imagined posthumous portrait. Unidentified illustrator, Frost's Pictorial History of Indian Wars and Captivities, 1872 (imagined likeness; no life portrait known) · Public domain · via Wikimedia Commons",
       "ai": false,
       "license": "Public domain",
       "licenseUrl": null,
@@ -3377,27 +3377,35 @@
       "id": "robert-moore",
       "name": "Robert Moore",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/robert-moore__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/robert-moore__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "bowling-green-takes-shape-on-the-barren-1798"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "george-moore",
       "name": "George Moore",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/george-moore__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/george-moore__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "bowling-green-takes-shape-on-the-barren-1798"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "william-dodson",
@@ -3979,29 +3987,37 @@
       "id": "jacob-drennon",
       "name": "Jacob Drennon",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/jacob-drennon__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/jacob-drennon__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "drennon-springs-salt-works",
         "new-castle-henry-county-seat"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "matthew-bracken",
       "name": "Matthew Bracken",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/matthew-bracken__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/matthew-bracken__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "drennon-springs-salt-works",
         "new-castle-henry-county-seat"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "nicholas-cresswell",
@@ -4508,15 +4524,19 @@
       "id": "william-trent",
       "name": "William Trent",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/william-trent__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/william-trent__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "treaty-of-logstown-1752",
         "lower-shawneetown-greenup-county"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "william-beverley",
@@ -5653,6 +5673,57 @@
         "gen-green-clay-the-surveyor-who-built-clermont"
       ],
       "sourceFile": "Mary Jane Warfield.jpg"
+    },
+    {
+      "id": "william-dudley-col",
+      "name": "William Dudley",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/william-dudley-col__ai-portrait-v2-512.webp",
+        "jpg": "/people/portraits/william-dudley-col__ai-portrait-v2-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "gen-green-clay-the-surveyor-who-built-clermont"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "sally-lewis-clay",
+      "name": "Sally Lewis",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/sally-lewis-clay__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/sally-lewis-clay__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "gen-green-clay-the-surveyor-who-built-clermont"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "valentine-stone",
+      "name": "Valentine Stone",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/valentine-stone__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/valentine-stone__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "gen-green-clay-the-surveyor-who-built-clermont"
+      ],
+      "sourceFile": null
     },
     {
       "id": "aristides-horse",

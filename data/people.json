@@ -1150,7 +1150,7 @@
         "Hokoleskwa",
         "Hokolesqua"
       ],
-      "lifeDates": null,
+      "lifeDates": "d. 1777",
       "stories": [
         "blackfish-cot-ta-wa-ma-go-chillicothe-war-chief",
         "cornstalk-hokoleskwa-point-pleasant-to-fort-randolph",
@@ -1165,10 +1165,10 @@
       "sourcePage": "https://commons.wikimedia.org/wiki/File:1872_Chiefs_Cornstalk_Logan_and_Red_Eagle_from_Frosts_pictorial_history_of_Indian.jpg",
       "license": "Public domain",
       "licenseUrl": null,
-      "credit": "John Frost, L.L. D. is the author of the book; illustrator is not identified. · Public domain · via Wikimedia Commons",
+      "credit": "Unidentified illustrator, Frost's Pictorial History of Indian Wars and Captivities, 1872 (imagined likeness; no life portrait known) · Public domain · via Wikimedia Commons",
       "freeToUse": false,
       "verified": false,
-      "notes": "1872 Frost \"Pictorial History\" engraving is an invented likeness; no authentic portrait of Cornstalk is known."
+      "notes": "1872 Frost \"Pictorial History\" engraving is an invented likeness; no authentic portrait of Cornstalk is known. Credit reworded Dec 1 2026 (Editor ruling, PR #445) to say the image is an imagined likeness; not an AI illustration. Died November 10, 1777, killed while held at Fort Randolph (Grokipedia: Cornstalk (Shawnee leader), https://grokipedia.com/page/cornstalk_shawnee_leader)."
     },
     {
       "id": "elinipsico",
@@ -4653,12 +4653,13 @@
       "timing": null,
       "image": null,
       "sourcePage": null,
-      "license": null,
+      "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "freeToUse": false,
       "verified": false,
-      "notes": "No Wikipedia article or Commons likeness found."
+      "notes": "No Wikipedia article or Commons likeness found. No known likeness. Studio AI portrait v1 (portrait/source fix-up, PR #445; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
     },
     {
       "id": "george-moore",
@@ -4674,12 +4675,13 @@
       "timing": null,
       "image": null,
       "sourcePage": null,
-      "license": null,
+      "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "freeToUse": false,
       "verified": false,
-      "notes": "No Wikipedia article or Commons likeness found."
+      "notes": "No Wikipedia article or Commons likeness found. No known likeness. Studio AI portrait v1 (portrait/source fix-up, PR #445; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
     },
     {
       "id": "william-dodson",
@@ -5573,12 +5575,13 @@
       "timing": null,
       "image": null,
       "sourcePage": null,
-      "license": null,
+      "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "freeToUse": false,
       "verified": false,
-      "notes": "No Wikipedia article or Commons likeness found."
+      "notes": "No Wikipedia article or Commons likeness found. No known likeness. Studio AI portrait v1 (portrait/source fix-up, PR #445; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
     },
     {
       "id": "matthew-bracken",
@@ -5595,12 +5598,13 @@
       "timing": null,
       "image": null,
       "sourcePage": null,
-      "license": null,
+      "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "freeToUse": false,
       "verified": false,
-      "notes": "No Wikipedia article or Commons likeness found."
+      "notes": "No Wikipedia article or Commons likeness found. No known likeness. Studio AI portrait v1 (portrait/source fix-up, PR #445; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
     },
     {
       "id": "nicholas-cresswell",
@@ -6306,12 +6310,13 @@
       "timing": null,
       "image": null,
       "sourcePage": null,
-      "license": null,
+      "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "freeToUse": false,
       "verified": false,
-      "notes": "No image on Wikipedia/Commons for the matching article."
+      "notes": "William Trent (1715–1787), Pennsylvania trader and Ohio Company agent; no image on Wikipedia/Commons for the matching article. No known likeness. Studio AI portrait v1 (portrait/source fix-up, PR #445; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
     },
     {
       "id": "william-beverley",
@@ -7826,8 +7831,78 @@
       "credit": "Unknown photographer, c. 1863 · Public domain · via Wikimedia Commons",
       "freeToUse": true,
       "verified": true,
-      "notes": "Studio portrait photograph, c. 1863 (Commons: \"Mary Jane Warfield photographed in 1863\", via H-Net Kentucky). Commons license PD-Art/PD-old-70; photographer unknown (the Commons author field names the H-Net poster, not the photographer). Only free likeness found; the source is 216x263 px, so the 512 is soft. Headshot: face crop (x74,y5, 70 px) upscaled, light contrast stretch and brightness lift; no other edits. Daughter of Elisha Warfield (elisha-warfield), not a namesake.",
+      "notes": "Studio portrait photograph, c. 1863 (Commons: \"Mary Jane Warfield photographed in 1863\", via H-Net Kentucky). Commons license PD-Art/PD-old-70; photographer unknown (the Commons author field names the H-Net poster, not the photographer). Only free likeness found; the source is 216x263 px, so the 512 is soft. Headshot (Dec 1 2026 Editor ruling): face crop (x74,y5, 70 px) plain Lanczos resample to 512 and 96, about 7.3x past native size; no contrast, brightness, sharpening or other enhancement, and no added detail. Daughter of Elisha Warfield (elisha-warfield), not a namesake.",
       "ai": false
+    },
+    {
+      "id": "william-dudley-col",
+      "name": "William Dudley",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "gen-green-clay-the-surveyor-who-built-clermont"
+      ],
+      "role": "Kentucky militia colonel; led the detachment that spiked the British guns at Fort Meigs and was cut apart (Dudley’s Defeat), May 5, 1813",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Col. William Dudley of the Kentucky militia, killed at Dudley’s Defeat, Fort Meigs, May 5, 1813 (Grokipedia: Green Clay; Siege of Fort Meigs). Not Gen. James Dudley or the Dudley family of The Clay Family genealogy. No Wikipedia/Commons likeness found. No known likeness. Studio AI portrait v2 (v1 rejected for a Civil War-style shoulder strap) (portrait/source fix-up, PR #445; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
+    },
+    {
+      "id": "sally-lewis-clay",
+      "name": "Sally Lewis",
+      "aliases": [
+        "Sally Lewis Clay"
+      ],
+      "lifeDates": null,
+      "stories": [
+        "gen-green-clay-the-surveyor-who-built-clermont"
+      ],
+      "role": "Wife of Green Clay (married 1795) and mistress of Clermont; mother of Brutus J. Clay and Cassius Marcellus Clay",
+      "county": "Madison",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Married Green Clay on March 14, 1795 (The Clay Family, Filson Club 1899); died 1867 (Wikipedia: Brutus J. Clay). Birth year not confirmed, so lifeDates left null. No portrait on Commons or in The Clay Family. No known likeness. Studio AI portrait v1 (portrait/source fix-up, PR #445; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
+    },
+    {
+      "id": "valentine-stone",
+      "name": "Valentine Stone",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "gen-green-clay-the-surveyor-who-built-clermont"
+      ],
+      "role": "Opened the Kentucky River ferry crossing in 1792 that Green Clay bought in 1798 (Clay’s Ferry)",
+      "county": "Madison",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Opened the Kentucky River crossing in 1792; Green Clay bought it in 1798 and it became Clay’s Ferry (KyAtlas: Clay’s Ferry). Life dates not found. No Wikipedia/Commons likeness. No known likeness. Studio AI portrait v1 (portrait/source fix-up, PR #445; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
     },
     {
       "id": "aristides-horse",

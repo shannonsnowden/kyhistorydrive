@@ -1041,7 +1041,10 @@
           "href": "/people/#george-moore"
         }
       ],
-      "portraits": []
+      "portraits": [
+        "robert-moore",
+        "george-moore"
+      ]
     },
     "glasgow-the-barrens": {
       "links": [
@@ -1988,6 +1991,8 @@
         }
       ],
       "portraits": [
+        "jacob-drennon",
+        "matthew-bracken",
         "patrick-henry",
         "george-rogers-clark"
       ]
@@ -2624,6 +2629,7 @@
         }
       ],
       "portraits": [
+        "william-trent",
         "christopher-gist",
         "mary-draper-ingles"
       ]
@@ -2889,7 +2895,9 @@
         }
       ],
       "portraits": [
-        "patrick-henry"
+        "patrick-henry",
+        "jacob-drennon",
+        "matthew-bracken"
       ]
     },
     "newt-kash-hollow-15mf1": {
@@ -3630,6 +3638,16 @@
           "href": "/people/#james-garrard"
         },
         {
+          "id": "valentine-stone",
+          "name": "Valentine Stone",
+          "href": "/people/#valentine-stone"
+        },
+        {
+          "id": "sally-lewis-clay",
+          "name": "Sally Lewis",
+          "href": "/people/#sally-lewis-clay"
+        },
+        {
           "id": "brutus-j-clay",
           "name": "Brutus J. Clay",
           "href": "/people/#brutus-j-clay"
@@ -3645,6 +3663,11 @@
           "href": "/people/#william-henry-harrison"
         },
         {
+          "id": "william-dudley-col",
+          "name": "William Dudley",
+          "href": "/people/#william-dudley-col"
+        },
+        {
           "id": "tecumseh",
           "name": "Tecumseh",
           "href": "/stories/tecumseh-falls-at-the-thames-oct-5-1813/"
@@ -3657,9 +3680,12 @@
       ],
       "portraits": [
         "james-garrard",
+        "valentine-stone",
+        "sally-lewis-clay",
         "brutus-j-clay",
         "cassius-marcellus-clay",
         "william-henry-harrison",
+        "william-dudley-col",
         "tecumseh",
         "mary-jane-warfield-clay"
       ]
