@@ -1299,6 +1299,55 @@
       "yearStart": 1811,
       "yearEnd": 1812,
       "county": "Fulton"
+    },
+    "william-wells-the-beargrass-boy-who-became-blacksnake": {
+      "reason": "Dec 1 2026: unpinned. The Wells family settled on Beargrass Creek (Jefferson County) in 1779, but the farm and the 1784 capture site are not recorded and no marker exists; the rest of his life was in Indiana, Ohio and at Fort Dearborn (Chicago). Explicit no-place; must not fuzzy-match Louisville, the Falls, Floyd's Station or Greenville.",
+      "date": "2026-12-01",
+      "yearStart": 1779,
+      "yearEnd": 1812,
+      "county": ""
+    },
+    "brandenburg-from-falling-springs-tavern-to-county-seat": {
+      "reason": "Pin KHS marker #529 (Morgan--On to Ohio), Main St. at the river, Brandenburg, the riverfront where Morgan's raiders crossed; Solomon Brandenburg's landing and the old courthouse lawn (KHS #1652) are a block up Main St. Story years 1804 (Falling Springs purchase)–1872 (incorporation); the History pin keeps 1804–1863 (Brandenburg's tavern and landing to Morgan's crossing) (yearsStoryOnly). County Meade.",
+      "date": "2026-12-01",
+      "historyId": "brandenburg-riverfront-meade-1804-1863",
+      "lat": 38.0050167,
+      "lon": -86.1692667,
+      "yearStart": 1804,
+      "yearEnd": 1872,
+      "yearsStoryOnly": true,
+      "county": "Meade"
+    },
+    "j-w-dant-runs-it-on-a-log-1836": {
+      "reason": "Approximate point: Dant (Dant Station), unincorporated community in Marion County west of Loretto (Wikipedia/GNIS 37.6358, -85.4558, rounded). No marker; the Walnut Ridge Farm and first log-still site is not located. Story and History pin years 1836 (first distilling, per Perrin 1887 and family account)–1902 (Dant's death). County Marion.",
+      "date": "2026-12-01",
+      "historyId": "dant-station-marion-1836-1902",
+      "lat": 37.636,
+      "lon": -85.456,
+      "yearStart": 1836,
+      "yearEnd": 1902,
+      "county": "Marion"
+    },
+    "low-dutch-station-and-the-low-dutch-tract": {
+      "reason": "Pin KHS marker #1848 (Low Dutch Station), Brown's Ln./Bowling Pkwy./Kresge Way, St. Matthews, Jefferson County. Second History pin: KHS marker #852 (Dutch Colony Here), US 421 south of Pleasureville, Henry County, for the Low Dutch Tract on Six Mile and Clear creeks (Shelby-Henry line). Story years 1780 (arrival, station built)-1831 (end of the company minute book); station pin 1780-1783, tract pin 1786-1831 (yearsStoryOnly). County Jefferson.",
+      "date": "2026-12-01",
+      "historyId": "low-dutch-station-jefferson-1780-1783",
+      "alsoHistoryIds": [
+        "low-dutch-tract-henry-shelby-1786-1831"
+      ],
+      "lat": 38.2403833,
+      "lon": -85.6363667,
+      "yearStart": 1780,
+      "yearEnd": 1831,
+      "yearsStoryOnly": true,
+      "county": "Jefferson"
+    },
+    "pontiacs-war-and-the-proclamation-line-of-1763": {
+      "reason": "Dec 1 2026: unpinned, theme-only. The 1763 fighting was at Detroit, Fort Pitt and Bushy Run, and the Proclamation Line followed the Appalachian divide east of Kentucky. Explicit no-place; must not fuzzy-match the Falls, Fort Stanwix/Hard Labour pins or a Kentucky site.",
+      "date": "2026-12-01",
+      "yearStart": 1763,
+      "yearEnd": 1768,
+      "county": ""
     }
   }
 }

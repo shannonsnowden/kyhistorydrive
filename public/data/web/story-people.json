@@ -2079,7 +2079,7 @@
         },
         {
           "id": "esteban-miro",
-          "name": "Esteban Mir\u00f3",
+          "name": "Esteban Miró",
           "href": "/people/#esteban-miro"
         },
         {
@@ -3307,7 +3307,7 @@
       "links": [
         {
           "id": "william-bush",
-          "name": "William \u201cBilly\u201d Bush",
+          "name": "William “Billy” Bush",
           "href": "/people/#william-bush"
         },
         {
@@ -3951,6 +3951,184 @@
       ],
       "portraits": [
         "jared-brooks"
+      ]
+    },
+    "brandenburg-from-falling-springs-tavern-to-county-seat": {
+      "links": [
+        {
+          "id": "solomon-brandenburg",
+          "name": "Solomon Brandenburg",
+          "href": "/people/#solomon-brandenburg"
+        },
+        {
+          "id": "aaron-burr",
+          "name": "Aaron Burr",
+          "href": "/people/#aaron-burr"
+        },
+        {
+          "id": "james-wilkinson",
+          "name": "James Wilkinson",
+          "href": "/stories/gen-james-wilkinson-kentuckys-agent-13/"
+        },
+        {
+          "id": "john-james-audubon",
+          "name": "John James Audubon",
+          "href": "/people/#john-james-audubon"
+        },
+        {
+          "id": "john-hunt-morgan",
+          "name": "John Hunt Morgan",
+          "href": "/people/#john-hunt-morgan"
+        }
+      ],
+      "portraits": [
+        "aaron-burr",
+        "james-wilkinson",
+        "john-james-audubon",
+        "john-hunt-morgan"
+      ]
+    },
+    "j-w-dant-runs-it-on-a-log-1836": {
+      "links": [
+        {
+          "id": "j-w-dant",
+          "name": "J. W. Dant",
+          "href": "/people/#j-w-dant"
+        },
+        {
+          "id": "jacob-beam",
+          "name": "Jacob Beam",
+          "href": "/stories/jacob-beam-on-hardin-creek/"
+        }
+      ],
+      "portraits": [
+        "jacob-beam"
+      ]
+    },
+    "low-dutch-station-and-the-low-dutch-tract": {
+      "links": [
+        {
+          "id": "hendrick-banta",
+          "name": "Hendrick Banta",
+          "href": "/people/#hendrick-banta"
+        },
+        {
+          "id": "john-floyd",
+          "name": "John Floyd",
+          "href": "/stories/john-floyd/"
+        },
+        {
+          "id": "squire-boone",
+          "name": "Squire Boone",
+          "href": "/stories/squire-boones-painted-stone/"
+        },
+        {
+          "id": "abraham-banta",
+          "name": "Abraham Banta",
+          "href": "/people/#abraham-banta"
+        },
+        {
+          "id": "isaac-hite",
+          "name": "Isaac Hite",
+          "href": "/stories/isaac-hite-of-cave-spring/"
+        },
+        {
+          "id": "richard-beard",
+          "name": "Richard Beard",
+          "href": "/people/#richard-beard"
+        }
+      ],
+      "portraits": [
+        "john-floyd",
+        "squire-boone",
+        "isaac-hite"
+      ]
+    },
+    "pontiacs-war-and-the-proclamation-line-of-1763": {
+      "links": [
+        {
+          "id": "jeffery-amherst",
+          "name": "Jeffery Amherst",
+          "href": "/people/#jeffery-amherst"
+        },
+        {
+          "id": "pontiac",
+          "name": "Pontiac",
+          "href": "/people/#pontiac"
+        },
+        {
+          "id": "henry-bouquet",
+          "name": "Henry Bouquet",
+          "href": "/people/#henry-bouquet"
+        },
+        {
+          "id": "george-iii",
+          "name": "George III",
+          "href": "/people/#george-iii"
+        },
+        {
+          "id": "george-washington",
+          "name": "George Washington",
+          "href": "/people/#george-washington"
+        },
+        {
+          "id": "daniel-boone",
+          "name": "Daniel Boone",
+          "href": "/people/#daniel-boone"
+        },
+        {
+          "id": "john-finley",
+          "name": "John Finley",
+          "href": "/stories/john-finley-the-trader-who-put-kentucky-on-boones-map/"
+        }
+      ],
+      "portraits": [
+        "jeffery-amherst",
+        "henry-bouquet",
+        "george-iii",
+        "george-washington",
+        "daniel-boone",
+        "john-finley"
+      ]
+    },
+    "william-wells-the-beargrass-boy-who-became-blacksnake": {
+      "links": [
+        {
+          "id": "william-wells",
+          "name": "William Wells",
+          "href": "/people/#william-wells"
+        },
+        {
+          "id": "sweet-breeze",
+          "name": "Sweet Breeze",
+          "href": "/people/#sweet-breeze"
+        },
+        {
+          "id": "little-turtle",
+          "name": "Little Turtle",
+          "href": "/stories/little-turtle-and-hardins-defeat-1790/"
+        },
+        {
+          "id": "josiah-harmar",
+          "name": "Josiah Harmar",
+          "href": "/people/#josiah-harmar"
+        },
+        {
+          "id": "arthur-st-clair",
+          "name": "Arthur St. Clair",
+          "href": "/people/#arthur-st-clair"
+        },
+        {
+          "id": "anthony-wayne",
+          "name": "Anthony Wayne",
+          "href": "/people/#anthony-wayne"
+        }
+      ],
+      "portraits": [
+        "little-turtle",
+        "josiah-harmar",
+        "arthur-st-clair",
+        "anthony-wayne"
       ]
     }
   }

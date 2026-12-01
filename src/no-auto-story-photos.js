@@ -61,6 +61,12 @@ export const NO_AUTO_STORY_PHOTOS = [
   'smithland-zachariah-coxs-town-on-the-cumberland',
   'grey-eagle-and-wagner-at-the-oakland-course',
   'the-new-madrid-earthquakes-in-kentucky-1811-12',
+  // Dec 1 2026 pack. Hand-placed public-domain photos; do not fetch a stand-in.
+  'william-wells-the-beargrass-boy-who-became-blacksnake',
+  'brandenburg-from-falling-springs-tavern-to-county-seat',
+  'j-w-dant-runs-it-on-a-log-1836',
+  'low-dutch-station-and-the-low-dutch-tract',
+  'pontiacs-war-and-the-proclamation-line-of-1763',
 ]
 
 const blocked = new Set(NO_AUTO_STORY_PHOTOS)

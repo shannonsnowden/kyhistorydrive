@@ -53,7 +53,8 @@
         "bryan-station-siege-august-1782",
         "wyandot-name-kah-ten-tah-teh-fair-land-of-tomorrow",
         "capt-billy-bush-and-the-bush-settlement",
-        "isaac-hite-of-cave-spring"
+        "isaac-hite-of-cave-spring",
+        "pontiacs-war-and-the-proclamation-line-of-1763"
       ],
       "role": "Long hunter, explorer, Boonesborough founder",
       "native": false,
@@ -78,7 +79,8 @@
       "lifeDates": null,
       "stories": [
         "shelbyville",
-        "squire-boones-painted-stone"
+        "squire-boones-painted-stone",
+        "low-dutch-station-and-the-low-dutch-tract"
       ],
       "role": "Long hunter, Daniel Boone's brother, Painted Stone station founder",
       "native": false,
@@ -515,7 +517,8 @@
         "prestonsburg-first-seat-on-the-big-sandy",
         "benjamin-logan",
         "squire-boones-painted-stone",
-        "georgetown-and-royal-spring"
+        "georgetown-and-royal-spring",
+        "low-dutch-station-and-the-low-dutch-tract"
       ],
       "role": "Surveyor, Fincastle party leader",
       "native": false,
@@ -543,7 +546,8 @@
         "odawa-raid-at-eskippakithiki-1753",
         "pilot-knob-boones-overlook-1769",
         "capt-will-the-hunting-ground",
-        "the-catawba-and-the-northern-war-parties"
+        "the-catawba-and-the-northern-war-parties",
+        "pontiacs-war-and-the-proclamation-line-of-1763"
       ],
       "role": "Trader who guided Boone to Kentucky",
       "native": false,
@@ -828,7 +832,8 @@
       "stories": [
         "jacob-beam-on-hardin-creek",
         "basil-haydens-high-rye-trail",
-        "henry-mckennas-fairfield-sour-mash"
+        "henry-mckennas-fairfield-sour-mash",
+        "j-w-dant-runs-it-on-a-log-1836"
       ],
       "role": "Distiller, Beam family founder",
       "native": false,
@@ -1079,7 +1084,8 @@
         "mascouten-fire-nation-on-the-wabash",
         "potawatomi-fire-keepers-and-the-ohio-valley-wars",
         "kickapoo-on-the-kentucky-frontier",
-        "smithland-zachariah-coxs-town-on-the-cumberland"
+        "smithland-zachariah-coxs-town-on-the-cumberland",
+        "brandenburg-from-falling-springs-tavern-to-county-seat"
       ],
       "role": "General, Spanish agent (\"Agent 13\"), Frankfort founder",
       "native": false,
@@ -1319,7 +1325,8 @@
         "treaty-of-greenville-1795-the-line-to-the-kentucky-river",
         "elizabethtown-from-severns-valley",
         "miami-hunters-return-north-of-the-ohio",
-        "black-hoof-the-shawnee-warrior-who-chose-peace"
+        "black-hoof-the-shawnee-warrior-who-chose-peace",
+        "william-wells-the-beargrass-boy-who-became-blacksnake"
       ],
       "role": "Miami war leader",
       "native": true,
@@ -2701,7 +2708,8 @@
       "aliases": [],
       "lifeDates": null,
       "stories": [
-        "harry-innes"
+        "harry-innes",
+        "brandenburg-from-falling-springs-tavern-to-county-seat"
       ],
       "role": "Vice president tried for treason",
       "native": false,
@@ -2752,7 +2760,8 @@
         "hopkinsville",
         "georgetown-and-royal-spring",
         "capt-thomas-bullitts-1773-survey-party",
-        "mount-washington-grows-from-the-crossroads"
+        "mount-washington-grows-from-the-crossroads",
+        "pontiacs-war-and-the-proclamation-line-of-1763"
       ],
       "role": "President (mention)",
       "native": false,
@@ -6587,7 +6596,8 @@
         "treaty-of-greenville-1795-the-line-to-the-kentucky-river",
         "simpsonville-takes-shape-on-the-louisville-road",
         "bland-w-ballard-of-tick-creek",
-        "black-hoof-the-shawnee-warrior-who-chose-peace"
+        "black-hoof-the-shawnee-warrior-who-chose-peace",
+        "william-wells-the-beargrass-boy-who-became-blacksnake"
       ],
       "role": "General, Fallen Timbers",
       "native": false,
@@ -6609,7 +6619,8 @@
       "lifeDates": null,
       "stories": [
         "little-turtle-and-hardins-defeat-1790",
-        "black-hoof-the-shawnee-warrior-who-chose-peace"
+        "black-hoof-the-shawnee-warrior-who-chose-peace",
+        "william-wells-the-beargrass-boy-who-became-blacksnake"
       ],
       "role": "General, 1790 campaign",
       "native": false,
@@ -6636,7 +6647,8 @@
         "blue-jacket-weyapiersenwah",
         "egushawa-and-the-odawa-in-kentuckys-war-years",
         "john-filson-kentucke-1784",
-        "black-hoof-the-shawnee-warrior-who-chose-peace"
+        "black-hoof-the-shawnee-warrior-who-chose-peace",
+        "william-wells-the-beargrass-boy-who-became-blacksnake"
       ],
       "role": "General, 1791 defeat",
       "native": false,
@@ -7894,7 +7906,8 @@
       "aliases": [],
       "lifeDates": "1825–1864",
       "stories": [
-        "denmark-and-gaines-denmark-the-saddlebreds-foundation"
+        "denmark-and-gaines-denmark-the-saddlebreds-foundation",
+        "brandenburg-from-falling-springs-tavern-to-county-seat"
       ],
       "role": "Confederate cavalry general from Lexington",
       "native": false,
@@ -8713,7 +8726,8 @@
       "lifeDates": "1753–1794",
       "stories": [
         "isaac-hite-of-cave-spring",
-        "capt-thomas-bullitts-1773-survey-party"
+        "capt-thomas-bullitts-1773-survey-party",
+        "low-dutch-station-and-the-low-dutch-tract"
       ],
       "role": "Surveyor with Bullitt (1773), Harrodsburg settler, Transylvania delegate, builder of Cave Spring near Anchorage",
       "native": false,
@@ -9027,6 +9041,280 @@
       "verified": false,
       "notes": "No known likeness. Needs a Studio AI portrait (see /workspace/kyhist-1127/studio-briefs-1127.md, Editor round 1).",
       "ai": true
+    },
+    {
+      "id": "william-wells",
+      "name": "William Wells",
+      "aliases": [
+        "Apekonit"
+      ],
+      "lifeDates": "c. 1770–1812",
+      "stories": [
+        "william-wells-the-beargrass-boy-who-became-blacksnake"
+      ],
+      "role": "Beargrass Creek captive raised Miami (Apekonit), scout for Anthony Wayne, Indian agent at Fort Wayne, killed at Fort Dearborn",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "uncertain",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/William_Wells_%28soldier%29.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:William_Wells_(soldier).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Unknown artist · Fort Wayne Public Library · Public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Commons File:William_Wells_(soldier).jpg (Fort Wayne Public Library; PD, \"more than 100 years old\"); the image Wikipedia uses. Artist and date not recorded, so it ships with the \"Attributed portrait\" caveat (src/portrait-captions.js). Not William Wells Brown.",
+      "ai": false
+    },
+    {
+      "id": "sweet-breeze",
+      "name": "Sweet Breeze",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "william-wells-the-beargrass-boy-who-became-blacksnake"
+      ],
+      "role": "Wanagapeth, Miami daughter of Little Turtle and wife of William Wells (d. 1805)",
+      "native": true,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Needs a Studio AI portrait (see /workspace/kyhist-1201/studio-briefs-1201.md).",
+      "ai": true
+    },
+    {
+      "id": "solomon-brandenburg",
+      "name": "Solomon Brandenburg",
+      "aliases": [],
+      "lifeDates": "1777–1845",
+      "stories": [
+        "brandenburg-from-falling-springs-tavern-to-county-seat"
+      ],
+      "role": "Bought Falling Springs in 1804; kept the Old Walnut Log Tavern, landing and ferry; town of Brandenburg named for him",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness found (KHS marker 1652, ExploreKYHistory item 46 have none). Needs a Studio AI portrait (see /workspace/kyhist-1201/studio-briefs-1201.md).",
+      "ai": true
+    },
+    {
+      "id": "john-james-audubon",
+      "name": "John James Audubon",
+      "aliases": [],
+      "lifeDates": "1785–1851",
+      "stories": [
+        "brandenburg-from-falling-springs-tavern-to-county-seat",
+        "henderson-at-red-banks"
+      ],
+      "role": "Artist and naturalist; lived in Louisville and Henderson; remembered among Solomon Brandenburg's tavern guests",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8e/John_James_Audubon_1826.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:John_James_Audubon_1826.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "John Syme, 1826 · Public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Oil portrait by John Syme, 1826 (White House collection). Commons PD.",
+      "ai": false
+    },
+    {
+      "id": "j-w-dant",
+      "name": "J. W. Dant",
+      "aliases": [],
+      "lifeDates": "1820–1902",
+      "stories": [
+        "j-w-dant-runs-it-on-a-log-1836"
+      ],
+      "role": "Marion County blacksmith and distiller; by family account made whiskey in a hollowed log still from 1836; founder of the Dant Station distillery",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No public-domain likeness with a clear source found (no Commons file; Perrin 1887 sketch has none). Needs a Studio AI portrait (see /workspace/kyhist-1201/studio-briefs-1201.md).",
+      "ai": true
+    },
+    {
+      "id": "hendrick-banta",
+      "name": "Hendrick Banta",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "low-dutch-station-and-the-low-dutch-tract"
+      ],
+      "role": "Patriarch of the Conewago Low Dutch colony who led the 1780 migration to Beargrass Creek",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. \"Father\" Henry Banta in Akers. Needs a Studio AI portrait (see /workspace/kyhist-1201/studio-briefs-1201.md).",
+      "ai": true
+    },
+    {
+      "id": "abraham-banta",
+      "name": "Abraham Banta",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "low-dutch-station-and-the-low-dutch-tract"
+      ],
+      "role": "Hendrick Banta's eldest son; agent and first trustee of the Low Dutch Company; took Squire Boone's 1786 assignment",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Needs a Studio AI portrait (see /workspace/kyhist-1201/studio-briefs-1201.md).",
+      "ai": true
+    },
+    {
+      "id": "richard-beard",
+      "name": "Richard Beard",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "low-dutch-station-and-the-low-dutch-tract"
+      ],
+      "role": "Owner of three 1,000-acre preemptions bought by the Low Dutch Company (Lattimore's, Potter's and Beard's)",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Needs a Studio AI portrait (see /workspace/kyhist-1201/studio-briefs-1201.md).",
+      "ai": true
+    },
+    {
+      "id": "pontiac",
+      "name": "Pontiac",
+      "aliases": [
+        "Obwandiyag"
+      ],
+      "lifeDates": null,
+      "stories": [
+        "pontiacs-war-and-the-proclamation-line-of-1763"
+      ],
+      "role": "Odawa leader of the 1763 uprising named for him",
+      "native": true,
+      "likeness": "doubtful",
+      "timing": "posthumous",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Pontiac_chief.png",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Pontiac_chief.png",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "John Mix Stanley (imagined) · Public domain · via Wikimedia Commons",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No authentic likeness of Pontiac (d. 1769) is known. John Mix Stanley (1814–1872) painting is an imagined portrait; ships only with the \"Imagined posthumous portrait\" caveat (src/portrait-captions.js), like Little Turtle.",
+      "ai": false
+    },
+    {
+      "id": "jeffery-amherst",
+      "name": "Jeffery Amherst",
+      "aliases": [],
+      "lifeDates": "1717–1797",
+      "stories": [
+        "pontiacs-war-and-the-proclamation-line-of-1763"
+      ],
+      "role": "British commander in chief in North America, 1758–1763",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Joshua_Reynolds-Sir_Jeffrey_Amherst.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Joshua_Reynolds-Sir_Jeffrey_Amherst.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Joshua Reynolds, 1768 · National Gallery of Canada · Public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Reynolds oil, 1768 (National Gallery of Canada). Commons PD.",
+      "ai": false
+    },
+    {
+      "id": "henry-bouquet",
+      "name": "Henry Bouquet",
+      "aliases": [],
+      "lifeDates": "1719–1765",
+      "stories": [
+        "pontiacs-war-and-the-proclamation-line-of-1763",
+        "benjamin-logan",
+        "capt-thomas-bullitts-1773-survey-party"
+      ],
+      "role": "Swiss-born British colonel who relieved Fort Pitt after Bushy Run, 1763",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Henry_Bouquet.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Henry_Bouquet.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "John Wollaston the Younger, c. 1759–60 · Public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Attributed to John Wollaston, c. 1759–60. Commons PD.",
+      "ai": false
+    },
+    {
+      "id": "george-iii",
+      "name": "George III",
+      "aliases": [
+        "King George III"
+      ],
+      "lifeDates": "1738–1820",
+      "stories": [
+        "pontiacs-war-and-the-proclamation-line-of-1763",
+        "bowling-green-takes-shape-on-the-barren-1798"
+      ],
+      "role": "King of Great Britain who issued the Royal Proclamation of October 7, 1763",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Allan_Ramsay_-_King_George_III_in_coronation_robes_-_Google_Art_Project.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Allan_Ramsay_-_King_George_III_in_coronation_robes_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Allan Ramsay, c. 1765 · Public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Ramsay studio coronation portrait, c. 1765. Commons PD. 512 square is a hand crop of the head.",
+      "ai": false
     }
   ]
 }
