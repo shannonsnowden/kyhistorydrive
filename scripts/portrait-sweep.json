@@ -495,9 +495,13 @@
     },
     "bowling-green-takes-shape-on-the-barren-1798": {
       "links": [
-        "robert-moore"
+        "robert-moore",
+        "george-moore"
       ],
-      "portraits": []
+      "portraits": [
+        "robert-moore",
+        "george-moore"
+      ]
     },
     "glasgow-the-barrens": {
       "links": [
@@ -960,6 +964,16 @@
         "richard-henderson",
         "george-rogers-clark",
         "john-bowman"
+      ]
+    },
+    "henry-skaggs-green-river-long-hunter": {
+      "links": [
+        "richard-henderson",
+        "daniel-trabue"
+      ],
+      "portraits": [
+        "richard-henderson",
+        "daniel-trabue"
       ]
     }
   }

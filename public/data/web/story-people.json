@@ -114,6 +114,11 @@
           "href": "/people/#blackfish"
         },
         {
+          "id": "cornstalk",
+          "name": "Cornstalk",
+          "href": "/stories/cornstalk-hokoleskwa-point-pleasant-to-fort-randolph/"
+        },
+        {
           "id": "daniel-boone",
           "name": "Daniel Boone",
           "href": "/people/#daniel-boone"
@@ -130,6 +135,7 @@
         }
       ],
       "portraits": [
+        "cornstalk",
         "daniel-boone",
         "richard-callaway",
         "john-bowman"
@@ -1028,9 +1034,17 @@
           "id": "robert-moore",
           "name": "Robert Moore",
           "href": "/people/#robert-moore"
+        },
+        {
+          "id": "george-moore",
+          "name": "George Moore",
+          "href": "/people/#george-moore"
         }
       ],
-      "portraits": []
+      "portraits": [
+        "robert-moore",
+        "george-moore"
+      ]
     },
     "glasgow-the-barrens": {
       "links": [
@@ -1439,7 +1453,10 @@
           "href": "/stories/daniel-trabue-of-columbia/"
         }
       ],
-      "portraits": []
+      "portraits": [
+        "richard-henderson",
+        "daniel-trabue"
+      ]
     },
     "simon-girty-interpreter-at-bryan-station-1782": {
       "links": [
@@ -1974,6 +1991,8 @@
         }
       ],
       "portraits": [
+        "jacob-drennon",
+        "matthew-bracken",
         "patrick-henry",
         "george-rogers-clark"
       ]
@@ -2610,6 +2629,7 @@
         }
       ],
       "portraits": [
+        "william-trent",
         "christopher-gist",
         "mary-draper-ingles"
       ]
@@ -2875,7 +2895,9 @@
         }
       ],
       "portraits": [
-        "patrick-henry"
+        "patrick-henry",
+        "jacob-drennon",
+        "matthew-bracken"
       ]
     },
     "newt-kash-hollow-15mf1": {
@@ -2890,13 +2912,25 @@
           "href": "/people/#nonhelema"
         },
         {
+          "id": "cornstalk",
+          "name": "Cornstalk",
+          "href": "/stories/cornstalk-hokoleskwa-point-pleasant-to-fort-randolph/"
+        },
+        {
           "id": "benjamin-logan",
           "name": "Benjamin Logan",
           "href": "/stories/benjamin-logan/"
+        },
+        {
+          "id": "moluntha",
+          "name": "Moluntha",
+          "href": "/stories/moluntha-and-logans-raid-1786/"
         }
       ],
       "portraits": [
-        "benjamin-logan"
+        "cornstalk",
+        "benjamin-logan",
+        "moluntha"
       ]
     },
     "odawa-raid-at-eskippakithiki-1753": {
@@ -3084,6 +3118,11 @@
     "shawnee-chillicothe-divisions": {
       "links": [
         {
+          "id": "blackfish",
+          "name": "Blackfish",
+          "href": "/stories/blackfish-cot-ta-wa-ma-go-chillicothe-war-chief/"
+        },
+        {
           "id": "daniel-boone",
           "name": "Daniel Boone",
           "href": "/people/#daniel-boone"
@@ -3100,6 +3139,7 @@
         }
       ],
       "portraits": [
+        "blackfish",
         "daniel-boone",
         "john-bowman",
         "george-rogers-clark"
@@ -3190,6 +3230,11 @@
           "href": "/people/#lord-dunmore"
         },
         {
+          "id": "cornstalk",
+          "name": "Cornstalk",
+          "href": "/stories/cornstalk-hokoleskwa-point-pleasant-to-fort-randolph/"
+        },
+        {
           "id": "richard-henderson",
           "name": "Richard Henderson",
           "href": "/stories/richard-henderson/"
@@ -3197,6 +3242,7 @@
       ],
       "portraits": [
         "lord-dunmore",
+        "cornstalk",
         "richard-henderson"
       ]
     },
@@ -3418,6 +3464,11 @@
           "href": "/stories/isaac-shelby-old-kings-mountain/"
         },
         {
+          "id": "william-henry-harrison",
+          "name": "William Henry Harrison",
+          "href": "/people/#william-henry-harrison"
+        },
+        {
           "id": "tecumseh",
           "name": "Tecumseh",
           "href": "/people/#tecumseh"
@@ -3430,6 +3481,7 @@
       ],
       "portraits": [
         "isaac-shelby",
+        "william-henry-harrison",
         "richard-m-johnson"
       ]
     },
@@ -3584,10 +3636,58 @@
           "id": "james-garrard",
           "name": "James Garrard",
           "href": "/people/#james-garrard"
+        },
+        {
+          "id": "valentine-stone",
+          "name": "Valentine Stone",
+          "href": "/people/#valentine-stone"
+        },
+        {
+          "id": "sally-lewis-clay",
+          "name": "Sally Lewis",
+          "href": "/people/#sally-lewis-clay"
+        },
+        {
+          "id": "brutus-j-clay",
+          "name": "Brutus J. Clay",
+          "href": "/people/#brutus-j-clay"
+        },
+        {
+          "id": "cassius-marcellus-clay",
+          "name": "Cassius Marcellus Clay",
+          "href": "/people/#cassius-marcellus-clay"
+        },
+        {
+          "id": "william-henry-harrison",
+          "name": "William Henry Harrison",
+          "href": "/people/#william-henry-harrison"
+        },
+        {
+          "id": "william-dudley-col",
+          "name": "William Dudley",
+          "href": "/people/#william-dudley-col"
+        },
+        {
+          "id": "tecumseh",
+          "name": "Tecumseh",
+          "href": "/stories/tecumseh-falls-at-the-thames-oct-5-1813/"
+        },
+        {
+          "id": "mary-jane-warfield-clay",
+          "name": "Mary Jane Warfield Clay",
+          "href": "/people/#mary-jane-warfield-clay"
         }
       ],
       "portraits": [
-        "james-garrard"
+        "james-garrard",
+        "valentine-stone",
+        "sally-lewis-clay",
+        "brutus-j-clay",
+        "cassius-marcellus-clay",
+        "william-henry-harrison",
+        "william-dudley-col",
+        "tecumseh",
+        "mary-jane-warfield-clay"
       ]
     },
     "the-catawba-and-the-northern-war-parties": {

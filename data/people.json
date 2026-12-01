@@ -1150,7 +1150,7 @@
         "Hokoleskwa",
         "Hokolesqua"
       ],
-      "lifeDates": null,
+      "lifeDates": "d. 1777",
       "stories": [
         "blackfish-cot-ta-wa-ma-go-chillicothe-war-chief",
         "cornstalk-hokoleskwa-point-pleasant-to-fort-randolph",
@@ -1165,10 +1165,10 @@
       "sourcePage": "https://commons.wikimedia.org/wiki/File:1872_Chiefs_Cornstalk_Logan_and_Red_Eagle_from_Frosts_pictorial_history_of_Indian.jpg",
       "license": "Public domain",
       "licenseUrl": null,
-      "credit": "John Frost, L.L. D. is the author of the book; illustrator is not identified. · Public domain · via Wikimedia Commons",
+      "credit": "Unidentified illustrator, Frost's Pictorial History of Indian Wars and Captivities, 1872 (imagined likeness; no life portrait known) · Public domain · via Wikimedia Commons",
       "freeToUse": false,
       "verified": false,
-      "notes": "1872 Frost \"Pictorial History\" engraving is an invented likeness; no authentic portrait of Cornstalk is known."
+      "notes": "1872 Frost \"Pictorial History\" engraving is an invented likeness; no authentic portrait of Cornstalk is known. Credit reworded Dec 1 2026 (Editor ruling, PR #445) to say the image is an imagined likeness; not an AI illustration. Died November 10, 1777, killed while held at Fort Randolph (Grokipedia: Cornstalk (Shawnee leader), https://grokipedia.com/page/cornstalk_shawnee_leader)."
     },
     {
       "id": "elinipsico",
@@ -4653,12 +4653,13 @@
       "timing": null,
       "image": null,
       "sourcePage": null,
-      "license": null,
+      "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "freeToUse": false,
       "verified": false,
-      "notes": "No Wikipedia article or Commons likeness found."
+      "notes": "No Wikipedia article or Commons likeness found. No known likeness. Studio AI portrait v1 (portrait/source fix-up, PR #445; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
     },
     {
       "id": "george-moore",
@@ -4674,12 +4675,13 @@
       "timing": null,
       "image": null,
       "sourcePage": null,
-      "license": null,
+      "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "freeToUse": false,
       "verified": false,
-      "notes": "No Wikipedia article or Commons likeness found."
+      "notes": "No Wikipedia article or Commons likeness found. No known likeness. Studio AI portrait v1 (portrait/source fix-up, PR #445; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
     },
     {
       "id": "william-dodson",
@@ -5573,12 +5575,13 @@
       "timing": null,
       "image": null,
       "sourcePage": null,
-      "license": null,
+      "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "freeToUse": false,
       "verified": false,
-      "notes": "No Wikipedia article or Commons likeness found."
+      "notes": "No Wikipedia article or Commons likeness found. No known likeness. Studio AI portrait v1 (portrait/source fix-up, PR #445; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
     },
     {
       "id": "matthew-bracken",
@@ -5595,12 +5598,13 @@
       "timing": null,
       "image": null,
       "sourcePage": null,
-      "license": null,
+      "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "freeToUse": false,
       "verified": false,
-      "notes": "No Wikipedia article or Commons likeness found."
+      "notes": "No Wikipedia article or Commons likeness found. No known likeness. Studio AI portrait v1 (portrait/source fix-up, PR #445; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
     },
     {
       "id": "nicholas-cresswell",
@@ -6306,12 +6310,13 @@
       "timing": null,
       "image": null,
       "sourcePage": null,
-      "license": null,
+      "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "freeToUse": false,
       "verified": false,
-      "notes": "No image on Wikipedia/Commons for the matching article."
+      "notes": "William Trent (1715–1787), Pennsylvania trader and Ohio Company agent; no image on Wikipedia/Commons for the matching article. No known likeness. Studio AI portrait v1 (portrait/source fix-up, PR #445; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
     },
     {
       "id": "william-beverley",
@@ -7531,7 +7536,8 @@
       "lifeDates": null,
       "stories": [
         "tecumseh-falls-at-the-thames-oct-5-1813",
-        "black-hoof-the-shawnee-warrior-who-chose-peace"
+        "black-hoof-the-shawnee-warrior-who-chose-peace",
+        "gen-green-clay-the-surveyor-who-built-clermont"
       ],
       "role": "Shawnee leader",
       "native": true,
@@ -7731,6 +7737,172 @@
       "verified": true,
       "notes": "Rev 2 (Nov 13 2026): halftone portrait plate captioned General GREEN CLAY in Z. F. Smith and Mary Rogers Clay, The Clay Family (Filson Club Publications No. 14; Louisville: John P. Morton and Company, printers to the Filson Club, 1899), plate between pp. 136 and 137. Internet Archive item clayfamily00smit, leaf n156. US publication of 1899, public domain. The shipped crop is the top-left Green Clay likeness. The White Hall oil is not used. Story sidebar is the 1968 HABS photo of White Hall.",
       "ai": false
+    },
+    {
+      "id": "william-henry-harrison",
+      "name": "William Henry Harrison",
+      "aliases": [],
+      "lifeDates": "1773–1841",
+      "stories": [
+        "gen-green-clay-the-surveyor-who-built-clermont",
+        "tecumseh-falls-at-the-thames-oct-5-1813"
+      ],
+      "role": "U.S. general commanding the Northwest army at Fort Meigs and the Thames, 1813; later ninth U.S. president",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/William_Henry_Harrison_by_James_Reid_Lambdin%2C_1835_%283x4_close_cropped%29.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:William_Henry_Harrison_by_James_Reid_Lambdin,_1835_(3x4_close_cropped).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "James Reid Lambdin, 1835 · Public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Oil painted from life at Cincinnati, October 1835 (inscription on reverse: \"Original Portrait of / Genl Wm Harrison / painted at Cincinnati, O. / Octr. 1835 / by J R Lambdin\"); White House Historical Association. Commons close crop of File:William Henry Harrison by James Reid Lambdin, 1835.jpg; license PD-art-old-100-expired. Headshot: square face crop (x10,y120, 1060 px) of the Commons crop; no other edits. Added for the Green Clay story (Fort Meigs) and the Thames story, which names him in full (fix-people-mentions).",
+      "ai": false
+    },
+    {
+      "id": "cassius-marcellus-clay",
+      "name": "Cassius Marcellus Clay",
+      "aliases": [],
+      "lifeDates": "1810–1903",
+      "stories": [
+        "gen-green-clay-the-surveyor-who-built-clermont"
+      ],
+      "role": "Emancipationist, son of Green Clay; owner of Clermont, remodeled as White Hall",
+      "county": "Madison",
+      "native": false,
+      "likeness": "photo",
+      "timing": "life",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Cassius_Marcellus_Clay_abolitionist_-_Brady-Handy.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cassius_Marcellus_Clay_abolitionist_-_Brady-Handy.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Mathew Brady, c. 1855–1865 · Public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Library of Congress Brady-Handy Collection, \"Hon. Cassius Clay\" (LC-BH82-5220 A-1, cwpbh.02748), between 1855 and 1865; Commons license PD-old-100. Headshot: square face crop (x806,y61, 1690 px); no other edits. Not his nephew Cassius M. Clay Jr. (son of Brutus J. Clay), and not the boxer who was born with the same name.",
+      "ai": false
+    },
+    {
+      "id": "brutus-j-clay",
+      "name": "Brutus J. Clay",
+      "aliases": [
+        "Brutus Junius Clay"
+      ],
+      "lifeDates": "1808–1878",
+      "stories": [
+        "gen-green-clay-the-surveyor-who-built-clermont"
+      ],
+      "role": "Son of Green Clay; Bourbon County stock breeder and U.S. representative from Kentucky, 1863–65",
+      "county": "Bourbon",
+      "native": false,
+      "likeness": "photo",
+      "timing": "life",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Hon._Brutus_J._Clay%2C_Ky_-_NARA_-_526311.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Hon._Brutus_J._Clay,_Ky_-_NARA_-_526311.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Brady National Photographic Art Gallery, c. 1860–1865 · Public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "National Archives 111-B-2116 (NAID 526311), \"Hon. Brutus J. Clay, Ky\", Brady National Photographic Art Gallery, c. 1860–1865; uncut multi-pose negative. Commons license PD-USGov (NARA). Headshot: square crop of the top-left pose (x20,y250, 400 px) with a light contrast stretch; no other edits. Matches the halftone in The Clay Family (Filson Club, 1899; Commons File:Brutus-J.-Clay.jpg). Not used: Commons File:Brutus J. Clay - Brady Handy.jpg, which shows a much younger, dark-haired, bearded man unlike both of those, so it is likely misidentified. Not his son Cassius M. Clay Jr.",
+      "ai": false
+    },
+    {
+      "id": "mary-jane-warfield-clay",
+      "name": "Mary Jane Warfield Clay",
+      "aliases": [
+        "Mary Jane Warfield"
+      ],
+      "lifeDates": "1815–1900",
+      "stories": [
+        "gen-green-clay-the-surveyor-who-built-clermont"
+      ],
+      "role": "Wife of Cassius Marcellus Clay; ran the White Hall farm and oversaw its 1860s remodeling; Kentucky suffrage leader",
+      "county": "Madison",
+      "native": false,
+      "likeness": "photo",
+      "timing": "life",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mary_Jane_Warfield.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mary_Jane_Warfield.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Unknown photographer, c. 1863 · Public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Studio portrait photograph, c. 1863 (Commons: \"Mary Jane Warfield photographed in 1863\", via H-Net Kentucky). Commons license PD-Art/PD-old-70; photographer unknown (the Commons author field names the H-Net poster, not the photographer). Only free likeness found; the source is 216x263 px, so the 512 is soft. Headshot (Dec 1 2026 Editor ruling): face crop (x74,y5, 70 px) plain Lanczos resample to 512 and 96, about 7.3x past native size; no contrast, brightness, sharpening or other enhancement, and no added detail. Daughter of Elisha Warfield (elisha-warfield), not a namesake.",
+      "ai": false
+    },
+    {
+      "id": "william-dudley-col",
+      "name": "William Dudley",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "gen-green-clay-the-surveyor-who-built-clermont"
+      ],
+      "role": "Kentucky militia colonel; led the detachment that spiked the British guns at Fort Meigs and was cut apart (Dudley’s Defeat), May 5, 1813",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Col. William Dudley of the Kentucky militia, killed at Dudley’s Defeat, Fort Meigs, May 5, 1813 (Grokipedia: Green Clay; Siege of Fort Meigs). Not Gen. James Dudley or the Dudley family of The Clay Family genealogy. No Wikipedia/Commons likeness found. No known likeness. Studio AI portrait v2 (v1 rejected for a Civil War-style shoulder strap) (portrait/source fix-up, PR #445; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
+    },
+    {
+      "id": "sally-lewis-clay",
+      "name": "Sally Lewis",
+      "aliases": [
+        "Sally Lewis Clay"
+      ],
+      "lifeDates": null,
+      "stories": [
+        "gen-green-clay-the-surveyor-who-built-clermont"
+      ],
+      "role": "Wife of Green Clay (married 1795) and mistress of Clermont; mother of Brutus J. Clay and Cassius Marcellus Clay",
+      "county": "Madison",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Married Green Clay on March 14, 1795 (The Clay Family, Filson Club 1899); died 1867 (Wikipedia: Brutus J. Clay). Birth year not confirmed, so lifeDates left null. No portrait on Commons or in The Clay Family. No known likeness. Studio AI portrait v1 (portrait/source fix-up, PR #445; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
+    },
+    {
+      "id": "valentine-stone",
+      "name": "Valentine Stone",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "gen-green-clay-the-surveyor-who-built-clermont"
+      ],
+      "role": "Opened the Kentucky River ferry crossing in 1792 that Green Clay bought in 1798 (Clay’s Ferry)",
+      "county": "Madison",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Opened the Kentucky River crossing in 1792; Green Clay bought it in 1798 and it became Clay’s Ferry (KyAtlas: Clay’s Ferry). Life dates not found. No Wikipedia/Commons likeness. No known likeness. Studio AI portrait v1 (portrait/source fix-up, PR #445; History CLEAR + Design PASS, Dec 1 2026).",
+      "ai": true
     },
     {
       "id": "aristides-horse",
