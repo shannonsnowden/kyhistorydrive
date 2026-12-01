@@ -8,6 +8,20 @@ const escRe = (v) => String(v).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 const SAFE = { webp: /^\/people\/portraits\/[\w.-]+\.webp$/, jpg: /^\/people\/portraits\/[\w.-]+\.jpg$/ }
 const SAFE_HREF = /^(?:\/people\/#[\w-]+|#timeline\/[\w%-]+|\/stories\/[\w-]+\/)$/
 
+/** Prose link to this person's card: /people/#id, optional trailing slash, or the same URL on kyhistorydrive.com. */
+function isPeopleCardHref(href, id) {
+  if (!id || !href) return false
+  let target = String(href)
+  if (/^https:\/\//i.test(target)) {
+    let url
+    try { url = new URL(target) } catch { return false }
+    if (url.hostname !== 'kyhistorydrive.com') return false
+    target = `${url.pathname}${url.hash}`
+  }
+  const m = /^\/people\/#([\w-]+)\/?$/.exec(target)
+  return Boolean(m && m[1] === id)
+}
+
 export const AI_CREDIT = 'AI illustration · Kentucky History Drive'
 
 let cache = null
@@ -37,9 +51,10 @@ export function inlinePortraitHtml(person, side) {
 /**
  * Apply one story's entry to the body HTML (marked output). Wraps the first text occurrence of
  * each linked name (outside existing links) in <a class="person-link">, and puts each portrait
- * just before its paragraph. An existing anchor whose href is already that person's link and
- * whose text is exactly the name still counts, so the portrait sits on that paragraph without
- * a nested link. hrefFor maps a link target to the right URL for the page type.
+ * just before its paragraph. An existing anchor whose href is already that person's link, or
+ * whose href is that person's /people/#id card, and whose text is exactly the name still counts,
+ * so the portrait sits on that paragraph without a nested link. hrefFor maps a link target to
+ * the right URL for the page type.
  */
 export const MAX_INLINE = 3
 /** Critique #280: at most this many person links in one paragraph (or list item). A name over the
@@ -63,15 +78,16 @@ export function applyStoryPeople(html, entry, peopleById, hrefFor = (h) => h, op
     if (t[0] === '<') {
       if (/^<a[\s>]/i.test(t)) {
         inA += 1
-        // Markdown already links this mention to the person's card. Keep that link and
-        // still place the inline portrait on this paragraph.
+        // Markdown already links this mention. Keep that link and still place the inline
+        // portrait when the href is this person's own story link or their /people/#id card.
         if (!inHeading && para >= 0 && pending.size) {
           const href = /\bhref="([^"]*)"/i.exec(t)?.[1]
           const next = parts[i + 1] || ''
           if (href && next && next[0] !== '<') {
             const visible = next.trim()
             for (const l of pending.values()) {
-              if (hrefFor(l.href) !== href || visible !== l.name) continue
+              if (visible !== l.name) continue
+              if (hrefFor(l.href) !== href && !isPeopleCardHref(href, l.id)) continue
               linkedPara.set(l.id, para)
               pending.delete(l.id)
               break

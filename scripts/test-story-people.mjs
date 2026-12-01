@@ -3,6 +3,7 @@
 // word in the body prose. Title subjects and multi-word names stay on the old rules.
 import assert from 'node:assert/strict'
 import { selectStoryPeople } from './build-story-people.mjs'
+import { applyStoryPeople } from '../src/story-people.js'
 
 const tecumseh = (stories) => ({ id: 'tecumseh', name: 'Tecumseh', stories })
 const boone = (stories) => ({ id: 'daniel-boone', name: 'Daniel Boone', stories })
@@ -33,5 +34,29 @@ assert.deepEqual(ids([boone([slug])], slug, 'Boone crossed the gap.'), [], 'mult
 assert.deepEqual(ids([boone(['other-story'])], slug, 'Daniel Boone crossed the gap.'), [], 'multi-word name without the slug')
 assert.deepEqual(ids([boone([slug])], slug, 'Credit: Daniel Boone portrait'), ['daniel-boone'], 'multi-word credit line still counts')
 assert.deepEqual(ids([boone([slug])], slug, 'They crossed Daniel Boone Creek.'), [], 'multi-word place word still skipped')
+
+// A prose link to /people/#id places the inline portrait the same way the person's own story link does.
+const henderson = {
+  id: 'richard-henderson',
+  name: 'Richard Henderson',
+  image: { webp: '/people/portraits/richard-henderson-512.webp', jpg: '/people/portraits/richard-henderson-512.jpg' },
+  credit: 'Public domain',
+}
+const byId = new Map([[henderson.id, henderson]])
+const entry = {
+  links: [{ id: henderson.id, name: henderson.name, href: '/stories/richard-henderson/' }],
+  portraits: [henderson.id],
+}
+const placed = (html) => [...applyStoryPeople(html, entry, byId).matchAll(/data-person="([\w-]+)"/g)].map((m) => m[1])
+const para = (href) => `<p><a href="${href}">Richard Henderson</a> led the company.</p>`
+
+assert.deepEqual(placed(para('/people/#richard-henderson')), ['richard-henderson'], '/people/#id places the inline portrait')
+assert.deepEqual(placed(para('/people/#richard-henderson/')), ['richard-henderson'], '/people/#id/ trailing slash')
+assert.deepEqual(placed(para('https://kyhistorydrive.com/people/#richard-henderson')), ['richard-henderson'], 'absolute people card')
+assert.deepEqual(placed(para('https://kyhistorydrive.com/people/#richard-henderson/')), ['richard-henderson'], 'absolute people card with trailing slash')
+assert.deepEqual(placed(para('/people/#someone-else')), [], 'wrong people id does not place a portrait')
+assert.deepEqual(placed(para('https://kyhistorydrive.com.evil.com/people/#richard-henderson')), [], 'look-alike host is not the people card')
+assert.deepEqual(placed(para('/stories/richard-henderson/')), ['richard-henderson'], 'own-story link still places the portrait')
+assert.deepEqual(placed('<p>The company crossed the mountains.</p>'), [], 'no link and no name match places no portrait')
 
 console.log('test-story-people: OK')
