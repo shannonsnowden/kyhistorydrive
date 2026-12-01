@@ -387,10 +387,10 @@
     "war": "civil",
     "site_type": "museum",
     "history": "Large museum complex interpreting Western Theater campaigns from Bardstown. Already in museums.json\u2014war layer links rather than clones content.",
-    "website": "https://en.wikipedia.org/wiki/Civil_War_Museum_(Bardstown)",
+    "website": "https://grokipedia.com/page/civil_war_museum_bardstown",
     "geocode_source": "photon",
     "sources": [
-      "https://en.wikipedia.org/wiki/Civil_War_Museum_(Bardstown)"
+      "https://grokipedia.com/page/civil_war_museum_bardstown"
     ]
   },
   {
@@ -612,10 +612,10 @@
     "war": "civil",
     "site_type": "museum",
     "history": "Companion museum in the Bardstown Civil War campus focusing on women\u2019s wartime roles. Pair with the Western Theater museum on the same complex.",
-    "website": "https://en.wikipedia.org/wiki/Civil_War_Museum_(Bardstown)",
+    "website": "https://grokipedia.com/page/civil_war_museum_bardstown",
     "geocode_source": "photon",
     "sources": [
-      "https://en.wikipedia.org/wiki/Civil_War_Museum_(Bardstown)"
+      "https://grokipedia.com/page/civil_war_museum_bardstown"
     ]
   },
   {

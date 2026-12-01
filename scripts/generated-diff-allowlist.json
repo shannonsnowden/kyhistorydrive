@@ -292,7 +292,17 @@
     "pine-mountain-and-pound-gap",
     "pound-gap-pine-mountain-letcher-1750-1864",
     "mcgarys-station-shawnee-springs-mercer",
-    "levi-todd-ellerslie-lexington"
+    "levi-todd-ellerslie-lexington",
+    "burlington-boone-county-seat",
+    "burlington-boone-1799-1816",
+    "capt-robert-johnson-and-big-crossing-station",
+    "great-crossing-scott-1783-1815",
+    "john-bradford-and-the-kentucke-gazette",
+    "john-bradford-fairfield-kentucky-gazette-fayette-1787-1830",
+    "old-mulkey-meetinghouse-1804",
+    "old-mulkey-meetinghouse-monroe-1804-1856",
+    "martins-station-egushawa-odawa-1780",
+    "russellville-from-big-boiling-spring-to-county-seat"
   ],
   "storyFiles": [
     "sweet-lick-knob-fort-ancient-gathering-place.json",
@@ -381,6 +391,10 @@
     "mount-sterling-little-mountain-town.json",
     "treaty-of-greenville-1795-the-line-to-the-kentucky-river.json",
     "col-john-hardin-of-pleasant-run.json",
-    "pine-mountain-and-pound-gap.json"
+    "pine-mountain-and-pound-gap.json",
+    "burlington-boone-county-seat.json",
+    "capt-robert-johnson-and-big-crossing-station.json",
+    "john-bradford-and-the-kentucke-gazette.json",
+    "old-mulkey-meetinghouse-1804.json"
   ]
 }

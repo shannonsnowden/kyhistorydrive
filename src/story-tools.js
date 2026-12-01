@@ -917,11 +917,23 @@ function humanPathTitle(url) {
   return seg
 }
 
+/**
+ * A Grokipedia link text of "Grokipedia: Title" or "Title (Grokipedia)" already names the
+ * site. learnMoreLinkText appends " on Grokipedia", so leave just the article title.
+ */
+function grokipediaArticleLabel(label) {
+  return String(label || '')
+    .replace(/^Grokipedia\s*:\s*/i, '')
+    .replace(/\s*\(\s*Grokipedia\s*\)\s*$/i, '')
+    .trim()
+}
+
 /** '{page title} on {Source}', e.g. Great Saltpetre Cave on Wikipedia. */
 export function learnMoreLinkText(url, linkText = '', storyTitle = '') {
   const source = sourceNameForUrl(url) || 'Source'
   const wiki = wikipediaTitleFromUrl(url)
-  const raw = String(linkText || '').trim()
+  let raw = String(linkText || '').trim()
+  if (source === 'Grokipedia') raw = grokipediaArticleLabel(raw)
   const usableLabel = raw && !/^https?:\/\//i.test(raw) && !GENERIC_LINK_LABELS.has(raw.toLowerCase())
   const page = wiki || (usableLabel ? raw : '') || humanPathTitle(url) || String(storyTitle || '').trim()
   if (!page || page.toLowerCase() === source.toLowerCase()) return page || source

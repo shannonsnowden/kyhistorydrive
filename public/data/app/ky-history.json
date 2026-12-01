@@ -1985,7 +1985,7 @@
     "geocode_source": "explorekyhistory-item-443-martins-station",
     "geocode_note": "ExploreKYHistory location for KHS marker #150 (Martin's Station), ~3 mi NW of Paris on Stoner Creek — the second station Bird's force (including Egushawa's Ottawa band) took in June 1780. Distinct from the existing Ruddell's Station pin.",
     "category": "person",
-    "website": "https://en.wikipedia.org/wiki/Egushawa",
+    "website": "https://grokipedia.com/page/egushawa",
     "year_start": 1780,
     "year_end": 1795,
     "photo": {
@@ -3064,7 +3064,7 @@
     "geocode_source": "khs-marker-1864-john-bradford",
     "geocode_note": "KHS marker #1864 “John Bradford” at 1916 Iron Works Pike, Lexington (marker point 38.1222, -84.4565833), on the property where Bradford built Fairfield ca. 1785–1800. The Gazette’s print shop in town is not separately pinned. Years 1787 (first Gazette issue)–1830 (Bradford’s death).",
     "category": "person",
-    "website": "https://en.wikipedia.org/wiki/John_Bradford_%28printer%29",
+    "website": "https://grokipedia.com/page/john_bradford_printer",
     "year_start": 1787,
     "year_end": 1830,
     "photo": {
@@ -3178,7 +3178,7 @@
     "geocode_source": "wikipedia-old-mulkey-meetinghouse",
     "geocode_note": "Wikipedia coordinate for Old Mulkey Meetinghouse State Historic Site (36.67777778, -85.7075), south of Tompkinsville on KY 1446. Years 1804 (meetinghouse built)–1856 (last services).",
     "category": "landmark",
-    "website": "https://en.wikipedia.org/wiki/Old_Mulkey_Meetinghouse_State_Historic_Site",
+    "website": "https://grokipedia.com/page/old_mulkey_meetinghouse_state_historic_site",
     "year_start": 1804,
     "year_end": 1856,
     "photo": {
@@ -3293,7 +3293,7 @@
     "geocode_source": "wikipedia-great-crossing",
     "geocode_note": "Wikipedia coordinate for Great Crossing, Kentucky (38.21444444, -84.60527778). Years 1780–1815.",
     "category": "settlement",
-    "website": "https://en.wikipedia.org/wiki/Great_Crossing,_Kentucky",
+    "website": "https://grokipedia.com/page/great_crossing_kentucky",
     "year_start": 1780,
     "year_end": 1815,
     "photo": {
@@ -3382,7 +3382,7 @@
     "geocode_source": "wikipedia-burlington-ky",
     "geocode_note": "Wikipedia coordinate for Burlington, Kentucky (39.02222222, -84.72166667). Years 1799–1816.",
     "category": "town",
-    "website": "https://en.wikipedia.org/wiki/Burlington,_Kentucky",
+    "website": "https://grokipedia.com/page/burlington_kentucky",
     "year_start": 1799,
     "year_end": 1816,
     "photo": {

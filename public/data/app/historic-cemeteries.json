@@ -116,10 +116,10 @@
     "nrhp": null,
     "history": "Major Northern Kentucky municipal cemetery serving Newport and Campbell County since the mid-nineteenth century. It is a well-known local historic landscape with Civil War and civic burials overlooking the Ohio River corridor.",
     "why_historic_url": "https://en.wikipedia.org/wiki/List_of_cemeteries_in_Kentucky",
-    "website": "https://en.wikipedia.org/wiki/Evergreen_Cemetery_(Southgate,_Kentucky)",
+    "website": "https://grokipedia.com/page/evergreen_cemetery_southgate_kentucky",
     "sources": [
       "https://en.wikipedia.org/wiki/List_of_cemeteries_in_Kentucky",
-      "https://en.wikipedia.org/wiki/Evergreen_Cemetery_(Southgate,_Kentucky)"
+      "https://grokipedia.com/page/evergreen_cemetery_southgate_kentucky"
     ],
     "geocode_source": "photon",
     "marker_number": null,
@@ -894,9 +894,9 @@
     "cemetery_type": "municipal",
     "nrhp": true,
     "history": "Founded in 1843 on land of the Western Baptist Theological Institute; final resting place of veterans since the War of 1812. The cemetery and its GAR monuments are listed on the National Register and interpret Covington's nineteenth-century civic history.",
-    "why_historic_url": "https://en.wikipedia.org/wiki/Linden_Grove_Cemetery",
+    "why_historic_url": "https://grokipedia.com/page/linden_grove_cemetery",
     "sources": [
-      "https://en.wikipedia.org/wiki/Linden_Grove_Cemetery",
+      "https://grokipedia.com/page/linden_grove_cemetery",
       "https://history.ky.gov/markers/linden-grove-cemetery"
     ],
     "geocode_source": "nrhp",
@@ -969,9 +969,9 @@
     "cemetery_type": "church",
     "nrhp": true,
     "history": "NRHP-listed site of the Red River Meeting House, cradle of the Great Revival / Second Great Awakening camp-meeting movement in Kentucky (1800). The adjacent cemetery marks the Presbyterian frontier congregation that hosted the historic meetings.",
-    "why_historic_url": "https://en.wikipedia.org/wiki/Red_River_Meeting_House",
+    "why_historic_url": "https://grokipedia.com/page/red_river_meeting_house",
     "sources": [
-      "https://en.wikipedia.org/wiki/Red_River_Meeting_House",
+      "https://grokipedia.com/page/red_river_meeting_house",
       "https://en.wikipedia.org/wiki/List_of_cemeteries_in_Kentucky"
     ],
     "geocode_source": "manual",
@@ -1047,7 +1047,7 @@
     "website": "https://www.cem.va.gov/cems/nchp/lebanon.asp",
     "sources": [
       "https://www.cem.va.gov/cems/nchp/lebanon.asp",
-      "https://en.wikipedia.org/wiki/Lebanon_National_Cemetery"
+      "https://grokipedia.com/page/lebanon_national_cemetery"
     ],
     "geocode_source": "nrhp",
     "marker_number": null,
@@ -1177,9 +1177,9 @@
     "cemetery_type": "municipal",
     "nrhp": true,
     "history": "NRHP-listed cemetery in Mount Sterling known for its collection of cast-iron fences and nineteenth-century monuments. It is Montgomery County's principal historic burial landscape.",
-    "why_historic_url": "https://en.wikipedia.org/wiki/Machpelah_Cemetery_(Mount_Sterling,_Kentucky)",
+    "why_historic_url": "https://grokipedia.com/page/machpelah_cemetery_mount_sterling_kentucky",
     "sources": [
-      "https://en.wikipedia.org/wiki/Machpelah_Cemetery_(Mount_Sterling,_Kentucky)",
+      "https://grokipedia.com/page/machpelah_cemetery_mount_sterling_kentucky",
       "https://en.wikipedia.org/wiki/List_of_cemeteries_in_Kentucky"
     ],
     "geocode_source": "photon",
