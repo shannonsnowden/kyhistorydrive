@@ -7531,7 +7531,8 @@
       "lifeDates": null,
       "stories": [
         "tecumseh-falls-at-the-thames-oct-5-1813",
-        "black-hoof-the-shawnee-warrior-who-chose-peace"
+        "black-hoof-the-shawnee-warrior-who-chose-peace",
+        "gen-green-clay-the-surveyor-who-built-clermont"
       ],
       "role": "Shawnee leader",
       "native": true,
@@ -7730,6 +7731,102 @@
       "freeToUse": true,
       "verified": true,
       "notes": "Rev 2 (Nov 13 2026): halftone portrait plate captioned General GREEN CLAY in Z. F. Smith and Mary Rogers Clay, The Clay Family (Filson Club Publications No. 14; Louisville: John P. Morton and Company, printers to the Filson Club, 1899), plate between pp. 136 and 137. Internet Archive item clayfamily00smit, leaf n156. US publication of 1899, public domain. The shipped crop is the top-left Green Clay likeness. The White Hall oil is not used. Story sidebar is the 1968 HABS photo of White Hall.",
+      "ai": false
+    },
+    {
+      "id": "william-henry-harrison",
+      "name": "William Henry Harrison",
+      "aliases": [],
+      "lifeDates": "1773–1841",
+      "stories": [
+        "gen-green-clay-the-surveyor-who-built-clermont",
+        "tecumseh-falls-at-the-thames-oct-5-1813"
+      ],
+      "role": "U.S. general commanding the Northwest army at Fort Meigs and the Thames, 1813; later ninth U.S. president",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/William_Henry_Harrison_by_James_Reid_Lambdin%2C_1835_%283x4_close_cropped%29.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:William_Henry_Harrison_by_James_Reid_Lambdin,_1835_(3x4_close_cropped).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "James Reid Lambdin, 1835 · Public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Oil painted from life at Cincinnati, October 1835 (inscription on reverse: \"Original Portrait of / Genl Wm Harrison / painted at Cincinnati, O. / Octr. 1835 / by J R Lambdin\"); White House Historical Association. Commons close crop of File:William Henry Harrison by James Reid Lambdin, 1835.jpg; license PD-art-old-100-expired. Headshot: square face crop (x10,y120, 1060 px) of the Commons crop; no other edits. Added for the Green Clay story (Fort Meigs) and the Thames story, which names him in full (fix-people-mentions).",
+      "ai": false
+    },
+    {
+      "id": "cassius-marcellus-clay",
+      "name": "Cassius Marcellus Clay",
+      "aliases": [],
+      "lifeDates": "1810–1903",
+      "stories": [
+        "gen-green-clay-the-surveyor-who-built-clermont"
+      ],
+      "role": "Emancipationist, son of Green Clay; owner of Clermont, remodeled as White Hall",
+      "county": "Madison",
+      "native": false,
+      "likeness": "photo",
+      "timing": "life",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Cassius_Marcellus_Clay_abolitionist_-_Brady-Handy.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Cassius_Marcellus_Clay_abolitionist_-_Brady-Handy.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Mathew Brady, c. 1855–1865 · Public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Library of Congress Brady-Handy Collection, \"Hon. Cassius Clay\" (LC-BH82-5220 A-1, cwpbh.02748), between 1855 and 1865; Commons license PD-old-100. Headshot: square face crop (x806,y61, 1690 px); no other edits. Not his nephew Cassius M. Clay Jr. (son of Brutus J. Clay), and not the boxer who was born with the same name.",
+      "ai": false
+    },
+    {
+      "id": "brutus-j-clay",
+      "name": "Brutus J. Clay",
+      "aliases": [
+        "Brutus Junius Clay"
+      ],
+      "lifeDates": "1808–1878",
+      "stories": [
+        "gen-green-clay-the-surveyor-who-built-clermont"
+      ],
+      "role": "Son of Green Clay; Bourbon County stock breeder and U.S. representative from Kentucky, 1863–65",
+      "county": "Bourbon",
+      "native": false,
+      "likeness": "photo",
+      "timing": "life",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Hon._Brutus_J._Clay%2C_Ky_-_NARA_-_526311.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Hon._Brutus_J._Clay,_Ky_-_NARA_-_526311.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Brady National Photographic Art Gallery, c. 1860–1865 · Public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "National Archives 111-B-2116 (NAID 526311), \"Hon. Brutus J. Clay, Ky\", Brady National Photographic Art Gallery, c. 1860–1865; uncut multi-pose negative. Commons license PD-USGov (NARA). Headshot: square crop of the top-left pose (x20,y250, 400 px) with a light contrast stretch; no other edits. Matches the halftone in The Clay Family (Filson Club, 1899; Commons File:Brutus-J.-Clay.jpg). Not used: Commons File:Brutus J. Clay - Brady Handy.jpg, which shows a much younger, dark-haired, bearded man unlike both of those, so it is likely misidentified. Not his son Cassius M. Clay Jr.",
+      "ai": false
+    },
+    {
+      "id": "mary-jane-warfield-clay",
+      "name": "Mary Jane Warfield Clay",
+      "aliases": [
+        "Mary Jane Warfield"
+      ],
+      "lifeDates": "1815–1900",
+      "stories": [
+        "gen-green-clay-the-surveyor-who-built-clermont"
+      ],
+      "role": "Wife of Cassius Marcellus Clay; ran the White Hall farm and oversaw its 1860s remodeling; Kentucky suffrage leader",
+      "county": "Madison",
+      "native": false,
+      "likeness": "photo",
+      "timing": "life",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mary_Jane_Warfield.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Mary_Jane_Warfield.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Unknown photographer, c. 1863 · Public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Studio portrait photograph, c. 1863 (Commons: \"Mary Jane Warfield photographed in 1863\", via H-Net Kentucky). Commons license PD-Art/PD-old-70; photographer unknown (the Commons author field names the H-Net poster, not the photographer). Only free likeness found; the source is 216x263 px, so the 512 is soft. Headshot: face crop (x74,y5, 70 px) upscaled, light contrast stretch and brightness lift; no other edits. Daughter of Elisha Warfield (elisha-warfield), not a namesake.",
       "ai": false
     },
     {

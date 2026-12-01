@@ -1034,6 +1034,11 @@
           "id": "robert-moore",
           "name": "Robert Moore",
           "href": "/people/#robert-moore"
+        },
+        {
+          "id": "george-moore",
+          "name": "George Moore",
+          "href": "/people/#george-moore"
         }
       ],
       "portraits": []
@@ -1445,7 +1450,10 @@
           "href": "/stories/daniel-trabue-of-columbia/"
         }
       ],
-      "portraits": []
+      "portraits": [
+        "richard-henderson",
+        "daniel-trabue"
+      ]
     },
     "simon-girty-interpreter-at-bryan-station-1782": {
       "links": [
@@ -3448,6 +3456,11 @@
           "href": "/stories/isaac-shelby-old-kings-mountain/"
         },
         {
+          "id": "william-henry-harrison",
+          "name": "William Henry Harrison",
+          "href": "/people/#william-henry-harrison"
+        },
+        {
           "id": "tecumseh",
           "name": "Tecumseh",
           "href": "/people/#tecumseh"
@@ -3460,6 +3473,7 @@
       ],
       "portraits": [
         "isaac-shelby",
+        "william-henry-harrison",
         "richard-m-johnson"
       ]
     },
@@ -3614,10 +3628,34 @@
           "id": "james-garrard",
           "name": "James Garrard",
           "href": "/people/#james-garrard"
+        },
+        {
+          "id": "brutus-j-clay",
+          "name": "Brutus J. Clay",
+          "href": "/people/#brutus-j-clay"
+        },
+        {
+          "id": "cassius-marcellus-clay",
+          "name": "Cassius Marcellus Clay",
+          "href": "/people/#cassius-marcellus-clay"
+        },
+        {
+          "id": "william-henry-harrison",
+          "name": "William Henry Harrison",
+          "href": "/people/#william-henry-harrison"
+        },
+        {
+          "id": "mary-jane-warfield-clay",
+          "name": "Mary Jane Warfield Clay",
+          "href": "/people/#mary-jane-warfield-clay"
         }
       ],
       "portraits": [
-        "james-garrard"
+        "james-garrard",
+        "brutus-j-clay",
+        "cassius-marcellus-clay",
+        "william-henry-harrison",
+        "mary-jane-warfield-clay"
       ]
     },
     "the-catawba-and-the-northern-war-parties": {
