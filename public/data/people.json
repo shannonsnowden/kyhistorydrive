@@ -3086,6 +3086,36 @@
       ]
     },
     {
+      "id": "reuben-w-hawkins",
+      "name": "Reuben W. Hawkins",
+      "dates": null,
+      "image": null,
+      "credit": null,
+      "ai": false,
+      "license": null,
+      "licenseUrl": null,
+      "stories": [
+        "bagdad-how-a-shelby-county-rail-stop-took-over-consolation"
+      ]
+    },
+    {
+      "id": "martha-layne-collins",
+      "name": "Martha Layne Collins",
+      "dates": "1936–2025",
+      "image": {
+        "webp": "/people/portraits/martha-layne-collins-512.webp",
+        "jpg": "/people/portraits/martha-layne-collins-512.jpg"
+      },
+      "credit": "PHAA M. Weimer, U.S. Navy, 1986 · Public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "bagdad-how-a-shelby-county-rail-stop-took-over-consolation"
+      ],
+      "sourceFile": "Martha Layne Collins, governor of Kentucky, Nov 8, 1986 (cropped).jpg"
+    },
+    {
       "id": "william-bard",
       "name": "William Bard",
       "dates": null,

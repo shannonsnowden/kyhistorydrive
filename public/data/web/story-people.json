@@ -1606,12 +1606,24 @@
     "bagdad-how-a-shelby-county-rail-stop-took-over-consolation": {
       "links": [
         {
+          "id": "reuben-w-hawkins",
+          "name": "Reuben W. Hawkins",
+          "href": "/people/#reuben-w-hawkins"
+        },
+        {
           "id": "richard-radford",
           "name": "Richard Radford",
           "href": "/people/#richard-radford"
+        },
+        {
+          "id": "martha-layne-collins",
+          "name": "Martha Layne Collins",
+          "href": "/people/#martha-layne-collins"
         }
       ],
-      "portraits": []
+      "portraits": [
+        "martha-layne-collins"
+      ]
     },
     "big-bone-lick-older-cycle": {
       "links": [

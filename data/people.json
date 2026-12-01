@@ -4196,7 +4196,7 @@
       "stories": [
         "bagdad-how-a-shelby-county-rail-stop-took-over-consolation"
       ],
-      "role": "Bagdad's first postmaster",
+      "role": "Bagdad's first postmaster (1861); in one naming tradition, the trainmen's \"Daddy's Bag\"",
       "native": false,
       "likeness": "none-known",
       "timing": null,
@@ -4207,7 +4207,53 @@
       "credit": null,
       "freeToUse": false,
       "verified": false,
-      "notes": "No Wikipedia article or Commons likeness found."
+      "notes": "First postmaster of Bagdad when the Christiansburg post office moved to the Louisville and Frankfort station on Oct 12, 1861 (Rennick, Post Offices of Shelby County). Life dates not found. Not the Richard Radford b. c.1792 of Owsley/Jackson Co., and not the Richard Radford who died in Shelby Co. in 1806. No Wikipedia article or Commons likeness found; Studio AI portrait pending."
+    },
+    {
+      "id": "reuben-w-hawkins",
+      "name": "Reuben W. Hawkins",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "bagdad-how-a-shelby-county-rail-stop-took-over-consolation"
+      ],
+      "role": "First postmaster of Consolation, Shelby County (1849)",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": null,
+      "licenseUrl": null,
+      "credit": null,
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Consolation post office established Sept 17, 1849 with Reuben W. Hawkins as postmaster; closed Oct 12, 1861 (Rennick, Post Offices of Shelby County; Rennick Shelby place-name files, citing National Archives PO records). Life dates not found. Not james-hawkins or john-hawkins-craig. No known likeness; Studio AI portrait pending."
+    },
+    {
+      "id": "martha-layne-collins",
+      "name": "Martha Layne Collins",
+      "aliases": [
+        "Martha Layne Hall"
+      ],
+      "lifeDates": "1936–2025",
+      "stories": [
+        "bagdad-how-a-shelby-county-rail-stop-took-over-consolation"
+      ],
+      "role": "Governor of Kentucky 1983–87, the first woman elected to the office; born in Bagdad, Shelby County",
+      "county": "Shelby",
+      "native": false,
+      "likeness": "photo",
+      "timing": "life",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Martha_Layne_Collins%2C_governor_of_Kentucky%2C_Nov_8%2C_1986_%28cropped%29.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Martha_Layne_Collins,_governor_of_Kentucky,_Nov_8,_1986_(cropped).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "PHAA M. Weimer, U.S. Navy, 1986 · Public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Commons crop of File:Martha_Layne_Collins,_governor_of_Kentucky,_Nov_8,_1986.jpg (DoD DVIC DN-SN-87-01362), U.S. Navy photo by PHAA M. Weimer: \"Martha Layne Collins, governor of Kentucky, speaks during the commissioning of the nuclear-powered attack submarine USS LOUISVILLE (SSN 724),\" Groton, Conn., Nov 8, 1986. Federal work, public domain (Commons metadata). Taken during her term. Not Richard H. Collins or Lewis Collins.",
+      "ai": false
     },
     {
       "id": "william-bard",
