@@ -4,18 +4,42 @@
     "georgetown-and-royal-spring": {
       "links": [
         {
+          "id": "john-floyd",
+          "name": "John Floyd",
+          "href": "/stories/john-floyd/"
+        },
+        {
           "id": "john-mcclelland",
           "name": "John McClelland",
           "href": "/people/#john-mcclelland"
         },
         {
+          "id": "robert-patterson",
+          "name": "Robert Patterson",
+          "href": "/people/#robert-patterson"
+        },
+        {
+          "id": "edward-worthington",
+          "name": "Edward Worthington",
+          "href": "/stories/edward-worthington-at-worthingtons-fort/"
+        },
+        {
           "id": "elijah-craig",
           "name": "Elijah Craig",
           "href": "/people/#elijah-craig"
+        },
+        {
+          "id": "george-washington",
+          "name": "George Washington",
+          "href": "/people/#george-washington"
         }
       ],
       "portraits": [
-        "elijah-craig"
+        "john-floyd",
+        "robert-patterson",
+        "edward-worthington",
+        "elijah-craig",
+        "george-washington"
       ]
     },
     "paris-from-hopewell": {
@@ -208,6 +232,11 @@
     },
     "michael-stoner-german-long-hunter": {
       "links": [
+        {
+          "id": "michael-stoner",
+          "name": "Michael Stoner",
+          "href": "/people/#michael-stoner"
+        },
         {
           "id": "daniel-boone",
           "name": "Daniel Boone",
@@ -785,7 +814,13 @@
       "portraits": []
     },
     "jenny-wileys-captivity-and-escape": {
-      "links": [],
+      "links": [
+        {
+          "id": "jenny-wiley",
+          "name": "Jenny Wiley",
+          "href": "/people/#jenny-wiley"
+        }
+      ],
       "portraits": []
     },
     "covington-at-the-point": {
@@ -988,7 +1023,13 @@
       "portraits": []
     },
     "bowling-green-takes-shape-on-the-barren-1798": {
-      "links": [],
+      "links": [
+        {
+          "id": "robert-moore",
+          "name": "Robert Moore",
+          "href": "/people/#robert-moore"
+        }
+      ],
       "portraits": []
     },
     "glasgow-the-barrens": {
@@ -1358,6 +1399,16 @@
           "href": "/people/#elisha-walden"
         },
         {
+          "id": "daniel-boone",
+          "name": "Daniel Boone",
+          "href": "/people/#daniel-boone"
+        },
+        {
+          "id": "richard-henderson",
+          "name": "Richard Henderson",
+          "href": "/stories/richard-henderson/"
+        },
+        {
           "id": "kasper-mansker",
           "name": "Kasper Mansker",
           "href": "/people/#kasper-mansker"
@@ -1373,11 +1424,6 @@
           "href": "/stories/james-knox/"
         },
         {
-          "id": "daniel-boone",
-          "name": "Daniel Boone",
-          "href": "/people/#daniel-boone"
-        },
-        {
           "id": "valentine-harman",
           "name": "Valentine Harman",
           "href": "/people/#valentine-harman"
@@ -1386,6 +1432,11 @@
           "id": "thomas-slaughter",
           "name": "Thomas Slaughter",
           "href": "/people/#thomas-slaughter"
+        },
+        {
+          "id": "daniel-trabue",
+          "name": "Daniel Trabue",
+          "href": "/stories/daniel-trabue-of-columbia/"
         }
       ],
       "portraits": []
@@ -1591,11 +1642,28 @@
           "id": "robert-tyler",
           "name": "Robert Tyler",
           "href": "/people/#robert-tyler"
+        },
+        {
+          "id": "anthony-wayne",
+          "name": "Anthony Wayne",
+          "href": "/people/#anthony-wayne"
+        },
+        {
+          "id": "bland-ballard",
+          "name": "Bland W. Ballard",
+          "href": "/people/#bland-ballard"
+        },
+        {
+          "id": "daniel-boone",
+          "name": "Daniel Boone",
+          "href": "/people/#daniel-boone"
         }
       ],
       "portraits": [
         "george-rogers-clark",
-        "robert-tyler"
+        "robert-tyler",
+        "anthony-wayne",
+        "daniel-boone"
       ]
     },
     "blue-jacket-weyapiersenwah": {
@@ -1619,12 +1687,18 @@
           "id": "little-turtle",
           "name": "Little Turtle",
           "href": "/stories/little-turtle-and-hardins-defeat-1790/"
+        },
+        {
+          "id": "arthur-st-clair",
+          "name": "Arthur St. Clair",
+          "href": "/people/#arthur-st-clair"
         }
       ],
       "portraits": [
         "lord-dunmore",
         "benjamin-logan",
-        "little-turtle"
+        "little-turtle",
+        "arthur-st-clair"
       ]
     },
     "buckner-site-fort-ancient-villages": {
@@ -1990,19 +2064,19 @@
     "falmouth-at-the-licking-forks": {
       "links": [
         {
-          "id": "edmund-pendleton",
-          "name": "Edmund Pendleton",
-          "href": "/people/#edmund-pendleton"
-        },
-        {
           "id": "henry-bird",
           "name": "Henry Bird",
           "href": "/stories/ojibwe-on-birds-war-road/"
+        },
+        {
+          "id": "edmund-pendleton",
+          "name": "Edmund Pendleton",
+          "href": "/people/#edmund-pendleton"
         }
       ],
       "portraits": [
-        "edmund-pendleton",
-        "henry-bird"
+        "henry-bird",
+        "edmund-pendleton"
       ]
     },
     "father-david-rice-and-kentuckys-first-presbyterian-churches": {
@@ -2101,6 +2175,7 @@
       ],
       "portraits": [
         "esteban-miro",
+        "andrew-holmes",
         "theodore-roosevelt"
       ]
     },
@@ -2123,7 +2198,8 @@
         }
       ],
       "portraits": [
-        "evan-williams"
+        "evan-williams",
+        "frederick-stitzel"
       ]
     },
     "george-rogers-clark": {
@@ -2502,8 +2578,27 @@
       "portraits": []
     },
     "lower-shawneetown-greenup-county": {
-      "links": [],
-      "portraits": []
+      "links": [
+        {
+          "id": "william-trent",
+          "name": "William Trent",
+          "href": "/people/#william-trent"
+        },
+        {
+          "id": "christopher-gist",
+          "name": "Christopher Gist",
+          "href": "/stories/christopher-gist-1750-51/"
+        },
+        {
+          "id": "mary-draper-ingles",
+          "name": "Mary Draper Ingles",
+          "href": "/stories/mary-draper-ingles-escapes-through-kentucky-1755/"
+        }
+      ],
+      "portraits": [
+        "christopher-gist",
+        "mary-draper-ingles"
+      ]
     },
     "maj-joseph-bowman": {
       "links": [
@@ -2753,6 +2848,16 @@
           "id": "patrick-henry",
           "name": "Patrick Henry",
           "href": "/people/#patrick-henry"
+        },
+        {
+          "id": "jacob-drennon",
+          "name": "Jacob Drennon",
+          "href": "/people/#jacob-drennon"
+        },
+        {
+          "id": "matthew-bracken",
+          "name": "Matthew Bracken",
+          "href": "/people/#matthew-bracken"
         }
       ],
       "portraits": [
@@ -3173,8 +3278,28 @@
       "portraits": []
     },
     "wyandot-name-kah-ten-tah-teh-fair-land-of-tomorrow": {
-      "links": [],
-      "portraits": []
+      "links": [
+        {
+          "id": "john-filson",
+          "name": "John Filson",
+          "href": "/stories/john-filson-kentucke-1784/"
+        },
+        {
+          "id": "dragging-canoe",
+          "name": "Dragging Canoe",
+          "href": "/stories/chickamauga-cherokee/"
+        },
+        {
+          "id": "simon-girty",
+          "name": "Simon Girty",
+          "href": "/stories/simon-girty-interpreter-at-bryan-station-1782/"
+        }
+      ],
+      "portraits": [
+        "john-filson",
+        "dragging-canoe",
+        "simon-girty"
+      ]
     },
     "yahoo-falls-big-south-fork": {
       "links": [],
@@ -3194,7 +3319,7 @@
         {
           "id": "isaac-hite",
           "name": "Isaac Hite",
-          "href": "/people/#isaac-hite"
+          "href": "/stories/isaac-hite-of-cave-spring/"
         },
         {
           "id": "hancock-taylor",
@@ -3272,8 +3397,27 @@
       ]
     },
     "tecumseh-falls-at-the-thames-oct-5-1813": {
-      "links": [],
-      "portraits": []
+      "links": [
+        {
+          "id": "isaac-shelby",
+          "name": "Isaac Shelby",
+          "href": "/stories/isaac-shelby-old-kings-mountain/"
+        },
+        {
+          "id": "tecumseh",
+          "name": "Tecumseh",
+          "href": "/people/#tecumseh"
+        },
+        {
+          "id": "richard-m-johnson",
+          "name": "Richard M. Johnson",
+          "href": "/people/#richard-m-johnson"
+        }
+      ],
+      "portraits": [
+        "isaac-shelby",
+        "richard-m-johnson"
+      ]
     },
     "zanes-trace-ends-at-maysville": {
       "links": [
@@ -3333,8 +3477,22 @@
       ]
     },
     "greensburg-takes-shape-on-the-green-river": {
-      "links": [],
-      "portraits": []
+      "links": [
+        {
+          "id": "james-knox",
+          "name": "James Knox",
+          "href": "/stories/james-knox/"
+        },
+        {
+          "id": "thomas-metcalfe",
+          "name": "Thomas Metcalfe",
+          "href": "/people/#thomas-metcalfe"
+        }
+      ],
+      "portraits": [
+        "james-knox",
+        "thomas-metcalfe"
+      ]
     },
     "when-the-neutral-fell-the-hunting-ground-opened": {
       "links": [],
@@ -3412,16 +3570,10 @@
           "id": "james-garrard",
           "name": "James Garrard",
           "href": "/people/#james-garrard"
-        },
-        {
-          "id": "tecumseh",
-          "name": "Tecumseh",
-          "href": "/people/#tecumseh"
         }
       ],
       "portraits": [
-        "james-garrard",
-        "tecumseh"
+        "james-garrard"
       ]
     },
     "the-catawba-and-the-northern-war-parties": {
