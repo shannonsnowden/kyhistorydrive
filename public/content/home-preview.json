@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:47:45.367Z",
+  "generatedAt": "2026-12-01T11:23:55.381Z",
   "briefDate": "2026-12-01",
   "displayDate": "Tuesday, December 1, 2026",
   "howToRefresh": "Ingest the KY History morning email to public/content/raw-briefs/YYYY-MM-DD.md, run npm run parse-briefs, then npm run build (includes build-home-preview). The homepage also re-reads stories.json in the browser.",
@@ -58,7 +58,7 @@
     {
       "slug": "j-w-dant-runs-it-on-a-log-1836",
       "title": "J. W. Dant runs it on a log, 1836",
-      "summary": "Bourbon series. In 1836, the family story goes, 16-year-old J. W. Dant of Marion County made whiskey in a hollowed poplar log because he could not afford a copper still. He built a distillery that gave Dant Station its name.",
+      "summary": "In 1836, the family story goes, 16-year-old J. W. Dant of Marion County made whiskey in a hollowed poplar log because he could not afford a copper still. He built a distillery that gave Dant Station its name.",
       "era": "early-commonwealth",
       "yearStart": 1836,
       "county": "Marion",
@@ -69,7 +69,7 @@
       "lon": -85.456,
       "historyId": "dant-station-marion-1836-1902",
       "mapHref": "/#map/history/dant-station-marion-1836-1902",
-      "quote": "Bourbon series. Kentucky's whiskey families like to tell how they started small.",
+      "quote": "Kentucky's whiskey families like to tell how they started small.",
       "photo": {
         "image_url": "/content/photos/stories/j-w-dant-runs-it-on-a-log-1836.jpg",
         "title": "R. Monarch's Distillery at Owensboro, from an 1876 Daviess County atlas: a Kentucky distillery of the years when Dant built his own; stand-in, not the Dant Station plant",
@@ -81,12 +81,12 @@
         "license": "Public domain",
         "artwork": "engraving"
       },
-      "heroDeck": "Bourbon series."
+      "heroDeck": "Kentucky's whiskey families like to tell how they started small."
     },
     {
       "slug": "low-dutch-station-and-the-low-dutch-tract",
       "title": "Low Dutch Station and the Low Dutch Tract",
-      "summary": "In 1780 Hendrick Banta led Dutch Reformed families from Pennsylvania to a station on Beargrass Creek. In 1786 they bought Squire Boone's land on Six Mile and Clear creeks, an 8,600-acre tract on the Shelby–Henry line.",
+      "summary": "In 1780 Hendrick Banta led Dutch Reformed families from Pennsylvania to a station on Beargrass Creek. In 1786 they bought Squire Boone's land on Six Mile and Clear creeks, an 8,610-acre tract on the Shelby–Henry line.",
       "era": "frontier",
       "yearStart": 1780,
       "county": "Jefferson",
@@ -193,7 +193,7 @@
     {
       "slug": "j-w-dant-runs-it-on-a-log-1836",
       "title": "J. W. Dant runs it on a log, 1836",
-      "summary": "Bourbon series. In 1836, the family story goes, 16-year-old J. W. Dant of Marion County made whiskey in a hollowed poplar log because he could not afford a copper still. He built a distillery that gave Dant Station its name.",
+      "summary": "In 1836, the family story goes, 16-year-old J. W. Dant of Marion County made whiskey in a hollowed poplar log because he could not afford a copper still. He built a distillery that gave Dant Station its name.",
       "era": "early-commonwealth",
       "yearStart": 1836,
       "county": "Marion",
@@ -204,7 +204,7 @@
       "lon": -85.456,
       "historyId": "dant-station-marion-1836-1902",
       "mapHref": "/#map/history/dant-station-marion-1836-1902",
-      "quote": "Bourbon series. Kentucky's whiskey families like to tell how they started small.",
+      "quote": "Kentucky's whiskey families like to tell how they started small.",
       "photo": {
         "image_url": "/content/photos/stories/j-w-dant-runs-it-on-a-log-1836.jpg",
         "title": "R. Monarch's Distillery at Owensboro, from an 1876 Daviess County atlas: a Kentucky distillery of the years when Dant built his own; stand-in, not the Dant Station plant",
@@ -216,12 +216,12 @@
         "license": "Public domain",
         "artwork": "engraving"
       },
-      "heroDeck": "Bourbon series."
+      "heroDeck": "Kentucky's whiskey families like to tell how they started small."
     },
     {
       "slug": "low-dutch-station-and-the-low-dutch-tract",
       "title": "Low Dutch Station and the Low Dutch Tract",
-      "summary": "In 1780 Hendrick Banta led Dutch Reformed families from Pennsylvania to a station on Beargrass Creek. In 1786 they bought Squire Boone's land on Six Mile and Clear creeks, an 8,600-acre tract on the Shelby–Henry line.",
+      "summary": "In 1780 Hendrick Banta led Dutch Reformed families from Pennsylvania to a station on Beargrass Creek. In 1786 they bought Squire Boone's land on Six Mile and Clear creeks, an 8,610-acre tract on the Shelby–Henry line.",
       "era": "frontier",
       "yearStart": 1780,
       "county": "Jefferson",
