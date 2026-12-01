@@ -1,9 +1,9 @@
 {
   "generatedAt": "2026-11-13T10:51:38.872Z",
-  "count": 271,
+  "count": 276,
   "briefDateRange": {
     "start": "2026-08-27",
-    "end": "2026-11-27"
+    "end": "2026-12-01"
   },
   "eras": [
     "early-commonwealth",
@@ -2478,6 +2478,41 @@
       "matchedPlace": "Bland W. Ballard / Tyler Station"
     },
     {
+      "slug": "pontiacs-war-and-the-proclamation-line-of-1763",
+      "title": "Pontiac's War and the Proclamation Line of 1763",
+      "publishedDate": "2026-12-01",
+      "summary": "In 1763 Pontiac's War shook Britain's western forts, and a royal proclamation closed Kentucky and all land beyond the mountains to settlers.",
+      "proseChars": 3523,
+      "yearStart": 1763,
+      "yearEnd": 1768,
+      "era": "native",
+      "tags": [
+        "native",
+        "kentucky",
+        "native-history",
+        "treaty",
+        "frontier-war"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-01",
+      "county": "",
+      "photo": {
+        "image_url": "/content/photos/stories/pontiacs-war-and-the-proclamation-line-of-1763.jpg",
+        "title": "Thomas Kitchin's 1763 map of the British Dominions in North America, showing the governments settled by the Proclamation of October 7, 1763",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_new_map_of_the_British_Dominions_in_North_America;_with_the_limits_of_the_governments_annexed_thereto_by_the_late_Treaty_of_Peace,_and_settled_by_Proclamation,_October_7th_1763._LOC_75696331.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Thomas Kitchin, 1763 · Library of Congress via Wikimedia Commons · public domain",
+        "year": 1763,
+        "credit": "Thomas Kitchin · Library of Congress",
+        "license": "Public domain",
+        "artwork": "map"
+      },
+      "lat": null,
+      "lon": null,
+      "mapConfidence": null,
+      "matchedPlace": null
+    },
+    {
       "slug": "treaties-of-hard-labour-and-lochaber",
       "title": "Treaties of Hard Labour and Lochaber",
       "publishedDate": "2026-09-01",
@@ -3898,6 +3933,41 @@
       "matchedPlace": "William Christian / Fort William"
     },
     {
+      "slug": "william-wells-the-beargrass-boy-who-became-blacksnake",
+      "title": "William Wells, the Beargrass boy who became Blacksnake",
+      "publishedDate": "2026-12-01",
+      "summary": "Captured near Louisville at about 13 in 1784, William Wells grew up Miami, fought two American armies, scouted for Anthony Wayne, and died at Fort Dearborn in 1812.",
+      "proseChars": 4063,
+      "yearStart": 1779,
+      "yearEnd": 1812,
+      "era": "frontier",
+      "tags": [
+        "frontier",
+        "kentucky",
+        "frontier-war",
+        "native-history",
+        "war-of-1812"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-01",
+      "county": "",
+      "photo": {
+        "image_url": "/content/photos/stories/william-wells-the-beargrass-boy-who-became-blacksnake.jpg",
+        "title": "Attack of Indians at Fort Dearborn, 1812, an engraving of about 1874 showing the fight in which William Wells was killed",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Attack_of_Indians_at_Fort_Dearborn,_1812.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Unknown engraver, c. 1874 · Wikimedia Commons · public domain",
+        "year": 1874,
+        "credit": "Unknown engraver",
+        "license": "Public domain",
+        "artwork": "engraving"
+      },
+      "lat": null,
+      "lon": null,
+      "mapConfidence": null,
+      "matchedPlace": null
+    },
+    {
       "slug": "bardstown",
       "title": "Bardstown",
       "publishedDate": "2026-08-31",
@@ -4201,6 +4271,38 @@
       "lon": -84.903056,
       "mapConfidence": "override",
       "matchedPlace": "Lawrenceburg / Kaufman's Station"
+    },
+    {
+      "slug": "low-dutch-station-and-the-low-dutch-tract",
+      "title": "Low Dutch Station and the Low Dutch Tract",
+      "publishedDate": "2026-12-01",
+      "summary": "In 1780 Hendrick Banta led Dutch Reformed families from Pennsylvania to a station on Beargrass Creek. In 1786 they bought Squire Boone's land on Six Mile and Clear creeks, an 8,610-acre tract on the Shelby–Henry line.",
+      "proseChars": 3578,
+      "yearStart": 1780,
+      "yearEnd": 1831,
+      "era": "frontier",
+      "tags": [
+        "frontier",
+        "kentucky",
+        "settlement",
+        "religion"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-01",
+      "county": "Jefferson",
+      "photo": {
+        "image_url": "/content/photos/stories/low-dutch-station-and-the-low-dutch-tract.jpg",
+        "title": "The state historical marker for Low Dutch Station in St. Matthews, Jefferson County",
+        "source_url": "https://commons.wikimedia.org/wiki/File:LOWDUTCHSTATIONMARKER.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "STONE8HENGE · Wikimedia Commons · public domain",
+        "credit": "STONE8HENGE",
+        "license": "Public domain"
+      },
+      "lat": 38.2403833,
+      "lon": -85.6363667,
+      "mapConfidence": "override",
+      "matchedPlace": "Low Dutch Station"
     },
     {
       "slug": "ojibwe-on-birds-war-road",
@@ -6551,6 +6653,40 @@
       "matchedPlace": "Somerset — Pulaski County seat (1801)"
     },
     {
+      "slug": "brandenburg-from-falling-springs-tavern-to-county-seat",
+      "title": "Brandenburg, from Falling Springs tavern to county seat",
+      "publishedDate": "2026-12-01",
+      "summary": "Solomon Brandenburg's 1804 tavern and landing at Falling Springs became the Meade County seat in 1825, and in July 1863 John Hunt Morgan's raiders crossed the Ohio there into Indiana.",
+      "proseChars": 3451,
+      "yearStart": 1804,
+      "yearEnd": 1872,
+      "era": "early-commonwealth",
+      "tags": [
+        "early-commonwealth",
+        "kentucky",
+        "town-founding",
+        "county-seats",
+        "civil-war"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-01",
+      "county": "Meade",
+      "photo": {
+        "image_url": "/content/photos/stories/brandenburg-from-falling-springs-tavern-to-county-seat.jpg",
+        "title": "The Ohio River and the Indiana shore near Mauckport, seen from Brandenburg, where Morgan's raiders crossed in July 1863 (photographed 2011)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Heth_Township_from_Brandenburg.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2011,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      },
+      "lat": 38.0050167,
+      "lon": -86.1692667,
+      "mapConfidence": "override",
+      "matchedPlace": "Brandenburg riverfront"
+    },
+    {
       "slug": "old-mulkey-meetinghouse-1804",
       "title": "Old Mulkey Meetinghouse, 1804",
       "publishedDate": "2026-10-10",
@@ -7295,6 +7431,40 @@
       "lon": -85.7655,
       "mapConfidence": "override",
       "matchedPlace": "Grey Eagle and Wagner at the Oakland Course"
+    },
+    {
+      "slug": "j-w-dant-runs-it-on-a-log-1836",
+      "title": "J. W. Dant runs it on a log, 1836",
+      "publishedDate": "2026-12-01",
+      "summary": "In 1836, the family story goes, 16-year-old J. W. Dant of Marion County made whiskey in a hollowed poplar log because he could not afford a copper still. He built a distillery that gave Dant Station its name.",
+      "proseChars": 3176,
+      "yearStart": 1836,
+      "yearEnd": 1902,
+      "era": "early-commonwealth",
+      "tags": [
+        "early-commonwealth",
+        "kentucky",
+        "bourbon",
+        "industry"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-01",
+      "county": "Marion",
+      "photo": {
+        "image_url": "/content/photos/stories/j-w-dant-runs-it-on-a-log-1836.jpg",
+        "title": "R. Monarch's Distillery at Owensboro, from an 1876 Daviess County atlas: a Kentucky distillery of the years when Dant built his own; stand-in, not the Dant Station plant",
+        "source_url": "https://commons.wikimedia.org/wiki/File:(View)_R._Monarch%27s_Distillery,_Owensboro,_Ky._Buckingham,_Artist._(IA_dr_view-r-monarchs-distillery-owensboro-ky-buckingham-artist-3389030).jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Leo McDonough & Co., 1876 · David Rumsey Map Collection via Wikimedia Commons · public domain",
+        "year": 1876,
+        "credit": "Leo McDonough & Co.",
+        "license": "Public domain",
+        "artwork": "engraving"
+      },
+      "lat": 37.636,
+      "lon": -85.456,
+      "mapConfidence": "override",
+      "matchedPlace": "Dant Station"
     },
     {
       "slug": "mantle-rock-and-the-trail-of-tears",

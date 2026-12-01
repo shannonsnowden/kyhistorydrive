@@ -1,6 +1,9 @@
 {
   "_about": "Full-name matches that are a different person or only a source title (scripts/fix-people-mentions.mjs, #337). Key: person id; value: story slug -> reason.",
   "exceptions": {
+    "william-wells": {
+      "kentucky-association-1826-lexington-race-course": "William Wells Brown Elementary School (named for the abolitionist author), not William Wells the scout"
+    },
     "benjamin-harrison-col": {
       "battle-of-blue-licks": "Gov. Benjamin Harrison V (Virginia), not Col. Benjamin Harrison",
       "walker-daniel-danvilles-namesake": "Gov. Benjamin Harrison V (Virginia), not Col. Benjamin Harrison"

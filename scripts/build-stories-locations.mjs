@@ -223,6 +223,10 @@ const MANUAL_OVERRIDES = {
   'the-treaty-of-lancaster-1744-how-virginia-claimed-kentucky': {},
   // Nov 20 2026: Black Hoof's life centered on Ohio Shawnee towns. Explicit no-place. Do not fuzzy-match Eskippakithiki, Ruddell's Station, Boonesborough or Greenville.
   'black-hoof-the-shawnee-warrior-who-chose-peace': {},
+  // Dec 1 2026: William Wells's Beargrass farm and capture site are not recorded. Explicit no-place. Do not fuzzy-match Louisville, the Falls, Floyd's Station or Greenville.
+  'william-wells-the-beargrass-boy-who-became-blacksnake': {},
+  // Dec 1 2026: Pontiac's War and the 1763 Proclamation Line happened outside Kentucky. Explicit no-place, theme-only.
+  'pontiacs-war-and-the-proclamation-line-of-1763': {},
   // #346: Grokipedia link swaps let fuzzy body matching attach these to Newport / Lower Shawneetown
   // (a protected site). v2 has them unpinned with historyId null; keep that explicitly.
   'covington-at-the-point': {},
@@ -1165,6 +1169,12 @@ Object.assign(NOV6_PIN_NAMES, {
   'grey-eagle-and-wagner-at-the-oakland-course': 'Grey Eagle and Wagner at the Oakland Course',
   'crigler-mounds-adena-burial-mounds-in-boone-county': 'Boone County (county-level point)',
   'the-new-madrid-earthquakes-in-kentucky-1811-12': 'New Madrid earthquakes in Kentucky',
+})
+// Dec 1 pins live in story-overrides.json too. Dant is an approximate community point; Low Dutch also links the tract pin (alsoHistoryIds).
+Object.assign(NOV6_PIN_NAMES, {
+  'brandenburg-from-falling-springs-tavern-to-county-seat': 'Brandenburg riverfront',
+  'j-w-dant-runs-it-on-a-log-1836': 'Dant Station',
+  'low-dutch-station-and-the-low-dutch-tract': 'Low Dutch Station',
 })
 for (const [slug, matchName] of Object.entries(NOV6_PIN_NAMES)) {
   const pin = STORY_PIN_OVERRIDES[slug]

@@ -53,7 +53,8 @@
         "bryan-station-siege-august-1782",
         "wyandot-name-kah-ten-tah-teh-fair-land-of-tomorrow",
         "capt-billy-bush-and-the-bush-settlement",
-        "isaac-hite-of-cave-spring"
+        "isaac-hite-of-cave-spring",
+        "pontiacs-war-and-the-proclamation-line-of-1763"
       ],
       "sourceFile": null
     },
@@ -71,7 +72,8 @@
       "licenseUrl": null,
       "stories": [
         "shelbyville",
-        "squire-boones-painted-stone"
+        "squire-boones-painted-stone",
+        "low-dutch-station-and-the-low-dutch-tract"
       ],
       "sourceFile": null
     },
@@ -420,7 +422,8 @@
         "prestonsburg-first-seat-on-the-big-sandy",
         "benjamin-logan",
         "squire-boones-painted-stone",
-        "georgetown-and-royal-spring"
+        "georgetown-and-royal-spring",
+        "low-dutch-station-and-the-low-dutch-tract"
       ],
       "sourceFile": "Portrait of Colonel John Floyd (1750-1783).jpg"
     },
@@ -442,7 +445,8 @@
         "odawa-raid-at-eskippakithiki-1753",
         "pilot-knob-boones-overlook-1769",
         "capt-will-the-hunting-ground",
-        "the-catawba-and-the-northern-war-parties"
+        "the-catawba-and-the-northern-war-parties",
+        "pontiacs-war-and-the-proclamation-line-of-1763"
       ],
       "sourceFile": null
     },
@@ -657,7 +661,8 @@
       "stories": [
         "jacob-beam-on-hardin-creek",
         "basil-haydens-high-rye-trail",
-        "henry-mckennas-fairfield-sour-mash"
+        "henry-mckennas-fairfield-sour-mash",
+        "j-w-dant-runs-it-on-a-log-1836"
       ],
       "sourceFile": null
     },
@@ -848,7 +853,8 @@
         "mascouten-fire-nation-on-the-wabash",
         "potawatomi-fire-keepers-and-the-ohio-valley-wars",
         "kickapoo-on-the-kentucky-frontier",
-        "smithland-zachariah-coxs-town-on-the-cumberland"
+        "smithland-zachariah-coxs-town-on-the-cumberland",
+        "brandenburg-from-falling-springs-tavern-to-county-seat"
       ],
       "sourceFile": "James Wilkinson (NPG).jpg"
     },
@@ -1027,7 +1033,8 @@
         "treaty-of-greenville-1795-the-line-to-the-kentucky-river",
         "elizabethtown-from-severns-valley",
         "miami-hunters-return-north-of-the-ohio",
-        "black-hoof-the-shawnee-warrior-who-chose-peace"
+        "black-hoof-the-shawnee-warrior-who-chose-peace",
+        "william-wells-the-beargrass-boy-who-became-blacksnake"
       ],
       "sourceFile": "Little Turtle.jpg"
     },
@@ -2041,7 +2048,8 @@
       "license": "Public domain",
       "licenseUrl": null,
       "stories": [
-        "harry-innes"
+        "harry-innes",
+        "brandenburg-from-falling-springs-tavern-to-county-seat"
       ],
       "sourceFile": "Aaron Burr Portrait (cropped).jpg"
     },
@@ -2080,7 +2088,8 @@
         "hopkinsville",
         "georgetown-and-royal-spring",
         "capt-thomas-bullitts-1773-survey-party",
-        "mount-washington-grows-from-the-crossroads"
+        "mount-washington-grows-from-the-crossroads",
+        "pontiacs-war-and-the-proclamation-line-of-1763"
       ],
       "sourceFile": "Gilbert Stuart Williamstown Portrait of George Washington.jpg"
     },
@@ -4735,7 +4744,8 @@
         "treaty-of-greenville-1795-the-line-to-the-kentucky-river",
         "simpsonville-takes-shape-on-the-louisville-road",
         "bland-w-ballard-of-tick-creek",
-        "black-hoof-the-shawnee-warrior-who-chose-peace"
+        "black-hoof-the-shawnee-warrior-who-chose-peace",
+        "william-wells-the-beargrass-boy-who-became-blacksnake"
       ],
       "sourceFile": "Anthony Wayne, uniform.jpg"
     },
@@ -4753,7 +4763,8 @@
       "licenseUrl": null,
       "stories": [
         "little-turtle-and-hardins-defeat-1790",
-        "black-hoof-the-shawnee-warrior-who-chose-peace"
+        "black-hoof-the-shawnee-warrior-who-chose-peace",
+        "william-wells-the-beargrass-boy-who-became-blacksnake"
       ],
       "sourceFile": "Josiah Harmar by Raphaelle Peale.jpeg"
     },
@@ -4774,7 +4785,8 @@
         "blue-jacket-weyapiersenwah",
         "egushawa-and-the-odawa-in-kentuckys-war-years",
         "john-filson-kentucke-1784",
-        "black-hoof-the-shawnee-warrior-who-chose-peace"
+        "black-hoof-the-shawnee-warrior-who-chose-peace",
+        "william-wells-the-beargrass-boy-who-became-blacksnake"
       ],
       "sourceFile": "ArthurStClairOfficialPortrait-restored.jpg"
     },
@@ -5701,7 +5713,8 @@
       "license": "Public domain",
       "licenseUrl": null,
       "stories": [
-        "denmark-and-gaines-denmark-the-saddlebreds-foundation"
+        "denmark-and-gaines-denmark-the-saddlebreds-foundation",
+        "brandenburg-from-falling-springs-tavern-to-county-seat"
       ],
       "sourceFile": "Library Company of Philadelphia (I)P.9100.12f John Hunt Morgan.jpg"
     },
@@ -6316,7 +6329,8 @@
       "licenseUrl": null,
       "stories": [
         "isaac-hite-of-cave-spring",
-        "capt-thomas-bullitts-1773-survey-party"
+        "capt-thomas-bullitts-1773-survey-party",
+        "low-dutch-station-and-the-low-dutch-tract"
       ],
       "sourceFile": null
     },
@@ -6547,6 +6561,214 @@
         "grey-eagle-and-wagner-at-the-oakland-course"
       ],
       "sourceFile": null
+    },
+    {
+      "id": "william-wells",
+      "name": "William Wells",
+      "dates": "c. 1770–1812",
+      "image": {
+        "webp": "/people/portraits/william-wells-512.webp",
+        "jpg": "/people/portraits/william-wells-512.jpg"
+      },
+      "credit": "Attributed portrait. Unknown artist · Fort Wayne Public Library · Public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "william-wells-the-beargrass-boy-who-became-blacksnake"
+      ],
+      "sourceFile": "William Wells (soldier).jpg"
+    },
+    {
+      "id": "sweet-breeze",
+      "name": "Sweet Breeze",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/sweet-breeze__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/sweet-breeze__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "william-wells-the-beargrass-boy-who-became-blacksnake"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "solomon-brandenburg",
+      "name": "Solomon Brandenburg",
+      "dates": "1777–1845",
+      "image": {
+        "webp": "/people/portraits/solomon-brandenburg__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/solomon-brandenburg__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "brandenburg-from-falling-springs-tavern-to-county-seat"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "john-james-audubon",
+      "name": "John James Audubon",
+      "dates": "1785–1851",
+      "image": {
+        "webp": "/people/portraits/john-james-audubon-512.webp",
+        "jpg": "/people/portraits/john-james-audubon-512.jpg"
+      },
+      "credit": "John Syme, 1826 · Public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "brandenburg-from-falling-springs-tavern-to-county-seat",
+        "henderson-at-red-banks"
+      ],
+      "sourceFile": "John James Audubon 1826.jpg"
+    },
+    {
+      "id": "j-w-dant",
+      "name": "J. W. Dant",
+      "dates": "1820–1902",
+      "image": {
+        "webp": "/people/portraits/j-w-dant__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/j-w-dant__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "j-w-dant-runs-it-on-a-log-1836"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "hendrick-banta",
+      "name": "Hendrick Banta",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/hendrick-banta__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/hendrick-banta__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "low-dutch-station-and-the-low-dutch-tract"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "abraham-banta",
+      "name": "Abraham Banta",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/abraham-banta__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/abraham-banta__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "low-dutch-station-and-the-low-dutch-tract"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "richard-beard",
+      "name": "Richard Beard",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/richard-beard__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/richard-beard__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "low-dutch-station-and-the-low-dutch-tract"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "pontiac",
+      "name": "Pontiac",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/pontiac-512.webp",
+        "jpg": "/people/portraits/pontiac-512.jpg"
+      },
+      "credit": "Imagined posthumous portrait. John Mix Stanley · Public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "pontiacs-war-and-the-proclamation-line-of-1763"
+      ],
+      "sourceFile": "Pontiac chief.png"
+    },
+    {
+      "id": "jeffery-amherst",
+      "name": "Jeffery Amherst",
+      "dates": "1717–1797",
+      "image": {
+        "webp": "/people/portraits/jeffery-amherst-512.webp",
+        "jpg": "/people/portraits/jeffery-amherst-512.jpg"
+      },
+      "credit": "Joshua Reynolds, 1768 · National Gallery of Canada · Public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "pontiacs-war-and-the-proclamation-line-of-1763"
+      ],
+      "sourceFile": "Joshua Reynolds-Sir Jeffrey Amherst.jpg"
+    },
+    {
+      "id": "henry-bouquet",
+      "name": "Henry Bouquet",
+      "dates": "1719–1765",
+      "image": {
+        "webp": "/people/portraits/henry-bouquet-512.webp",
+        "jpg": "/people/portraits/henry-bouquet-512.jpg"
+      },
+      "credit": "John Wollaston the Younger, c. 1759–60 · Public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "pontiacs-war-and-the-proclamation-line-of-1763",
+        "benjamin-logan",
+        "capt-thomas-bullitts-1773-survey-party"
+      ],
+      "sourceFile": "Henry Bouquet.jpg"
+    },
+    {
+      "id": "george-iii",
+      "name": "George III",
+      "dates": "1738–1820",
+      "image": {
+        "webp": "/people/portraits/george-iii-512.webp",
+        "jpg": "/people/portraits/george-iii-512.jpg"
+      },
+      "credit": "Allan Ramsay, c. 1765 · Public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "pontiacs-war-and-the-proclamation-line-of-1763",
+        "bowling-green-takes-shape-on-the-barren-1798"
+      ],
+      "sourceFile": "Allan Ramsay - King George III in coronation robes - Google Art Project.jpg"
     }
   ],
   "storySubjects": {
@@ -6567,6 +6789,7 @@
     "mary-draper-ingles-escapes-through-kentucky-1755": "mary-draper-ingles",
     "col-william-russell-iii": "william-russell-iii",
     "bland-w-ballard-of-tick-creek": "bland-ballard",
+    "pontiacs-war-and-the-proclamation-line-of-1763": "pontiac",
     "hancock-taylor-fincastle-surveyor": "hancock-taylor",
     "james-knox": "james-knox",
     "capt-thomas-bullitts-1773-survey-party": "thomas-bullitt",
@@ -6591,6 +6814,7 @@
     "edward-worthington-at-worthingtons-fort": "edward-worthington",
     "isaac-ruddell-and-the-guns-at-ruddells-station": "isaac-ruddell",
     "william-christian-of-beargrass": "william-christian",
+    "william-wells-the-beargrass-boy-who-became-blacksnake": "william-wells",
     "capt-robert-johnson-and-big-crossing-station": "robert-johnson",
     "egushawa-and-the-odawa-in-kentuckys-war-years": "egushawa",
     "gen-green-clay-the-surveyor-who-built-clermont": "green-clay",
@@ -6627,6 +6851,7 @@
     "tecumseh-falls-at-the-thames-oct-5-1813": "tecumseh",
     "catherine-spears-carpenter-1818-casey-county-sweet-mash-and-sour-mash-recipes": "catherine-spears-carpenter",
     "james-crow-on-glenns-creek": "james-c-crow",
+    "j-w-dant-runs-it-on-a-log-1836": "j-w-dant",
     "denmark-and-gaines-denmark-the-saddlebreds-foundation": "denmark-1839",
     "lexington-blind-hero-of-woodburn": "lexington-stallion",
     "henry-mckennas-fairfield-sour-mash": "henry-mckenna",

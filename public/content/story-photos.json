@@ -192,6 +192,20 @@
         "year": 2008
       }
     },
+    "brandenburg-from-falling-springs-tavern-to-county-seat": {
+      "slug": "brandenburg-from-falling-springs-tavern-to-county-seat",
+      "historyId": "brandenburg-riverfront-meade-1804-1863",
+      "photo": {
+        "image_url": "/content/photos/stories/brandenburg-from-falling-springs-tavern-to-county-seat.jpg",
+        "title": "The Ohio River and the Indiana shore near Mauckport, seen from Brandenburg, where Morgan's raiders crossed in July 1863 (photographed 2011)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Heth_Township_from_Brandenburg.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2011,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      }
+    },
     "bryan-station-siege-august-1782": {
       "slug": "bryan-station-siege-august-1782",
       "historyId": "bryans-station-siege-1782",
@@ -999,6 +1013,21 @@
         "year": 2012
       }
     },
+    "j-w-dant-runs-it-on-a-log-1836": {
+      "slug": "j-w-dant-runs-it-on-a-log-1836",
+      "historyId": "dant-station-marion-1836-1902",
+      "photo": {
+        "image_url": "/content/photos/stories/j-w-dant-runs-it-on-a-log-1836.jpg",
+        "title": "R. Monarch's Distillery at Owensboro, from an 1876 Daviess County atlas: a Kentucky distillery of the years when Dant built his own; stand-in, not the Dant Station plant",
+        "source_url": "https://commons.wikimedia.org/wiki/File:(View)_R._Monarch%27s_Distillery,_Owensboro,_Ky._Buckingham,_Artist._(IA_dr_view-r-monarchs-distillery-owensboro-ky-buckingham-artist-3389030).jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Leo McDonough & Co., 1876 · David Rumsey Map Collection via Wikimedia Commons · public domain",
+        "year": 1876,
+        "credit": "Leo McDonough & Co.",
+        "license": "Public domain",
+        "artwork": "engraving"
+      }
+    },
     "jack-jouett-kentuckys-midnight-rider": {
       "slug": "jack-jouett-kentuckys-midnight-rider",
       "historyId": "capt-jack-jouett-midnight-ride-1781",
@@ -1329,6 +1358,19 @@
         "attribution": "Jack Boucher / HABS · Wikimedia Commons · public domain",
         "year": 1979,
         "fit": "contain"
+      }
+    },
+    "low-dutch-station-and-the-low-dutch-tract": {
+      "slug": "low-dutch-station-and-the-low-dutch-tract",
+      "historyId": "low-dutch-station-jefferson-1780-1783",
+      "photo": {
+        "image_url": "/content/photos/stories/low-dutch-station-and-the-low-dutch-tract.jpg",
+        "title": "The state historical marker for Low Dutch Station in St. Matthews, Jefferson County",
+        "source_url": "https://commons.wikimedia.org/wiki/File:LOWDUTCHSTATIONMARKER.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "STONE8HENGE · Wikimedia Commons · public domain",
+        "credit": "STONE8HENGE",
+        "license": "Public domain"
       }
     },
     "maj-joseph-bowman": {
@@ -1677,6 +1719,21 @@
         "source_label": "Wikimedia Commons",
         "attribution": "Nyttend · Wikimedia Commons · public domain",
         "year": 2014
+      }
+    },
+    "pontiacs-war-and-the-proclamation-line-of-1763": {
+      "slug": "pontiacs-war-and-the-proclamation-line-of-1763",
+      "historyId": null,
+      "photo": {
+        "image_url": "/content/photos/stories/pontiacs-war-and-the-proclamation-line-of-1763.jpg",
+        "title": "Thomas Kitchin's 1763 map of the British Dominions in North America, showing the governments settled by the Proclamation of October 7, 1763",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_new_map_of_the_British_Dominions_in_North_America;_with_the_limits_of_the_governments_annexed_thereto_by_the_late_Treaty_of_Peace,_and_settled_by_Proclamation,_October_7th_1763._LOC_75696331.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Thomas Kitchin, 1763 · Library of Congress via Wikimedia Commons · public domain",
+        "year": 1763,
+        "credit": "Thomas Kitchin · Library of Congress",
+        "license": "Public domain",
+        "artwork": "map"
       }
     },
     "potawatomi-fire-keepers-and-the-ohio-valley-wars": {
@@ -2247,6 +2304,21 @@
         "source_label": "Wikimedia Commons",
         "attribution": "Bubba73 · Wikimedia Commons · CC BY-SA 3.0",
         "year": 2017
+      }
+    },
+    "william-wells-the-beargrass-boy-who-became-blacksnake": {
+      "slug": "william-wells-the-beargrass-boy-who-became-blacksnake",
+      "historyId": null,
+      "photo": {
+        "image_url": "/content/photos/stories/william-wells-the-beargrass-boy-who-became-blacksnake.jpg",
+        "title": "Attack of Indians at Fort Dearborn, 1812, an engraving of about 1874 showing the fight in which William Wells was killed",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Attack_of_Indians_at_Fort_Dearborn,_1812.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Unknown engraver, c. 1874 · Wikimedia Commons · public domain",
+        "year": 1874,
+        "credit": "Unknown engraver",
+        "license": "Public domain",
+        "artwork": "engraving"
       }
     },
     "william-whitley-sportsmans-hill": {
@@ -3028,6 +3100,20 @@
         "year": 2008
       }
     },
+    "brandenburg-riverfront-meade-1804-1863": {
+      "slug": "brandenburg-from-falling-springs-tavern-to-county-seat",
+      "historyId": "brandenburg-riverfront-meade-1804-1863",
+      "photo": {
+        "image_url": "/content/photos/stories/brandenburg-from-falling-springs-tavern-to-county-seat.jpg",
+        "title": "The Ohio River and the Indiana shore near Mauckport, seen from Brandenburg, where Morgan's raiders crossed in July 1863 (photographed 2011)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Heth_Township_from_Brandenburg.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2011,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      }
+    },
     "bryans-station-siege-1782": {
       "slug": "simon-girty-interpreter-at-bryan-station-1782",
       "historyId": "bryans-station-siege-1782",
@@ -3678,6 +3764,21 @@
         "year": 2012
       }
     },
+    "dant-station-marion-1836-1902": {
+      "slug": "j-w-dant-runs-it-on-a-log-1836",
+      "historyId": "dant-station-marion-1836-1902",
+      "photo": {
+        "image_url": "/content/photos/stories/j-w-dant-runs-it-on-a-log-1836.jpg",
+        "title": "R. Monarch's Distillery at Owensboro, from an 1876 Daviess County atlas: a Kentucky distillery of the years when Dant built his own; stand-in, not the Dant Station plant",
+        "source_url": "https://commons.wikimedia.org/wiki/File:(View)_R._Monarch%27s_Distillery,_Owensboro,_Ky._Buckingham,_Artist._(IA_dr_view-r-monarchs-distillery-owensboro-ky-buckingham-artist-3389030).jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Leo McDonough & Co., 1876 · David Rumsey Map Collection via Wikimedia Commons · public domain",
+        "year": 1876,
+        "credit": "Leo McDonough & Co.",
+        "license": "Public domain",
+        "artwork": "engraving"
+      }
+    },
     "capt-jack-jouett-midnight-ride-1781": {
       "slug": "jack-jouett-kentuckys-midnight-rider",
       "historyId": "capt-jack-jouett-midnight-ride-1781",
@@ -3983,6 +4084,19 @@
         "attribution": "Jack Boucher / HABS · Wikimedia Commons · public domain",
         "year": 1979,
         "fit": "contain"
+      }
+    },
+    "low-dutch-station-jefferson-1780-1783": {
+      "slug": "low-dutch-station-and-the-low-dutch-tract",
+      "historyId": "low-dutch-station-jefferson-1780-1783",
+      "photo": {
+        "image_url": "/content/photos/stories/low-dutch-station-and-the-low-dutch-tract.jpg",
+        "title": "The state historical marker for Low Dutch Station in St. Matthews, Jefferson County",
+        "source_url": "https://commons.wikimedia.org/wiki/File:LOWDUTCHSTATIONMARKER.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "STONE8HENGE · Wikimedia Commons · public domain",
+        "credit": "STONE8HENGE",
+        "license": "Public domain"
       }
     },
     "maj-joseph-bowman-harrodsburg": {
