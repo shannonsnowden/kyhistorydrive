@@ -3076,14 +3076,52 @@
       "id": "richard-radford",
       "name": "Richard Radford",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/richard-radford__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/richard-radford__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "bagdad-how-a-shelby-county-rail-stop-took-over-consolation"
-      ]
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "reuben-w-hawkins",
+      "name": "Reuben W. Hawkins",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/reuben-w-hawkins__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/reuben-w-hawkins__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "bagdad-how-a-shelby-county-rail-stop-took-over-consolation"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "martha-layne-collins",
+      "name": "Martha Layne Collins",
+      "dates": "1936–2025",
+      "image": {
+        "webp": "/people/portraits/martha-layne-collins-512.webp",
+        "jpg": "/people/portraits/martha-layne-collins-512.jpg"
+      },
+      "credit": "PHAA M. Weimer, U.S. Navy, 1986 · Public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "bagdad-how-a-shelby-county-rail-stop-took-over-consolation"
+      ],
+      "sourceFile": "Martha Layne Collins, governor of Kentucky, Nov 8, 1986 (cropped).jpg"
     },
     {
       "id": "william-bard",
