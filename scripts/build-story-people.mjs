@@ -10,7 +10,9 @@
  *  - only the full public name, exact case, whole words (no surnames, no aliases);
  *  - a name followed by a place word (Sample River, Boone County) does not count;
  *  - a name contained in another candidate's name that also matches there is skipped;
- *  - one-word names are skipped unless they are the story's title subject;
+ *  - a one-word name is emitted when it is a whole word in the body prose (exact case;
+ *    not only on a Source or credit line; not inside a URL), and still when that person
+ *    is the story's title subject;
  *  - exception: a per-story alias in scripts/portrait-sweep.json (`aliases: { id: 'Surname' }`)
  *    matches that exact text for that one story only (e.g. 'Clark' → george-rogers-clark at
  *    Cahokia). Never a global surname match. A sample story keeps those aliases when the
@@ -27,38 +29,52 @@
  */
 import fs from 'node:fs'
 import path from 'node:path'
-import { fileURLToPath } from 'node:url'
+import { fileURLToPath, pathToFileURL } from 'node:url'
 import { marked } from 'marked'
 import { storySubject, hasSafePortrait, heroPhotoIsPortrait, PLACE_WORD } from '../src/related-people.js'
 import { applyStoryPeople, nameRegex, MAX_INLINE } from '../src/story-people.js'
 import { commonsName } from './dedupe-portrait-photos-lib.mjs'
 
-const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
-const read = (rel) => JSON.parse(fs.readFileSync(path.join(root, rel), 'utf8'))
-const people = read('public/data/people.json')
-const related = read('public/data/web/related-people.json')
-const samples = read('scripts/story-people-samples.json')
-// Wave 1: link these slugs, but do not add inline portraits (no portrait wiring).
-const linksOnly = new Set(samples.linksOnly || [])
-// Original PR B samples. A sample that is also in the portrait sweep widens links past
-// the sweep id list. Curated portraits still apply below.
-const widenLinks = new Set(samples.slugs || [])
-// Portrait sweep (batches): only the listed ids are linked/portrayed in these stories,
-// unless the slug is a PR B sample (widenLinks).
-const sweep = read('scripts/portrait-sweep.json').stories || {}
-const dir = path.join(root, 'public/content/stories')
-const slugsInScope = fs.readdirSync(dir)
-  .filter((f) => f.endsWith('.json') && f !== 'index.json')
-  .map((f) => f.slice(0, -5))
-  .sort()
-const stories = new Set(slugsInScope)
-const byId = new Map(people.people.map((p) => [p.id, p]))
 const strip = (md) => String(md || '').replace(/^[ \t]*source:[ \t]*.+$/gim, '').replace(/\n{3,}/g, '\n\n').trim()
 
-function ownStory(p, slug) {
-  const r = related.people?.[p.name]
-  if (r && r !== slug && stories.has(r)) return r
-  return (p.stories || []).find((s) => s !== slug && (s === p.id || s.startsWith(`${p.id}-`)) && stories.has(s)) || null
+/** Credit, caption, photo, and image lines, plus URLs, are not body prose for a one-word name.
+ *  Replacements keep the same length so a one-word hit sorts with multi-word hits on the stripped body. */
+function maskOneWordNonProse(body) {
+  let text = String(body || '')
+  text = text.replace(/^[ \t]*[*_]*(?:photo|image|caption|credit)[*_]*[ \t]*:.*$/gim, (line) => ' '.repeat(line.length))
+  text = text.replace(/https?:\/\/\S+/gi, (url) => ' '.repeat(url.length))
+  return text
+}
+
+/**
+ * People whose stories[] includes this slug, in first-mention order.
+ * Hits carry the person record, the matched text, and the index of that text.
+ * A one-word name (no per-story alias, not the title subject) matches only as a whole
+ * word in the body prose. Multi-word names, title subjects, and per-story aliases keep
+ * the previous match text.
+ */
+export function selectStoryPeople({ people, slug, body, subjectId = null, aliases = {}, allowedIds = null }) {
+  const text = strip(body)
+  const cands = (people || []).filter((p) => (p.stories || []).includes(slug) && (!allowedIds || allowedIds.has(p.id)))
+  const skipped = []
+  const hits = []
+  for (const p of cands) {
+    const alias = typeof aliases[p.id] === 'string' ? aliases[p.id].trim() : ''
+    const name = alias || p.name
+    const one = name.split(/\s+/).length < 2
+    const titleSubject = subjectId != null && subjectId === p.id
+    const proseOnly = one && !alias && !titleSubject
+    const matchText = proseOnly ? maskOneWordNonProse(text) : text
+    const m = nameRegex(name).exec(matchText)
+    if (!m) { skipped.push(`${p.name} (${proseOnly ? 'one-word name not in prose' : 'full name not in body'})`); continue }
+    const after = matchText.slice(m.index + m[0].length)
+    if (PLACE_WORD.test(after)) { skipped.push(`${p.name} (followed by a place word)`); continue }
+    const inside = cands.find((q) => q !== p && q.name.includes(p.name) && nameRegex(q.name).test(text))
+    if (inside) { skipped.push(`${p.name} (inside ${inside.name})`); continue }
+    hits.push({ p, name, at: m.index + m[1].length })
+  }
+  hits.sort((a, b) => a.at - b.at)
+  return { hits, skipped }
 }
 
 /** Remove <figure>…</figure> blocks with a plain indexOf scan (no regex; CodeQL-safe). */
@@ -90,96 +106,117 @@ function visibleText(html) {
   }
 }
 
-const out = { _note: 'Built by scripts/build-story-people.mjs. Do not edit.', stories: {} }
-const report = []
-for (const slug of slugsInScope) {
-  if (!stories.has(slug)) throw new Error(`build-story-people: story ${slug} missing`)
-  const sw = widenLinks.has(slug) ? null : sweep[slug]
-  const swIds = sw ? new Set([...(sw.links || []), ...(sw.portraits || [])]) : null
-  const story = JSON.parse(fs.readFileSync(path.join(dir, `${slug}.json`), 'utf8'))
-  const body = strip(story.bodyMarkdown)
-  const subject = storySubject(related, people.people, story, people.storySubjects).person
-  const cands = people.people.filter((p) => (p.stories || []).includes(slug) && (!swIds || swIds.has(p.id)))
-  const skipped = []
-  const hits = []
-  // Samples drop the sweep id filter (sw is null) but still need its aliases.
-  const aliases = (sw && sw.aliases) || sweep[slug]?.aliases || {}
-  const matchName = new Map()
-  for (const p of cands) {
-    const alias = typeof aliases[p.id] === 'string' ? aliases[p.id].trim() : ''
-    const name = alias || p.name
-    const one = name.split(/\s+/).length < 2
-    if (one && !alias && subject?.id !== p.id) { skipped.push(`${p.name} (one-word name)`); continue }
-    const m = nameRegex(name).exec(body)
-    if (!m) { skipped.push(`${p.name} (full name not in body)`); continue }
-    const after = body.slice(m.index + m[0].length)
-    if (PLACE_WORD.test(after)) { skipped.push(`${p.name} (followed by a place word)`); continue }
-    const inside = cands.find((q) => q !== p && q.name.includes(p.name) && nameRegex(q.name).test(body))
-    if (inside) { skipped.push(`${p.name} (inside ${inside.name})`); continue }
-    matchName.set(p.id, name)
-    hits.push({ p, at: m.index + m[1].length })
+function main() {
+  const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
+  const read = (rel) => JSON.parse(fs.readFileSync(path.join(root, rel), 'utf8'))
+  const people = read('public/data/people.json')
+  const related = read('public/data/web/related-people.json')
+  const samples = read('scripts/story-people-samples.json')
+  // Wave 1: link these slugs, but do not add inline portraits (no portrait wiring).
+  const linksOnly = new Set(samples.linksOnly || [])
+  // Original PR B samples. A sample that is also in the portrait sweep widens links past
+  // the sweep id list. Curated portraits still apply below.
+  const widenLinks = new Set(samples.slugs || [])
+  // Portrait sweep (batches): only the listed ids are linked/portrayed in these stories,
+  // unless the slug is a PR B sample (widenLinks).
+  const sweep = read('scripts/portrait-sweep.json').stories || {}
+  const dir = path.join(root, 'public/content/stories')
+  const slugsInScope = fs.readdirSync(dir)
+    .filter((f) => f.endsWith('.json') && f !== 'index.json')
+    .map((f) => f.slice(0, -5))
+    .sort()
+  const stories = new Set(slugsInScope)
+  const byId = new Map(people.people.map((p) => [p.id, p]))
+
+  function ownStory(p, slug) {
+    const r = related.people?.[p.name]
+    if (r && r !== slug && stories.has(r)) return r
+    return (p.stories || []).find((s) => s !== slug && (s === p.id || s.startsWith(`${p.id}-`)) && stories.has(s)) || null
   }
-  hits.sort((a, b) => a.at - b.at)
-  const links = hits.map(({ p }) => {
-    const own = ownStory(p, slug)
-    return { id: p.id, name: matchName.get(p.id) || p.name, href: own ? `/stories/${encodeURIComponent(own)}/` : `/people/#${p.id}` }
-  })
-  const sidebar = story.photo?.source_url ? commonsName(story.photo.source_url) : ''
-  const portraits = []
-  // Promoting a sweep story into samples widens links only. A non-empty sweep
-  // portrait list stays as curated (no new faces on that story).
-  const curatedPortraits = sweep[slug]?.portraits
-  const keepCurated = Array.isArray(curatedPortraits) && curatedPortraits.length > 0
-  for (const { p } of hits) {
-    if (linksOnly.has(slug)) continue
-    if (sw && !(sw.portraits || []).includes(p.id)) continue
-    if (keepCurated && !curatedPortraits.includes(p.id)) continue
-    if (!hasSafePortrait(p)) continue
-    // Story hero photo is this face: drop them from the portraits strip (Will Emery; N1 leaders).
-    if (heroPhotoIsPortrait(story.photo, p)) { skipped.push(`${p.name} portrait (story hero)`); continue }
-    // An explicit sweep portrait is recorded even when this person is the title subject.
-    // prerender omits that second figure; the subject portrait is already the face.
-    const explicitPortrait = (sweep[slug]?.portraits || []).includes(p.id)
-    if (subject && p.id === subject.id && !explicitPortrait) continue
-    if (sidebar && p.sourceFile && p.sourceFile.replace(/_/g, ' ').toLowerCase() === sidebar) { skipped.push(`${p.name} portrait (same as Photos sidebar)`); continue }
-    portraits.push(p.id)
+
+  const out = { _note: 'Built by scripts/build-story-people.mjs. Do not edit.', stories: {} }
+  const report = []
+  for (const slug of slugsInScope) {
+    if (!stories.has(slug)) throw new Error(`build-story-people: story ${slug} missing`)
+    const sw = widenLinks.has(slug) ? null : sweep[slug]
+    const swIds = sw ? new Set([...(sw.links || []), ...(sw.portraits || [])]) : null
+    const story = JSON.parse(fs.readFileSync(path.join(dir, `${slug}.json`), 'utf8'))
+    const body = strip(story.bodyMarkdown)
+    const subject = storySubject(related, people.people, story, people.storySubjects).person
+    // Samples drop the sweep id filter (sw is null) but still need its aliases.
+    const aliases = (sw && sw.aliases) || sweep[slug]?.aliases || {}
+    const { hits, skipped } = selectStoryPeople({
+      people: people.people,
+      slug,
+      body,
+      subjectId: subject?.id ?? null,
+      aliases,
+      allowedIds: swIds,
+    })
+    const links = hits.map(({ p, name }) => {
+      const own = ownStory(p, slug)
+      return { id: p.id, name: name || p.name, href: own ? `/stories/${encodeURIComponent(own)}/` : `/people/#${p.id}` }
+    })
+    const sidebar = story.photo?.source_url ? commonsName(story.photo.source_url) : ''
+    const portraits = []
+    // Promoting a sweep story into samples widens links only. A non-empty sweep
+    // portrait list stays as curated (no new faces on that story).
+    const curatedPortraits = sweep[slug]?.portraits
+    const keepCurated = Array.isArray(curatedPortraits) && curatedPortraits.length > 0
+    for (const { p } of hits) {
+      if (linksOnly.has(slug)) continue
+      if (sw && !(sw.portraits || []).includes(p.id)) continue
+      if (keepCurated && !curatedPortraits.includes(p.id)) continue
+      if (!hasSafePortrait(p)) continue
+      // Story hero photo is this face: drop them from the portraits strip (Will Emery; N1 leaders).
+      if (heroPhotoIsPortrait(story.photo, p)) { skipped.push(`${p.name} portrait (story hero)`); continue }
+      // An explicit sweep portrait is recorded even when this person is the title subject.
+      // prerender omits that second figure; the subject portrait is already the face.
+      const explicitPortrait = (sweep[slug]?.portraits || []).includes(p.id)
+      if (subject && p.id === subject.id && !explicitPortrait) continue
+      if (sidebar && p.sourceFile && p.sourceFile.replace(/_/g, ' ').toLowerCase() === sidebar) { skipped.push(`${p.name} portrait (same as Photos sidebar)`); continue }
+      portraits.push(p.id)
+    }
+    out.stories[slug] = { links, portraits }
+    // Guard: renders, only adds links/figures, never changes the text.
+    const html = marked.parse(body)
+    const done = applyStoryPeople(html, out.stories[slug], byId, (h) => h, { minPara: subject ? 1 : 0, startLeft: Boolean(subject) })
+    const text = (h) => visibleText(dropFigures(h))
+    if (text(done) !== text(html)) throw new Error(`build-story-people: ${slug} text changed`)
+    for (let h = done.indexOf('<h'); h >= 0; h = done.indexOf('<h', h + 2)) {
+      if (!/[1-6]/.test(done[h + 2] || '')) continue
+      const end = done.indexOf('</h', h)
+      if (end > h && done.slice(h, end).includes('class="person-link"')) throw new Error(`build-story-people: ${slug} has a person link inside a heading`)
+    }
+    const figs = [...done.matchAll(/data-person="([\w-]+)"/g)].map((m) => m[1])
+    if (figs.length > MAX_INLINE) throw new Error(`build-story-people: ${slug} has ${figs.length} portraits`)
+    for (const id of figs) {
+      const p = byId.get(id)
+      if (p.ai && !visibleText(done).includes('AI illustration · Kentucky History Drive')) throw new Error(`build-story-people: ${slug} AI credit missing`)
+    }
+    report.push(`  ${slug}: links ${links.map((l) => `${l.name}→${l.href}`).join(', ') || 'none'}; portraits ${figs.join(', ') || 'none'}${skipped.length ? `; skipped ${skipped.join(', ')}` : ''}`)
   }
-  out.stories[slug] = { links, portraits }
-  // Guard: renders, only adds links/figures, never changes the text.
-  const html = marked.parse(body)
-  const done = applyStoryPeople(html, out.stories[slug], byId, (h) => h, { minPara: subject ? 1 : 0, startLeft: Boolean(subject) })
-  const text = (h) => visibleText(dropFigures(h))
-  if (text(done) !== text(html)) throw new Error(`build-story-people: ${slug} text changed`)
-  for (let h = done.indexOf('<h'); h >= 0; h = done.indexOf('<h', h + 2)) {
-    if (!/[1-6]/.test(done[h + 2] || '')) continue
-    const end = done.indexOf('</h', h)
-    if (end > h && done.slice(h, end).includes('class="person-link"')) throw new Error(`build-story-people: ${slug} has a person link inside a heading`)
-  }
-  const figs = [...done.matchAll(/data-person="([\w-]+)"/g)].map((m) => m[1])
-  if (figs.length > MAX_INLINE) throw new Error(`build-story-people: ${slug} has ${figs.length} portraits`)
-  for (const id of figs) {
-    const p = byId.get(id)
-    if (p.ai && !visibleText(done).includes('AI illustration · Kentucky History Drive')) throw new Error(`build-story-people: ${slug} AI credit missing`)
-  }
-  report.push(`  ${slug}: links ${links.map((l) => `${l.name}→${l.href}`).join(', ') || 'none'}; portraits ${figs.join(', ') || 'none'}${skipped.length ? `; skipped ${skipped.join(', ')}` : ''}`)
+  // Keep existing key order, and append stories that are new to this file
+  // (alphabetical, via slugsInScope).
+  const spPath = path.join(root, 'public/data/web/story-people.json')
+  try {
+    const prevOrder = Object.keys(JSON.parse(fs.readFileSync(spPath, 'utf8')).stories || {})
+    if (prevOrder.length) {
+      const rank = new Map(prevOrder.map((s, i) => [s, i]))
+      const end = prevOrder.length
+      const ordered = {}
+      for (const slug of Object.keys(out.stories).sort((a, b) => {
+        const ra = rank.has(a) ? rank.get(a) : end
+        const rb = rank.has(b) ? rank.get(b) : end
+        if (ra !== rb) return ra - rb
+        return slugsInScope.indexOf(a) - slugsInScope.indexOf(b)
+      })) ordered[slug] = out.stories[slug]
+      out.stories = ordered
+    }
+  } catch { /* first build: slugsInScope order */ }
+  fs.writeFileSync(spPath, `${JSON.stringify(out, null, 2)}\n`)
+  console.log(`build-story-people: ${slugsInScope.length} stories (site-wide; ${widenLinks.size} sample-widen, ${linksOnly.size} links-only, ${Object.keys(sweep).length} portrait-sweep)\n${report.join('\n')}`)
 }
-// Keep existing key order, and append stories that are new to this file
-// (alphabetical, via slugsInScope).
-const spPath = path.join(root, 'public/data/web/story-people.json')
-try {
-  const prevOrder = Object.keys(JSON.parse(fs.readFileSync(spPath, 'utf8')).stories || {})
-  if (prevOrder.length) {
-    const rank = new Map(prevOrder.map((s, i) => [s, i]))
-    const end = prevOrder.length
-    const ordered = {}
-    for (const slug of Object.keys(out.stories).sort((a, b) => {
-      const ra = rank.has(a) ? rank.get(a) : end
-      const rb = rank.has(b) ? rank.get(b) : end
-      if (ra !== rb) return ra - rb
-      return slugsInScope.indexOf(a) - slugsInScope.indexOf(b)
-    })) ordered[slug] = out.stories[slug]
-    out.stories = ordered
-  }
-} catch { /* first build: slugsInScope order */ }
-fs.writeFileSync(spPath, `${JSON.stringify(out, null, 2)}\n`)
-console.log(`build-story-people: ${slugsInScope.length} stories (site-wide; ${widenLinks.size} sample-widen, ${linksOnly.size} links-only, ${Object.keys(sweep).length} portrait-sweep)\n${report.join('\n')}`)
+
+const isDirect = process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href
+if (isDirect) main()

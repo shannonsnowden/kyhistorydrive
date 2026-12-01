@@ -114,6 +114,11 @@
           "href": "/people/#blackfish"
         },
         {
+          "id": "cornstalk",
+          "name": "Cornstalk",
+          "href": "/stories/cornstalk-hokoleskwa-point-pleasant-to-fort-randolph/"
+        },
+        {
           "id": "daniel-boone",
           "name": "Daniel Boone",
           "href": "/people/#daniel-boone"
@@ -130,6 +135,7 @@
         }
       ],
       "portraits": [
+        "cornstalk",
         "daniel-boone",
         "richard-callaway",
         "john-bowman"
@@ -2890,13 +2896,25 @@
           "href": "/people/#nonhelema"
         },
         {
+          "id": "cornstalk",
+          "name": "Cornstalk",
+          "href": "/stories/cornstalk-hokoleskwa-point-pleasant-to-fort-randolph/"
+        },
+        {
           "id": "benjamin-logan",
           "name": "Benjamin Logan",
           "href": "/stories/benjamin-logan/"
+        },
+        {
+          "id": "moluntha",
+          "name": "Moluntha",
+          "href": "/stories/moluntha-and-logans-raid-1786/"
         }
       ],
       "portraits": [
-        "benjamin-logan"
+        "cornstalk",
+        "benjamin-logan",
+        "moluntha"
       ]
     },
     "odawa-raid-at-eskippakithiki-1753": {
@@ -3084,6 +3102,11 @@
     "shawnee-chillicothe-divisions": {
       "links": [
         {
+          "id": "blackfish",
+          "name": "Blackfish",
+          "href": "/stories/blackfish-cot-ta-wa-ma-go-chillicothe-war-chief/"
+        },
+        {
           "id": "daniel-boone",
           "name": "Daniel Boone",
           "href": "/people/#daniel-boone"
@@ -3100,6 +3123,7 @@
         }
       ],
       "portraits": [
+        "blackfish",
         "daniel-boone",
         "john-bowman",
         "george-rogers-clark"
@@ -3190,6 +3214,11 @@
           "href": "/people/#lord-dunmore"
         },
         {
+          "id": "cornstalk",
+          "name": "Cornstalk",
+          "href": "/stories/cornstalk-hokoleskwa-point-pleasant-to-fort-randolph/"
+        },
+        {
           "id": "richard-henderson",
           "name": "Richard Henderson",
           "href": "/stories/richard-henderson/"
@@ -3197,6 +3226,7 @@
       ],
       "portraits": [
         "lord-dunmore",
+        "cornstalk",
         "richard-henderson"
       ]
     },
