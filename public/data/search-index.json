@@ -32188,6 +32188,66 @@
       ]
     },
     {
+      "id": "place:brandenburg-riverfront-meade-1804-1863",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Brandenburg riverfront",
+      "text": "Brandenburg riverfront In 1804 Solomon Brandenburg bought 3,000 acres on the Ohio at Falling Springs and kept a log tavern, a landing and a ferry to Indiana. When Meade County was formed in 1823, the settlement around his tavern became the county seat in 1825, with the tavern as the first courthouse. On July 7–8, 1863, John Hunt Morgan's cavalry seized the steamboats John T. McCombs and Alice Dean at this landing and crossed into Indiana, then burned the Alice Dean. The pin marks the state marker for Morgan's crossing at the foot of Main Street. History",
+      "snippet": "In 1804 Solomon Brandenburg bought 3,000 acres on the Ohio at Falling Springs and kept a log tavern, a landing and a ferry to Indiana. When…",
+      "lat": 38.0050167,
+      "lon": -86.1692667,
+      "shareId": "brandenburg-riverfront-meade-1804-1863",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "place:dant-station-marion-1836-1902",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Dant Station",
+      "text": "Dant Station J. W. Dant, born near Loretto in 1820, had \"followed distilling since 1836,\" an 1887 county history says. By family account his first still was a hollowed poplar log with a copper steam pipe, a method called running it on a log. By 1870 he had built a gravity-fed distillery here, and when the Louisville and Nashville Railroad made the farm a stop it became Dant Station. He died in 1902. The pin marks the Dant community approximately; the first log-still site is not located. History",
+      "snippet": "J. W. Dant, born near Loretto in 1820, had \"followed distilling since 1836,\" an 1887 county history says. By family account his first still…",
+      "lat": 37.636,
+      "lon": -85.456,
+      "shareId": "dant-station-marion-1836-1902",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "place:low-dutch-station-jefferson-1780-1783",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Low Dutch Station",
+      "text": "Low Dutch Station In 1780 Hendrick Banta led Dutch Reformed families from the Conewago colony in Pennsylvania down the Ohio. They rented land on Beargrass Creek from John Floyd and built Low Dutch, or New Holland, Station, one of six stations on the Beargrass by May 1780. Floyd's 1783 will still counted New Holland among the stations on his land. The families later bought Squire Boone's land on Six Mile and Clear creeks. The pin marks the state marker for Low Dutch Station in St. Matthews. History",
+      "snippet": "In 1780 Hendrick Banta led Dutch Reformed families from the Conewago colony in Pennsylvania down the Ohio. They rented land on Beargrass Cr…",
+      "lat": 38.2403833,
+      "lon": -85.6363667,
+      "shareId": "low-dutch-station-jefferson-1780-1783",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "place:low-dutch-tract-henry-shelby-1786-1831",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Low Dutch Tract",
+      "text": "Low Dutch Tract On March 13, 1786, Squire Boone assigned 5,945 acres to Abraham Banta, trustee of the Low Dutch Company, after a survey run by Isaac Hite. With three 1,000-acre preemptions bought from Richard Beard, the tract came to 8,610 acres along Six Mile and Clear creeks, about 3,500 acres in Shelby County and 5,100 in Henry County. The company held it in common and kept a minute book from 1790 to 1831, as families slowly sold out and moved to Indiana. The pin marks the state's Dutch Colony Here marker in Henry County. History",
+      "snippet": "On March 13, 1786, Squire Boone assigned 5,945 acres to Abraham Banta, trustee of the Low Dutch Company, after a survey run by Isaac Hite.…",
+      "lat": 38.3496167,
+      "lon": -85.0947333,
+      "shareId": "low-dutch-tract-henry-shelby-1786-1831",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
       "id": "place:louisville-slugger-museum",
       "type": "place",
       "layerId": "museums",
@@ -45448,8 +45508,8 @@
       "id": "story:j-w-dant-runs-it-on-a-log-1836",
       "type": "story",
       "title": "J. W. Dant runs it on a log, 1836",
-      "text": "J. W. Dant runs it on a log, 1836 In 1836, the family story goes, 16-year-old J. W. Dant of Marion County made whiskey in a hollowed poplar log because he could not afford a copper still. He built a distillery that gave Dant Station its name. Kentucky's whiskey families like to tell how they started small. Few started smaller than J. W. Dant, who, by his family's account, made his first whiskey in a hollowed-out log. ## A Marion County boy Joseph Washington Dant was born on May 7, 1820, in what was then Washington County and is now Marion County, the oldest of eight children. His grandfather had come from Maryland and settled near Loretto, in the Catholic farm",
-      "snippet": "In 1836, the family story goes, 16-year-old J. W. Dant of Marion County made whiskey in a hollowed poplar log because he co…",
+      "text": "J. W. Dant runs it on a log, 1836 In 1836, the family story goes, 16-year-old J. W. Dant of Marion County made whiskey in a hollowed poplar log because he could not afford a copper still. He built a distillery that gave Dant Station its name. Kentucky's whiskey families like to tell how they started small. Few started smaller than J. W. Dant, who, by his family's account, made his first whiskey in a hollowed-out log. ## A Marion County boy Joseph Washington Dant was born on May 7, 1820, in what was then Washington County and is now Marion County, the oldest of eight children. His grandfather had come from Maryland and settled near Loretto, in the Catholic farm country of central Kentucky. An",
+      "snippet": "In 1836, the family story goes, 16-year-old J. W. Dant of Marion County made whiskey in a hollowed poplar log because he could not afford a…",
       "slug": "j-w-dant-runs-it-on-a-log-1836",
       "lat": 37.636,
       "lon": -85.456

@@ -4103,6 +4103,11 @@
           "href": "/people/#william-wells"
         },
         {
+          "id": "anthony-wayne",
+          "name": "Anthony Wayne",
+          "href": "/people/#anthony-wayne"
+        },
+        {
           "id": "sweet-breeze",
           "name": "Sweet Breeze",
           "href": "/people/#sweet-breeze"
@@ -4121,19 +4126,14 @@
           "id": "arthur-st-clair",
           "name": "Arthur St. Clair",
           "href": "/people/#arthur-st-clair"
-        },
-        {
-          "id": "anthony-wayne",
-          "name": "Anthony Wayne",
-          "href": "/people/#anthony-wayne"
         }
       ],
       "portraits": [
+        "anthony-wayne",
         "sweet-breeze",
         "little-turtle",
         "josiah-harmar",
-        "arthur-st-clair",
-        "anthony-wayne"
+        "arthur-st-clair"
       ]
     }
   }
