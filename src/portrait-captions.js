@@ -16,6 +16,9 @@ export const PORTRAIT_CAPTIONS = {
   attakullakulla: 'Detail from a group scene',
   'alexander-mckee': 'Detail from a group scene',
   'matthew-elliott': 'Detail from a group scene',
+  // Dec 1 2026 pack.
+  'william-wells': 'Attributed portrait',
+  pontiac: 'Imagined posthumous portrait',
 }
 
 export function portraitCaption(person) {

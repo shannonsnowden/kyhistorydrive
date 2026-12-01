@@ -4,8 +4,8 @@
     "exact": 12,
     "fuzzy": 48,
     "county": 4,
-    "override": 164,
-    "none": 43
+    "override": 167,
+    "none": 45
   },
   "locations": {
     "carlston-annis-shell-mound": {
@@ -576,6 +576,14 @@
       "matchedPlace": "Bland W. Ballard / Tyler Station",
       "historyId": "bland-ballard-tyler-station"
     },
+    "pontiacs-war-and-the-proclamation-line-of-1763": {
+      "slug": "pontiacs-war-and-the-proclamation-line-of-1763",
+      "lat": null,
+      "lon": null,
+      "mapConfidence": null,
+      "matchedPlace": null,
+      "historyId": null
+    },
     "treaties-of-hard-labour-and-lochaber": {
       "slug": "treaties-of-hard-labour-and-lochaber",
       "lat": null,
@@ -912,6 +920,14 @@
       "matchedPlace": "William Christian / Fort William",
       "historyId": "william-christian-fort-william"
     },
+    "william-wells-the-beargrass-boy-who-became-blacksnake": {
+      "slug": "william-wells-the-beargrass-boy-who-became-blacksnake",
+      "lat": null,
+      "lon": null,
+      "mapConfidence": null,
+      "matchedPlace": null,
+      "historyId": null
+    },
     "bardstown": {
       "slug": "bardstown",
       "lat": 37.8089,
@@ -975,6 +991,17 @@
       "mapConfidence": "override",
       "matchedPlace": "Lawrenceburg / Kaufman's Station",
       "historyId": "lawrenceburg-founding-kaufman-s-coffman-s-station"
+    },
+    "low-dutch-station-and-the-low-dutch-tract": {
+      "slug": "low-dutch-station-and-the-low-dutch-tract",
+      "lat": 38.2403833,
+      "lon": -85.6363667,
+      "mapConfidence": "override",
+      "matchedPlace": "Low Dutch Station",
+      "historyId": "low-dutch-station-jefferson-1780-1783",
+      "alsoHistoryIds": [
+        "low-dutch-tract-henry-shelby-1786-1831"
+      ]
     },
     "ojibwe-on-birds-war-road": {
       "slug": "ojibwe-on-birds-war-road",
@@ -1522,6 +1549,14 @@
       "mapConfidence": "override",
       "matchedPlace": "Somerset — Pulaski County seat (1801)",
       "historyId": "somerset-founding-pulaski-seat-1801"
+    },
+    "brandenburg-from-falling-springs-tavern-to-county-seat": {
+      "slug": "brandenburg-from-falling-springs-tavern-to-county-seat",
+      "lat": 38.0050167,
+      "lon": -86.1692667,
+      "mapConfidence": "override",
+      "matchedPlace": "Brandenburg riverfront",
+      "historyId": "brandenburg-riverfront-meade-1804-1863"
     },
     "old-mulkey-meetinghouse-1804": {
       "slug": "old-mulkey-meetinghouse-1804",
@@ -2185,6 +2220,14 @@
       "mapConfidence": "override",
       "matchedPlace": "Grey Eagle and Wagner at the Oakland Course",
       "historyId": "grey-eagle-wagner-oakland-course-louisville-1839"
+    },
+    "j-w-dant-runs-it-on-a-log-1836": {
+      "slug": "j-w-dant-runs-it-on-a-log-1836",
+      "lat": 37.636,
+      "lon": -85.456,
+      "mapConfidence": "override",
+      "matchedPlace": "Dant Station",
+      "historyId": "dant-station-marion-1836-1902"
     }
   }
 }
