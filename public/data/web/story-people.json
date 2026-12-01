@@ -3645,6 +3645,11 @@
           "href": "/people/#william-henry-harrison"
         },
         {
+          "id": "tecumseh",
+          "name": "Tecumseh",
+          "href": "/stories/tecumseh-falls-at-the-thames-oct-5-1813/"
+        },
+        {
           "id": "mary-jane-warfield-clay",
           "name": "Mary Jane Warfield Clay",
           "href": "/people/#mary-jane-warfield-clay"
@@ -3655,6 +3660,7 @@
         "brutus-j-clay",
         "cassius-marcellus-clay",
         "william-henry-harrison",
+        "tecumseh",
         "mary-jane-warfield-clay"
       ]
     },
