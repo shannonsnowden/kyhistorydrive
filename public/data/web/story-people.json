@@ -4398,6 +4398,11 @@
           "id": "arthur-st-clair",
           "name": "Arthur St. Clair",
           "href": "/people/#arthur-st-clair"
+        },
+        {
+          "id": "james-wilkinson",
+          "name": "James Wilkinson",
+          "href": "/stories/gen-james-wilkinson-kentuckys-agent-13/"
         }
       ],
       "portraits": [
@@ -4405,7 +4410,8 @@
         "sweet-breeze",
         "little-turtle",
         "josiah-harmar",
-        "arthur-st-clair"
+        "arthur-st-clair",
+        "james-wilkinson"
       ]
     }
   }
