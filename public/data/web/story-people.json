@@ -4413,6 +4413,88 @@
         "arthur-st-clair",
         "james-wilkinson"
       ]
+    },
+    "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor": {
+      "links": [
+        {
+          "id": "thomas-bullitt",
+          "name": "Thomas Bullitt",
+          "href": "/people/#thomas-bullitt"
+        },
+        {
+          "id": "john-floyd",
+          "name": "John Floyd",
+          "href": "/stories/john-floyd/"
+        },
+        {
+          "id": "william-christian",
+          "name": "William Christian",
+          "href": "/stories/william-christian-of-beargrass/"
+        },
+        {
+          "id": "george-nicholas",
+          "name": "George Nicholas",
+          "href": "/people/#george-nicholas"
+        },
+        {
+          "id": "james-garrard",
+          "name": "James Garrard",
+          "href": "/people/#james-garrard"
+        }
+      ],
+      "portraits": [
+        "thomas-bullitt",
+        "john-floyd",
+        "william-christian",
+        "george-nicholas",
+        "james-garrard"
+      ]
+    },
+    "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat": {
+      "links": [
+        {
+          "id": "john-hardin",
+          "name": "John Hardin",
+          "href": "/stories/col-john-hardin-of-pleasant-run/"
+        }
+      ],
+      "portraits": [
+        "john-hardin"
+      ]
+    },
+    "horse-series-longfellow-king-of-the-turf-at-nantura": {
+      "links": [],
+      "portraits": []
+    },
+    "kincheloes-station-the-burnt-station-of-1782": {
+      "links": [
+        {
+          "id": "john-floyd",
+          "name": "John Floyd",
+          "href": "/stories/john-floyd/"
+        }
+      ],
+      "portraits": [
+        "john-floyd"
+      ]
+    },
+    "when-the-cumberland-was-the-river-of-the-shawnees": {
+      "links": [
+        {
+          "id": "peter-chartier",
+          "name": "Peter Chartier",
+          "href": "/people/#peter-chartier"
+        },
+        {
+          "id": "thomas-walker",
+          "name": "Thomas Walker",
+          "href": "/stories/thomas-walker-and-cumberland-gap/"
+        }
+      ],
+      "portraits": [
+        "peter-chartier",
+        "thomas-walker"
+      ]
     }
   }
 }

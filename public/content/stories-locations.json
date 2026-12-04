@@ -4,8 +4,8 @@
     "exact": 12,
     "fuzzy": 48,
     "county": 4,
-    "override": 167,
-    "none": 45
+    "override": 171,
+    "none": 46
   },
   "locations": {
     "carlston-annis-shell-mound": {
@@ -346,6 +346,14 @@
     },
     "erie-the-cat-nation": {
       "slug": "erie-the-cat-nation",
+      "lat": null,
+      "lon": null,
+      "mapConfidence": null,
+      "matchedPlace": null,
+      "historyId": null
+    },
+    "when-the-cumberland-was-the-river-of-the-shawnees": {
+      "slug": "when-the-cumberland-was-the-river-of-the-shawnees",
       "lat": null,
       "lon": null,
       "mapConfidence": null,
@@ -968,6 +976,14 @@
       "matchedPlace": "Frankfort Founding",
       "historyId": "frankfort-founding"
     },
+    "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat": {
+      "slug": "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat",
+      "lat": 37.77897,
+      "lon": -86.47115,
+      "mapConfidence": "override",
+      "matchedPlace": "Hardin's Fort, Hardinsburg",
+      "historyId": "hardins-fort-hardinsburg-breckinridge-1780-1800"
+    },
     "hodgenville-from-hodgens-mill-to-county-seat": {
       "slug": "hodgenville-from-hodgens-mill-to-county-seat",
       "lat": 37.5757833,
@@ -1106,6 +1122,14 @@
       "mapConfidence": "override",
       "matchedPlace": "Hartford / Fort Hartford (Rough River)",
       "historyId": "hartford-fort-hartford-ohio-1782-1808"
+    },
+    "kincheloes-station-the-burnt-station-of-1782": {
+      "slug": "kincheloes-station-the-burnt-station-of-1782",
+      "lat": 37.8570167,
+      "lon": -85.3399,
+      "mapConfidence": "override",
+      "matchedPlace": "Kincheloe's Station",
+      "historyId": "kincheloes-station-nelson-1782"
     },
     "wyandot-on-kentuckys-northern-frontier": {
       "slug": "wyandot-on-kentuckys-northern-frontier",
@@ -1993,6 +2017,14 @@
       "matchedPlace": "Woodburn Stud near Midway",
       "historyId": "lexington-horse-woodburn-woodford-1850-1875"
     },
+    "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor": {
+      "slug": "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
+      "lat": 38.2488549034687,
+      "lon": -85.60810497327512,
+      "mapConfidence": "override",
+      "matchedPlace": "Oxmoor",
+      "historyId": "oxmoor-jefferson-1787-1816"
+    },
     "capt-billy-bush-and-the-bush-settlement": {
       "slug": "capt-billy-bush-and-the-bush-settlement",
       "lat": 37.9297898,
@@ -2128,6 +2160,14 @@
       "mapConfidence": "override",
       "matchedPlace": "Madisonville courthouse lawn",
       "historyId": "madisonville-courthouse-hopkins-1807"
+    },
+    "horse-series-longfellow-king-of-the-turf-at-nantura": {
+      "slug": "horse-series-longfellow-king-of-the-turf-at-nantura",
+      "lat": 38.13405,
+      "lon": -84.71901,
+      "mapConfidence": "override",
+      "matchedPlace": "Nantura Farm",
+      "historyId": "nantura-farm-woodford-1867-1893"
     },
     "i-w-bernheim-from-peddler-to-i-w-harper": {
       "slug": "i-w-bernheim-from-peddler-to-i-w-harper",

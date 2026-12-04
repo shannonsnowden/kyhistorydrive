@@ -227,6 +227,8 @@ const MANUAL_OVERRIDES = {
   'william-wells-the-beargrass-boy-who-became-blacksnake': {},
   // Dec 1 2026: Pontiac's War and the 1763 Proclamation Line happened outside Kentucky. Explicit no-place, theme-only.
   'pontiacs-war-and-the-proclamation-line-of-1763': {},
+  // Dec 4 2026: the Shawnee on the Cumberland story is regional (Harlan County headwaters to Smithland mouth; villages near Nashville). Explicit no-place. Do not fuzzy-match Smithland, Cumberland Falls, Pineville or Nashville.
+  'when-the-cumberland-was-the-river-of-the-shawnees': {},
   // #346: Grokipedia link swaps let fuzzy body matching attach these to Newport / Lower Shawneetown
   // (a protected site). v2 has them unpinned with historyId null; keep that explicitly.
   'covington-at-the-point': {},
@@ -1175,6 +1177,13 @@ Object.assign(NOV6_PIN_NAMES, {
   'brandenburg-from-falling-springs-tavern-to-county-seat': 'Brandenburg riverfront',
   'j-w-dant-runs-it-on-a-log-1836': 'Dant Station',
   'low-dutch-station-and-the-low-dutch-tract': 'Low Dutch Station',
+})
+// Dec 4 pins live in story-overrides.json too. Hardinsburg uses the USGS GNIS point for KHS #134; Nantura is the USGS GNIS historical locale. The Shawnee on the Cumberland story is unpinned (regional).
+Object.assign(NOV6_PIN_NAMES, {
+  'alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor': 'Oxmoor',
+  'hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat': "Hardin's Fort, Hardinsburg",
+  'horse-series-longfellow-king-of-the-turf-at-nantura': 'Nantura Farm',
+  'kincheloes-station-the-burnt-station-of-1782': "Kincheloe's Station",
 })
 for (const [slug, matchName] of Object.entries(NOV6_PIN_NAMES)) {
   const pin = STORY_PIN_OVERRIDES[slug]
