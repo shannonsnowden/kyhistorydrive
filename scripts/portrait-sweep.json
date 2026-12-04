@@ -975,6 +975,25 @@
         "richard-henderson",
         "daniel-trabue"
       ]
+    },
+    "kincheloes-station-the-burnt-station-of-1782": {
+      "links": [
+        "william-kincheloe",
+        "charles-polke",
+        "benjamin-polk",
+        "john-floyd",
+        "mrs-polk"
+      ],
+      "portraits": [
+        "william-kincheloe",
+        "charles-polke",
+        "benjamin-polk",
+        "john-floyd",
+        "mrs-polk"
+      ],
+      "aliases": {
+        "charles-polke": "Chas. Polke"
+      }
     }
   }
 }

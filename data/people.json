@@ -9545,6 +9545,346 @@
       "verified": true,
       "notes": "Ramsay studio coronation portrait, c. 1765. Commons PD. 512 square is a hand crop of the head.",
       "ai": false
+    },
+    {
+      "id": "alexander-scott-bullitt",
+      "name": "Alexander Scott Bullitt",
+      "aliases": [],
+      "lifeDates": "1761–1816",
+      "stories": [
+        "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
+        "capt-thomas-bullitts-1773-survey-party",
+        "william-christian-of-beargrass"
+      ],
+      "role": "Bought Oxmoor in January 1787; helped draft Kentucky's first constitution (1792); first speaker of the Kentucky Senate; first lieutenant governor (1800–1804)",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Studio AI portrait v1 (Dec 4 2026 pack; approved via CoS 7:02 AM ET; History CLEAR).",
+      "ai": true
+    },
+    {
+      "id": "priscilla-christian-bullitt",
+      "name": "Priscilla Christian",
+      "aliases": [
+        "Priscilla Christian Bullitt"
+      ],
+      "lifeDates": null,
+      "stories": [
+        "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor"
+      ],
+      "role": "Daughter of Col. William Christian; wife of Alexander Scott Bullitt; named with him on the Oxmoor marker as builder of the house",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Studio AI portrait v1 (Dec 4 2026 pack; approved via CoS 7:02 AM ET; History CLEAR).",
+      "ai": true
+    },
+    {
+      "id": "john-ware",
+      "name": "John Ware",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor"
+      ],
+      "role": "Holder of the 2,000-acre military grant that became Oxmoor; never settled it",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Studio AI portrait v1 (Dec 4 2026 pack; approved via CoS 7:02 AM ET; History CLEAR).",
+      "ai": true
+    },
+    {
+      "id": "benjamin-sebastian",
+      "name": "Benjamin Sebastian",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor"
+      ],
+      "role": "Earlier buyer of the western 1,000 acres of the Ware tract, which he sold to Bullitt in January 1787",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Studio AI portrait v1 (Dec 4 2026 pack; approved via CoS 7:02 AM ET; History CLEAR).",
+      "ai": true
+    },
+    {
+      "id": "william-hardin-indian-bill",
+      "name": "William \"Indian Bill\" Hardin",
+      "aliases": [
+        "Indian Bill Hardin",
+        "William Hardin"
+      ],
+      "lifeDates": "1747–1821",
+      "stories": [
+        "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat"
+      ],
+      "role": "Capt. William \"Indian Bill\" Hardin; Virginia Revolutionary soldier; built Hardin's Fort in 1780; Hardinsburg named for him",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Not Col. John Hardin (john-hardin). No known likeness. Studio AI portrait v1 (Dec 4 2026 pack; approved via CoS 7:02 AM ET; History CLEAR).",
+      "ai": true
+    },
+    {
+      "id": "christopher-bush",
+      "name": "Christopher Bush",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat"
+      ],
+      "role": "Member of Hardin's 1779 exploring party and one of the builders of Hardin's Fort in 1780",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Not Capt. Billy Bush (william-bush). No known likeness. Studio AI portrait v1 (Dec 4 2026 pack; approved via CoS 7:02 AM ET; History CLEAR).",
+      "ai": true
+    },
+    {
+      "id": "sinclair-hardin",
+      "name": "Sinclair Hardin",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat"
+      ],
+      "role": "William Hardin's young cousin, killed in a Native attack near Big Spring in August 1779",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Studio AI portrait v1 (Dec 4 2026 pack; approved via CoS 7:02 AM ET; History CLEAR).",
+      "ai": true
+    },
+    {
+      "id": "james-jolly",
+      "name": "James Jolly",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat"
+      ],
+      "role": "Seventeen-year-old newcomer at Hardin's Fort, killed while bringing in horses along Clover Creek",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Not John Jolly (john-jolly). No known likeness. Studio AI portrait v1 (Dec 4 2026 pack; approved via CoS 7:02 AM ET; History CLEAR).",
+      "ai": true
+    },
+    {
+      "id": "john-harper-nantura",
+      "name": "John Harper",
+      "aliases": [],
+      "lifeDates": "b. 1800",
+      "stories": [
+        "horse-series-longfellow-king-of-the-turf-at-nantura"
+      ],
+      "role": "Breeder, owner and trainer of Longfellow at his Nantura farm near Midway, Woodford County",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Not Ann Harper (ann-harper). No known likeness. Studio AI portrait v1 (Dec 4 2026 pack; approved via CoS 7:02 AM ET; History CLEAR).",
+      "ai": true
+    },
+    {
+      "id": "william-kincheloe",
+      "name": "William Kincheloe",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "kincheloes-station-the-burnt-station-of-1782"
+      ],
+      "role": "Capt. William Kincheloe, one of the leaders who established Kincheloe's Station on Simpson's Creek in the early 1780s",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Studio AI portrait v1 (Dec 4 2026 pack; approved via CoS 7:02 AM ET; History CLEAR).",
+      "ai": true
+    },
+    {
+      "id": "charles-polke",
+      "name": "Charles Polke",
+      "aliases": [
+        "Chas. Polke"
+      ],
+      "lifeDates": null,
+      "stories": [
+        "kincheloes-station-the-burnt-station-of-1782"
+      ],
+      "role": "Claimant for whom Kincheloe's Station was later called Polke's Station (KHS #1586, \"Chas. Polke\")",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Not Charles Polk Jr. of Delaware (Commons File:CharlesPolk.png). No known likeness. Studio AI portrait v1 (Dec 4 2026 pack; approved via CoS 7:02 AM ET; History CLEAR).",
+      "ai": true
+    },
+    {
+      "id": "benjamin-polk",
+      "name": "Benjamin Polk",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "kincheloes-station-the-burnt-station-of-1782"
+      ],
+      "role": "Built a fort on Simpson's Creek in 1775, per Wickliffe's 1928 Filson Club paper; Polk's Station neighbored Kincheloe's",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Studio AI portrait v1 (Dec 4 2026 pack; approved via CoS 7:02 AM ET; History CLEAR).",
+      "ai": true
+    },
+    {
+      "id": "mrs-polk",
+      "name": "Mrs. Polk",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "kincheloes-station-the-burnt-station-of-1782"
+      ],
+      "role": "Settler woman taken captive at Polk's Station in 1782 and later purchased from her captors through the English governor of Detroit",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "First name not given in the sources. No known likeness. Studio AI portrait v1 (Dec 4 2026 pack; approved via CoS 7:02 AM ET; History CLEAR).",
+      "ai": true
+    },
+    {
+      "id": "jean-du-charleville",
+      "name": "Jean du Charleville",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "when-the-cumberland-was-the-river-of-the-shawnees"
+      ],
+      "role": "French trader who used a deserted Shawnee fort near French Lick as his house, around 1710–1714",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Studio AI portrait v1 (Dec 4 2026 pack; approved via CoS 7:02 AM ET; History CLEAR).",
+      "ai": true
+    },
+    {
+      "id": "james-robertson",
+      "name": "James Robertson",
+      "aliases": [],
+      "lifeDates": "1742–1814",
+      "stories": [
+        "when-the-cumberland-was-the-river-of-the-shawnees",
+        "richard-henderson"
+      ],
+      "role": "Frontiersman and founder of Nashville; an account associated with him tells of Charleville at the Shawnee fort near French Lick",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "posthumous",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/db/James-robertson-tn2.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:James-robertson-tn2.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Washington B. Cooper (attributed), 1835 posthumous composite portrait; c. 1920 copy published in Archibald Henderson, The Conquest of the Old South (1920) · Public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Commons File:James-robertson-tn2.jpg: 1920 book-plate copy (Henderson, The Conquest of the Old South, 1920, p. 188) \"From the composite portrait by Washington B. Cooper\" (1835, Tennessee State Museum). Posthumous: Cooper built the face from family members' features at the request of Robertson's widow Charlotte (Nashville Historical Newsletter, citing TSM curator James A. Hoobler). Commons license Public domain (published before 1931), no attribution required. Wikipedia lead image for James Robertson (explorer), 1742–1814, Nashville cofounder. Not Baron Robertson (1845–1909) or other namesakes. Source is 382x552; square 512 is the build-people attention crop (top-aligned), plain Lanczos, so mildly soft. Ships with the \"Imagined posthumous portrait\" caveat (src/portrait-captions.js).",
+      "ai": false
     }
   ]
 }
