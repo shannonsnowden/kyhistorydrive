@@ -59,4 +59,28 @@ assert.deepEqual(placed(para('https://kyhistorydrive.com.evil.com/people/#richar
 assert.deepEqual(placed(para('/stories/richard-henderson/')), ['richard-henderson'], 'own-story link still places the portrait')
 assert.deepEqual(placed('<p>The company crossed the mountains.</p>'), [], 'no link and no name match places no portrait')
 
+// Prerendered leads run escapeHtml, so quotes become &quot;. nameRegex must still wrap them.
+const hardin = {
+  id: 'william-hardin-indian-bill',
+  name: 'William "Indian Bill" Hardin',
+  image: { webp: '/people/portraits/william-hardin-indian-bill-512.webp', jpg: '/people/portraits/william-hardin-indian-bill-512.jpg' },
+  credit: 'Public domain',
+}
+const hardinEntry = {
+  links: [{ id: hardin.id, name: hardin.name, href: '/people/#william-hardin-indian-bill' }],
+  portraits: [hardin.id],
+}
+const leadHtml = '<p class="story-lead">Capt. William &quot;Indian Bill&quot; Hardin built a fort in 1780.</p>'
+const linkedLead = applyStoryPeople(leadHtml, hardinEntry, new Map([[hardin.id, hardin]]))
+assert.match(
+  linkedLead,
+  /<a class="person-link" href="\/people\/#william-hardin-indian-bill">William &quot;Indian Bill&quot; Hardin<\/a>/,
+  'escaped quotes in a lead still become a person-link',
+)
+assert.match(
+  applyStoryPeople('<p>Capt. William "Indian Bill" Hardin built a fort.</p>', hardinEntry, new Map([[hardin.id, hardin]])),
+  /<a class="person-link" href="\/people\/#william-hardin-indian-bill">William "Indian Bill" Hardin<\/a>/,
+  'plain-quote body text still matches',
+)
+
 console.log('test-story-people: OK')

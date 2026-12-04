@@ -11,6 +11,20 @@
         "license": "Original AI illustration"
       }
     },
+    "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor": {
+      "slug": "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
+      "historyId": "oxmoor-jefferson-1787-1816",
+      "photo": {
+        "image_url": "/content/photos/stories/alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor.jpg",
+        "title": "Oxmoor, the Bullitt family home on Shelbyville Road, Louisville, photographed for the Historic American Buildings Survey in May 1940",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oxmoor.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Lester Jones · Historic American Buildings Survey, Library of Congress · public domain",
+        "year": 1940,
+        "credit": "Lester Jones",
+        "license": "Public domain"
+      }
+    },
     "andalex-village-15hk22-hopkins-county": {
       "slug": "andalex-village-15hk22-hopkins-county",
       "historyId": "andalex-village-15hk22-hopkins-county",
@@ -880,6 +894,19 @@
         "license": "Original AI illustration"
       }
     },
+    "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat": {
+      "slug": "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat",
+      "historyId": "hardins-fort-hardinsburg-breckinridge-1780-1800",
+      "photo": {
+        "image_url": "/content/photos/stories/hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat.jpg",
+        "title": "The Breckinridge County courthouse in Hardinsburg, the county seat chosen in 1800; the present building replaced the log courthouse of 1801",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Breckinridge_County,_Kentucky_courthouse.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "W.marsh · Wikimedia Commons · CC BY-SA 3.0",
+        "credit": "W.marsh",
+        "license": "CC BY-SA 3.0"
+      }
+    },
     "harry-innes": {
       "slug": "harry-innes",
       "historyId": "harry-innes-frankfort-1783-1816",
@@ -950,6 +977,21 @@
         "source_label": "Wikimedia Commons",
         "attribution": "W.marsh · Wikimedia Commons · public domain",
         "year": 2010
+      }
+    },
+    "horse-series-longfellow-king-of-the-turf-at-nantura": {
+      "slug": "horse-series-longfellow-king-of-the-turf-at-nantura",
+      "historyId": "nantura-farm-woodford-1867-1893",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-longfellow-king-of-the-turf-at-nantura.jpg",
+        "title": "Longfellow, \"the property of John Harper of Kentucky,\" in a Currier & Ives lithograph by J. Cameron, 1871",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Longfellow_-_J._Cameron._LCCN92501101.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "J. Cameron · Currier & Ives, 1871 · Library of Congress via Wikimedia Commons · public domain",
+        "year": 1871,
+        "credit": "J. Cameron, Currier & Ives",
+        "license": "Public domain",
+        "artwork": "engraving"
       }
     },
     "howard-site-late-fort-ancient": {
@@ -1207,6 +1249,20 @@
         "credit": "Christopher Wayne Hensley",
         "license": "CC BY-SA 3.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    "kincheloes-station-the-burnt-station-of-1782": {
+      "slug": "kincheloes-station-the-burnt-station-of-1782",
+      "historyId": "kincheloes-station-nelson-1782",
+      "photo": {
+        "image_url": "/content/photos/stories/kincheloes-station-the-burnt-station-of-1782.jpg",
+        "title": "Reconstructed Fort Boonesborough, Madison County—a stand-in for a Kentucky pioneer station of the 1780s; not Kincheloe's Station",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fort_Boonesborough_reproduction,_KY,_US_(03).jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Bubba73 · Wikimedia Commons · CC BY-SA 3.0",
+        "year": 2017,
+        "credit": "Bubba73",
+        "license": "CC BY-SA 3.0"
       }
     },
     "la-grange-the-oldham-county-seat-with-trains-on-main-street": {
@@ -2505,6 +2561,20 @@
         "license": "Public domain"
       }
     },
+    "when-the-cumberland-was-the-river-of-the-shawnees": {
+      "slug": "when-the-cumberland-was-the-river-of-the-shawnees",
+      "historyId": null,
+      "photo": {
+        "image_url": "/content/photos/stories/when-the-cumberland-was-the-river-of-the-shawnees.jpg",
+        "title": "Looking upstream along the Cumberland River from its confluence with the Ohio River at Smithland, Kentucky (photographed 2013)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cumberland_River_at_confluence_with_Ohio.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2013,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      }
+    },
     "when-the-neutral-fell-the-hunting-ground-opened": {
       "slug": "when-the-neutral-fell-the-hunting-ground-opened",
       "historyId": null,
@@ -2867,6 +2937,20 @@
         "title": "AI illustration: Mississippian people in a farming village with a platform mound and plaza; reconstructed from archaeological evidence",
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
+      }
+    },
+    "oxmoor-jefferson-1787-1816": {
+      "slug": "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
+      "historyId": "oxmoor-jefferson-1787-1816",
+      "photo": {
+        "image_url": "/content/photos/stories/alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor.jpg",
+        "title": "Oxmoor, the Bullitt family home on Shelbyville Road, Louisville, photographed for the Historic American Buildings Survey in May 1940",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oxmoor.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Lester Jones · Historic American Buildings Survey, Library of Congress · public domain",
+        "year": 1940,
+        "credit": "Lester Jones",
+        "license": "Public domain"
       }
     },
     "andalex-village-15hk22-hopkins-county": {
@@ -3657,6 +3741,19 @@
         "license": "Original AI illustration"
       }
     },
+    "hardins-fort-hardinsburg-breckinridge-1780-1800": {
+      "slug": "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat",
+      "historyId": "hardins-fort-hardinsburg-breckinridge-1780-1800",
+      "photo": {
+        "image_url": "/content/photos/stories/hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat.jpg",
+        "title": "The Breckinridge County courthouse in Hardinsburg, the county seat chosen in 1800; the present building replaced the log courthouse of 1801",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Breckinridge_County,_Kentucky_courthouse.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "W.marsh · Wikimedia Commons · CC BY-SA 3.0",
+        "credit": "W.marsh",
+        "license": "CC BY-SA 3.0"
+      }
+    },
     "harry-innes-frankfort-1783-1816": {
       "slug": "harry-innes",
       "historyId": "harry-innes-frankfort-1783-1816",
@@ -3727,6 +3824,21 @@
         "source_label": "Wikimedia Commons",
         "attribution": "W.marsh · Wikimedia Commons · public domain",
         "year": 2010
+      }
+    },
+    "nantura-farm-woodford-1867-1893": {
+      "slug": "horse-series-longfellow-king-of-the-turf-at-nantura",
+      "historyId": "nantura-farm-woodford-1867-1893",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-longfellow-king-of-the-turf-at-nantura.jpg",
+        "title": "Longfellow, \"the property of John Harper of Kentucky,\" in a Currier & Ives lithograph by J. Cameron, 1871",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Longfellow_-_J._Cameron._LCCN92501101.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "J. Cameron · Currier & Ives, 1871 · Library of Congress via Wikimedia Commons · public domain",
+        "year": 1871,
+        "credit": "J. Cameron, Currier & Ives",
+        "license": "Public domain",
+        "artwork": "engraving"
       }
     },
     "howard-site-15ma427-late-fort-ancient-madison-county": {
@@ -3948,6 +4060,20 @@
         "credit": "Christopher Wayne Hensley",
         "license": "CC BY-SA 3.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    "kincheloes-station-nelson-1782": {
+      "slug": "kincheloes-station-the-burnt-station-of-1782",
+      "historyId": "kincheloes-station-nelson-1782",
+      "photo": {
+        "image_url": "/content/photos/stories/kincheloes-station-the-burnt-station-of-1782.jpg",
+        "title": "Reconstructed Fort Boonesborough, Madison County—a stand-in for a Kentucky pioneer station of the 1780s; not Kincheloe's Station",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fort_Boonesborough_reproduction,_KY,_US_(03).jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Bubba73 · Wikimedia Commons · CC BY-SA 3.0",
+        "year": 2017,
+        "credit": "Bubba73",
+        "license": "CC BY-SA 3.0"
       }
     },
     "la-grange-oldham-1827-1840": {

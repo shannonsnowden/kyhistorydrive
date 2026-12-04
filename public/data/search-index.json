@@ -2,12 +2,12 @@
   "generatedAt": "2026-12-01T13:53:42.769Z",
   "version": 2,
   "counts": {
-    "places": 2972,
-    "stories": 276,
-    "total": 3248,
+    "places": 2976,
+    "stories": 281,
+    "total": 3257,
     "byLayer": {
       "markers": 1921,
-      "history": 227,
+      "history": 231,
       "museums": 94,
       "national": 36,
       "war": 50,
@@ -31752,6 +31752,66 @@
       ]
     },
     {
+      "id": "place:oxmoor-jefferson-1787-1816",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Oxmoor",
+      "text": "Oxmoor Oxmoor began as part of a military grant to John Ware. John Floyd surveyed the tract in 1774, and in January 1787 Alexander Scott Bullitt bought the 1,000-acre Ware tract, which the deed already called Oxmoor, after the farm in Tristram Shandy. With his wife Priscilla Christian, daughter of William Christian, he built the house; the family moved into a larger clapboard house about the spring of 1791. Bullitt helped draft Kentucky's first constitution in 1792, presided over the 1799 convention and served as the state's first lieutenant governor, 1800–1804. He died at Oxmoor in 1816. The pin marks the state marker \"Oxmoor, 1790\" on the south side of U.S. 60 east of the Watterson Express",
+      "snippet": "Oxmoor began as part of a military grant to John Ware. John Floyd surveyed the tract in 1774, and in January 1787 Alexander Scott Bullitt b…",
+      "lat": 38.2488549034687,
+      "lon": -85.60810497327512,
+      "shareId": "oxmoor-jefferson-1787-1816",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "place:hardins-fort-hardinsburg-breckinridge-1780-1800",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Hardin's Fort, Hardinsburg",
+      "text": "Hardin's Fort, Hardinsburg In 1780 Capt. William \"Indian Bill\" Hardin built Hardin's Fort, also called Hardin's Station, here, and the settlement became Hardinsburg. A Hardin family book says the town was laid out in the fall of 1781 without compass or chain, with only a vine and an ax. Hardin's 400-acre claim on Hardin's Creek was surveyed in 1784 and granted in 1786. Breckinridge County was approved in December 1799 and took effect on January 1, 1800, with Hardinsburg as its seat; a log courthouse went up in 1801. The pin marks the state marker for William (Indian Bill) Hardin on U.S. 60 in Hardinsburg. Breckinridge History",
+      "snippet": "In 1780 Capt. William \"Indian Bill\" Hardin built Hardin's Fort, also called Hardin's Station, here, and the settlement became Hardinsburg.…",
+      "lat": 37.77897,
+      "lon": -86.47115,
+      "shareId": "hardins-fort-hardinsburg-breckinridge-1780-1800",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "place:nantura-farm-woodford-1867-1893",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Nantura Farm",
+      "text": "Nantura Farm Longfellow was foaled on May 10, 1867, at John Harper's Nantura farm near Midway, a son of Leamington out of Harper's foundation mare Nantura. Called the \"King of the Turf,\" he beat Harry Bassett by more than 100 yards in the 1872 Monmouth Cup, then lost the Saratoga Cup rematch by a length after twisting a plate. At stud he sired Kentucky Derby winners Leonatus (1883) and Riley (1890). He died in 1893, and his grave marker at Nantura reads \"King of Racers & King of Stallions.\" The pin marks the USGS historical locale for Nantura Farm. Woodford History",
+      "snippet": "Longfellow was foaled on May 10, 1867, at John Harper's Nantura farm near Midway, a son of Leamington out of Harper's foundation mare Nantu…",
+      "lat": 38.13405,
+      "lon": -84.71901,
+      "shareId": "nantura-farm-woodford-1867-1893",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "place:kincheloes-station-nelson-1782",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Kincheloe's Station",
+      "text": "Kincheloe's Station Kincheloe's Station, a pioneer stockade on Simpson's Creek, was named for Capt. William Kincheloe and later called Polke's Station for Charles Polke, who claimed the land. Days after the Battle of Blue Licks in August 1782, Native warriors attacked the stations on the creek, killed many settlers, carried off women captives and burned the fort, which was never rebuilt and was remembered as the \"Burnt Station.\" The marker dates the attack to September 1782. The pin marks the state marker, which says \"Near here is site of Kincheloe's Station.\" Nelson History",
+      "snippet": "Kincheloe's Station, a pioneer stockade on Simpson's Creek, was named for Capt. William Kincheloe and later called Polke's Station for Char…",
+      "lat": 37.8570167,
+      "lon": -85.3399,
+      "shareId": "kincheloes-station-nelson-1782",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
       "id": "place:shelby-county-historical-society-museum",
       "type": "place",
       "layerId": "museums",
@@ -44405,6 +44465,16 @@
       "lon": -89.2
     },
     {
+      "id": "story:alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
+      "type": "story",
+      "title": "Alexander Scott Bullitt, from a Shelby County claim to Oxmoor",
+      "text": "Alexander Scott Bullitt, from a Shelby County claim to Oxmoor Alexander Scott Bullitt came to Kentucky in 1783–84 and in January 1787 bought the 1,000-acre Ware tract east of Louisville that became Oxmoor. He helped draft Kentucky's constitutions and became its first lieutenant governor. Oxmoor Farm, on Shelbyville Road east of downtown Louisville, has been the Bullitt family's farm since the 1780s. Its first Bullitt owner, Alexander Scott Bullitt, came west from Virginia as a young man and went on to help write Kentucky's first two constitutions and serve as its first lieutenant governor. ## From Virginia to the Falls Bullitt was born in 1761 in Prince William County, Virginia. His uncle, t",
+      "snippet": "Alexander Scott Bullitt came to Kentucky in 1783–84 and in January 1787 bought the 1,000-acre Ware tract east of Louisville that became Oxm…",
+      "slug": "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
+      "lat": 38.2488549034687,
+      "lon": -85.60810497327512
+    },
+    {
       "id": "story:andalex-village-15hk22-hopkins-county",
       "type": "story",
       "title": "Andalex Village (15Hk22), Hopkins County",
@@ -45329,6 +45399,16 @@
       "lon": -82.9
     },
     {
+      "id": "story:hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat",
+      "type": "story",
+      "title": "Hardinsburg, \"Indian Bill\" Hardin's fort becomes a county seat",
+      "text": "Hardinsburg, \"Indian Bill\" Hardin's fort becomes a county seat Capt. William \"Indian Bill\" Hardin built Hardin's Fort in 1780, and the settlement that grew from it became the Breckinridge County seat when the county took effect in 1800. Hardinsburg, the seat of Breckinridge County, grew out of a frontier fort that Capt. William \"Indian Bill\" Hardin built in 1780. The settlement was known as Hardin's Fort or Hardin's Station before it took his name. ## Hardin's Fort In August 1779 Hardin came down the Ohio to explore Kentucky with a small party that included Christopher Bush. While they were exploring near Big Spring, Native Americans attacked them, and Sinclair Hardin, William's cousin, was ",
+      "snippet": "Capt. William \"Indian Bill\" Hardin built Hardin's Fort in 1780, and the settlement that grew from it became the Breckinridge County seat wh…",
+      "slug": "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat",
+      "lat": 37.77897,
+      "lon": -86.47115
+    },
+    {
       "id": "story:harry-innes",
       "type": "story",
       "title": "Harry Innes",
@@ -45417,6 +45497,16 @@
       "slug": "hopkinsville",
       "lat": 36.85472,
       "lon": -87.48889
+    },
+    {
+      "id": "story:horse-series-longfellow-king-of-the-turf-at-nantura",
+      "type": "story",
+      "title": "Horse series: Longfellow, \"King of the Turf,\" at Nantura",
+      "text": "Horse series: Longfellow, \"King of the Turf,\" at Nantura Longfellow, the \"King of the Turf,\" was foaled in 1867 at John Harper's Nantura farm near Midway. He beat Harry Bassett by more than 100 yards in the 1872 Monmouth Cup and sired Kentucky Derby winners Leonatus and Riley. Part of the Horse series, Longfellow, called the \"King of the Turf\" in the 1870s, was foaled at John Harper's Nantura farm near Midway in Woodford County. He was one of the most celebrated American racehorses of his decade, and at stud he sired two Kentucky Derby winners. ## Nantura Longfellow was foaled on May 10, 1867, a son of Leamington out of Harper's foundation mare Nantura. Harper bred, owned and trained him. Wh",
+      "snippet": "Longfellow, the \"King of the Turf,\" was foaled in 1867 at John Harper's Nantura farm near Midway. He beat Harry Bassett by more than 100 ya…",
+      "slug": "horse-series-longfellow-king-of-the-turf-at-nantura",
+      "lat": 38.13405,
+      "lon": -84.71901
     },
     {
       "id": "story:howard-site-late-fort-ancient",
@@ -45681,6 +45771,16 @@
       "text": "Kickapoo on the Kentucky frontier Algonquian Kickapoo lived in villages along the Wabash River and its tributaries north of the Ohio, in what is now western Indiana. Indiana’s Department of Natural Resources… Algonquian Kickapoo lived in villages along the Wabash River and its tributaries north of the Ohio, in what is now western Indiana. Indiana’s Department of Natural Resources says Kickapoo and Mascouten groups moved from Illinois into west-central Indiana in the 1730s and 1740s. There were no Kickapoo villages in Kentucky, and none of the sources cited here documents Kickapoo raids on Kentucky stations. The documented tie runs the other way. In June 1791 Kentucky volunteers under Brig. G",
       "snippet": "Algonquian Kickapoo lived in villages along the Wabash River and its tributaries north of the Ohio, in what is now western Indiana. Indiana…",
       "slug": "kickapoo-on-the-kentucky-frontier"
+    },
+    {
+      "id": "story:kincheloes-station-the-burnt-station-of-1782",
+      "type": "story",
+      "title": "Kincheloe's Station, the \"Burnt Station\" of 1782",
+      "text": "Kincheloe's Station, the \"Burnt Station\" of 1782 Days after Blue Licks in 1782, Native warriors attacked the stations on Simpson's Creek east of Bardstown, killed many settlers, took women captive and burned the fort later remembered as the \"Burnt Station.\" About seven miles east of Bardstown, on U.S. 62, a state marker points to the site of Kincheloe's Station, a pioneer stockade on Simpson's Creek. After Native warriors captured and burned it in 1782, it was remembered as the \"Burnt Station.\" ## A station on Simpson's Creek The marker says the station was named for Capt. William Kincheloe, \"one of the leaders who established station in early 1780s.\" It adds that the place was \"later called",
+      "snippet": "Days after Blue Licks in 1782, Native warriors attacked the stations on Simpson's Creek east of Bardstown, killed many settlers, took women…",
+      "slug": "kincheloes-station-the-burnt-station-of-1782",
+      "lat": 37.8570167,
+      "lon": -85.3399
     },
     {
       "id": "story:la-grange-the-oldham-county-seat-with-trains-on-main-street",
@@ -47172,6 +47272,14 @@
       "slug": "lexington-blind-hero-of-woodburn",
       "lat": 38.1373,
       "lon": -84.7373
+    },
+    {
+      "id": "story:when-the-cumberland-was-the-river-of-the-shawnees",
+      "type": "story",
+      "title": "When the Cumberland was the \"River of the Shawnees\"",
+      "text": "When the Cumberland was the \"River of the Shawnees\" French maps called the Cumberland River of Kentucky and Tennessee \"la rivière des Chaouanons,\" the River of the Shawnees, for the Shawnee villages along it from the 1670s until Cherokee and Chickasaw pressure drove the Shawnees out in the early 1700s. Thomas Walker gave the river its English name in 1750. The Cumberland River rises in the mountains of southeastern Kentucky, in Harlan County, loops south through Tennessee, and returns north to meet the Ohio at Smithland. Long before English speakers called it the Cumberland, French maps gave it another name: \"la rivière des Chaouanons,\" the River of the Shawnees. ## Shawnee towns on the Cumb",
+      "snippet": "French maps called the Cumberland River of Kentucky and Tennessee \"la rivière des Chaouanons,\" the River of the Shawnees, for the Shawnee v…",
+      "slug": "when-the-cumberland-was-the-river-of-the-shawnees"
     },
     {
       "id": "story:when-the-neutral-fell-the-hunting-ground-opened",
