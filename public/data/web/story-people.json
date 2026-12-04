@@ -4463,6 +4463,7 @@
         }
       ],
       "portraits": [
+        "alexander-scott-bullitt",
         "thomas-bullitt",
         "john-ware",
         "john-floyd",
@@ -4475,11 +4476,6 @@
     },
     "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat": {
       "links": [
-        {
-          "id": "william-hardin-indian-bill",
-          "name": "William \"Indian Bill\" Hardin",
-          "href": "/people/#william-hardin-indian-bill"
-        },
         {
           "id": "christopher-bush",
           "name": "Christopher Bush",
@@ -4499,14 +4495,19 @@
           "id": "james-jolly",
           "name": "James Jolly",
           "href": "/people/#james-jolly"
+        },
+        {
+          "id": "william-hardin-indian-bill",
+          "name": "William Hardin",
+          "href": "/people/#william-hardin-indian-bill"
         }
       ],
       "portraits": [
-        "william-hardin-indian-bill",
         "christopher-bush",
         "sinclair-hardin",
         "john-hardin",
-        "james-jolly"
+        "james-jolly",
+        "william-hardin-indian-bill"
       ]
     },
     "horse-series-longfellow-king-of-the-turf-at-nantura": {
@@ -4534,6 +4535,11 @@
           "href": "/people/#charles-polke"
         },
         {
+          "id": "john-d-wickliffe",
+          "name": "John D. Wickliffe",
+          "href": "/people/#john-d-wickliffe"
+        },
+        {
           "id": "benjamin-polk",
           "name": "Benjamin Polk",
           "href": "/people/#benjamin-polk"
@@ -4552,6 +4558,7 @@
       "portraits": [
         "william-kincheloe",
         "charles-polke",
+        "john-d-wickliffe",
         "benjamin-polk",
         "john-floyd",
         "mrs-polk"
@@ -4559,6 +4566,11 @@
     },
     "when-the-cumberland-was-the-river-of-the-shawnees": {
       "links": [
+        {
+          "id": "jacques-marquette",
+          "name": "Marquette",
+          "href": "/people/#jacques-marquette"
+        },
         {
           "id": "james-robertson",
           "name": "James Robertson",
@@ -4578,13 +4590,20 @@
           "id": "thomas-walker",
           "name": "Thomas Walker",
           "href": "/stories/thomas-walker-and-cumberland-gap/"
+        },
+        {
+          "id": "william-augustus-duke-of-cumberland",
+          "name": "the Duke of Cumberland",
+          "href": "/people/#william-augustus-duke-of-cumberland"
         }
       ],
       "portraits": [
+        "jacques-marquette",
         "james-robertson",
         "jean-du-charleville",
         "peter-chartier",
-        "thomas-walker"
+        "thomas-walker",
+        "william-augustus-duke-of-cumberland"
       ]
     }
   }

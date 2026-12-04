@@ -163,6 +163,17 @@ export function placeCaption(story) {
   }
   const place = String(story?.place || '').trim()
   const year = storyYearLabel(story?.yearStart)
+  // Unpinned regional stories (no county, no place, no map pin): use the era label
+  // plus year, e.g. "Native nations · 1670". Do not scrape the first "X County"
+  // from the summary or quote — that was turning the Cumberland Gap river story
+  // into "Harlan County · 1670" because the lead mentions Harlan County.
+  const unpinned = !story?.historyId && !story?.mapHref && story?.lat == null && story?.lon == null
+  if (unpinned && !place) {
+    const era = eraLabel(story?.era)
+    if (era && year) return `${era} · ${year}`
+    if (era) return era
+    if (year) return year
+  }
   let county = ''
   const m = place.match(/([A-Za-z .'-]+?\s+County)\b/)
   // Prefer an explicit "X County" from the place, then the summary/quote text, so the

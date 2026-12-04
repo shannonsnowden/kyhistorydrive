@@ -7207,7 +7207,7 @@
         "webp": "/people/portraits/james-robertson-512.webp",
         "jpg": "/people/portraits/james-robertson-512.jpg"
       },
-      "credit": "Imagined posthumous portrait. Washington B. Cooper (attributed), 1835 posthumous composite portrait; c. 1920 copy published in Archibald Henderson, The Conquest of the Old South (1920) · Public domain · via Wikimedia Commons",
+      "credit": "Imagined posthumous portrait · W. B. Cooper (attr.), 1835 · Public domain · via Wikimedia Commons",
       "ai": false,
       "license": "Public domain",
       "licenseUrl": null,
@@ -7216,6 +7216,60 @@
         "richard-henderson"
       ],
       "sourceFile": "James-robertson-tn2.jpg"
+    },
+    {
+      "id": "jacques-marquette",
+      "name": "Jacques Marquette",
+      "dates": "1637–1675",
+      "image": {
+        "webp": "/people/portraits/jacques-marquette-512.webp",
+        "jpg": "/people/portraits/jacques-marquette-512.jpg"
+      },
+      "credit": "Imagined posthumous portrait. Albert Ferland, 1906 print; British Library HS85/10/16936 · Public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "when-the-cumberland-was-the-river-of-the-shawnees"
+      ],
+      "sourceFile": "Pere Jacques Marquette (HS85-10-16936) original.tif",
+      "grokipedia": "https://grokipedia.com/page/Jacques_Marquette"
+    },
+    {
+      "id": "william-augustus-duke-of-cumberland",
+      "name": "Prince William Augustus, Duke of Cumberland",
+      "dates": "1721–1765",
+      "image": {
+        "webp": "/people/portraits/william-augustus-duke-of-cumberland-512.webp",
+        "jpg": "/people/portraits/william-augustus-duke-of-cumberland-512.jpg"
+      },
+      "credit": "Joshua Reynolds, 1764; Royal Collection · Public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "when-the-cumberland-was-the-river-of-the-shawnees",
+        "thomas-walker-and-cumberland-gap"
+      ],
+      "sourceFile": "William, Duke of Cumberland (1721-1765).jpg",
+      "grokipedia": "https://grokipedia.com/page/Prince_William,_Duke_of_Cumberland"
+    },
+    {
+      "id": "john-d-wickliffe",
+      "name": "John D. Wickliffe",
+      "dates": "d. 1923",
+      "image": {
+        "webp": "/people/portraits/john-d-wickliffe__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/john-d-wickliffe__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "kincheloes-station-the-burnt-station-of-1782"
+      ],
+      "sourceFile": null
     }
   ],
   "storySubjects": {

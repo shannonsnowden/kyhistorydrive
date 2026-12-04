@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:47:01.643Z",
+  "generatedAt": "2026-12-04T15:45:35.822Z",
   "briefDate": "2026-12-04",
   "displayDate": "Friday, December 4, 2026",
   "howToRefresh": "Ingest the KY History morning email to public/content/raw-briefs/YYYY-MM-DD.md, run npm run parse-briefs, then npm run build (includes build-home-preview). The homepage also re-reads stories.json in the browser.",
@@ -20,14 +20,11 @@
       "mapHref": "/#map/history/oxmoor-jefferson-1787-1816",
       "quote": "Oxmoor Farm, on Shelbyville Road east of downtown Louisville, has been the Bullitt family's farm since the 1780s.",
       "photo": {
-        "image_url": "/content/photos/stories/alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor.jpg",
-        "title": "Oxmoor, the Bullitt family home on Shelbyville Road, Louisville, photographed for the Historic American Buildings Survey in May 1940",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Oxmoor.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Lester Jones · Historic American Buildings Survey, Library of Congress · public domain",
-        "year": 1940,
-        "credit": "Lester Jones",
-        "license": "Public domain"
+        "image_url": "/people/portraits/alexander-scott-bullitt__ai-portrait-v1-512.jpg",
+        "webp": "/people/portraits/alexander-scott-bullitt__ai-portrait-v1-512.webp",
+        "title": "Alexander Scott Bullitt, who bought Oxmoor in 1787 and became Kentucky's first lieutenant governor, imagined in a Federal-era coat and cravat around 1800; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
       },
       "heroDeck": "Oxmoor Farm, on Shelbyville Road east of downtown Louisville, has been the Bullitt family's farm since the 1780s."
     },
@@ -71,7 +68,7 @@
       "lon": -84.71901,
       "historyId": "nantura-farm-woodford-1867-1893",
       "mapHref": "/#map/history/nantura-farm-woodford-1867-1893",
-      "quote": "Horse series. Longfellow, called the \"King of the Turf\" in the 1870s, was foaled at John Harper's Nantura farm near Midway in Woodford County.",
+      "quote": "Part of the Horse series, Longfellow, called the \"King of the Turf\" in the 1870s, was foaled at John Harper's Nantura farm near Midway in Woodford County.",
       "photo": {
         "image_url": "/content/photos/stories/horse-series-longfellow-king-of-the-turf-at-nantura.jpg",
         "title": "Longfellow, \"the property of John Harper of Kentucky,\" in a Currier & Ives lithograph by J. Cameron, 1871",
@@ -83,7 +80,7 @@
         "license": "Public domain",
         "artwork": "engraving"
       },
-      "heroDeck": "Horse series."
+      "heroDeck": "Part of the Horse series, Longfellow, called the \"King of the Turf\" in the 1870s, was foaled at John Harper's Nantura farm near Midway in Woodford County."
     },
     {
       "slug": "kincheloes-station-the-burnt-station-of-1782",
@@ -156,14 +153,11 @@
     "mapHref": "/#map/history/oxmoor-jefferson-1787-1816",
     "quote": "Oxmoor Farm, on Shelbyville Road east of downtown Louisville, has been the Bullitt family's farm since the 1780s.",
     "photo": {
-      "image_url": "/content/photos/stories/alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor.jpg",
-      "title": "Oxmoor, the Bullitt family home on Shelbyville Road, Louisville, photographed for the Historic American Buildings Survey in May 1940",
-      "source_url": "https://commons.wikimedia.org/wiki/File:Oxmoor.jpg",
-      "source_label": "Wikimedia Commons",
-      "attribution": "Lester Jones · Historic American Buildings Survey, Library of Congress · public domain",
-      "year": 1940,
-      "credit": "Lester Jones",
-      "license": "Public domain"
+      "image_url": "/people/portraits/alexander-scott-bullitt__ai-portrait-v1-512.jpg",
+      "webp": "/people/portraits/alexander-scott-bullitt__ai-portrait-v1-512.webp",
+      "title": "Alexander Scott Bullitt, who bought Oxmoor in 1787 and became Kentucky's first lieutenant governor, imagined in a Federal-era coat and cravat around 1800; no known likeness exists",
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "license": "Original AI illustration"
     },
     "heroDeck": "Oxmoor Farm, on Shelbyville Road east of downtown Louisville, has been the Bullitt family's farm since the 1780s."
   },
@@ -208,7 +202,7 @@
       "lon": -84.71901,
       "historyId": "nantura-farm-woodford-1867-1893",
       "mapHref": "/#map/history/nantura-farm-woodford-1867-1893",
-      "quote": "Horse series. Longfellow, called the \"King of the Turf\" in the 1870s, was foaled at John Harper's Nantura farm near Midway in Woodford County.",
+      "quote": "Part of the Horse series, Longfellow, called the \"King of the Turf\" in the 1870s, was foaled at John Harper's Nantura farm near Midway in Woodford County.",
       "photo": {
         "image_url": "/content/photos/stories/horse-series-longfellow-king-of-the-turf-at-nantura.jpg",
         "title": "Longfellow, \"the property of John Harper of Kentucky,\" in a Currier & Ives lithograph by J. Cameron, 1871",
@@ -220,7 +214,7 @@
         "license": "Public domain",
         "artwork": "engraving"
       },
-      "heroDeck": "Horse series."
+      "heroDeck": "Part of the Horse series, Longfellow, called the \"King of the Turf\" in the 1870s, was foaled at John Harper's Nantura farm near Midway in Woodford County."
     },
     {
       "slug": "kincheloes-station-the-burnt-station-of-1782",

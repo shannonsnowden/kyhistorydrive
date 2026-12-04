@@ -9880,11 +9880,80 @@
       "sourcePage": "https://commons.wikimedia.org/wiki/File:James-robertson-tn2.jpg",
       "license": "Public domain",
       "licenseUrl": null,
-      "credit": "Washington B. Cooper (attributed), 1835 posthumous composite portrait; c. 1920 copy published in Archibald Henderson, The Conquest of the Old South (1920) · Public domain · via Wikimedia Commons",
+      "credit": "Imagined posthumous portrait · W. B. Cooper (attr.), 1835 · Public domain · via Wikimedia Commons",
       "freeToUse": true,
       "verified": true,
       "notes": "Commons File:James-robertson-tn2.jpg: 1920 book-plate copy (Henderson, The Conquest of the Old South, 1920, p. 188) \"From the composite portrait by Washington B. Cooper\" (1835, Tennessee State Museum). Posthumous: Cooper built the face from family members' features at the request of Robertson's widow Charlotte (Nashville Historical Newsletter, citing TSM curator James A. Hoobler). Commons license Public domain (published before 1931), no attribution required. Wikipedia lead image for James Robertson (explorer), 1742–1814, Nashville cofounder. Not Baron Robertson (1845–1909) or other namesakes. Source is 382x552; square 512 is the build-people attention crop (top-aligned), plain Lanczos, so mildly soft. Ships with the \"Imagined posthumous portrait\" caveat (src/portrait-captions.js).",
       "ai": false
+    },
+    {
+      "id": "jacques-marquette",
+      "name": "Jacques Marquette",
+      "aliases": ["Marquette", "Père Marquette"],
+      "lifeDates": "1637–1675",
+      "stories": [
+        "when-the-cumberland-was-the-river-of-the-shawnees"
+      ],
+      "role": "Jesuit missionary and explorer; the 1681 map published with his journal shows the river of the Shawnees",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "posthumous",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Pere_Jacques_Marquette_%28HS85-10-16936%29_original.tif",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Pere_Jacques_Marquette_(HS85-10-16936)_original.tif",
+      "grokipedia": "https://grokipedia.com/page/Jacques_Marquette",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Albert Ferland, 1906 print; British Library HS85/10/16936 · Public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Commons File:Pere Jacques Marquette (HS85-10-16936) original.tif (also the .jpg). Albert Ferland print, 1906, from the British Library digital collections, catalogue HS85/10/16936. No life portrait of Marquette survives; this is an imagined posthumous likeness made 230 years after his death (1675). Public domain in the United States as a work published in 1906 (before 1929). The 512 crop is a tight window of the mounted plate, then the repo writeHeadshot attention square; source 2260×2745, no upscale. Identity: Jacques Marquette (1637–1675), the Jesuit whose journal map (published 1681) is cited in the Cumberland story. Not a later namesake. Ships with the \"Imagined posthumous portrait\" caveat in src/portrait-captions.js.",
+      "ai": false
+    },
+    {
+      "id": "william-augustus-duke-of-cumberland",
+      "name": "Prince William Augustus, Duke of Cumberland",
+      "aliases": ["Duke of Cumberland", "the Duke of Cumberland", "William Augustus"],
+      "lifeDates": "1721–1765",
+      "stories": [
+        "when-the-cumberland-was-the-river-of-the-shawnees",
+        "thomas-walker-and-cumberland-gap"
+      ],
+      "role": "Prince William Augustus, Duke of Cumberland, the namesake of the Cumberland River as named by Thomas Walker in 1750",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/William%2C_Duke_of_Cumberland_%281721-1765%29.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:William,_Duke_of_Cumberland_(1721-1765).jpg",
+      "grokipedia": "https://grokipedia.com/page/Prince_William,_Duke_of_Cumberland",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Joshua Reynolds, 1764; Royal Collection · Public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Commons File:William, Duke of Cumberland (1721-1765).jpg. Sir Joshua Reynolds, 1764, oil on canvas, Royal Collection RCIN 400565 (Garter robes). Source 1,337×1,740, enough for a 512 square with no upscale. Public domain (Reynolds died 1792). Identity: Prince William Augustus (26 April 1721 – 31 October 1765), son of George II, the duke in 1750 when Walker named the river. Not later Dukes of Cumberland (for example Ernest Augustus or Prince Henry). A higher-resolution Reynolds file from the National Portrait Gallery exists on Commons but carries a third-party \"sweat of the brow\" warning, so it was not used.",
+      "ai": false
+    },
+    {
+      "id": "john-d-wickliffe",
+      "name": "John D. Wickliffe",
+      "aliases": ["Capt. John D. Wickliffe", "Captain John D. Wickliffe"],
+      "lifeDates": "d. 1923",
+      "stories": [
+        "kincheloes-station-the-burnt-station-of-1782"
+      ],
+      "role": "Bardstown author of the 1928 Filson Club paper Pioneer Stations in Nelson County",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Captain John D. Wickliffe of Bardstown; died 1923 (Filson Club footnote to Pioneer Stations in Nelson County). The paper was read before the Filson Club on January 2, 1928, by his daughter Mrs. Levin L. Winchester. Union cavalry captain, 2nd Kentucky Cavalry, in secondary accounts. No period likeness of this exact man was found on Commons, Find a Grave, or the Filson PDF (the paper has no portrait). Do not use images of Gov. Charles A. Wickliffe, Robert Charles Wickliffe, Col. John Crepps Wickliffe (1830–1913), John Curd Wickliffe Sr., or the Muhlenberg John D. Wickliffe (1799–1870). Studio AI portrait v1 (Dec 4 2026 pack; approved via CoS 10:34 AM ET; History CLEAR).",
+      "ai": true
     }
   ]
 }

@@ -20,6 +20,7 @@ export const PORTRAIT_CAPTIONS = {
   'william-wells': 'Attributed portrait',
   'james-robertson': 'Imagined posthumous portrait',
   pontiac: 'Imagined posthumous portrait',
+  'jacques-marquette': 'Imagined posthumous portrait',
 }
 
 export function portraitCaption(person) {
@@ -211,7 +212,10 @@ export const PORTRAIT_ALTS = {
   'charles-polke': "Charles Polke, the claimant for whom Kincheloe's Station was later called Polke's Station, imagined in a plain wool coat; no known likeness exists",
   'benjamin-polk': "Benjamin Polk, who built a fort on Simpson's Creek near Kincheloe's Station, imagined in profile in a linen hunting shirt; no known likeness exists",
   'mrs-polk': "Mrs. Polk, a settler taken captive in 1782 and later freed through Detroit, imagined in a linen cap and checked kerchief; no known likeness exists",
+  'john-d-wickliffe': "Capt. John D. Wickliffe of Bardstown, Union cavalry veteran and local historian who died in 1923, imagined in old age in a dark three-piece suit and stiff collar; no known likeness exists",
   'jean-du-charleville': "Jean du Charleville, the French trader who lived in a deserted Shawnee fort near French Lick around 1710, imagined in a blanket capot; no known likeness exists",
+  'jacques-marquette': 'Imagined posthumous portrait',
+  'william-augustus-duke-of-cumberland': 'Prince William Augustus, Duke of Cumberland, in Garter robes, painted by Joshua Reynolds in 1764',
 }
 
 export function portraitAlt(person) {
