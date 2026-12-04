@@ -4477,6 +4477,11 @@
     "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat": {
       "links": [
         {
+          "id": "william-hardin-indian-bill",
+          "name": "William \"Indian Bill\" Hardin",
+          "href": "/people/#william-hardin-indian-bill"
+        },
+        {
           "id": "christopher-bush",
           "name": "Christopher Bush",
           "href": "/people/#christopher-bush"
@@ -4495,19 +4500,14 @@
           "id": "james-jolly",
           "name": "James Jolly",
           "href": "/people/#james-jolly"
-        },
-        {
-          "id": "william-hardin-indian-bill",
-          "name": "William Hardin",
-          "href": "/people/#william-hardin-indian-bill"
         }
       ],
       "portraits": [
+        "william-hardin-indian-bill",
         "christopher-bush",
         "sinclair-hardin",
         "john-hardin",
-        "james-jolly",
-        "william-hardin-indian-bill"
+        "james-jolly"
       ]
     },
     "horse-series-longfellow-king-of-the-turf-at-nantura": {

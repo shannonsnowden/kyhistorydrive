@@ -36,9 +36,14 @@ export async function loadStoryPeople() {
   return cache
 }
 
-/** Name regex shared by the build step and the renderer (whole words, exact case). */
+/** Name regex shared by the build step and the renderer (whole words, exact case).
+ *  The lead is escapeHtml'd, so also match the HTML-escaped form of the name
+ *  (&quot;, &amp;, etc.) when it differs from the plain text. */
 export function nameRegex(name) {
-  return new RegExp(`(^|[^\\p{L}\\p{N}])(${escRe(name)})(?![\\p{L}\\p{N}])`, 'u')
+  const raw = escRe(name)
+  const html = escRe(esc(name))
+  const body = raw === html ? raw : `(?:${raw}|${html})`
+  return new RegExp(`(^|[^\\p{L}\\p{N}])(${body})(?![\\p{L}\\p{N}])`, 'u')
 }
 
 export function inlinePortraitHtml(person, side) {
