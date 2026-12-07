@@ -75,7 +75,7 @@ How to use: each section lists what the map currently claims (years, confidence,
   - [The Revolutionary War in Kentucky (American Battlefield Trust)](https://www.battlefields.org/learn/articles/revolutionary-war-kentucky) (HTTP 200)
   - [Treaty of Fort Finney 1786 (Northern Kentucky Tribune)](https://nkytribune.com/2018/11/our-rich-history-treaty-of-fort-finney-ohio-1786-though-ohio-valley-sees-all-out-war-until-1794/) (HTTP 200)
   - [Treaty of Fort Harmar (Wikipedia)](https://en.wikipedia.org/wiki/Treaty_of_Fort_Harmar) (HTTP 200)
-  - [Fort Finney, Ohio (Wikipedia)](https://en.wikipedia.org/wiki/Fort_Finney_(Ohio)) (HTTP 200)
+  - [Fort Finney, Ohio (Grokipedia)](https://grokipedia.com/page/fort_finney_ohio) (HTTP 200)
   - [Fort Finney marker, North Bend, Ohio (Historical Marker Database)](https://www.hmdb.org/m.asp?m=78630) (HTTP 200)
   - [Howe 1898, Historical Collections of Ohio: Fort Finney](https://archives.ohgenweb.org/files/oh-footsteps/1999/july/V99-531.txt) (HTTP 200)
   - [Nonhelema (Wikipedia)](https://en.wikipedia.org/wiki/Nonhelema) (HTTP 200)
