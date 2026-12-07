@@ -4413,6 +4413,198 @@
         "arthur-st-clair",
         "james-wilkinson"
       ]
+    },
+    "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor": {
+      "links": [
+        {
+          "id": "alexander-scott-bullitt",
+          "name": "Alexander Scott Bullitt",
+          "href": "/people/#alexander-scott-bullitt"
+        },
+        {
+          "id": "thomas-bullitt",
+          "name": "Thomas Bullitt",
+          "href": "/people/#thomas-bullitt"
+        },
+        {
+          "id": "john-ware",
+          "name": "John Ware",
+          "href": "/people/#john-ware"
+        },
+        {
+          "id": "john-floyd",
+          "name": "John Floyd",
+          "href": "/stories/john-floyd/"
+        },
+        {
+          "id": "benjamin-sebastian",
+          "name": "Benjamin Sebastian",
+          "href": "/people/#benjamin-sebastian"
+        },
+        {
+          "id": "priscilla-christian-bullitt",
+          "name": "Priscilla Christian",
+          "href": "/people/#priscilla-christian-bullitt"
+        },
+        {
+          "id": "william-christian",
+          "name": "William Christian",
+          "href": "/stories/william-christian-of-beargrass/"
+        },
+        {
+          "id": "george-nicholas",
+          "name": "George Nicholas",
+          "href": "/people/#george-nicholas"
+        },
+        {
+          "id": "james-garrard",
+          "name": "James Garrard",
+          "href": "/people/#james-garrard"
+        }
+      ],
+      "portraits": [
+        "alexander-scott-bullitt",
+        "thomas-bullitt",
+        "john-ware",
+        "john-floyd",
+        "benjamin-sebastian",
+        "priscilla-christian-bullitt",
+        "william-christian",
+        "george-nicholas",
+        "james-garrard"
+      ]
+    },
+    "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat": {
+      "links": [
+        {
+          "id": "william-hardin-indian-bill",
+          "name": "William \"Indian Bill\" Hardin",
+          "href": "/people/#william-hardin-indian-bill"
+        },
+        {
+          "id": "christopher-bush",
+          "name": "Christopher Bush",
+          "href": "/people/#christopher-bush"
+        },
+        {
+          "id": "sinclair-hardin",
+          "name": "Sinclair Hardin",
+          "href": "/people/#sinclair-hardin"
+        },
+        {
+          "id": "john-hardin",
+          "name": "John Hardin",
+          "href": "/stories/col-john-hardin-of-pleasant-run/"
+        },
+        {
+          "id": "james-jolly",
+          "name": "James Jolly",
+          "href": "/people/#james-jolly"
+        }
+      ],
+      "portraits": [
+        "william-hardin-indian-bill",
+        "christopher-bush",
+        "sinclair-hardin",
+        "john-hardin",
+        "james-jolly"
+      ]
+    },
+    "horse-series-longfellow-king-of-the-turf-at-nantura": {
+      "links": [
+        {
+          "id": "john-harper-nantura",
+          "name": "John Harper",
+          "href": "/people/#john-harper-nantura"
+        }
+      ],
+      "portraits": [
+        "john-harper-nantura"
+      ]
+    },
+    "kincheloes-station-the-burnt-station-of-1782": {
+      "links": [
+        {
+          "id": "william-kincheloe",
+          "name": "William Kincheloe",
+          "href": "/people/#william-kincheloe"
+        },
+        {
+          "id": "charles-polke",
+          "name": "Chas. Polke",
+          "href": "/people/#charles-polke"
+        },
+        {
+          "id": "john-d-wickliffe",
+          "name": "John D. Wickliffe",
+          "href": "/people/#john-d-wickliffe"
+        },
+        {
+          "id": "benjamin-polk",
+          "name": "Benjamin Polk",
+          "href": "/people/#benjamin-polk"
+        },
+        {
+          "id": "john-floyd",
+          "name": "John Floyd",
+          "href": "/stories/john-floyd/"
+        },
+        {
+          "id": "mrs-polk",
+          "name": "Mrs. Polk",
+          "href": "/people/#mrs-polk"
+        }
+      ],
+      "portraits": [
+        "william-kincheloe",
+        "charles-polke",
+        "john-d-wickliffe",
+        "benjamin-polk",
+        "john-floyd",
+        "mrs-polk"
+      ]
+    },
+    "when-the-cumberland-was-the-river-of-the-shawnees": {
+      "links": [
+        {
+          "id": "jacques-marquette",
+          "name": "Marquette",
+          "href": "/people/#jacques-marquette"
+        },
+        {
+          "id": "james-robertson",
+          "name": "James Robertson",
+          "href": "/people/#james-robertson"
+        },
+        {
+          "id": "jean-du-charleville",
+          "name": "Jean du Charleville",
+          "href": "/people/#jean-du-charleville"
+        },
+        {
+          "id": "peter-chartier",
+          "name": "Peter Chartier",
+          "href": "/people/#peter-chartier"
+        },
+        {
+          "id": "thomas-walker",
+          "name": "Thomas Walker",
+          "href": "/stories/thomas-walker-and-cumberland-gap/"
+        },
+        {
+          "id": "william-augustus-duke-of-cumberland",
+          "name": "the Duke of Cumberland",
+          "href": "/people/#william-augustus-duke-of-cumberland"
+        }
+      ],
+      "portraits": [
+        "jacques-marquette",
+        "james-robertson",
+        "jean-du-charleville",
+        "peter-chartier",
+        "thomas-walker",
+        "william-augustus-duke-of-cumberland"
+      ]
     }
   }
 }

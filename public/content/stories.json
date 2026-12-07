@@ -1,9 +1,9 @@
 {
   "generatedAt": "2026-11-13T10:51:38.872Z",
-  "count": 276,
+  "count": 281,
   "briefDateRange": {
     "start": "2026-08-27",
-    "end": "2026-12-01"
+    "end": "2026-12-04"
   },
   "eras": [
     "early-commonwealth",
@@ -1575,6 +1575,38 @@
         "year": null,
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
+      },
+      "lat": null,
+      "lon": null,
+      "mapConfidence": null,
+      "matchedPlace": null
+    },
+    {
+      "slug": "when-the-cumberland-was-the-river-of-the-shawnees",
+      "title": "When the Cumberland was the \"River of the Shawnees\"",
+      "publishedDate": "2026-12-04",
+      "summary": "French maps called the Cumberland River of Kentucky and Tennessee \"la rivière des Chaouanons,\" the River of the Shawnees, for the Shawnee villages along it from the 1670s until Cherokee and Chickasaw pressure drove the Shawnees out in the early 1700s. Thomas Walker gave the river its English name in 1750.",
+      "proseChars": 3234,
+      "yearStart": 1670,
+      "yearEnd": 1750,
+      "era": "native",
+      "tags": [
+        "native",
+        "kentucky",
+        "native-history"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-04",
+      "county": "",
+      "photo": {
+        "image_url": "/content/photos/stories/when-the-cumberland-was-the-river-of-the-shawnees.jpg",
+        "title": "Looking upstream along the Cumberland River from its confluence with the Ohio River at Smithland, Kentucky (photographed 2013)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cumberland_River_at_confluence_with_Ohio.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2013,
+        "credit": "Nyttend",
+        "license": "Public domain"
       },
       "lat": null,
       "lon": null,
@@ -4191,6 +4223,39 @@
       "matchedPlace": "Gen. Green Clay at Clermont (White Hall)"
     },
     {
+      "slug": "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat",
+      "title": "Hardinsburg, \"Indian Bill\" Hardin's fort becomes a county seat",
+      "seoTitle": "Hardinsburg: \"Indian Bill\" Hardin's Fort to County Seat",
+      "publishedDate": "2026-12-04",
+      "summary": "Capt. William \"Indian Bill\" Hardin built Hardin's Fort in 1780, and the settlement that grew from it became the Breckinridge County seat when the county took effect in 1800.",
+      "proseChars": 2941,
+      "yearStart": 1780,
+      "yearEnd": 1890,
+      "era": "frontier",
+      "tags": [
+        "frontier",
+        "kentucky",
+        "town-founding",
+        "county-seats"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-04",
+      "county": "Breckinridge",
+      "photo": {
+        "image_url": "/content/photos/stories/hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat.jpg",
+        "title": "The Breckinridge County courthouse in Hardinsburg, the county seat chosen in 1800; the present building replaced the log courthouse of 1801",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Breckinridge_County,_Kentucky_courthouse.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "W.marsh · Wikimedia Commons · CC BY-SA 3.0",
+        "credit": "W.marsh",
+        "license": "CC BY-SA 3.0"
+      },
+      "lat": 37.77897,
+      "lon": -86.47115,
+      "mapConfidence": "override",
+      "matchedPlace": "Hardin's Fort, Hardinsburg"
+    },
+    {
       "slug": "hodgenville-from-hodgens-mill-to-county-seat",
       "title": "Hodgenville: from Hodgen’s Mill to a county seat",
       "publishedDate": "2026-10-08",
@@ -4703,6 +4768,39 @@
       "matchedPlace": "Hartford / Fort Hartford (Rough River)"
     },
     {
+      "slug": "kincheloes-station-the-burnt-station-of-1782",
+      "title": "Kincheloe's Station, the \"Burnt Station\" of 1782",
+      "publishedDate": "2026-12-04",
+      "summary": "Days after Blue Licks in 1782, Native warriors attacked the stations on Simpson's Creek east of Bardstown, killed many settlers, took women captive and burned the fort later remembered as the \"Burnt Station.\"",
+      "proseChars": 3479,
+      "yearStart": 1782,
+      "yearEnd": 1782,
+      "era": "frontier",
+      "tags": [
+        "frontier",
+        "kentucky",
+        "frontier-war",
+        "stations"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-04",
+      "county": "Nelson",
+      "photo": {
+        "image_url": "/content/photos/stories/kincheloes-station-the-burnt-station-of-1782.jpg",
+        "title": "Reconstructed Fort Boonesborough, Madison County—a stand-in for a Kentucky pioneer station of the 1780s; not Kincheloe's Station",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fort_Boonesborough_reproduction,_KY,_US_(03).jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Bubba73 · Wikimedia Commons · CC BY-SA 3.0",
+        "year": 2017,
+        "credit": "Bubba73",
+        "license": "CC BY-SA 3.0"
+      },
+      "lat": 37.8570167,
+      "lon": -85.3399,
+      "mapConfidence": "override",
+      "matchedPlace": "Kincheloe's Station"
+    },
+    {
       "slug": "wyandot-on-kentuckys-northern-frontier",
       "title": "Wyandot on Kentucky’s northern frontier",
       "publishedDate": "2026-09-14",
@@ -4732,6 +4830,40 @@
       "lon": null,
       "mapConfidence": null,
       "matchedPlace": null
+    },
+    {
+      "slug": "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
+      "title": "Alexander Scott Bullitt, from a Shelby County claim to Oxmoor",
+      "seoTitle": "Alexander Scott Bullitt: from Shelby County to Oxmoor",
+      "publishedDate": "2026-12-04",
+      "summary": "Alexander Scott Bullitt came to Kentucky in 1783–84 and in January 1787 bought the 1,000-acre Ware tract east of Louisville that became Oxmoor. He helped draft Kentucky's constitutions and became its first lieutenant governor.",
+      "proseChars": 3819,
+      "yearStart": 1783,
+      "yearEnd": 1816,
+      "era": "frontier",
+      "tags": [
+        "frontier",
+        "kentucky",
+        "settlement",
+        "statehood"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-04",
+      "county": "Jefferson",
+      "photo": {
+        "image_url": "/content/photos/stories/alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor.jpg",
+        "title": "Oxmoor, the Bullitt family home on Shelbyville Road, Louisville, photographed for the Historic American Buildings Survey in May 1940",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oxmoor.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Lester Jones · Historic American Buildings Survey, Library of Congress · public domain",
+        "year": 1940,
+        "credit": "Lester Jones",
+        "license": "Public domain"
+      },
+      "lat": 38.2488549034687,
+      "lon": -85.60810497327512,
+      "mapConfidence": "override",
+      "matchedPlace": "Oxmoor"
     },
     {
       "slug": "capt-billy-bush-and-the-bush-settlement",
@@ -7712,6 +7844,39 @@
       "lon": -84.600577,
       "mapConfidence": "override",
       "matchedPlace": "Camp Nelson USCT recruiting and training center"
+    },
+    {
+      "slug": "horse-series-longfellow-king-of-the-turf-at-nantura",
+      "title": "Horse series: Longfellow, \"King of the Turf,\" at Nantura",
+      "publishedDate": "2026-12-04",
+      "summary": "Longfellow, the \"King of the Turf,\" was foaled in 1867 at John Harper's Nantura farm near Midway. He beat Harry Bassett by more than 100 yards in the 1872 Monmouth Cup and sired Kentucky Derby winners Leonatus and Riley.",
+      "proseChars": 3166,
+      "yearStart": 1867,
+      "yearEnd": 1893,
+      "era": "other",
+      "tags": [
+        "kentucky",
+        "horses",
+        "horse-racing"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-04",
+      "county": "Woodford",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-longfellow-king-of-the-turf-at-nantura.jpg",
+        "title": "Longfellow, \"the property of John Harper of Kentucky,\" in a Currier & Ives lithograph by J. Cameron, 1871",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Longfellow_-_J._Cameron._LCCN92501101.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "J. Cameron · Currier & Ives, 1871 · Library of Congress via Wikimedia Commons · public domain",
+        "year": 1871,
+        "credit": "J. Cameron, Currier & Ives",
+        "license": "Public domain",
+        "artwork": "engraving"
+      },
+      "lat": 38.13405,
+      "lon": -84.71901,
+      "mapConfidence": "override",
+      "matchedPlace": "Nantura Farm"
     },
     {
       "slug": "i-w-bernheim-from-peddler-to-i-w-harper",

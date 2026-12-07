@@ -18,7 +18,9 @@ export const PORTRAIT_CAPTIONS = {
   'matthew-elliott': 'Detail from a group scene',
   // Dec 1 2026 pack.
   'william-wells': 'Attributed portrait',
+  'james-robertson': 'Imagined posthumous portrait',
   pontiac: 'Imagined posthumous portrait',
+  'jacques-marquette': 'Imagined posthumous portrait',
 }
 
 export function portraitCaption(person) {
@@ -196,6 +198,24 @@ export const PORTRAIT_ALTS = {
   'william-dudley-col': "Col. William Dudley, the Kentucky militia colonel at Fort Meigs in 1813, imagined in an officer's coat; no known likeness exists",
   'sally-lewis-clay': "Sally Lewis, who married Green Clay in 1795 and kept house at Clermont, imagined in a high-waisted gown; no known likeness exists",
   'valentine-stone': "Valentine Stone, who opened the Kentucky River crossing later called Clay's Ferry, imagined as a river settler; no known likeness exists",
+  // Dec 4 2026 pack. Studio AI portraits v1, approved via CoS 7:02 AM ET; History CLEAR. None-known.
+  'alexander-scott-bullitt': "Alexander Scott Bullitt, who bought Oxmoor in 1787 and became Kentucky's first lieutenant governor, imagined in a Federal-era coat and cravat around 1800; no known likeness exists",
+  'priscilla-christian-bullitt': "Priscilla Christian Bullitt, daughter of Col. William Christian and wife of Alexander Scott Bullitt, imagined in a linen cap and fichu around 1790; no known likeness exists",
+  'john-ware': "John Ware, the Revolutionary War officer whose 2,000-acre grant became Oxmoor, imagined in a Continental officer's blue and buff coat; no known likeness exists",
+  'benjamin-sebastian': "Benjamin Sebastian, who sold the western Ware tract to Bullitt in 1787 and later sat on the Court of Appeals, imagined in profile in a lawyer's dark coat; no known likeness exists",
+  'william-hardin-indian-bill': "Capt. William \"Indian Bill\" Hardin, the heavy-set founder of Hardin's Fort in 1780, imagined in a plain brown coat around 1800; no known likeness exists",
+  'christopher-bush': "Christopher Bush, one of the builders of Hardin's Fort in 1780, imagined in a fringed linen hunting shirt; no known likeness exists",
+  'sinclair-hardin': "Sinclair Hardin, William Hardin's young cousin on the 1779 exploring party, imagined in a blue linen hunting shirt; no known likeness exists",
+  'james-jolly': "James Jolly, a seventeen-year-old newcomer at Hardin's Fort, imagined in profile in a homespun shirt; no known likeness exists",
+  'john-harper-nantura': "John Harper, who bred and trained Longfellow at Nantura farm near Midway, imagined at about seventy in a frock coat around 1871; no known likeness exists",
+  'william-kincheloe': "Capt. William Kincheloe, a leader of Kincheloe's Station in the early 1780s, imagined in a fringed hunting coat and red sash; no known likeness exists",
+  'charles-polke': "Charles Polke, the claimant for whom Kincheloe's Station was later called Polke's Station, imagined in a plain wool coat; no known likeness exists",
+  'benjamin-polk': "Benjamin Polk, who built a fort on Simpson's Creek near Kincheloe's Station, imagined in profile in a linen hunting shirt; no known likeness exists",
+  'mrs-polk': "Mrs. Polk, a settler taken captive in 1782 and later freed through Detroit, imagined in a linen cap and checked kerchief; no known likeness exists",
+  'john-d-wickliffe': "Capt. John D. Wickliffe of Bardstown, Union cavalry veteran and local historian who died in 1923, imagined in old age in a dark three-piece suit and stiff collar; no known likeness exists",
+  'jean-du-charleville': "Jean du Charleville, the French trader who lived in a deserted Shawnee fort near French Lick around 1710, imagined in a blanket capot; no known likeness exists",
+  'jacques-marquette': 'Imagined posthumous portrait of Jacques Marquette',
+  'william-augustus-duke-of-cumberland': 'Prince William Augustus, Duke of Cumberland, in Garter robes, painted by Joshua Reynolds in 1764',
 }
 
 export function portraitAlt(person) {
