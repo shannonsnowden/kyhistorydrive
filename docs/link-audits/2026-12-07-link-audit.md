@@ -1,6 +1,6 @@
 # KY outbound link audit: Monday 2026-12-07
 
-Started from origin/main `e6319492`. Live OTA was re-read as `data_version` 122 (`last_brief_date` 2026-12-01) immediately before the bump to 123. Repo packs matched live `https://kyhistorydrive.com/data/app/*.json` byte for byte (all 16 files). Open PR #447 (Fri Dec 4 pack) also claims `data_version` 123 and was not folded in. Not merged, not self-approved, not deployed.
+Started from origin/main `e6319492`. Live OTA was re-read as `data_version` 122 (`last_brief_date` 2026-12-01) immediately before the first bump to 123. Repo packs matched live `https://kyhistorydrive.com/data/app/*.json` byte for byte (all 16 files). PR #447 (Fri Dec 4 pack) also claimed `data_version` 123 and then merged as `ccf67df`. This audit was rebased onto that main and shipped as **124** in #448 (`21700746`). History pins on that tree: **231**.
 
 ## Counts
 
@@ -13,7 +13,7 @@ Started from origin/main `e6319492`. Live OTA was re-read as `data_version` 122 
   - A parked/spam scan of the non-KHS, non-wiki 200 responses hit `/lander` once, on `https://www.barn8.com/`. That is the restaurant's own site, not a GoDaddy parking page. No slot, gacor, or togel page.
 - After edits: **4,222 unique outbound (9,993 occurrences)**.
 - Fixed: **2**.
-- Removed: **0**.
+- Removed: **1**. locals / `milkwood` (MilkWood, 316 W Main St, Louisville). Permanently closed. Locals went from 276 to 275, and the `place:milkwood` search document was dropped.
 - Wikipedia → Grokipedia swaps: **25 articles (26 URL forms, 75 occurrences)**. Cornstalk was stored twice, once with percent-encoded parentheses.
 - Wikipedia remaining: **220 unique (480 occurrences)**. Last week ended at 245 unique / 556 occurrences.
 - Held for judgment (new): **5**. The three broader-scope Wikipedia redirects from prior Mondays still redirect the same way, and the five Nov 30 broader redirects still do too. They stay held.
@@ -22,7 +22,7 @@ Started from origin/main `e6319492`. Live OTA was re-read as `data_version` 122 
 
 ## Fixed
 
-- history / `david-snowden-jr-homestead-st-helens`: the pension URL was stored with a trailing period, `https://kygenweb.net/estill/site/records/military/revwar/snowden01.htm.` That address is HTTP 404 ("Lost in Kentucky"). Without the period it is HTTP 200, title "David & Nancy Snowden", the Revolutionary War pension transcript W 9308. The period is removed. The pin stays.
+- history / `david-snowden-jr-homestead-st-helens`: the pension URL was stored with a trailing period, `https://kygenweb.net/estill/site/records/military/revwar/snowden01.htm.` That address is HTTP 404 ("Lost in Kentucky"). Without the period it is HTTP 200, title "David & Nancy Snowden", the Revolutionary War pension transcript W 9308. The period is not part of the URL. The sentence period after the URL is restored: `Pension abstract: https://kygenweb.net/estill/site/records/military/revwar/snowden01.htm.` The pin stays.
 - history / `louisville-nashville-railroad-main-line-1850-1859` and story `louisville-nashville-railroad-opens-the-interior`: `https://www.lnrr.org/History.aspx` is HTTP 404. `https://www.lnrr.org/history` is HTTP 200 and is Charles B. Castner's "A Brief History of The Louisville & Nashville Railroad", including the March 5, 1850 Kentucky charter, the December 4, 1851 Tennessee act, and track laying at Ninth and Broadway. The story's anchor stays "L&N Historical Society's history".
 
 ## William Wells
@@ -34,7 +34,7 @@ In `william-wells-the-beargrass-boy-who-became-blacksnake`, the first mention in
 Each target was fetched today (HTTP 200). The title and `og:description` are the same subject as the Wikipedia article. Labels that said `Wikipedia:` or `(Wikipedia)` for these URLs now say `Grokipedia:` or `(Grokipedia)`. Learn-more rows that were the bare URL now use the article name. None of these slugs contain parentheses; the working form is the lower-case slug prior weeks used. Parentheses in other Grokipedia URLs already in the pack stay percent-encoded.
 
 - `Octagon_Hall` (5) → `https://grokipedia.com/page/octagon_hall` — octagonal house in Simpson County, Andrew Jackson Caldwell.
-- `Moluntha` (4) → `https://grokipedia.com/page/moluntha` — Shawnee civil chief, died 1786. The Moluntha story's Tecumseh sentence stays on Wikipedia.
+- `Moluntha` (1) → `https://grokipedia.com/page/moluntha` — the remaining row is the Nonhelema story’s link on the name Moluntha. The Moluntha story's Tecumseh sentence stays on Wikipedia, and the inline "one account" link stays on `https://en.wikipedia.org/wiki/Moluntha`. The Learn more row that read "Moluntha on Grokipedia" is dropped in the follow-up: Grokipedia says he was killed in 1779, which contradicts the 1786 text. The Wikipedia source stays.
 - `Louisville_and_Portland_Canal` (4) → `https://grokipedia.com/page/louisville_and_portland_canal` — the canal around the Falls of the Ohio.
 - `Long_Run_Massacre` (4) → `https://grokipedia.com/page/long_run_massacre` — 13 September 1781, Jefferson County.
 - `Lincoln_Homestead_State_Park` (4) → `https://grokipedia.com/page/lincoln_homestead_state_park` — the park north of Springfield.
@@ -98,6 +98,6 @@ Other new URLs that are on topic and kept: ExploreKYHistory item 46 (Solomon Bra
 
 ## Notes
 
-- Layers were rebuilt with `KY_LAYER_JSON_DIR=public/data/app` (history 227, museums 94, national 36, war 50, locals 276, bridges 11, industry 103, newspapers 121, parks 46, cemeteries 56, distilleries 55, stories 231). Unrelated rebuild drift was reverted: history county and geocode changes, three industry cross-list text normalizations, story-location coordinate churn, story-photo churn, search-index county text, and home-preview timestamp churn. The committed layer diff is the swapped `website` values, the L&N history URL, and the Snowden pension sentence. `ky-markers-drive` was not touched. `build-story-people` matches the committed `public/data/web/story-people.json`.
-- check-ota-types ok, test-ota-types ok, test-grokipedia-links ok, test-grokipedia-learn-more-labels ok, test-markdown-link-parens ok, test-story-markdown ok, test-story-links ok, test-story-people ok, test-pin-cards ok at 123, test-drive-links ok (6,260 leg URLs), check-generated-diff ok.
-- Research JSON and raw briefs are outside the OTA edit scope and were not changed. The Dec 1 raw brief still has `https://www.lnrr.org/History.aspx`.
+- Layers were rebuilt with `KY_LAYER_JSON_DIR=public/data/app` (history 231, museums 94, national 36, war 50, locals 275, bridges 11, industry 103, newspapers 121, parks 46, cemeteries 56, distilleries 55, stories 235). The history count is 231 after #447. Locals went from 276 to 275 when MilkWood was removed. Unrelated rebuild drift was reverted: history county and geocode changes, three industry cross-list text normalizations, story-location coordinate churn, story-photo churn, search-index county text, and home-preview timestamp churn. The committed layer diff is the swapped `website` values, the L&N history URL, the Snowden pension sentence with its period restored, and the MilkWood removal (`place:milkwood` dropped from the search index). `ky-markers-drive` was not touched. `build-story-people` matches the committed `public/data/web/story-people.json`.
+- check-ota-types ok, test-ota-types ok, test-grokipedia-links ok, test-grokipedia-learn-more-labels ok, test-markdown-link-parens ok, test-story-markdown ok, test-story-links ok, test-story-people ok, test-pin-cards ok at 124, test-drive-links ok (6,228 expected leg URLs: 200 starts on the 320 byod stops, 0.05° grid mean 31.142 per start; a single random run is a sample, which is why 6,260 and 6,268 both appear), check-generated-diff ok.
+- The Moluntha research note's Fort Finney citation moved to Grokipedia with the story. Its Moluntha citation stayed on Wikipedia (`https://en.wikipedia.org/wiki/Moluntha`) and was not a Grokipedia source row. The Dec 1 raw brief still has `https://www.lnrr.org/History.aspx`.
