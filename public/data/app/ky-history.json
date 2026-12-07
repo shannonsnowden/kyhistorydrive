@@ -1124,7 +1124,7 @@
     "marker_title": null,
     "geocode_source": "manual-fulton-county",
     "category": "archaeology",
-    "website": "https://en.wikipedia.org/wiki/Adams_site",
+    "website": "https://grokipedia.com/page/adams_site",
     "year_start": 1100,
     "year_end": 1500,
     "photo": {
@@ -1161,7 +1161,7 @@
     "marker_title": null,
     "geocode_source": "manual-harrodsburg",
     "category": "person",
-    "website": "https://en.wikipedia.org/wiki/Joseph_Bowman",
+    "website": "https://grokipedia.com/page/joseph_bowman",
     "year_start": 1775,
     "year_end": 1779
   },
@@ -1424,7 +1424,7 @@
     "subtitle": "Lee County · St. Helens · Middle Fork Kentucky River",
     "latitude": 37.5829,
     "longitude": -83.6471,
-    "history": "Historic Snowden homeplace near St. Helens (Lee County), on a knob by the Middle Fork Kentucky River (KY 52 east of Beattyville). David Snowden Sr. (1759 near Perth Amboy, N.J. – 1839 Estill Co.) served as a Revolutionary War frontier “Indian spy” and guard from Washington Co., Pa. (federal pension W9308), and also on Gen. Lachlan McIntosh’s 1778 Ohio campaign and Col. William Crawford’s 1782 Sandusky expedition; he married Nancy Hazelrigg in 1782. His son David Snowden Jr. (1786–1852) built a log cabin, kitchen, and quarters here about 1825; a later two-story clapboard house on sandstone had a wing that served as the St. Helens post office.\n\nThe family also appears in Owsley County around 1850 before Lee County split. The abandoned house was photographed extensively and was reportedly demolished after a fire. Photos: https://abandonedonline.net/location/david-snowden-house/ and https://abandonedonline.net/david-snowden-jrs-house/ . Pension abstract: https://kygenweb.net/estill/site/records/military/revwar/snowden01.htm.",
+    "history": "Historic Snowden homeplace near St. Helens (Lee County), on a knob by the Middle Fork Kentucky River (KY 52 east of Beattyville). David Snowden Sr. (1759 near Perth Amboy, N.J. – 1839 Estill Co.) served as a Revolutionary War frontier “Indian spy” and guard from Washington Co., Pa. (federal pension W9308), and also on Gen. Lachlan McIntosh’s 1778 Ohio campaign and Col. William Crawford’s 1782 Sandusky expedition; he married Nancy Hazelrigg in 1782. His son David Snowden Jr. (1786–1852) built a log cabin, kitchen, and quarters here about 1825; a later two-story clapboard house on sandstone had a wing that served as the St. Helens post office.\n\nThe family also appears in Owsley County around 1850 before Lee County split. The abandoned house was photographed extensively and was reportedly demolished after a fire. Photos: https://abandonedonline.net/location/david-snowden-house/ and https://abandonedonline.net/david-snowden-jrs-house/ . Pension abstract: https://kygenweb.net/estill/site/records/military/revwar/snowden01.htm",
     "source_date": "2026-09-20",
     "marker_title": null,
     "geocode_source": "manual-st-helens-gnis",
@@ -1533,7 +1533,7 @@
     "marker_title": "Indian Old Fields",
     "geocode_source": "khs-marker-1274-indian-old-fields",
     "category": "person",
-    "website": "https://en.wikipedia.org/wiki/John_Finley_(frontiersman)",
+    "website": "https://grokipedia.com/page/john_finley_frontiersman",
     "year_start": 1752,
     "year_end": 1769
   },
@@ -1911,7 +1911,7 @@
     "geocode_source": "commons-geotag-travelling-church-memorial",
     "geocode_note": "Geotag of the Commons photo of the Colonial Dames 'Travelling Church, 1781' memorial below the hilltop church site on Gilbert's Creek, SE of Lancaster.",
     "category": "frontier",
-    "website": "https://en.wikipedia.org/wiki/The_Travelling_Church",
+    "website": "https://grokipedia.com/page/the_travelling_church",
     "year_start": 1781,
     "year_end": 1783,
     "photo": {
@@ -2436,7 +2436,7 @@
     "geocode_source": "gnis-old-washington-517034",
     "geocode_note": "GNIS Old Washington populated place / historic district (38.615908, -83.808533). Founding/charter years 1785–1786 (not 1848 seat move).",
     "category": "settlement",
-    "website": "https://en.wikipedia.org/wiki/Washington,_Kentucky",
+    "website": "https://grokipedia.com/page/washington_kentucky",
     "year_start": 1785,
     "year_end": 1786,
     "photo": {
@@ -2507,7 +2507,7 @@
     "geocode_source": "wikipedia-louisville-union-station",
     "geocode_note": "Historic L&N Louisville Union Station, 1000 West Broadway (38.24611, -85.76889). Event years 1850 charter–1859 main line open (station building itself 1891).",
     "category": "transport",
-    "website": "https://www.lnrr.org/History.aspx",
+    "website": "https://www.lnrr.org/history",
     "year_start": 1850,
     "year_end": 1859,
     "photo": {
@@ -2625,7 +2625,7 @@
     "geocode_source": "asce-louisville-portland-canal-landmark",
     "geocode_note": "ASCE landmark coordinates for the Louisville & Portland Canal locks (38°16′18.5″N 85°46′45.6″W). Event years 1826 construction start–1830 opening.",
     "category": "transport",
-    "website": "https://en.wikipedia.org/wiki/Louisville_and_Portland_Canal",
+    "website": "https://grokipedia.com/page/louisville_and_portland_canal",
     "year_start": 1826,
     "year_end": 1830,
     "photo": {
@@ -3224,7 +3224,7 @@
     "geocode_source": "wikipedia-owingsville",
     "geocode_note": "Wikipedia coordinate for Owingsville (38.13638889, -83.76027778), at US 60 and KY 36. Years 1795 (Owings arrives to run iron furnaces)–1811 (town founded, Bath County formed).",
     "category": "town",
-    "website": "https://en.wikipedia.org/wiki/Owingsville,_Kentucky",
+    "website": "https://grokipedia.com/page/owingsville_kentucky",
     "year_start": 1795,
     "year_end": 1811,
     "photo": {

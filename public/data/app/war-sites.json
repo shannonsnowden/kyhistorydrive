@@ -134,7 +134,7 @@
     "geocode_source": "nominatim",
     "sources": [
       "https://history.ky.gov/markers/long-run-massacre",
-      "https://en.wikipedia.org/wiki/Long_Run_Massacre"
+      "https://grokipedia.com/page/long_run_massacre"
     ]
   },
   {
@@ -490,10 +490,10 @@
     "war": "civil",
     "site_type": "other",
     "history": "Repeated Morgan raid targets and occupation sites along the central Kentucky rail and road net. Local self-guided landmark tour interprets wartime Lebanon.",
-    "website": "https://en.wikipedia.org/wiki/Battle_of_Lebanon_(Kentucky)",
+    "website": "https://grokipedia.com/page/battle_of_lebanon_kentucky",
     "geocode_source": "manual",
     "sources": [
-      "https://en.wikipedia.org/wiki/Battle_of_Lebanon_(Kentucky)",
+      "https://grokipedia.com/page/battle_of_lebanon_kentucky",
       "https://history.ky.gov/markers/battle-of-lebanon"
     ]
   },
@@ -748,10 +748,10 @@
     "war": "civil",
     "site_type": "battlefield",
     "history": "March 1864 Confederate raid on Paducah led by Nathan Bedford Forrest against Union-held river city defenses. Interpreted at the Lloyd Tilghman House & Civil War Museum.",
-    "website": "https://en.wikipedia.org/wiki/Battle_of_Paducah",
+    "website": "https://grokipedia.com/page/battle_of_paducah",
     "geocode_source": "photon",
     "sources": [
-      "https://en.wikipedia.org/wiki/Battle_of_Paducah"
+      "https://grokipedia.com/page/battle_of_paducah"
     ]
   },
   {
