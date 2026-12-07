@@ -1348,6 +1348,55 @@
       "yearStart": 1763,
       "yearEnd": 1768,
       "county": ""
-    }
+    },
+  "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor": {
+    "reason": "Pin KHS marker #983 (Oxmoor-1790), S. side US 60, E. of Watterson Overpass, St. Matthews, Jefferson County, at Oxmoor Farm. Story years 1783 (Bullitt's arrival in Kentucky, per the marker; Wikipedia says 1784)–1816 (Bullitt's death at Oxmoor); the History pin keeps 1787–1816 (Bullitt's January 1787 purchase of the 1,000-acre Ware tract to his death) (yearsStoryOnly). County Jefferson.",
+    "date": "2026-12-04",
+    "historyId": "oxmoor-jefferson-1787-1816",
+    "lat": 38.2488549034687,
+    "lon": -85.60810497327512,
+    "yearStart": 1783,
+    "yearEnd": 1816,
+    "yearsStoryOnly": true,
+    "county": "Jefferson"
+  },
+  "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat": {
+    "reason": "Pin KHS marker #134 (William (Indian Bill) Hardin, 1747-1821), Hardinsburg, US 60, Breckinridge County; repo markers data has no coordinates for #134, so the point is the USGS GNIS historical marker coordinate (37.778970, -86.471150, via TopoQuest). Story years 1780 (Hardin's Fort)–1890 (incorporation); the History pin keeps 1780–1800 (fort to Breckinridge County seat) (yearsStoryOnly). County Breckinridge.",
+    "date": "2026-12-04",
+    "historyId": "hardins-fort-hardinsburg-breckinridge-1780-1800",
+    "lat": 37.77897,
+    "lon": -86.47115,
+    "yearStart": 1780,
+    "yearEnd": 1890,
+    "yearsStoryOnly": true,
+    "county": "Breckinridge"
+  },
+  "horse-series-longfellow-king-of-the-turf-at-nantura": {
+    "reason": "Horse series. Nantura farm near Midway, Woodford County: USGS GNIS \"Nantura Farm (historical)\" (38.134050, -84.719010, via TopoQuest). No marker. Years 1867 (foaled)–1893 (death at Nantura). County Woodford.",
+    "date": "2026-12-04",
+    "historyId": "nantura-farm-woodford-1867-1893",
+    "lat": 38.13405,
+    "lon": -84.71901,
+    "yearStart": 1867,
+    "yearEnd": 1893,
+    "county": "Woodford"
+  },
+  "kincheloes-station-the-burnt-station-of-1782": {
+    "reason": "Pin KHS marker #1586 (Kincheloe's Station), 7 mi. E. of Bardstown, US 62 at Brown's Lane, Nelson County; the marker says \"Near here is site of Kincheloe's Station,\" so the pin is the roadside marker, not the fort site. Years 1782 (the attack, Aug. 31–Sept. 1). County Nelson.",
+    "date": "2026-12-04",
+    "historyId": "kincheloes-station-nelson-1782",
+    "lat": 37.8570167,
+    "lon": -85.3399,
+    "yearStart": 1782,
+    "yearEnd": 1782,
+    "county": "Nelson"
+  },
+  "when-the-cumberland-was-the-river-of-the-shawnees": {
+    "reason": "Dec 4 2026: unpinned, regional. The story follows the Cumberland from its headwaters in Harlan County to its mouth at Smithland, and the Shawnee villages stood near present-day Nashville, Tennessee. No single honest point; explicit no-place. Do not fuzzy-match Smithland, Cumberland Falls, Pineville or Nashville.",
+    "date": "2026-12-04",
+    "yearStart": 1670,
+    "yearEnd": 1750,
+    "county": ""
+  }
   }
 }

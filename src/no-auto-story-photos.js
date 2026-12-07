@@ -67,6 +67,12 @@ export const NO_AUTO_STORY_PHOTOS = [
   'j-w-dant-runs-it-on-a-log-1836',
   'low-dutch-station-and-the-low-dutch-tract',
   'pontiacs-war-and-the-proclamation-line-of-1763',
+  // Dec 4 2026 pack. Hand-placed photos; do not fetch a stand-in.
+  'alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor',
+  'hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat',
+  'horse-series-longfellow-king-of-the-turf-at-nantura',
+  'kincheloes-station-the-burnt-station-of-1782',
+  'when-the-cumberland-was-the-river-of-the-shawnees',
 ]
 
 const blocked = new Set(NO_AUTO_STORY_PHOTOS)

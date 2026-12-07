@@ -300,6 +300,7 @@ export function publicRecord(person, image, ai) {
       license: null,
       licenseUrl: null,
       stories,
+      ...( /^https:\/\//i.test(person.grokipedia || '') ? { grokipedia: person.grokipedia } : {}),
     }
   }
   const credit = creditWithCaption(person, person.credit || (ai ? AI_CREDIT : ''))
@@ -327,6 +328,8 @@ export function publicRecord(person, image, ai) {
     ...(!ai && /^https:\/\//i.test(person.creditUrl || '') ? { creditUrl: person.creditUrl } : {}),
     // Short source note shown in the portrait caption, never in the credit (e.g. Jack Jouett's silhouette).
     ...(String(person.captionNote || '').trim() ? { captionNote: String(person.captionNote).trim() } : {}),
+    // Encyclopedia sameAs on the person page (https only).
+    ...( /^https:\/\//i.test(person.grokipedia || '') ? { grokipedia: person.grokipedia } : {}),
   }
 }
 

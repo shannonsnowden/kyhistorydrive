@@ -975,6 +975,90 @@
         "richard-henderson",
         "daniel-trabue"
       ]
+    },
+    "kincheloes-station-the-burnt-station-of-1782": {
+      "links": [
+        "william-kincheloe",
+        "charles-polke",
+        "benjamin-polk",
+        "john-floyd",
+        "mrs-polk",
+        "john-d-wickliffe"
+      ],
+      "portraits": [
+        "william-kincheloe",
+        "charles-polke",
+        "benjamin-polk",
+        "john-floyd",
+        "mrs-polk",
+        "john-d-wickliffe"
+      ],
+      "aliases": {
+        "charles-polke": "Chas. Polke",
+        "john-d-wickliffe": "John D. Wickliffe"
+      }
+    },
+    "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor": {
+      "links": [
+        "alexander-scott-bullitt",
+        "thomas-bullitt",
+        "john-ware",
+        "john-floyd",
+        "benjamin-sebastian",
+        "priscilla-christian-bullitt",
+        "william-christian",
+        "george-nicholas",
+        "james-garrard"
+      ],
+      "portraits": [
+        "alexander-scott-bullitt",
+        "thomas-bullitt",
+        "john-ware",
+        "john-floyd",
+        "benjamin-sebastian",
+        "priscilla-christian-bullitt",
+        "william-christian",
+        "george-nicholas",
+        "james-garrard"
+      ]
+    },
+    "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat": {
+      "links": [
+        "william-hardin-indian-bill",
+        "christopher-bush",
+        "sinclair-hardin",
+        "john-hardin",
+        "james-jolly"
+      ],
+      "portraits": [
+        "william-hardin-indian-bill",
+        "christopher-bush",
+        "sinclair-hardin",
+        "john-hardin",
+        "james-jolly"
+      ]
+    },
+    "when-the-cumberland-was-the-river-of-the-shawnees": {
+      "links": [
+        "james-robertson",
+        "jean-du-charleville",
+        "peter-chartier",
+        "thomas-walker",
+        "jacques-marquette",
+        "william-augustus-duke-of-cumberland"
+      ],
+      "portraits": [
+        "james-robertson",
+        "jean-du-charleville",
+        "peter-chartier",
+        "thomas-walker",
+        "jacques-marquette",
+        "william-augustus-duke-of-cumberland"
+      ],
+      "aliases": {
+        "jacques-marquette": "Marquette",
+        "william-augustus-duke-of-cumberland": "the Duke of Cumberland"
+      }
     }
   }
 }
