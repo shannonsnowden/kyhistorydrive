@@ -30,6 +30,9 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
+      - name: Check story overrides
+        run: node scripts/apply-story-overrides.mjs --check
+
       - name: Initialize CodeQL
         uses: github/codeql-action/init@v4
         with:
