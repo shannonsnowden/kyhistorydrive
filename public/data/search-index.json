@@ -2,16 +2,16 @@
   "generatedAt": "2026-12-01T13:53:42.769Z",
   "version": 2,
   "counts": {
-    "places": 2976,
+    "places": 2975,
     "stories": 281,
-    "total": 3257,
+    "total": 3256,
     "byLayer": {
       "markers": 1921,
       "history": 231,
       "museums": 94,
       "national": 36,
       "war": 50,
-      "locals": 276,
+      "locals": 275,
       "bridges": 11,
       "industry": 97,
       "newspapers": 121,
@@ -36650,21 +36650,6 @@
       "lat": 38.234,
       "lon": -85.719,
       "shareId": "dragon-kings-daughter",
-      "layerIds": [
-        "locals"
-      ]
-    },
-    {
-      "id": "place:milkwood",
-      "type": "place",
-      "layerId": "locals",
-      "layerLabel": "Good Eats",
-      "title": "MilkWood",
-      "text": "MilkWood Edward Lee's downtown Appalachian-Southern independent—Louisville chef destination. Louisville Jefferson 316 W Main St, Louisville, KY 40202 Good Eats",
-      "snippet": "Edward Lee's downtown Appalachian-Southern independent—Louisville chef destination.",
-      "lat": 38.2562721,
-      "lon": -85.7557613,
-      "shareId": "milkwood",
       "layerIds": [
         "locals"
       ]
