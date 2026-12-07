@@ -958,11 +958,11 @@
     "longitude": -86.5666914,
     "founded_year": 1859,
     "history": "Rare octagonal antebellum house museum interpreting Civil War-era southern Kentucky life and architecture. Period rooms and grounds tours south of Franklin. Distinctive house-museum stop for travelers between Bowling Green and Nashville.",
-    "website": "https://en.wikipedia.org/wiki/Octagon_Hall",
+    "website": "https://grokipedia.com/page/octagon_hall",
     "museum_type": "house",
     "geocode_source": "photon",
     "sources": [
-      "https://en.wikipedia.org/wiki/Octagon_Hall",
+      "https://grokipedia.com/page/octagon_hall",
       "https://en.wikipedia.org/wiki/List_of_museums_in_Kentucky"
     ]
   },
@@ -981,7 +981,7 @@
     "geocode_source": "manual",
     "sources": [
       "https://bigsandyheritage.com/",
-      "https://en.wikipedia.org/wiki/Big_Sandy_Heritage_Center"
+      "https://grokipedia.com/page/big_sandy_heritage_center"
     ]
   },
   {
@@ -1470,7 +1470,7 @@
     "museum_type": "heritage",
     "geocode_source": "manual",
     "sources": [
-      "https://en.wikipedia.org/wiki/Mountain_Homeplace"
+      "https://grokipedia.com/page/mountain_homeplace"
     ]
   },
   {
@@ -1517,11 +1517,11 @@
     "longitude": -84.5290688,
     "founded_year": 2005,
     "history": "Museum interpreting Northern Kentucky and Cincinnati Civil War defenses on Battery Hooper, including earthworks and regional home-front stories.",
-    "website": "https://en.wikipedia.org/wiki/James_A._Ramage_Civil_War_Museum",
+    "website": "https://grokipedia.com/page/james_a._ramage_civil_war_museum",
     "museum_type": "military",
     "geocode_source": "photon",
     "sources": [
-      "https://en.wikipedia.org/wiki/James_A._Ramage_Civil_War_Museum"
+      "https://grokipedia.com/page/james_a._ramage_civil_war_museum"
     ]
   },
   {

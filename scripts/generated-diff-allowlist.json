@@ -1,5 +1,5 @@
 {
-  "note": "Monday 2026-11-23 link audit allowlists the John Hardin and Pound Gap stories plus the History pins whose website moved to Grokipedia (McGary's Station, Levi Todd / Ellerslie, John Hardin's Pleasant Run, Pound Gap). Approvals 111. Keeps Adena P2 story files from #379 and adds Mississippian + Fort Ancient culture-hero patterns and story files. Archaic P3 adds the five Green River Archaic photo-hero slugs. Rice Wave 3 adds the eight body slugs so rebuilt prose counts and search text stay in sync. Rice Wave 4 adds the next eight body slugs the same way. Rice Wave 5 adds the next eight body slugs the same way. Rice Wave 6 adds the next eight body slugs the same way. Rice Wave 7 adds the last two body slugs the same way. Approvals 108 held. Earlier housekeeping patterns stay so unrelated generated rows are unchanged. Oct 31 closed Good Eats removals allow the four place rows to drop and the search-index counts object to follow. Soft pack #413 adds Mount Sterling and Treaty of Greenville so those link-audit edits are not treated as generated-diff noise. Monday 2026-11-16 link audit allowlists Hartford, Jacob Spears, and Treaty of Fort McIntosh, plus eight story files already different from origin/v2 on main (Cane Ridge, Carrollton, Chickamauga, Cornstalk, Hugh McGary, Jacob Beam, Little Turtle, Mingo camps). Soft pack retire Dee Felice allows place:dee-felice-covington to drop (counts already allowlisted). Nov 17 drift-source fix allowlists the Bryan Station story summary and the bryans-station-siege-1782 History pin text. Nov 27 pack adds its five slugs, five History pin ids and eight people ids. Dec 1 pack adds its five slugs, four History pin ids and twelve people ids. Dec 4 pack adds its five slugs and four History pin ids.",
+  "note": "Monday 2026-11-23 link audit allowlists the John Hardin and Pound Gap stories plus the History pins whose website moved to Grokipedia (McGary's Station, Levi Todd / Ellerslie, John Hardin's Pleasant Run, Pound Gap). Approvals 111. Keeps Adena P2 story files from #379 and adds Mississippian + Fort Ancient culture-hero patterns and story files. Archaic P3 adds the five Green River Archaic photo-hero slugs. Rice Wave 3 adds the eight body slugs so rebuilt prose counts and search text stay in sync. Rice Wave 4 adds the next eight body slugs the same way. Rice Wave 5 adds the next eight body slugs the same way. Rice Wave 6 adds the next eight body slugs the same way. Rice Wave 7 adds the last two body slugs the same way. Approvals 108 held. Earlier housekeeping patterns stay so unrelated generated rows are unchanged. Oct 31 closed Good Eats removals allow the four place rows to drop and the search-index counts object to follow. Soft pack #413 adds Mount Sterling and Treaty of Greenville so those link-audit edits are not treated as generated-diff noise. Monday 2026-11-16 link audit allowlists Hartford, Jacob Spears, and Treaty of Fort McIntosh, plus eight story files already different from origin/v2 on main (Cane Ridge, Carrollton, Chickamauga, Cornstalk, Hugh McGary, Jacob Beam, Little Turtle, Mingo camps). Soft pack retire Dee Felice allows place:dee-felice-covington to drop (counts already allowlisted). Nov 17 drift-source fix allowlists the Bryan Station story summary and the bryans-station-siege-1782 History pin text. Nov 27 pack adds its five slugs, five History pin ids and eight people ids. Dec 1 pack adds its five slugs, four History pin ids and twelve people ids. Monday 2026-12-07 link audit allowlists the L&N story and the pins whose website or history text changed (Grokipedia swaps, the L&N history page, and the Snowden pension URL). Dec 4 pack adds its five slugs and four History pin ids. MilkWood removal allowlists place:milkwood so that Good Eats pin can drop (counts already allowlisted).",
   "patterns": [
     "sweet-lick-knob-fort-ancient-gathering-place",
     "sweet-lick-knob-fort-ancient-estill",
@@ -54,6 +54,7 @@
     "place:chez-nora-covington",
     "place:harvest-louisville",
     "place:dee-felice-covington",
+    "place:milkwood",
     "counts",
     "prestonsburg-first-seat-on-the-big-sandy",
     "prestonsburg-founding-floyd-1797-1818",
@@ -311,7 +312,26 @@
     "old-mulkey-meetinghouse-1804",
     "old-mulkey-meetinghouse-monroe-1804-1856",
     "martins-station-egushawa-odawa-1780",
-    "russellville-from-big-boiling-spring-to-county-seat"
+    "russellville-from-big-boiling-spring-to-county-seat",
+    "maj-joseph-bowman-harrodsburg",
+    "john-finley-eskippakithiki-trader",
+    "craigs-station-travelling-church-gilberts-creek",
+    "louisville-nashville-railroad-main-line-1850-1859",
+    "louisville-portland-canal-1826-1830",
+    "owingsville-bath-1795-1811",
+    "long-run-baptist-cemetery",
+    "big-sandy-milling-company",
+    "octagon-hall-museum",
+    "big-sandy-heritage-center",
+    "mountain-homeplace",
+    "james-ramage-civil-war-museum",
+    "wendover-frontier-nursing",
+    "jenny-wiley-state-resort-park",
+    "lincoln-homestead-state-park",
+    "painted-stone-long-run",
+    "lebanon-civil-war",
+    "paducah-battle-tilghman",
+    "louisville-nashville-railroad-opens-the-interior"
   ],
   "storyFiles": [
     "sweet-lick-knob-fort-ancient-gathering-place.json",
@@ -404,6 +424,7 @@
     "burlington-boone-county-seat.json",
     "capt-robert-johnson-and-big-crossing-station.json",
     "john-bradford-and-the-kentucke-gazette.json",
-    "old-mulkey-meetinghouse-1804.json"
+    "old-mulkey-meetinghouse-1804.json",
+    "louisville-nashville-railroad-opens-the-interior.json"
   ]
 }

@@ -2980,28 +2980,6 @@
     "geocode_source": "manual"
   },
   {
-    "id": "milkwood",
-    "name": "MilkWood",
-    "city": "Louisville",
-    "county": "Jefferson",
-    "address": "316 W Main St, Louisville, KY 40202",
-    "latitude": 38.2562721,
-    "longitude": -85.7557613,
-    "category": "restaurant",
-    "cuisine_or_type": "Appalachian Southern",
-    "history": "Edward Lee's downtown Appalachian-Southern independent\u2014Louisville chef destination.",
-    "website": "https://www.milkwoodrestaurant.com/",
-    "sources": [
-      "https://www.milkwoodrestaurant.com/"
-    ],
-    "yelp_rating": null,
-    "google_rating": 4.4,
-    "combined_rating": 4.4,
-    "rating_note": "Google only",
-    "review_count_approx": 700,
-    "geocode_source": "photon"
-  },
-  {
     "id": "fat-lamb",
     "name": "The Fat Lamb",
     "city": "Louisville",
