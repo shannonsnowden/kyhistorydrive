@@ -379,13 +379,7 @@
       "lat": 38.0733,
       "lon": -83.9511,
       "mapConfidence": "fuzzy",
-      "matchedPlace": "Gaitskill Mound",
-      "photo": {
-        "image_url": "/content/photos/stories/figures/culture-adena__ai-v1-1280.jpg",
-        "title": "AI illustration: Adena people near a conical burial mound; reconstructed from archaeological evidence",
-        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "license": "Original AI illustration"
-      }
+      "matchedPlace": "Gaitskill Mound"
     },
     {
       "slug": "lost-john-the-miner-under-the-boulder-in-mammoth-cave",
