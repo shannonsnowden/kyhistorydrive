@@ -2846,12 +2846,18 @@
           "id": "hugh-mcgary",
           "name": "Hugh McGary",
           "href": "/stories/hugh-mcgary-the-blue-licks-hothead/"
+        },
+        {
+          "id": "ebenezer-denny",
+          "name": "Ebenezer Denny",
+          "href": "/people/#ebenezer-denny"
         }
       ],
       "portraits": [
         "george-rogers-clark",
         "benjamin-logan",
-        "hugh-mcgary"
+        "hugh-mcgary",
+        "ebenezer-denny"
       ]
     },
     "mosopelea-ofo-the-ohio-valley": {
@@ -3254,6 +3260,11 @@
           "href": "/stories/george-rogers-clark/"
         },
         {
+          "id": "richard-butler",
+          "name": "Richard Butler",
+          "href": "/people/#richard-butler"
+        },
+        {
           "id": "william-hubbell",
           "name": "William Hubbell",
           "href": "/people/#william-hubbell"
@@ -3261,7 +3272,8 @@
       ],
       "portraits": [
         "george-rogers-clark",
-        "william-hubbell"
+        "william-hubbell",
+        "richard-butler"
       ]
     },
     "treaty-of-fort-stanwix-1768": {
@@ -4604,6 +4616,109 @@
         "peter-chartier",
         "thomas-walker",
         "william-augustus-duke-of-cumberland"
+      ]
+    },
+    "bourbon-series-the-ripys-of-tyrone": {
+      "links": [],
+      "portraits": []
+    },
+    "irvine-a-river-seat-named-for-an-estills-defeat-survivor": {
+      "links": [
+        {
+          "id": "james-estill",
+          "name": "James Estill",
+          "href": "/people/#james-estill"
+        },
+        {
+          "id": "green-clay",
+          "name": "Gen. Green Clay",
+          "href": "/people/#green-clay"
+        },
+        {
+          "id": "lewis-collins",
+          "name": "Lewis Collins",
+          "href": "/people/#lewis-collins"
+        },
+        {
+          "id": "benjamin-logan",
+          "name": "Benjamin Logan",
+          "href": "/stories/benjamin-logan/"
+        }
+      ],
+      "portraits": [
+        "james-estill",
+        "green-clay",
+        "lewis-collins",
+        "benjamin-logan"
+      ]
+    },
+    "matthew-lyon-the-jailed-congressman-who-built-eddyville": {
+      "links": [
+        {
+          "id": "matthew-lyon",
+          "name": "Matthew Lyon",
+          "href": "/people/#matthew-lyon"
+        },
+        {
+          "id": "thomas-jefferson",
+          "name": "Thomas Jefferson",
+          "href": "/people/#thomas-jefferson"
+        },
+        {
+          "id": "john-adams",
+          "name": "John Adams",
+          "href": "/people/#john-adams"
+        },
+        {
+          "id": "james-monroe",
+          "name": "James Monroe",
+          "href": "/people/#james-monroe"
+        }
+      ],
+      "portraits": [
+        "thomas-jefferson",
+        "john-adams",
+        "james-monroe"
+      ]
+    },
+    "rosenberger-15jf18-late-archaic-camps-in-jefferson-county": {
+      "links": [],
+      "portraits": []
+    },
+    "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed": {
+      "links": [
+        {
+          "id": "george-rogers-clark",
+          "name": "George Rogers Clark",
+          "href": "/stories/george-rogers-clark/"
+        },
+        {
+          "id": "richard-butler",
+          "name": "Richard Butler",
+          "href": "/people/#richard-butler"
+        },
+        {
+          "id": "moluntha",
+          "name": "Moluntha",
+          "href": "/stories/moluntha-and-logans-raid-1786/"
+        },
+        {
+          "id": "ebenezer-denny",
+          "name": "Ebenezer Denny",
+          "href": "/people/#ebenezer-denny"
+        },
+        {
+          "id": "benjamin-logan",
+          "name": "Benjamin Logan",
+          "href": "/stories/benjamin-logan/"
+        }
+      ],
+      "portraits": [
+        "george-rogers-clark",
+        "richard-butler",
+        "moluntha",
+        "ebenezer-denny",
+        "benjamin-logan"
       ]
     }
   }

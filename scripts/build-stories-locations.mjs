@@ -229,6 +229,8 @@ const MANUAL_OVERRIDES = {
   'pontiacs-war-and-the-proclamation-line-of-1763': {},
   // Dec 4 2026: the Shawnee on the Cumberland story is regional (Harlan County headwaters to Smithland mouth; villages near Nashville). Explicit no-place. Do not fuzzy-match Smithland, Cumberland Falls, Pineville or Nashville.
   'when-the-cumberland-was-the-river-of-the-shawnees': {},
+  // Dec 8 2026: Rosenberger (15Jf18) is a protected site with burials. Explicit no-place: no History pin, no county-level point. Do not fuzzy-match Louisville, the Falls or any Jefferson County pin.
+  'rosenberger-15jf18-late-archaic-camps-in-jefferson-county': {},
   // #346: Grokipedia link swaps let fuzzy body matching attach these to Newport / Lower Shawneetown
   // (a protected site). v2 has them unpinned with historyId null; keep that explicitly.
   'covington-at-the-point': {},
@@ -1184,6 +1186,13 @@ Object.assign(NOV6_PIN_NAMES, {
   'hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat': "Hardin's Fort, Hardinsburg",
   'horse-series-longfellow-king-of-the-turf-at-nantura': 'Nantura Farm',
   'kincheloes-station-the-burnt-station-of-1782': "Kincheloe's Station",
+})
+// Dec 8 pins live in story-overrides.json too. Matthew Lyon and Irvine pin their KHS markers; Tyrone is the USGS GNIS point for the ghost town. Fort Finney is out of state (Hamilton County, Ohio), pinned at the 1953 marker like Old Chillicothe. Rosenberger is a protected site and unpinned.
+Object.assign(NOV6_PIN_NAMES, {
+  'matthew-lyon-the-jailed-congressman-who-built-eddyville': 'Matthew Lyon at Old Eddyville',
+  'irvine-a-river-seat-named-for-an-estills-defeat-survivor': 'Irvine, Estill County seat',
+  'bourbon-series-the-ripys-of-tyrone': 'Tyrone and the Ripy distilleries',
+  'treaty-of-fort-finney-1786-the-shawnee-peace-that-failed': 'Fort Finney (Treaty of Fort Finney)',
 })
 for (const [slug, matchName] of Object.entries(NOV6_PIN_NAMES)) {
   const pin = STORY_PIN_OVERRIDES[slug]

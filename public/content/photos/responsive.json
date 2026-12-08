@@ -1135,6 +1135,106 @@
           "w": 1088
         }
       ]
+    },
+    "/content/photos/stories/irvine-a-river-seat-named-for-an-estills-defeat-survivor.jpg": {
+      "sha256": "03f8f46bb8dcdf322212f0abe125312425faf564ea16d0932c13fc25b144514a",
+      "width": 1280,
+      "height": 853,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/irvine-a-river-seat-named-for-an-estills-defeat-survivor-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/irvine-a-river-seat-named-for-an-estills-defeat-survivor-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/irvine-a-river-seat-named-for-an-estills-defeat-survivor-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/irvine-a-river-seat-named-for-an-estills-defeat-survivor-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/bourbon-series-the-ripys-of-tyrone.jpg": {
+      "sha256": "9ac799e9dfef7364183aaedeb51912520706e318376d8f2d01a269409d78481f",
+      "width": 1280,
+      "height": 851,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/bourbon-series-the-ripys-of-tyrone-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/bourbon-series-the-ripys-of-tyrone-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/bourbon-series-the-ripys-of-tyrone-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/bourbon-series-the-ripys-of-tyrone-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/treaty-of-fort-finney-1786-the-shawnee-peace-that-failed.jpg": {
+      "sha256": "eda138dc469d542f8630d7264b28db1fa9f103ac7a57798da418a7cf8c351f5a",
+      "width": 1280,
+      "height": 853,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/treaty-of-fort-finney-1786-the-shawnee-peace-that-failed-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/treaty-of-fort-finney-1786-the-shawnee-peace-that-failed-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/treaty-of-fort-finney-1786-the-shawnee-peace-that-failed-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/treaty-of-fort-finney-1786-the-shawnee-peace-that-failed-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/matthew-lyon-the-jailed-congressman-who-built-eddyville.jpg": {
+      "sha256": "7f439eea13f0ed66b06229b6c7807561982ac3a1063e8ab7510aaeb4216d4c71",
+      "width": 1280,
+      "height": 1044,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/matthew-lyon-the-jailed-congressman-who-built-eddyville-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/matthew-lyon-the-jailed-congressman-who-built-eddyville-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/matthew-lyon-the-jailed-congressman-who-built-eddyville-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/matthew-lyon-the-jailed-congressman-who-built-eddyville-1280.webp",
+          "w": 1280
+        }
+      ]
     }
   }
 }

@@ -190,7 +190,9 @@
         "hugh-mcgary-the-blue-licks-hothead",
         "capt-james-estill-estills-defeat",
         "col-richard-callaway-of-boonesborough",
-        "james-knox"
+        "james-knox",
+        "irvine-a-river-seat-named-for-an-estills-defeat-survivor",
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed"
       ],
       "sourceFile": null
     },
@@ -251,7 +253,8 @@
         "william-whitley-sportsmans-hill",
         "isaac-ruddell-and-the-guns-at-ruddells-station",
         "fort-jefferson-clarks-fort-on-chickasaw-ground",
-        "isaac-hite-of-cave-spring"
+        "isaac-hite-of-cave-spring",
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed"
       ],
       "sourceFile": null
     },
@@ -1284,7 +1287,8 @@
       "stories": [
         "hugh-mcgary-the-blue-licks-hothead",
         "nonhelema",
-        "moluntha-and-logans-raid-1786"
+        "moluntha-and-logans-raid-1786",
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed"
       ],
       "sourceFile": null
     },
@@ -1547,7 +1551,8 @@
       "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
-        "capt-james-estill-estills-defeat"
+        "capt-james-estill-estills-defeat",
+        "irvine-a-river-seat-named-for-an-estills-defeat-survivor"
       ],
       "sourceFile": null
     },
@@ -1782,7 +1787,8 @@
         "thomas-walker-and-cumberland-gap",
         "fort-jefferson-clarks-fort-on-chickasaw-ground",
         "john-breckinridge-of-cabells-dale",
-        "black-hoof-the-shawnee-warrior-who-chose-peace"
+        "black-hoof-the-shawnee-warrior-who-chose-peace",
+        "matthew-lyon-the-jailed-congressman-who-built-eddyville"
       ],
       "sourceFile": "Official Presidential portrait of Thomas Jefferson (by Rembrandt Peale, 1800).jpg"
     },
@@ -5610,7 +5616,8 @@
       "license": "Public domain",
       "licenseUrl": null,
       "stories": [
-        "gen-green-clay-the-surveyor-who-built-clermont"
+        "gen-green-clay-the-surveyor-who-built-clermont",
+        "irvine-a-river-seat-named-for-an-estills-defeat-survivor"
       ],
       "sourceFile": null
     },
@@ -6500,7 +6507,8 @@
       "licenseUrl": null,
       "stories": [
         "frankfort-franks-ford-becomes-the-capital",
-        "capt-thomas-bullitts-1773-survey-party"
+        "capt-thomas-bullitts-1773-survey-party",
+        "irvine-a-river-seat-named-for-an-estills-defeat-survivor"
       ],
       "sourceFile": null
     },
@@ -7270,6 +7278,94 @@
         "kincheloes-station-the-burnt-station-of-1782"
       ],
       "sourceFile": null
+    },
+    {
+      "id": "matthew-lyon",
+      "name": "Matthew Lyon",
+      "dates": "1749–1822",
+      "image": {
+        "webp": "/people/portraits/matthew-lyon-512.webp",
+        "jpg": "/people/portraits/matthew-lyon-512.jpg"
+      },
+      "credit": "Billmckern · photo of the 1945 Vermont State House portrait · CC BY-SA 4.0 · via Wikimedia Commons",
+      "ai": false,
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "stories": [
+        "matthew-lyon-the-jailed-congressman-who-built-eddyville"
+      ],
+      "sourceFile": "Matthew Lyon (Vermont Congressman) 2.jpg"
+    },
+    {
+      "id": "john-adams",
+      "name": "John Adams",
+      "dates": "1735–1826",
+      "image": {
+        "webp": "/people/portraits/john-adams-512.webp",
+        "jpg": "/people/portraits/john-adams-512.jpg"
+      },
+      "credit": "Gilbert Stuart, c. 1800–1815 · National Gallery of Art · CC0 · via Wikimedia Commons",
+      "ai": false,
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "stories": [
+        "matthew-lyon-the-jailed-congressman-who-built-eddyville"
+      ],
+      "sourceFile": "Gilbert Stuart, John Adams, c. 1800-1815, NGA 42933 (cropped).jpg"
+    },
+    {
+      "id": "james-monroe",
+      "name": "James Monroe",
+      "dates": "1758–1831",
+      "image": {
+        "webp": "/people/portraits/james-monroe-512.webp",
+        "jpg": "/people/portraits/james-monroe-512.jpg"
+      },
+      "credit": "Samuel F. B. Morse, c. 1819 · White House Historical Association · public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "matthew-lyon-the-jailed-congressman-who-built-eddyville",
+        "chickasaw-hunting-grounds"
+      ],
+      "sourceFile": "James Monroe White House portrait 1819 (cropped)(2).jpg"
+    },
+    {
+      "id": "richard-butler",
+      "name": "Richard Butler",
+      "dates": "1743–1791",
+      "image": {
+        "webp": "/people/portraits/richard-butler-512.webp",
+        "jpg": "/people/portraits/richard-butler-512.jpg"
+      },
+      "credit": "John Trumbull, 1790 · public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed",
+        "treaty-of-fort-mcintosh-1785"
+      ],
+      "sourceFile": "Richard butler.jpg"
+    },
+    {
+      "id": "ebenezer-denny",
+      "name": "Ebenezer Denny",
+      "dates": "1761–1822",
+      "image": {
+        "webp": "/people/portraits/ebenezer-denny-512.webp",
+        "jpg": "/people/portraits/ebenezer-denny-512.jpg"
+      },
+      "credit": "Unknown artist, late 18th century · public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed",
+        "moluntha-and-logans-raid-1786"
+      ],
+      "sourceFile": "Ebenezer Denny.jpg"
     }
   ],
   "storySubjects": {
@@ -7349,6 +7445,7 @@
     "peter-cartwright-the-backwoods-preacher-from-logan-county": "peter-cartwright",
     "jacob-beam-on-hardin-creek": "jacob-beam",
     "smithland-zachariah-coxs-town-on-the-cumberland": "zachariah-cox",
+    "matthew-lyon-the-jailed-congressman-who-built-eddyville": "matthew-lyon",
     "campbellsville-from-buckhorn-creek-to-county-seat": "andrew-campbell",
     "tecumseh-falls-at-the-thames-oct-5-1813": "tecumseh",
     "catherine-spears-carpenter-1818-casey-county-sweet-mash-and-sour-mash-recipes": "catherine-spears-carpenter",

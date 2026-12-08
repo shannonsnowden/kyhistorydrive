@@ -4,8 +4,8 @@
     "exact": 12,
     "fuzzy": 48,
     "county": 4,
-    "override": 171,
-    "none": 46
+    "override": 175,
+    "none": 47
   },
   "locations": {
     "carlston-annis-shell-mound": {
@@ -47,6 +47,14 @@
       "mapConfidence": "fuzzy",
       "matchedPlace": "Read Shell Midden (15Bt10)",
       "historyId": "read-shell-midden-15bt10"
+    },
+    "rosenberger-15jf18-late-archaic-camps-in-jefferson-county": {
+      "slug": "rosenberger-15jf18-late-archaic-camps-in-jefferson-county",
+      "lat": null,
+      "lon": null,
+      "mapConfidence": null,
+      "matchedPlace": null,
+      "historyId": null
     },
     "ward-site-15mcl11-mclean-county": {
       "slug": "ward-site-15mcl11-mclean-county",
@@ -1214,6 +1222,14 @@
       "matchedPlace": "Henderson / Red Banks",
       "historyId": "henderson-founding-red-banks"
     },
+    "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed": {
+      "slug": "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed",
+      "lat": 39.11855,
+      "lon": -84.80437,
+      "mapConfidence": "override",
+      "matchedPlace": "Fort Finney (Treaty of Fort Finney)",
+      "historyId": "fort-finney-hamilton-ohio-1785-1786"
+    },
     "treaty-of-fort-mcintosh-1785": {
       "slug": "treaty-of-fort-mcintosh-1785",
       "lat": null,
@@ -1550,6 +1566,14 @@
       "matchedPlace": "Carlisle courthouse square (Nicholas County seat since 1816)",
       "historyId": "carlisle-courthouse-square-nicholas-1799-1816"
     },
+    "matthew-lyon-the-jailed-congressman-who-built-eddyville": {
+      "slug": "matthew-lyon-the-jailed-congressman-who-built-eddyville",
+      "lat": 37.0463833,
+      "lon": -88.0692833,
+      "mapConfidence": "override",
+      "matchedPlace": "Matthew Lyon at Old Eddyville",
+      "historyId": "matthew-lyon-old-eddyville-lyon-1799-1833"
+    },
     "taylorsville-on-brashears-creek": {
       "slug": "taylorsville-on-brashears-creek",
       "lat": 38.0317,
@@ -1629,6 +1653,14 @@
       "mapConfidence": "exact",
       "matchedPlace": "Great Saltpetre Cave",
       "historyId": "great-saltpetre-cave"
+    },
+    "irvine-a-river-seat-named-for-an-estills-defeat-survivor": {
+      "slug": "irvine-a-river-seat-named-for-an-estills-defeat-survivor",
+      "lat": 37.7005,
+      "lon": -83.97515,
+      "mapConfidence": "override",
+      "matchedPlace": "Irvine, Estill County seat",
+      "historyId": "irvine-estill-1812-1849"
     },
     "mammoth-cave-saltpeter": {
       "slug": "mammoth-cave-saltpeter",
@@ -2180,6 +2212,14 @@
         "bernheim-bros-paducah-mccracken-1868-1888",
         "bernheim-forest-bullitt-1928-1945"
       ]
+    },
+    "bourbon-series-the-ripys-of-tyrone": {
+      "slug": "bourbon-series-the-ripys-of-tyrone",
+      "lat": 38.03278,
+      "lon": -84.83639,
+      "mapConfidence": "override",
+      "matchedPlace": "Tyrone and the Ripy distilleries",
+      "historyId": "tyrone-ripy-distilleries-anderson-1868-1920"
     },
     "black-hoof-the-shawnee-warrior-who-chose-peace": {
       "slug": "black-hoof-the-shawnee-warrior-who-chose-peace",
