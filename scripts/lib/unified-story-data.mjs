@@ -741,8 +741,8 @@ export function renderWhereItHappenedCard(story, matchedMarkers = [], variant = 
 
   const latStr = geo.lat.toFixed(geo.decimals)
   const lonStr = geo.lon.toFixed(geo.decimals)
-  // Editor 10/24 (#345): no Find photos ↗ (Historypin) link for protected sites.
-  const historypinHref = `https://www.historypin.org/en/explore/geo/${latStr},${lonStr},13/`
+  // Editor 12/08: no Find photos ↗ (Historypin) link. Historypin's relaunch retired /en/explore/geo/
+  // (every such URL now returns 404) and the new pin map has no deep link to a point.
   const approxAttr = geo.protectedStory ? ' data-approximate="true"' : ''
 
   const svgMarkup = `<svg class="usp-map-svg" viewBox="${vx.toFixed(1)} ${vy.toFixed(1)} ${vw.toFixed(1)} ${vh.toFixed(1)}" role="img" aria-label="${escapeHtml(mapAlt)}">
@@ -764,7 +764,6 @@ export function renderWhereItHappenedCard(story, matchedMarkers = [], variant = 
       </div>
       <div class="usp-map-inline-actions">
         <a class="usp-btn" data-story-map href="${escapeHtml(mapHref)}">Open on map →</a>
-        ${geo.protectedStory ? '' : `<a class="usp-btn usp-btn-ghost" href="${escapeHtml(historypinHref)}" target="_blank" rel="noopener noreferrer">Find photos ↗</a>`}
       </div>
     </section>`
   }
@@ -785,7 +784,6 @@ export function renderWhereItHappenedCard(story, matchedMarkers = [], variant = 
     <div class="usp-railmap-foot">
       <a class="usp-railmap-open" data-story-map href="${escapeHtml(mapHref)}">Open on map →</a>
       ${dirsHtml}
-      ${geo.protectedStory ? '' : `<a class="usp-railmap-photos" href="${escapeHtml(historypinHref)}" target="_blank" rel="noopener noreferrer">Find photos ↗</a>`}
     </div>
   </section>`
 }
