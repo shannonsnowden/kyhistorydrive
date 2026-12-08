@@ -1136,6 +1136,11 @@
           "id": "andrew-jackson",
           "name": "Andrew Jackson",
           "href": "/people/#andrew-jackson"
+        },
+        {
+          "id": "james-monroe",
+          "name": "James Monroe",
+          "href": "/people/#james-monroe"
         }
       ],
       "portraits": []

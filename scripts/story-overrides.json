@@ -1422,6 +1422,7 @@
     "lon": -84.83639,
     "yearStart": 1868,
     "yearEnd": 1972,
+    "yearsStoryOnly": true,
     "county": "Anderson"
   },
   "rosenberger-15jf18-late-archaic-camps-in-jefferson-county": {
@@ -1439,7 +1440,7 @@
     "lon": -84.80437,
     "yearStart": 1785,
     "yearEnd": 1786,
-    "county": ""
+    "county": "Hamilton County, Ohio"
   }
   }
 }
