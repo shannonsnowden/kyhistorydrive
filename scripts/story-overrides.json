@@ -1393,6 +1393,54 @@
     "yearStart": 1670,
     "yearEnd": 1750,
     "county": ""
+  },
+  "matthew-lyon-the-jailed-congressman-who-built-eddyville": {
+    "reason": "Pin KHS marker #130 (Matthew Lyon Grave), Eddyville Cemetery, Overlook Dr., .6 mi. off KY 730, Old Eddyville, Lyon County. Years 1799 (Lyon's Vermont settlers arrive)–1833 (reburial at Eddyville). County Lyon.",
+    "date": "2026-12-08",
+    "historyId": "matthew-lyon-old-eddyville-lyon-1799-1833",
+    "lat": 37.0463833,
+    "lon": -88.0692833,
+    "yearStart": 1799,
+    "yearEnd": 1833,
+    "county": "Lyon"
+  },
+  "irvine-a-river-seat-named-for-an-estills-defeat-survivor": {
+    "reason": "Pin KHS marker #199 (Irvine), courthouse lawn, Irvine, Estill County. Years 1812 (Green Clay sets aside the town)–1849 (incorporation). County Estill.",
+    "date": "2026-12-08",
+    "historyId": "irvine-estill-1812-1849",
+    "lat": 37.7005,
+    "lon": -83.97515,
+    "yearStart": 1812,
+    "yearEnd": 1849,
+    "county": "Estill"
+  },
+  "bourbon-series-the-ripys-of-tyrone": {
+    "reason": "Bourbon series. Tyrone, the Ripy distilling community on the Kentucky River east of Lawrenceburg: USGS GNIS 505753 (38.03278, -84.83639, via Wikipedia). No marker. Pin years 1868 (Walker, Martin and Co.)–1920 (Prohibition); story years run to 1972 (Austin Nichols buys the plant). County Anderson.",
+    "date": "2026-12-08",
+    "historyId": "tyrone-ripy-distilleries-anderson-1868-1920",
+    "lat": 38.03278,
+    "lon": -84.83639,
+    "yearStart": 1868,
+    "yearEnd": 1972,
+    "yearsStoryOnly": true,
+    "county": "Anderson"
+  },
+  "rosenberger-15jf18-late-archaic-camps-in-jefferson-county": {
+    "reason": "Dec 8 2026: protected archaeological site with burials; unpinned. No History pin and no county-level point: the site is preserved on a public historic property, so pinning or naming that property would locate the site. Years: Late Archaic occupation (-3000 to -1000), not the 1970s excavation. County Jefferson.",
+    "date": "2026-12-08",
+    "yearStart": -3000,
+    "yearEnd": -1000,
+    "county": "Jefferson"
+  },
+  "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed": {
+    "reason": "Out-of-state pin, like Col. John Bowman at Old Chillicothe: the 1953 Fort Finney marker (HMDB 78630) at Gate #1 of the Miami Fort Generating Station, Brower Rd. near North Bend, Hamilton County, Ohio (39.11855, -84.80437). The fort site is the plant coal yard. Years 1785 (fort built)–1786 (treaty). County blank (Ohio).",
+    "date": "2026-12-08",
+    "historyId": "fort-finney-hamilton-ohio-1785-1786",
+    "lat": 39.11855,
+    "lon": -84.80437,
+    "yearStart": 1785,
+    "yearEnd": 1786,
+    "county": "Hamilton County, Ohio"
   }
   }
 }

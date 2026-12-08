@@ -194,6 +194,20 @@
         "fit": "contain"
       }
     },
+    "bourbon-series-the-ripys-of-tyrone": {
+      "slug": "bourbon-series-the-ripys-of-tyrone",
+      "historyId": "tyrone-ripy-distilleries-anderson-1868-1920",
+      "photo": {
+        "image_url": "/content/photos/stories/bourbon-series-the-ripys-of-tyrone.jpg",
+        "title": "The T. B. Ripy House on Main Street in Lawrenceburg, completed in 1888",
+        "source_url": "https://commons.wikimedia.org/wiki/File:T.B._Ripy_House.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2014,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      }
+    },
     "bowling-green-takes-shape-on-the-barren-1798": {
       "slug": "bowling-green-takes-shape-on-the-barren-1798",
       "historyId": "bowling-green-founding-bolin-green-1798",
@@ -1043,6 +1057,20 @@
         "artwork": "print"
       }
     },
+    "irvine-a-river-seat-named-for-an-estills-defeat-survivor": {
+      "slug": "irvine-a-river-seat-named-for-an-estills-defeat-survivor",
+      "historyId": "irvine-estill-1812-1849",
+      "photo": {
+        "image_url": "/content/photos/stories/irvine-a-river-seat-named-for-an-estills-defeat-survivor.jpg",
+        "title": "Downtown Irvine, the Estill County seat, in 2023",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Irvine,_Kentucky.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Quintin Soloviev · Wikimedia Commons · CC BY 4.0",
+        "year": 2023,
+        "credit": "Quintin Soloviev",
+        "license": "CC BY 4.0"
+      }
+    },
     "isaac-ruddell-and-the-guns-at-ruddells-station": {
       "slug": "isaac-ruddell-and-the-guns-at-ruddells-station",
       "historyId": "ruddells-station-harrison-county",
@@ -1492,6 +1520,21 @@
         "year": null
       }
     },
+    "matthew-lyon-the-jailed-congressman-who-built-eddyville": {
+      "slug": "matthew-lyon-the-jailed-congressman-who-built-eddyville",
+      "historyId": "matthew-lyon-old-eddyville-lyon-1799-1833",
+      "photo": {
+        "image_url": "/content/photos/stories/matthew-lyon-the-jailed-congressman-who-built-eddyville.jpg",
+        "title": "\"Congressional Pugilists,\" a 1798 cartoon of Roger Griswold's cane attack on Matthew Lyon, who fights back with fire tongs, in Congress Hall, Philadelphia",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Congressional_pugilists_LCCN2008661719.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Unknown artist, 1798 · Library of Congress via Wikimedia Commons · public domain",
+        "year": 1798,
+        "credit": "Unknown artist",
+        "license": "Public domain",
+        "artwork": "engraving"
+      }
+    },
     "mcafee-station-on-the-salt-river": {
       "slug": "mcafee-station-on-the-salt-river",
       "historyId": "mcafee-station-salt-river-mercer-1773-1785",
@@ -1891,6 +1934,17 @@
         "year": 2010
       }
     },
+    "rosenberger-15jf18-late-archaic-camps-in-jefferson-county": {
+      "slug": "rosenberger-15jf18-late-archaic-camps-in-jefferson-county",
+      "historyId": null,
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-cold-oak-late-archaic__ai-v1-1280.jpg",
+        "title": "AI illustration: Late Archaic people in Kentucky storing seed and nuts, reconstructed from archaeological evidence for an eastern Kentucky rockshelter; not a view of Rosenberger. No known likeness exists.",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
     "rowlandton-mound-site-15mcn3": {
       "slug": "rowlandton-mound-site-15mcn3",
       "historyId": "rowlandton-mound-site-15mcn3-mccracken",
@@ -2205,6 +2259,20 @@
         "credit": "Aesopposea",
         "license": "CC BY-SA 3.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed": {
+      "slug": "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed",
+      "historyId": "fort-finney-hamilton-ohio-1785-1786",
+      "photo": {
+        "image_url": "/content/photos/stories/treaty-of-fort-finney-1786-the-shawnee-peace-that-failed.jpg",
+        "title": "Flannery Island at the mouth of the Great Miami River on the Ohio, seen in 2013 from the Carroll Cropper Bridge. Fort Finney stood near this confluence in 1785 and 1786.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flannery_Island_at_Ohio-Miami_confluence.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2013,
+        "credit": "Nyttend",
+        "license": "Public domain"
       }
     },
     "treaty-of-fort-mcintosh-1785": {
@@ -2939,6 +3007,49 @@
         "license": "Original AI illustration"
       }
     },
+    "fort-finney-hamilton-ohio-1785-1786": {
+      "slug": "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed",
+      "historyId": "fort-finney-hamilton-ohio-1785-1786",
+      "photo": {
+        "image_url": "/content/photos/stories/treaty-of-fort-finney-1786-the-shawnee-peace-that-failed.jpg",
+        "title": "Flannery Island at the mouth of the Great Miami River on the Ohio, seen in 2013 from the Carroll Cropper Bridge. Fort Finney stood near this confluence in 1785 and 1786.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flannery_Island_at_Ohio-Miami_confluence.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2013,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      }
+    },
+    "irvine-estill-1812-1849": {
+      "slug": "irvine-a-river-seat-named-for-an-estills-defeat-survivor",
+      "historyId": "irvine-estill-1812-1849",
+      "photo": {
+        "image_url": "/content/photos/stories/irvine-a-river-seat-named-for-an-estills-defeat-survivor.jpg",
+        "title": "Downtown Irvine, the Estill County seat, in 2023",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Irvine,_Kentucky.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Quintin Soloviev · Wikimedia Commons · CC BY 4.0",
+        "year": 2023,
+        "credit": "Quintin Soloviev",
+        "license": "CC BY 4.0"
+      }
+    },
+    "matthew-lyon-old-eddyville-lyon-1799-1833": {
+      "slug": "matthew-lyon-the-jailed-congressman-who-built-eddyville",
+      "historyId": "matthew-lyon-old-eddyville-lyon-1799-1833",
+      "photo": {
+        "image_url": "/content/photos/stories/matthew-lyon-the-jailed-congressman-who-built-eddyville.jpg",
+        "title": "\"Congressional Pugilists,\" a 1798 cartoon of Roger Griswold's cane attack on Matthew Lyon, who fights back with fire tongs, in Congress Hall, Philadelphia",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Congressional_pugilists_LCCN2008661719.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Unknown artist, 1798 · Library of Congress via Wikimedia Commons · public domain",
+        "year": 1798,
+        "credit": "Unknown artist",
+        "license": "Public domain",
+        "artwork": "engraving"
+      }
+    },
     "oxmoor-jefferson-1787-1816": {
       "slug": "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
       "historyId": "oxmoor-jefferson-1787-1816",
@@ -3038,6 +3149,20 @@
         "title": "Green River Archaic people (reconstruction)",
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
+      }
+    },
+    "tyrone-ripy-distilleries-anderson-1868-1920": {
+      "slug": "bourbon-series-the-ripys-of-tyrone",
+      "historyId": "tyrone-ripy-distilleries-anderson-1868-1920",
+      "photo": {
+        "image_url": "/content/photos/stories/bourbon-series-the-ripys-of-tyrone.jpg",
+        "title": "The T. B. Ripy House on Main Street in Lawrenceburg, completed in 1888",
+        "source_url": "https://commons.wikimedia.org/wiki/File:T.B._Ripy_House.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2014,
+        "credit": "Nyttend",
+        "license": "Public domain"
       }
     },
     "ward-site-15mcl11-mclean-county-late-archaic": {

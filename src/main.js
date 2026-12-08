@@ -3457,7 +3457,7 @@ function countyLabel(county, long = false) {
   const raw = String(county || '').trim()
   if (!raw) return ''
   const c = COUNTY_DISPLAY[raw] || raw
-  if (c.includes(',')) return c
+  if (c.includes(',') || /counties$/i.test(c)) return c
   return long ? `${c} County` : `${c} Co.`
 }
 

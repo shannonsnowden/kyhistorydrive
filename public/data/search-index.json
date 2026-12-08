@@ -2,12 +2,12 @@
   "generatedAt": "2026-12-01T13:53:42.769Z",
   "version": 2,
   "counts": {
-    "places": 2975,
-    "stories": 281,
-    "total": 3256,
+    "places": 2979,
+    "stories": 286,
+    "total": 3265,
     "byLayer": {
       "markers": 1921,
-      "history": 231,
+      "history": 235,
       "museums": 94,
       "national": 36,
       "war": 50,
@@ -32308,6 +32308,66 @@
       ]
     },
     {
+      "id": "place:matthew-lyon-old-eddyville-lyon-1799-1833",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Matthew Lyon at Old Eddyville",
+      "text": "Matthew Lyon at Old Eddyville Matthew Lyon, the Vermont congressman jailed under the Sedition Act in 1798, led a party of Vermont settlers to David Walker's new town of Eddyville on the Cumberland in the fall of 1799 and brought the rest of his family in 1801. He built an ox-powered paper mill and a distillery, went to the Kentucky House in 1802 and served Kentucky in Congress from 1803 to 1811. He died in Arkansas Territory in 1822 and was reburied in the Eddyville Cemetery in 1833. Lyon County is named for his son Chittenden Lyon. The pin marks the state marker at his grave. The marker gives his dates as 1750–1833; most accounts give 1749–1822, with reburial in 1833. Lyon History",
+      "snippet": "Matthew Lyon, the Vermont congressman jailed under the Sedition Act in 1798, led a party of Vermont settlers to David Walker's new town of…",
+      "lat": 37.0463833,
+      "lon": -88.0692833,
+      "shareId": "matthew-lyon-old-eddyville-lyon-1799-1833",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "place:irvine-estill-1812-1849",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Irvine, Estill County seat",
+      "text": "Irvine, Estill County seat On January 28, 1812, Gen. Green Clay set aside 20.5 acres of his land on the Kentucky River for the seat of Estill County, formed in 1808. The town was named for Col. William Irvine of Madison County, who was badly wounded at Estill's Defeat in 1782 and carried the bullet and shot in his body until his death about 1820. Irvine sat in the 1787 and 1788 statehood conventions and the 1799 constitutional convention. The town was incorporated on February 24, 1849. The pin marks the state marker on the courthouse lawn. Estill History",
+      "snippet": "On January 28, 1812, Gen. Green Clay set aside 20.5 acres of his land on the Kentucky River for the seat of Estill County, formed in 1808.…",
+      "lat": 37.7005,
+      "lon": -83.97515,
+      "shareId": "irvine-estill-1812-1849",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "place:tyrone-ripy-distilleries-anderson-1868-1920",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Tyrone and the Ripy distilleries",
+      "text": "Tyrone and the Ripy distilleries In 1868 Irish immigrant James Ripy and two partners opened the Walker, Martin and Company distillery on the Kentucky River at Tyrone, a place the Ripys named for their home county in Ireland. His son T. B. Ripy soon owned it, built the Cliff Springs and Clover Bottom distilleries and bought into the Anderson County Distilling Company at Tyrone. The Ripy plants passed to the Kentucky Distilleries and Warehouse Company around 1900, and Prohibition closed them in 1920. A Ripy distillery at Tyrone later became the Wild Turkey distillery. The pin marks the USGS point for the old Tyrone community, now a ghost town. Anderson History",
+      "snippet": "In 1868 Irish immigrant James Ripy and two partners opened the Walker, Martin and Company distillery on the Kentucky River at Tyrone, a pla…",
+      "lat": 38.03278,
+      "lon": -84.83639,
+      "shareId": "tyrone-ripy-distilleries-anderson-1868-1920",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "place:fort-finney-hamilton-ohio-1785-1786",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Fort Finney (Treaty of Fort Finney)",
+      "text": "Fort Finney (Treaty of Fort Finney) Soldiers from Fort Pitt landed at the mouth of the Great Miami on October 28, 1785, and built Fort Finney, named for Maj. Walter Finney. There commissioners George Rogers Clark, Richard Butler and Samuel Holden Parsons pressed a Shawnee minority led by Moluntha into the Treaty of Fort Finney, signed January 31, 1786. Most Shawnee rejected it, raids into Kentucky went on, and Benjamin Logan's Kentucky militia struck the Shawnee towns that fall. The site lies north of the Ohio, outside Kentucky; it is now the coal yard of the Miami Fort power plant. The pin marks the 1953 Fort Finney marker at the plant gate. Hamilton County, Ohio History",
+      "snippet": "Soldiers from Fort Pitt landed at the mouth of the Great Miami on October 28, 1785, and built Fort Finney, named for Maj. Walter Finney. Th…",
+      "lat": 39.11855,
+      "lon": -84.80437,
+      "shareId": "fort-finney-hamilton-ohio-1785-1786",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
       "id": "place:louisville-slugger-museum",
       "type": "place",
       "layerId": "museums",
@@ -44788,6 +44848,16 @@
       "lon": -84.0282167
     },
     {
+      "id": "story:bourbon-series-the-ripys-of-tyrone",
+      "type": "story",
+      "title": "Bourbon series: the Ripys of Tyrone",
+      "text": "Bourbon series: the Ripys of Tyrone Irish immigrant James Ripy and his son T. B. built a whiskey town at Tyrone on the Kentucky River in Anderson County. A Ripy distillery there became the home of Wild Turkey. Part of the Bourbon series, Tyrone was a whiskey town on the Kentucky River east of Lawrenceburg, built largely by one Irish family. The Ripys named it for the county in Ireland they came from, and the distillery that grew there now makes Wild Turkey. ## A name kept short James Ripy came to America from Ireland in the 1830s. A National Register nomination says he and his brother left County Tyrone and settled around Lawrenceburg, where James kept a grocery. Family tradition, retold in ",
+      "snippet": "Irish immigrant James Ripy and his son T. B. built a whiskey town at Tyrone on the Kentucky River in Anderson County. A Ripy distillery the…",
+      "slug": "bourbon-series-the-ripys-of-tyrone",
+      "lat": 38.03278,
+      "lon": -84.83639
+    },
+    {
       "id": "story:carlston-annis-shell-mound",
       "type": "story",
       "title": "Carlston Annis Shell Mound",
@@ -45808,6 +45878,16 @@
       "lon": -84.903056
     },
     {
+      "id": "story:irvine-a-river-seat-named-for-an-estills-defeat-survivor",
+      "type": "story",
+      "title": "Irvine, a river seat named for an Estill's Defeat survivor",
+      "text": "Irvine, a river seat named for an Estill's Defeat survivor Irvine, the Estill County seat laid out on the Kentucky River in 1812, was named for Col. William Irvine, a survivor of Estill's Defeat. Irvine, the seat of Estill County, was laid out on the Kentucky River in 1812 and named for a man who had nearly died on a frontier battlefield thirty years before. Col. William Irvine carried that battle in his body for the rest of his life. ## A new county's seat The General Assembly formed Estill County in 1808 from parts of Clark and Madison counties. It was named for Capt. James Estill, who was killed at Estill's Defeat in 1782, and the county marker on the courthouse lawn calls it Kentucky's 5",
+      "snippet": "Irvine, the Estill County seat laid out on the Kentucky River in 1812, was named for Col. William Irvine, a survivor of Estill's Defeat.",
+      "slug": "irvine-a-river-seat-named-for-an-estills-defeat-survivor",
+      "lat": 37.7005,
+      "lon": -83.97515
+    },
+    {
       "id": "story:lebanon-cedars-meeting-house-county-seat",
       "type": "story",
       "title": "Lebanon: Cedars, Meeting House, County Seat",
@@ -46246,6 +46326,16 @@
       "slug": "owingsville-a-town-named-on-a-wager",
       "lat": 38.13638889,
       "lon": -83.76027778
+    },
+    {
+      "id": "story:matthew-lyon-the-jailed-congressman-who-built-eddyville",
+      "type": "story",
+      "title": "Matthew Lyon, the jailed congressman who built Eddyville",
+      "text": "Matthew Lyon, the jailed congressman who built Eddyville Vermont congressman Matthew Lyon brawled on the House floor and went to jail under the Sedition Act, then moved to Eddyville on the Cumberland, built mills there and returned to Congress for Kentucky. Matthew Lyon was already one of the most notorious men in Congress when he made a young town on the Cumberland River his home. He had brawled on the House floor and gone to jail for what he wrote about a president. In Kentucky he started over, and Kentucky sent him back to Congress. ## From servant to Vermont founder Lyon was born in Ireland in 1749 and sailed to the American colonies in 1765, paying for his passage as an indentured serva",
+      "snippet": "Vermont congressman Matthew Lyon brawled on the House floor and went to jail under the Sedition Act, then moved to Eddyville on the Cumberl…",
+      "slug": "matthew-lyon-the-jailed-congressman-who-built-eddyville",
+      "lat": 37.0463833,
+      "lon": -88.0692833
     },
     {
       "id": "story:paducah-at-the-tennessee-mouth",
@@ -46704,6 +46794,14 @@
       "lon": -89.3391167
     },
     {
+      "id": "story:rosenberger-15jf18-late-archaic-camps-in-jefferson-county",
+      "type": "story",
+      "title": "Rosenberger (15Jf18), Late Archaic camps in Jefferson County",
+      "text": "Rosenberger (15Jf18), Late Archaic camps in Jefferson County In Jefferson County, Late Archaic hunter-gatherers came back season after season for more than 1,000 years to the Rosenberger site, where archaeologists recorded just over 400 pits, hearths, caches and burials. Between about 3000 and 1000 BC, small bands of hunters and gatherers kept returning to one low rise of ground in what is now Jefferson County. Archaeologists call the place the Rosenberger site, number 15Jf18 in Kentucky's site files. For more than a thousand years, families camped there season after season. ## Found before a construction project University of Kentucky archaeologists excavated Rosenberger in the 1970s, befor",
+      "snippet": "In Jefferson County, Late Archaic hunter-gatherers came back season after season for more than 1,000 years to the Rosenberger site, where a…",
+      "slug": "rosenberger-15jf18-late-archaic-camps-in-jefferson-county"
+    },
+    {
       "id": "story:the-travelling-church-1781",
       "type": "story",
       "title": "The Travelling Church, 1781",
@@ -47064,6 +47162,16 @@
       "layerIds": [
         "history"
       ]
+    },
+    {
+      "id": "story:treaty-of-fort-finney-1786-the-shawnee-peace-that-failed",
+      "type": "story",
+      "title": "Treaty of Fort Finney, 1786: the Shawnee peace that failed",
+      "text": "Treaty of Fort Finney, 1786: the Shawnee peace that failed At a log fort at the mouth of the Great Miami, across the Ohio from Kentucky, U.S. commissioners pressed a Shawnee minority into the January 1786 Treaty of Fort Finney. Most Shawnee rejected it, and the raids went on. In the winter of 1785 and 1786, the United States tried to settle its war with the Shawnee at a small log fort on the north bank of the Ohio, across the river from Kentucky. The result was a peace on paper that most Shawnee never accepted. ## A fort for a council On October 28, 1785, a company of soldiers from Fort Pitt landed at the mouth of the Great Miami River and began building a fort. They named it Fort Finney for",
+      "snippet": "At a log fort at the mouth of the Great Miami, across the Ohio from Kentucky, U.S. commissioners pressed a Shawnee minority into the Januar…",
+      "slug": "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed",
+      "lat": 39.11855,
+      "lon": -84.80437
     },
     {
       "id": "story:capt-thomas-bullitts-1773-survey-party",

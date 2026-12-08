@@ -154,10 +154,16 @@ export function storyReaderHref(story) {
   return storyPageHref(story)
 }
 
+/** County values that already carry a state after a comma (e.g. "Hamilton County, Ohio"). */
+const OUT_OF_STATE_COUNTY = /,\s*(Ohio|Indiana|Tennessee|Virginia|West Virginia|Illinois|Missouri)\s*$/i
+
 export function placeCaption(story) {
   const dataCounty = String(story?.county || '').trim()
   if (dataCounty) {
-    const c = /county$/i.test(dataCounty) ? dataCounty : `${dataCounty} County`
+    // Design #452 + Security #452: a value that already ends in "County" or "counties" ("Fayette, Franklin
+    // counties"), or carries a state after a comma ("Hamilton County, Ohio", "Greene, Ohio"), is shown as
+    // stored, so no second " County" is appended. Same rule as countyLabel() in scripts/people-line.mjs.
+    const c = /(county|counties)$/i.test(dataCounty) || OUT_OF_STATE_COUNTY.test(dataCounty) ? dataCounty : `${dataCounty} County`
     const y = storyYearLabel(story?.yearStart)
     return y ? `${c} · ${y}` : c
   }

@@ -1,9 +1,9 @@
 {
   "generatedAt": "2026-11-13T10:51:38.872Z",
-  "count": 281,
+  "count": 286,
   "briefDateRange": {
     "start": "2026-08-27",
-    "end": "2026-12-04"
+    "end": "2026-12-08"
   },
   "eras": [
     "early-commonwealth",
@@ -155,6 +155,36 @@
       "lon": -86.7,
       "mapConfidence": "fuzzy",
       "matchedPlace": "Read Shell Midden (15Bt10)"
+    },
+    {
+      "slug": "rosenberger-15jf18-late-archaic-camps-in-jefferson-county",
+      "title": "Rosenberger (15Jf18), Late Archaic camps in Jefferson County",
+      "seoTitle": "Rosenberger (15Jf18): Late Archaic camps, Jefferson County",
+      "publishedDate": "2026-12-08",
+      "summary": "In Jefferson County, Late Archaic hunter-gatherers came back season after season for more than 1,000 years to the Rosenberger site, where archaeologists recorded just over 400 pits, hearths, caches and burials.",
+      "proseChars": 3519,
+      "yearStart": -3000,
+      "yearEnd": -1000,
+      "era": "prehistoric",
+      "tags": [
+        "prehistoric",
+        "kentucky",
+        "archaeology"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-08",
+      "county": "Jefferson",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-cold-oak-late-archaic__ai-v1-1280.jpg",
+        "title": "AI illustration: Late Archaic people in Kentucky storing seed and nuts, reconstructed from archaeological evidence for an eastern Kentucky rockshelter; not a view of Rosenberger. No known likeness exists.",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      },
+      "lat": null,
+      "lon": null,
+      "mapConfidence": null,
+      "matchedPlace": null
     },
     {
       "slug": "ward-site-15mcl11-mclean-county",
@@ -5166,6 +5196,39 @@
       "matchedPlace": "Henderson / Red Banks"
     },
     {
+      "slug": "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed",
+      "title": "Treaty of Fort Finney, 1786: the Shawnee peace that failed",
+      "publishedDate": "2026-12-08",
+      "summary": "At a log fort at the mouth of the Great Miami, across the Ohio from Kentucky, U.S. commissioners pressed a Shawnee minority into the January 1786 Treaty of Fort Finney. Most Shawnee rejected it, and the raids went on.",
+      "proseChars": 3876,
+      "yearStart": 1785,
+      "yearEnd": 1786,
+      "era": "native",
+      "tags": [
+        "native",
+        "kentucky",
+        "native-history",
+        "treaty"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-08",
+      "county": "Hamilton County, Ohio",
+      "photo": {
+        "image_url": "/content/photos/stories/treaty-of-fort-finney-1786-the-shawnee-peace-that-failed.jpg",
+        "title": "Flannery Island at the mouth of the Great Miami River on the Ohio, seen in 2013 from the Carroll Cropper Bridge. Fort Finney stood near this confluence in 1785 and 1786.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flannery_Island_at_Ohio-Miami_confluence.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2013,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      },
+      "lat": 39.11855,
+      "lon": -84.80437,
+      "mapConfidence": "override",
+      "matchedPlace": "Fort Finney (Treaty of Fort Finney)"
+    },
+    {
       "slug": "treaty-of-fort-mcintosh-1785",
       "title": "Treaty of Fort McIntosh, 1785",
       "publishedDate": "2026-10-14",
@@ -6703,6 +6766,40 @@
       "matchedPlace": "Carlisle courthouse square (Nicholas County seat since 1816)"
     },
     {
+      "slug": "matthew-lyon-the-jailed-congressman-who-built-eddyville",
+      "title": "Matthew Lyon, the jailed congressman who built Eddyville",
+      "publishedDate": "2026-12-08",
+      "summary": "Vermont congressman Matthew Lyon brawled on the House floor and went to jail under the Sedition Act, then moved to Eddyville on the Cumberland, built mills there and returned to Congress for Kentucky.",
+      "proseChars": 4055,
+      "yearStart": 1799,
+      "yearEnd": 1833,
+      "era": "early-commonwealth",
+      "tags": [
+        "early-commonwealth",
+        "kentucky",
+        "town-founding",
+        "politics"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-08",
+      "county": "Lyon",
+      "photo": {
+        "image_url": "/content/photos/stories/matthew-lyon-the-jailed-congressman-who-built-eddyville.jpg",
+        "title": "\"Congressional Pugilists,\" a 1798 cartoon of Roger Griswold's cane attack on Matthew Lyon, who fights back with fire tongs, in Congress Hall, Philadelphia",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Congressional_pugilists_LCCN2008661719.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Unknown artist, 1798 · Library of Congress via Wikimedia Commons · public domain",
+        "year": 1798,
+        "credit": "Unknown artist",
+        "license": "Public domain",
+        "artwork": "engraving"
+      },
+      "lat": 37.0463833,
+      "lon": -88.0692833,
+      "mapConfidence": "override",
+      "matchedPlace": "Matthew Lyon at Old Eddyville"
+    },
+    {
       "slug": "taylorsville-on-brashears-creek",
       "title": "Taylorsville on Brashears Creek",
       "publishedDate": "2026-09-10",
@@ -7072,6 +7169,39 @@
       "lon": -84.2036474,
       "mapConfidence": "exact",
       "matchedPlace": "Great Saltpetre Cave"
+    },
+    {
+      "slug": "irvine-a-river-seat-named-for-an-estills-defeat-survivor",
+      "title": "Irvine, a river seat named for an Estill's Defeat survivor",
+      "publishedDate": "2026-12-08",
+      "summary": "Irvine, the Estill County seat laid out on the Kentucky River in 1812, was named for Col. William Irvine, a survivor of Estill's Defeat.",
+      "proseChars": 3694,
+      "yearStart": 1812,
+      "yearEnd": 1849,
+      "era": "early-commonwealth",
+      "tags": [
+        "early-commonwealth",
+        "kentucky",
+        "town-founding",
+        "county-seats"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-08",
+      "county": "Estill",
+      "photo": {
+        "image_url": "/content/photos/stories/irvine-a-river-seat-named-for-an-estills-defeat-survivor.jpg",
+        "title": "Downtown Irvine, the Estill County seat, in 2023",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Irvine,_Kentucky.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Quintin Soloviev · Wikimedia Commons · CC BY 4.0",
+        "year": 2023,
+        "credit": "Quintin Soloviev",
+        "license": "CC BY 4.0"
+      },
+      "lat": 37.7005,
+      "lon": -83.97515,
+      "mapConfidence": "override",
+      "matchedPlace": "Irvine, Estill County seat"
     },
     {
       "slug": "mammoth-cave-saltpeter",
@@ -7910,6 +8040,38 @@
       "lon": -85.7535,
       "mapConfidence": "override",
       "matchedPlace": "Bernheim Bros. on Main Street, Louisville"
+    },
+    {
+      "slug": "bourbon-series-the-ripys-of-tyrone",
+      "title": "Bourbon series: the Ripys of Tyrone",
+      "publishedDate": "2026-12-08",
+      "summary": "Irish immigrant James Ripy and his son T. B. built a whiskey town at Tyrone on the Kentucky River in Anderson County. A Ripy distillery there became the home of Wild Turkey.",
+      "proseChars": 3852,
+      "yearStart": 1868,
+      "yearEnd": 1972,
+      "era": "other",
+      "tags": [
+        "other",
+        "kentucky",
+        "bourbon"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-08",
+      "county": "Anderson",
+      "photo": {
+        "image_url": "/content/photos/stories/bourbon-series-the-ripys-of-tyrone.jpg",
+        "title": "The T. B. Ripy House on Main Street in Lawrenceburg, completed in 1888",
+        "source_url": "https://commons.wikimedia.org/wiki/File:T.B._Ripy_House.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2014,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      },
+      "lat": 38.03278,
+      "lon": -84.83639,
+      "mapConfidence": "override",
+      "matchedPlace": "Tyrone and the Ripy distilleries"
     },
     {
       "slug": "george-garvin-brown-and-old-forester",

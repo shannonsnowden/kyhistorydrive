@@ -73,6 +73,12 @@ export const NO_AUTO_STORY_PHOTOS = [
   'horse-series-longfellow-king-of-the-turf-at-nantura',
   'kincheloes-station-the-burnt-station-of-1782',
   'when-the-cumberland-was-the-river-of-the-shawnees',
+  // Dec 8 2026 pack. Hand-placed photos; do not fetch a stand-in.
+  'matthew-lyon-the-jailed-congressman-who-built-eddyville',
+  'irvine-a-river-seat-named-for-an-estills-defeat-survivor',
+  'bourbon-series-the-ripys-of-tyrone',
+  'rosenberger-15jf18-late-archaic-camps-in-jefferson-county',
+  'treaty-of-fort-finney-1786-the-shawnee-peace-that-failed',
 ]
 
 const blocked = new Set(NO_AUTO_STORY_PHOTOS)

@@ -229,7 +229,9 @@
         "hugh-mcgary-the-blue-licks-hothead",
         "capt-james-estill-estills-defeat",
         "col-richard-callaway-of-boonesborough",
-        "james-knox"
+        "james-knox",
+        "irvine-a-river-seat-named-for-an-estills-defeat-survivor",
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed"
       ],
       "role": "Militia general, Logan's Station founder",
       "native": false,
@@ -301,7 +303,8 @@
         "william-whitley-sportsmans-hill",
         "isaac-ruddell-and-the-guns-at-ruddells-station",
         "fort-jefferson-clarks-fort-on-chickasaw-ground",
-        "isaac-hite-of-cave-spring"
+        "isaac-hite-of-cave-spring",
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed"
       ],
       "role": "Revolutionary general, Illinois campaign",
       "native": false,
@@ -1644,9 +1647,11 @@
       "stories": [
         "hugh-mcgary-the-blue-licks-hothead",
         "nonhelema",
-        "moluntha-and-logans-raid-1786"
+        "moluntha-and-logans-raid-1786",
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed"
       ],
       "role": "Shawnee chief killed 1786",
+      "county": "Logan County, Ohio",
       "native": true,
       "likeness": "none-known",
       "timing": null,
@@ -2008,7 +2013,8 @@
       "aliases": [],
       "lifeDates": null,
       "stories": [
-        "capt-james-estill-estills-defeat"
+        "capt-james-estill-estills-defeat",
+        "irvine-a-river-seat-named-for-an-estills-defeat-survivor"
       ],
       "role": "Captain, killed at Estill's Defeat",
       "native": false,
@@ -2330,7 +2336,8 @@
         "thomas-walker-and-cumberland-gap",
         "fort-jefferson-clarks-fort-on-chickasaw-ground",
         "john-breckinridge-of-cabells-dale",
-        "black-hoof-the-shawnee-warrior-who-chose-peace"
+        "black-hoof-the-shawnee-warrior-who-chose-peace",
+        "matthew-lyon-the-jailed-congressman-who-built-eddyville"
       ],
       "role": "Governor of Virginia, U.S. president",
       "native": false,
@@ -7731,7 +7738,8 @@
       ],
       "lifeDates": "1757–1828",
       "stories": [
-        "gen-green-clay-the-surveyor-who-built-clermont"
+        "gen-green-clay-the-surveyor-who-built-clermont",
+        "irvine-a-river-seat-named-for-an-estills-defeat-survivor"
       ],
       "role": "Surveyor, Madison County planter, War of 1812 militia general",
       "native": false,
@@ -8932,7 +8940,8 @@
       "lifeDates": "1797–1870",
       "stories": [
         "frankfort-franks-ford-becomes-the-capital",
-        "capt-thomas-bullitts-1773-survey-party"
+        "capt-thomas-bullitts-1773-survey-party",
+        "irvine-a-river-seat-named-for-an-estills-defeat-survivor"
       ],
       "role": "Judge of the Mason County Court; author of Historical Sketches of Kentucky (1847)",
       "county": "Mason",
@@ -9953,6 +9962,422 @@
       "freeToUse": false,
       "verified": false,
       "notes": "Captain John D. Wickliffe of Bardstown; died 1923 (Filson Club footnote to Pioneer Stations in Nelson County). The paper was read before the Filson Club on January 2, 1928, by his daughter Mrs. Levin L. Winchester. Union cavalry captain, 2nd Kentucky Cavalry, in secondary accounts. No period likeness of this exact man was found on Commons, Find a Grave, or the Filson PDF (the paper has no portrait). Do not use images of Gov. Charles A. Wickliffe, Robert Charles Wickliffe, Col. John Crepps Wickliffe (1830–1913), John Curd Wickliffe Sr., or the Muhlenberg John D. Wickliffe (1799–1870). Studio AI portrait v1 (Dec 4 2026 pack; approved via CoS 10:34 AM ET; History CLEAR).",
+      "ai": true
+    },
+    {
+      "id": "matthew-lyon",
+      "name": "Matthew Lyon",
+      "aliases": [],
+      "lifeDates": "1749–1822",
+      "stories": [
+        "matthew-lyon-the-jailed-congressman-who-built-eddyville"
+      ],
+      "role": "Vermont and Kentucky congressman, Eddyville founder",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "posthumous",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/Matthew_Lyon_%28Vermont_Congressman%29_2.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Matthew_Lyon_(Vermont_Congressman)_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "Billmckern · photo of the 1945 Vermont State House portrait · CC BY-SA 4.0 · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Detail photo (2016) of the Matthew Lyon portrait in the Vermont State House, painted in 1945 and based on an earlier original, per the Commons description. Posthumous; the subject is the Vermont and Kentucky congressman (1749–1822), not a namesake. The Lyon-Matthew-610x812.webp copy on Commons has a doubtful public-domain claim and is not used."
+    },
+    {
+      "id": "chittenden-lyon",
+      "name": "Chittenden Lyon",
+      "aliases": [],
+      "lifeDates": "1787–1842",
+      "stories": [
+        "matthew-lyon-the-jailed-congressman-who-built-eddyville"
+      ],
+      "role": "Matthew Lyon's son; Eddyville merchant and Kentucky congressman",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Lyon County (1854) is named for him. Face is not modeled on Matthew Lyon's portrait. AI portrait v1 (512 jpg sha256 1364f21c…, 96 jpg 2327e569…), Dec 8 2026, History CLEAR and Design PASS.",
+      "ai": true
+    },
+    {
+      "id": "john-adams",
+      "name": "John Adams",
+      "aliases": [],
+      "lifeDates": "1735–1826",
+      "stories": [
+        "matthew-lyon-the-jailed-congressman-who-built-eddyville"
+      ],
+      "role": "Second U.S. president",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Gilbert_Stuart%2C_John_Adams%2C_c._1800-1815%2C_NGA_42933_%28cropped%29.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Gilbert_Stuart,_John_Adams,_c._1800-1815,_NGA_42933_(cropped).jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "Gilbert Stuart, c. 1800–1815 · National Gallery of Art · CC0 · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "National Gallery of Art 1954.7.1 (NGA 42933), open-access image."
+    },
+    {
+      "id": "james-monroe",
+      "name": "James Monroe",
+      "aliases": [],
+      "lifeDates": "1758–1831",
+      "stories": [
+        "matthew-lyon-the-jailed-congressman-who-built-eddyville",
+        "chickasaw-hunting-grounds"
+      ],
+      "role": "Fifth U.S. president",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/James_Monroe_White_House_portrait_1819_%28cropped%29%282%29.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:James_Monroe_White_House_portrait_1819_(cropped)(2).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Samuel F. B. Morse, c. 1819 · White House Historical Association · public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": null
+    },
+    {
+      "id": "richard-butler",
+      "name": "Richard Butler",
+      "aliases": [],
+      "lifeDates": "1743–1791",
+      "stories": [
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed",
+        "treaty-of-fort-mcintosh-1785"
+      ],
+      "role": "Continental Army officer, U.S. treaty commissioner",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Richard_butler.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Richard_butler.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "John Trumbull, 1790 · public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Commons description: Richard Butler (1743–1791), the general killed at St. Clair's Defeat; the same man who sat as commissioner at Fort Finney."
+    },
+    {
+      "id": "ebenezer-denny",
+      "name": "Ebenezer Denny",
+      "aliases": [],
+      "lifeDates": "1761–1822",
+      "stories": [
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed",
+        "moluntha-and-logans-raid-1786"
+      ],
+      "role": "Army officer and journal keeper; first mayor of Pittsburgh",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "uncertain",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Ebenezer_Denny.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ebenezer_Denny.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Unknown artist, late 18th century · public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Commons description identifies the sitter as Ebenezer Denny (1761–1822), the Revolutionary and frontier officer whose military journal records the Fort Finney council."
+    },
+    {
+      "id": "roger-griswold",
+      "name": "Roger Griswold",
+      "aliases": [],
+      "lifeDates": "1762–1812",
+      "stories": [
+        "matthew-lyon-the-jailed-congressman-who-built-eddyville"
+      ],
+      "role": "Connecticut Federalist congressman; later governor of Connecticut",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Connecticut State Library notes on the governors' portrait series report no life portrait of Griswold. The 1798 \"Congressional Pugilists\" cartoon is a caricature and was not used. Dates from the Lyon brief (1762–1812). AI portrait v1 (512 jpg sha256 6987bce9…, 96 jpg 847c3743…), Dec 8 2026, History CLEAR and Design PASS.",
+      "ai": true
+    },
+    {
+      "id": "david-walker-eddyville",
+      "name": "David Walker",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "matthew-lyon-the-jailed-congressman-who-built-eddyville"
+      ],
+      "role": "Logan County man who laid out Eddyville in 1798",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. NRHP names only 'David Walker of Logan County'. A congressman of that name (1763–1820) lived in Logan County, and no source here identifies the two. Dates not documented. AI portrait v1 (512 jpg sha256 1e3e36d0…, 96 jpg cf698c57…), Dec 8 2026, History CLEAR and Design PASS.",
+      "ai": true
+    },
+    {
+      "id": "william-irvine-madison",
+      "name": "William Irvine",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "irvine-a-river-seat-named-for-an-estills-defeat-survivor"
+      ],
+      "role": "Madison County pioneer and court clerk, wounded at Estill's Defeat",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Not Gen. William Irvine of Pennsylvania (1741–1804), whose portraits are on Commons. Collins gives 1820 for his death and some accounts say 1819, so no life dates are set. AI portrait v1 (512 jpg sha256 48ffe9fe…, 96 jpg d5122a93…), Dec 8 2026, History CLEAR and Design PASS.",
+      "ai": true
+    },
+    {
+      "id": "joseph-proctor",
+      "name": "Joseph Proctor",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "irvine-a-river-seat-named-for-an-estills-defeat-survivor"
+      ],
+      "role": "Frontiersman who covered the retreat at Estill's Defeat",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Dates not documented. AI portrait v1 (512 jpg sha256 c7f1344b…, 96 jpg 38b7db4d…), Dec 8 2026, History CLEAR and Design PASS.",
+      "ai": true
+    },
+    {
+      "id": "christopher-irvine",
+      "name": "Christopher Irvine",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "irvine-a-river-seat-named-for-an-estills-defeat-survivor"
+      ],
+      "role": "Captain; William Irvine's older brother, killed on Logan's 1786 expedition",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Dates not documented; killed in 1786 per Collins. AI portrait v1 (512 jpg sha256 5faad56a…, 96 jpg 91fd7bbe…), Dec 8 2026, History CLEAR and Design PASS.",
+      "ai": true
+    },
+    {
+      "id": "james-ripy",
+      "name": "James Ripy",
+      "aliases": [],
+      "lifeDates": "d. 1872",
+      "stories": [
+        "bourbon-series-the-ripys-of-tyrone"
+      ],
+      "role": "Irish-born Lawrenceburg grocer and Tyrone distillery partner",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Death year from the Ripy family sources cited in the story; birth year not documented. AI portrait v1 (512 jpg sha256 a4d12f36…, 96 jpg 41fb8360…), Dec 8 2026, History CLEAR and Design PASS.",
+      "ai": true
+    },
+    {
+      "id": "thomas-beebe-ripy",
+      "name": "Thomas Beebe Ripy",
+      "aliases": [],
+      "lifeDates": "c. 1847–1902",
+      "stories": [
+        "bourbon-series-the-ripys-of-tyrone"
+      ],
+      "role": "Tyrone distiller; built the T. B. Ripy House in 1888",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Birth year approximate (c. 1847). AI portrait v1 (512 jpg sha256 62fb88c5…, 96 jpg 00788531…), Dec 8 2026, History CLEAR and Design PASS.",
+      "ai": true
+    },
+    {
+      "id": "w-h-mcbrayer",
+      "name": "W. H. McBrayer",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "bourbon-series-the-ripys-of-tyrone"
+      ],
+      "role": "Anderson County distiller who co-owned the Tyrone plant in 1869",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Dates not documented. AI portrait v1 (512 jpg sha256 f0124639…, 96 jpg 9dd1e913…), Dec 8 2026, History CLEAR and Design PASS.",
+      "ai": true
+    },
+    {
+      "id": "james-p-ripy",
+      "name": "James P. Ripy",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "bourbon-series-the-ripys-of-tyrone"
+      ],
+      "role": "Confederate veteran who bought Old Hickory Springs Distillery in 1888",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Dates not documented. AI portrait v1 (512 jpg sha256 9d28b45e…, 96 jpg 05e327ff…), Dec 8 2026, History CLEAR and Design PASS.",
+      "ai": true
+    },
+    {
+      "id": "samuel-holden-parsons",
+      "name": "Samuel Holden Parsons",
+      "aliases": [],
+      "lifeDates": "1737–1789",
+      "stories": [
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed"
+      ],
+      "role": "Continental major general; U.S. commissioner at the Treaty of Fort Finney",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No life portrait: Hall, Life and Letters of Samuel Holden Parsons (1905) carries none, and the Wikipedia infobox image is a West Point painting, not him. AI portrait v1 (512 jpg sha256 3248be30…, 96 jpg b24c2a3c…), Dec 8 2026, History CLEAR and Design PASS.",
+      "ai": true
+    },
+    {
+      "id": "walter-finney",
+      "name": "Walter Finney",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed"
+      ],
+      "role": "Major who led the company that built Fort Finney in 1785",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "No known likeness. Dates not documented. AI portrait v1 (512 jpg sha256 05338bc7…, 96 jpg 5285dba3…), Dec 8 2026, History CLEAR and Design PASS.",
+      "ai": true
+    },
+    {
+      "id": "kekewepelethy",
+      "name": "Kekewepelethy",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed"
+      ],
+      "role": "Shawnee war chief, called Captain Johnny",
+      "native": true,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Native leader: no known likeness; treat any online \"portrait\" as suspect unless sourced to a life sitting. The 1786 treaty signs him as \"Kakawipilathy\". Dates not documented. AI portrait v1 (512 jpg sha256 a9526395…, 96 jpg a4655e8d…), Dec 8 2026, History CLEAR and Design PASS.",
+      "ai": true
+    },
+    {
+      "id": "aweecony",
+      "name": "Aweecony",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed"
+      ],
+      "role": "Shawnee war chief who came with Moluntha to Fort Finney",
+      "native": true,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Native leader: no known likeness; treat any online \"portrait\" as suspect unless sourced to a life sitting. Dates not documented. AI portrait v1 (512 jpg sha256 f9eac70c…, 96 jpg 3cc3db46…), Dec 8 2026, History CLEAR and Design PASS.",
       "ai": true
     }
   ]

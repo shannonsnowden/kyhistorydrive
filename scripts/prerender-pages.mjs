@@ -554,7 +554,7 @@ class PrerenderPages {
     const raw = String(county || '').trim()
     if (!raw) return ''
     const c = PrerenderPages.COUNTY_DISPLAY[raw] || raw
-    if (c.includes(',')) return c
+    if (c.includes(',') || /counties$/i.test(c)) return c
     return long ? `${c} County` : `${c} Co.`
   }
 
@@ -1868,7 +1868,9 @@ class PrerenderPages {
     if (countyLocality) {
       place.containedInPlace = {
         '@type': 'AdministrativeArea',
-        name: `${countyLocality}, Kentucky`,
+        // Engineer #452: an out-of-state county value that already names its state ("Hamilton County, Ohio",
+        // "Greene, Ohio") is not given a second state.
+        name: /,\s*(Ohio|Indiana|Tennessee|Virginia|West Virginia|Illinois|Missouri)$/i.test(countyLocality) ? countyLocality : `${countyLocality}, Kentucky`,
       }
     }
     if (geo) {
