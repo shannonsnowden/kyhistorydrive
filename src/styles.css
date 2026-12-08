@@ -6054,10 +6054,17 @@ html[data-hp-theme="light"] .about-seal-btn::after {
 @media (min-width: 701px) {
   .story-body > figure[data-person="moluntha"] + p + h2,
   .story-body > figure[data-person="john-adams"] + p + h2,
-  .story-body > figure[data-person="william-irvine-madison"] + p + h2,
   .story-body > figure[data-person="green-clay"] + p + h2,
   .story-body > figure[data-person="james-ripy"] + p + h2,
   .story-body > figure[data-person="thomas-beebe-ripy"] + p + p + h2 { clear: both; }
+}
+/* Editor #452: at 390 the right William Irvine portrait and the left Estill portrait squeeze the
+   "The General Assembly formed Estill County…" paragraph into a one-word column. Let the h2
+   "A new county's seat" after it clear both floats, on phones only (max-width 700px). Design W2:
+   at wide widths that h2 is short and sits beside the William Irvine float without overlap, so
+   clearing it there only left a blank band above the heading. */
+@media (max-width: 700px) {
+  .story-body > figure[data-person="william-irvine-madison"] + p + h2 { clear: both; }
 }
 /* Captions at 12px or larger; --muted is AA on --panel/--bg in light (#52604c) and dark (#a8b59c). */
 .story-portrait figcaption { font-size: max(12px, 0.8rem); }

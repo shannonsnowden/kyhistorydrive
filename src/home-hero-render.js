@@ -160,9 +160,10 @@ const OUT_OF_STATE_COUNTY = /,\s*(Ohio|Indiana|Tennessee|Virginia|West Virginia|
 export function placeCaption(story) {
   const dataCounty = String(story?.county || '').trim()
   if (dataCounty) {
-    // Design #452: a value that already names its state after a comma ("Hamilton County, Ohio", "Greene, Ohio")
-    // is shown as stored, so no second " County" is appended. Other comma values are unchanged.
-    const c = /county$/i.test(dataCounty) || OUT_OF_STATE_COUNTY.test(dataCounty) ? dataCounty : `${dataCounty} County`
+    // Design #452 + Security #452: a value that already ends in "County" or "counties" ("Fayette, Franklin
+    // counties"), or carries a state after a comma ("Hamilton County, Ohio", "Greene, Ohio"), is shown as
+    // stored, so no second " County" is appended. Same rule as countyLabel() in scripts/people-line.mjs.
+    const c = /(county|counties)$/i.test(dataCounty) || OUT_OF_STATE_COUNTY.test(dataCounty) ? dataCounty : `${dataCounty} County`
     const y = storyYearLabel(story?.yearStart)
     return y ? `${c} · ${y}` : c
   }
