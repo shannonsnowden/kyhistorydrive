@@ -6047,6 +6047,12 @@ html[data-hp-theme="light"] .about-seal-btn::after {
      at the 180px image width (Blackfish credit in the app reader at 390). */
   .story-portrait .story-portrait-credit { display: block; }
 }
+/* Design #452: on the Fort Finney story at wide widths the left Moluntha portrait (and its caption)
+   runs past the h2 "A belt pushed to the floor" that follows its paragraph. Drop that one heading
+   below the float. Scoped to this figure; phones already stack portraits as blocks. */
+@media (min-width: 701px) {
+  .story-body > figure[data-person="moluntha"] + p + h2 { clear: left; }
+}
 /* Captions at 12px or larger; --muted is AA on --panel/--bg in light (#52604c) and dark (#a8b59c). */
 .story-portrait figcaption { font-size: max(12px, 0.8rem); }
 .story-portrait .story-portrait-note { display: block; color: var(--muted); }

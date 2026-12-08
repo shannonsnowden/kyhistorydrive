@@ -16,6 +16,9 @@ export function knownLifeSpan(lifeDates) {
   return { birthDate: match[1], deathDate: match[2] }
 }
 
+/** County values that already carry a state after a comma (e.g. "Hamilton County, Ohio"). */
+const OUT_OF_STATE_COUNTY = /,\s*(Ohio|Indiana|Tennessee|Virginia|West Virginia|Illinois|Missouri)\s*$/i
+
 export function personPlace(storySlugs, storiesBySlug) {
   const counties = new Set()
   const places = new Set()
@@ -30,7 +33,8 @@ export function personPlace(storySlugs, storiesBySlug) {
   }
   if (counties.size === 1) {
     const county = [...counties][0]
-    return /county$/i.test(county) ? county : `${county} County`
+    // Design #452: values that already carry a state after a comma ("Hamilton County, Ohio") are shown as stored.
+    return /county$/i.test(county) || OUT_OF_STATE_COUNTY.test(county) ? county : `${county} County`
   }
   if (counties.size > 1) return ''
   if (places.size === 1) return [...places][0]
