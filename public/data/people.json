@@ -7297,6 +7297,23 @@
       "sourceFile": "Matthew Lyon (Vermont Congressman) 2.jpg"
     },
     {
+      "id": "chittenden-lyon",
+      "name": "Chittenden Lyon",
+      "dates": "1787–1842",
+      "image": {
+        "webp": "/people/portraits/chittenden-lyon__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/chittenden-lyon__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "matthew-lyon-the-jailed-congressman-who-built-eddyville"
+      ],
+      "sourceFile": null
+    },
+    {
       "id": "john-adams",
       "name": "John Adams",
       "dates": "1735–1826",
@@ -7366,6 +7383,227 @@
         "moluntha-and-logans-raid-1786"
       ],
       "sourceFile": "Ebenezer Denny.jpg"
+    },
+    {
+      "id": "roger-griswold",
+      "name": "Roger Griswold",
+      "dates": "1762–1812",
+      "image": {
+        "webp": "/people/portraits/roger-griswold__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/roger-griswold__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "matthew-lyon-the-jailed-congressman-who-built-eddyville"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "david-walker-eddyville",
+      "name": "David Walker",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/david-walker-eddyville__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/david-walker-eddyville__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "matthew-lyon-the-jailed-congressman-who-built-eddyville"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "william-irvine-madison",
+      "name": "William Irvine",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/william-irvine-madison__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/william-irvine-madison__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "irvine-a-river-seat-named-for-an-estills-defeat-survivor"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "joseph-proctor",
+      "name": "Joseph Proctor",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/joseph-proctor__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/joseph-proctor__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "irvine-a-river-seat-named-for-an-estills-defeat-survivor"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "christopher-irvine",
+      "name": "Christopher Irvine",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/christopher-irvine__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/christopher-irvine__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "irvine-a-river-seat-named-for-an-estills-defeat-survivor"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "james-ripy",
+      "name": "James Ripy",
+      "dates": "d. 1872",
+      "image": {
+        "webp": "/people/portraits/james-ripy__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/james-ripy__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "bourbon-series-the-ripys-of-tyrone"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "thomas-beebe-ripy",
+      "name": "Thomas Beebe Ripy",
+      "dates": "c. 1847–1902",
+      "image": {
+        "webp": "/people/portraits/thomas-beebe-ripy__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/thomas-beebe-ripy__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "bourbon-series-the-ripys-of-tyrone"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "w-h-mcbrayer",
+      "name": "W. H. McBrayer",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/w-h-mcbrayer__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/w-h-mcbrayer__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "bourbon-series-the-ripys-of-tyrone"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "james-p-ripy",
+      "name": "James P. Ripy",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/james-p-ripy__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/james-p-ripy__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "bourbon-series-the-ripys-of-tyrone"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "samuel-holden-parsons",
+      "name": "Samuel Holden Parsons",
+      "dates": "1737–1789",
+      "image": {
+        "webp": "/people/portraits/samuel-holden-parsons__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/samuel-holden-parsons__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "walter-finney",
+      "name": "Walter Finney",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/walter-finney__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/walter-finney__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "kekewepelethy",
+      "name": "Kekewepelethy",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/kekewepelethy__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/kekewepelethy__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "aweecony",
+      "name": "Aweecony",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/aweecony__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/aweecony__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed"
+      ],
+      "sourceFile": null
     }
   ],
   "storySubjects": {

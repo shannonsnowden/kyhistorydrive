@@ -6047,11 +6047,17 @@ html[data-hp-theme="light"] .about-seal-btn::after {
      at the 180px image width (Blackfish credit in the app reader at 390). */
   .story-portrait .story-portrait-credit { display: block; }
 }
-/* Design #452: on the Fort Finney story at wide widths the left Moluntha portrait (and its caption)
-   runs past the h2 "A belt pushed to the floor" that follows its paragraph. Drop that one heading
-   below the float. Scoped to this figure; phones already stack portraits as blocks. */
+/* Design #452: at wide widths a floated story portrait (and its caption) can run past the short paragraph
+   it sits on and squeeze the h2 that follows. For these portraits only (each appears in one story: Fort
+   Finney, Lyon, Irvine, Ripy), that one heading drops below the float. Phones already stack portraits as
+   blocks, so this is wide-screen only. No text changes. */
 @media (min-width: 701px) {
-  .story-body > figure[data-person="moluntha"] + p + h2 { clear: left; }
+  .story-body > figure[data-person="moluntha"] + p + h2,
+  .story-body > figure[data-person="john-adams"] + p + h2,
+  .story-body > figure[data-person="william-irvine-madison"] + p + h2,
+  .story-body > figure[data-person="green-clay"] + p + h2,
+  .story-body > figure[data-person="james-ripy"] + p + h2,
+  .story-body > figure[data-person="thomas-beebe-ripy"] + p + p + h2 { clear: both; }
 }
 /* Captions at 12px or larger; --muted is AA on --panel/--bg in light (#52604c) and dark (#a8b59c). */
 .story-portrait figcaption { font-size: max(12px, 0.8rem); }

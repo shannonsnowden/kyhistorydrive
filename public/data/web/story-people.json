@@ -4626,11 +4626,42 @@
       ]
     },
     "bourbon-series-the-ripys-of-tyrone": {
-      "links": [],
-      "portraits": []
+      "links": [
+        {
+          "id": "james-ripy",
+          "name": "James Ripy",
+          "href": "/people/#james-ripy"
+        },
+        {
+          "id": "thomas-beebe-ripy",
+          "name": "Thomas Beebe Ripy",
+          "href": "/people/#thomas-beebe-ripy"
+        },
+        {
+          "id": "w-h-mcbrayer",
+          "name": "W. H. McBrayer",
+          "href": "/people/#w-h-mcbrayer"
+        },
+        {
+          "id": "james-p-ripy",
+          "name": "James P. Ripy",
+          "href": "/people/#james-p-ripy"
+        }
+      ],
+      "portraits": [
+        "james-ripy",
+        "thomas-beebe-ripy",
+        "w-h-mcbrayer",
+        "james-p-ripy"
+      ]
     },
     "irvine-a-river-seat-named-for-an-estills-defeat-survivor": {
       "links": [
+        {
+          "id": "william-irvine-madison",
+          "name": "William Irvine",
+          "href": "/people/#william-irvine-madison"
+        },
         {
           "id": "james-estill",
           "name": "James Estill",
@@ -4647,15 +4678,28 @@
           "href": "/people/#lewis-collins"
         },
         {
+          "id": "christopher-irvine",
+          "name": "Christopher Irvine",
+          "href": "/people/#christopher-irvine"
+        },
+        {
+          "id": "joseph-proctor",
+          "name": "Joseph Proctor",
+          "href": "/people/#joseph-proctor"
+        },
+        {
           "id": "benjamin-logan",
           "name": "Benjamin Logan",
           "href": "/stories/benjamin-logan/"
         }
       ],
       "portraits": [
+        "william-irvine-madison",
         "james-estill",
         "green-clay",
         "lewis-collins",
+        "christopher-irvine",
+        "joseph-proctor",
         "benjamin-logan"
       ]
     },
@@ -4672,20 +4716,38 @@
           "href": "/people/#thomas-jefferson"
         },
         {
+          "id": "roger-griswold",
+          "name": "Roger Griswold",
+          "href": "/people/#roger-griswold"
+        },
+        {
           "id": "john-adams",
           "name": "John Adams",
           "href": "/people/#john-adams"
         },
         {
+          "id": "david-walker-eddyville",
+          "name": "David Walker",
+          "href": "/people/#david-walker-eddyville"
+        },
+        {
           "id": "james-monroe",
           "name": "James Monroe",
           "href": "/people/#james-monroe"
+        },
+        {
+          "id": "chittenden-lyon",
+          "name": "Chittenden Lyon",
+          "href": "/people/#chittenden-lyon"
         }
       ],
       "portraits": [
         "thomas-jefferson",
+        "roger-griswold",
         "john-adams",
-        "james-monroe"
+        "david-walker-eddyville",
+        "james-monroe",
+        "chittenden-lyon"
       ]
     },
     "rosenberger-15jf18-late-archaic-camps-in-jefferson-county": {
@@ -4694,6 +4756,11 @@
     },
     "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed": {
       "links": [
+        {
+          "id": "walter-finney",
+          "name": "Walter Finney",
+          "href": "/people/#walter-finney"
+        },
         {
           "id": "george-rogers-clark",
           "name": "George Rogers Clark",
@@ -4705,9 +4772,24 @@
           "href": "/people/#richard-butler"
         },
         {
+          "id": "samuel-holden-parsons",
+          "name": "Samuel Holden Parsons",
+          "href": "/people/#samuel-holden-parsons"
+        },
+        {
           "id": "moluntha",
           "name": "Moluntha",
           "href": "/stories/moluntha-and-logans-raid-1786/"
+        },
+        {
+          "id": "kekewepelethy",
+          "name": "Kekewepelethy",
+          "href": "/people/#kekewepelethy"
+        },
+        {
+          "id": "aweecony",
+          "name": "Aweecony",
+          "href": "/people/#aweecony"
         },
         {
           "id": "ebenezer-denny",
@@ -4721,9 +4803,13 @@
         }
       ],
       "portraits": [
+        "walter-finney",
         "george-rogers-clark",
         "richard-butler",
+        "samuel-holden-parsons",
         "moluntha",
+        "kekewepelethy",
+        "aweecony",
         "ebenezer-denny",
         "benjamin-logan"
       ]

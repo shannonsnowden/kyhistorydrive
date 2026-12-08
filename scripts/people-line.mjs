@@ -19,6 +19,13 @@ export function knownLifeSpan(lifeDates) {
 /** County values that already carry a state after a comma (e.g. "Hamilton County, Ohio"). */
 const OUT_OF_STATE_COUNTY = /,\s*(Ohio|Indiana|Tennessee|Virginia|West Virginia|Illinois|Missouri)\s*$/i
 
+/** " County" is appended only to a bare county name. A value that already ends in "County" or "counties"
+ *  ("Fayette, Franklin counties") or carries a state after a comma ("Hamilton County, Ohio") is kept as is. */
+function countyLabel(value) {
+  const county = String(value || '').trim()
+  return /(county|counties)$/i.test(county) || OUT_OF_STATE_COUNTY.test(county) ? county : `${county} County`
+}
+
 export function personPlace(storySlugs, storiesBySlug) {
   const counties = new Set()
   const places = new Set()
@@ -33,8 +40,7 @@ export function personPlace(storySlugs, storiesBySlug) {
   }
   if (counties.size === 1) {
     const county = [...counties][0]
-    // Design #452: values that already carry a state after a comma ("Hamilton County, Ohio") are shown as stored.
-    return /county$/i.test(county) || OUT_OF_STATE_COUNTY.test(county) ? county : `${county} County`
+    return countyLabel(county)
   }
   if (counties.size > 1) return ''
   if (places.size === 1) return [...places][0]
@@ -46,8 +52,6 @@ export function personIdentifier(source, storiesBySlug) {
   const role = String(source?.role || '').trim()
   const dates = String(source?.lifeDates || '').trim()
   const recorded = String(source?.county || '').trim()
-  const place = recorded
-    ? (/county$/i.test(recorded) ? recorded : `${recorded} County`)
-    : personPlace(source?.stories, storiesBySlug)
+  const place = recorded ? countyLabel(recorded) : personPlace(source?.stories, storiesBySlug)
   return [role, dates, place].filter(Boolean).join(' · ')
 }
