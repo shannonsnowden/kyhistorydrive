@@ -1441,6 +1441,53 @@
     "yearStart": 1785,
     "yearEnd": 1786,
     "county": "Hamilton County, Ohio"
+  },
+  "major-david-leitch-and-leitchs-station-on-the-licking": {
+    "reason": "Dec 11 2026: pin the former roadside location of KHS marker #117 (Leitchs Station), permanently removed, near Wilder (HMDB m=279314). Years 1789 (station founded)\u20131794 (Leitch's death). County Campbell.",
+    "date": "2026-12-11",
+    "historyId": "leitchs-station-campbell-1789-1794",
+    "lat": 39.00981667,
+    "lon": -84.47021667,
+    "yearStart": 1789,
+    "yearEnd": 1794,
+    "county": "Campbell"
+  },
+  "franklin-a-simpson-county-seat-and-a-well-primed-overnight": {
+    "reason": "Dec 11 2026: pin KHS marker #912 (County Named, 1819), courthouse lawn, W. Cedar St., Franklin. Years 1819 (county created)\u20131820 (incorporation). County Simpson.",
+    "date": "2026-12-11",
+    "historyId": "franklin-simpson-county-seat-1819-1820",
+    "lat": 36.7223167,
+    "lon": -86.5788,
+    "yearStart": 1819,
+    "yearEnd": 1820,
+    "county": "Simpson"
+  },
+  "horse-series-mambrino-chief-the-trotter-who-came-to-ashland": {
+    "reason": "Dec 11 2026: Horse series. Pin KHS marker #1 (Ashland), 120 Sycamore Rd., Lexington. Years 1854 (arrival at Ashland)\u20131862 (death in Woodford County). County Fayette.",
+    "date": "2026-12-11",
+    "historyId": "ashland-mambrino-chief-lexington-1854-1862",
+    "lat": 38.0294918,
+    "lon": -84.4799414,
+    "yearStart": 1854,
+    "yearEnd": 1862,
+    "county": "Fayette"
+  },
+  "kentucky-stone-serpent-mound-15bd6-in-boyd-county": {
+    "reason": "Dec 11 2026: protected archaeological site; unpinned. No History pin and no county-level point. County-level wording only (Boyd County). Years -200 to 500 are the Middle Woodland comparison suggested by resemblance to the Ohio Serpent Mound, not a dated result.",
+    "date": "2026-12-11",
+    "yearStart": -200,
+    "yearEnd": 500,
+    "county": "Boyd"
+  },
+  "the-choctaw-academy-at-blue-spring-scott-county": {
+    "reason": "Dec 11 2026: pin the Wikipedia coordinate for the Choctaw Academy at Blue Spring, Scott County. KHS marker #135 is a directional marker ('2 Miles') and is not used. Years 1825 (opened)\u20131848 (closed). County Scott.",
+    "date": "2026-12-11",
+    "historyId": "choctaw-academy-blue-spring-scott-1825-1848",
+    "lat": 38.231932,
+    "lon": -84.634177,
+    "yearStart": 1825,
+    "yearEnd": 1848,
+    "county": "Scott"
   }
   }
 }

@@ -2994,6 +2994,77 @@
         "fit": "contain",
         "artwork": "engraving"
       }
+    },
+    "major-david-leitch-and-leitchs-station-on-the-licking": {
+      "slug": "major-david-leitch-and-leitchs-station-on-the-licking",
+      "historyId": "leitchs-station-campbell-1789-1794",
+      "photo": {
+        "image_url": "/content/photos/stories/major-david-leitch-and-leitchs-station-on-the-licking.jpg",
+        "title": "View of the Mouth of Licking River, between Newport and Covington, an 1865 engraving by John Barber and Henry Howe. Leitch's Station stood about six miles up the Licking from this mouth.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_the_Mouth_of_Licking_River,_between_Newport_and_Covington.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "John Barber and Henry Howe, 1865 · Wikimedia Commons · public domain",
+        "year": 1865,
+        "credit": "John Barber and Henry Howe",
+        "license": "Public domain",
+        "artwork": "engraving"
+      }
+    },
+    "franklin-a-simpson-county-seat-and-a-well-primed-overnight": {
+      "slug": "franklin-a-simpson-county-seat-and-a-well-primed-overnight",
+      "historyId": "franklin-simpson-county-seat-1819-1820",
+      "photo": {
+        "image_url": "/content/photos/stories/franklin-a-simpson-county-seat-and-a-well-primed-overnight.jpg",
+        "title": "The Simpson County courthouse in Franklin, Kentucky",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Simpson_County_Kentucky_courthouse_closeup.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Bedford at English Wikipedia · Wikimedia Commons · public domain",
+        "year": 2008,
+        "credit": "Bedford",
+        "license": "Public domain"
+      }
+    },
+    "horse-series-mambrino-chief-the-trotter-who-came-to-ashland": {
+      "slug": "horse-series-mambrino-chief-the-trotter-who-came-to-ashland",
+      "historyId": "ashland-mambrino-chief-lexington-1854-1862",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-mambrino-chief-the-trotter-who-came-to-ashland.jpg",
+        "title": "Ashland, the Henry Clay estate in Lexington, photographed in 2007",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ashland_HC.JPG",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Analogue Kid at English Wikipedia · Wikimedia Commons · CC BY 2.5",
+        "year": 2007,
+        "credit": "Analogue Kid",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5/"
+      }
+    },
+    "kentucky-stone-serpent-mound-15bd6-in-boyd-county": {
+      "slug": "kentucky-stone-serpent-mound-15bd6-in-boyd-county",
+      "historyId": null,
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-hopewell-middle-woodland__ai-v2.2-1280.jpg",
+        "title": "AI illustration: a Middle Woodland woman beside a square earthen enclosure, reconstructed for a Greenup County site; not a view of the Kentucky Stone Serpent Mound. No known likeness exists.",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "the-choctaw-academy-at-blue-spring-scott-county": {
+      "slug": "the-choctaw-academy-at-blue-spring-scott-county",
+      "historyId": "choctaw-academy-blue-spring-scott-1825-1848",
+      "photo": {
+        "image_url": "/content/photos/stories/the-choctaw-academy-at-blue-spring-scott-county.jpg",
+        "title": "P. P. Pitchlynn, Speaker of the National Council of the Choctaw Nation, lithograph by Charles Fenderich, 1842. Pitchlynn inspected the Choctaw Academy in 1840 and became its superintendent in 1841.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:P.P._Pitchlynn,_Speaker_of_the_National_Council_of_the_Choctaw_Nation_and_Choctaw_delegate_to_the_government_of_the_United_States_-_from_life_on_stone_by_Chs._Fenderich_1842._LCCN2017657773.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Charles Fenderich, 1842 · Library of Congress via Wikimedia Commons · public domain",
+        "year": 1842,
+        "credit": "Charles Fenderich",
+        "license": "Public domain",
+        "artwork": "lithograph",
+        "fit": "contain"
+      }
     }
   },
   "byHistoryId": {
@@ -5385,6 +5456,66 @@
         "license": "Public domain",
         "fit": "contain",
         "artwork": "engraving"
+      }
+    },
+    "leitchs-station-campbell-1789-1794": {
+      "slug": "major-david-leitch-and-leitchs-station-on-the-licking",
+      "historyId": "leitchs-station-campbell-1789-1794",
+      "photo": {
+        "image_url": "/content/photos/stories/major-david-leitch-and-leitchs-station-on-the-licking.jpg",
+        "title": "View of the Mouth of Licking River, between Newport and Covington, an 1865 engraving by John Barber and Henry Howe. Leitch's Station stood about six miles up the Licking from this mouth.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_the_Mouth_of_Licking_River,_between_Newport_and_Covington.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "John Barber and Henry Howe, 1865 · Wikimedia Commons · public domain",
+        "year": 1865,
+        "credit": "John Barber and Henry Howe",
+        "license": "Public domain",
+        "artwork": "engraving"
+      }
+    },
+    "franklin-simpson-county-seat-1819-1820": {
+      "slug": "franklin-a-simpson-county-seat-and-a-well-primed-overnight",
+      "historyId": "franklin-simpson-county-seat-1819-1820",
+      "photo": {
+        "image_url": "/content/photos/stories/franklin-a-simpson-county-seat-and-a-well-primed-overnight.jpg",
+        "title": "The Simpson County courthouse in Franklin, Kentucky",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Simpson_County_Kentucky_courthouse_closeup.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Bedford at English Wikipedia · Wikimedia Commons · public domain",
+        "year": 2008,
+        "credit": "Bedford",
+        "license": "Public domain"
+      }
+    },
+    "ashland-mambrino-chief-lexington-1854-1862": {
+      "slug": "horse-series-mambrino-chief-the-trotter-who-came-to-ashland",
+      "historyId": "ashland-mambrino-chief-lexington-1854-1862",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-mambrino-chief-the-trotter-who-came-to-ashland.jpg",
+        "title": "Ashland, the Henry Clay estate in Lexington, photographed in 2007",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ashland_HC.JPG",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Analogue Kid at English Wikipedia · Wikimedia Commons · CC BY 2.5",
+        "year": 2007,
+        "credit": "Analogue Kid",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5/"
+      }
+    },
+    "choctaw-academy-blue-spring-scott-1825-1848": {
+      "slug": "the-choctaw-academy-at-blue-spring-scott-county",
+      "historyId": "choctaw-academy-blue-spring-scott-1825-1848",
+      "photo": {
+        "image_url": "/content/photos/stories/the-choctaw-academy-at-blue-spring-scott-county.jpg",
+        "title": "P. P. Pitchlynn, Speaker of the National Council of the Choctaw Nation, lithograph by Charles Fenderich, 1842. Pitchlynn inspected the Choctaw Academy in 1840 and became its superintendent in 1841.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:P.P._Pitchlynn,_Speaker_of_the_National_Council_of_the_Choctaw_Nation_and_Choctaw_delegate_to_the_government_of_the_United_States_-_from_life_on_stone_by_Chs._Fenderich_1842._LCCN2017657773.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Charles Fenderich, 1842 · Library of Congress via Wikimedia Commons · public domain",
+        "year": 1842,
+        "credit": "Charles Fenderich",
+        "license": "Public domain",
+        "artwork": "lithograph",
+        "fit": "contain"
       }
     }
   }

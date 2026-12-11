@@ -1,5 +1,5 @@
 {
-  "note": "Monday 2026-11-23 link audit allowlists the John Hardin and Pound Gap stories plus the History pins whose website moved to Grokipedia (McGary's Station, Levi Todd / Ellerslie, John Hardin's Pleasant Run, Pound Gap). Approvals 111. Keeps Adena P2 story files from #379 and adds Mississippian + Fort Ancient culture-hero patterns and story files. Archaic P3 adds the five Green River Archaic photo-hero slugs. Rice Wave 3 adds the eight body slugs so rebuilt prose counts and search text stay in sync. Rice Wave 4 adds the next eight body slugs the same way. Rice Wave 5 adds the next eight body slugs the same way. Rice Wave 6 adds the next eight body slugs the same way. Rice Wave 7 adds the last two body slugs the same way. Approvals 108 held. Earlier housekeeping patterns stay so unrelated generated rows are unchanged. Oct 31 closed Good Eats removals allow the four place rows to drop and the search-index counts object to follow. Soft pack #413 adds Mount Sterling and Treaty of Greenville so those link-audit edits are not treated as generated-diff noise. Monday 2026-11-16 link audit allowlists Hartford, Jacob Spears, and Treaty of Fort McIntosh, plus eight story files already different from origin/v2 on main (Cane Ridge, Carrollton, Chickamauga, Cornstalk, Hugh McGary, Jacob Beam, Little Turtle, Mingo camps). Soft pack retire Dee Felice allows place:dee-felice-covington to drop (counts already allowlisted). Nov 17 drift-source fix allowlists the Bryan Station story summary and the bryans-station-siege-1782 History pin text. Nov 27 pack adds its five slugs, five History pin ids and eight people ids. Dec 1 pack adds its five slugs, four History pin ids and twelve people ids. Monday 2026-12-07 link audit allowlists the L&N story and the pins whose website or history text changed (Grokipedia swaps, the L&N history page, and the Snowden pension URL). Dec 4 pack adds its five slugs and four History pin ids. Dec 8 pack adds its five slugs, four History pin ids and five people ids. MilkWood removal allowlists place:milkwood so that Good Eats pin can drop (counts already allowlisted).",
+  "note": "Monday 2026-11-23 link audit allowlists the John Hardin and Pound Gap stories plus the History pins whose website moved to Grokipedia (McGary's Station, Levi Todd / Ellerslie, John Hardin's Pleasant Run, Pound Gap). Approvals 111. Keeps Adena P2 story files from #379 and adds Mississippian + Fort Ancient culture-hero patterns and story files. Archaic P3 adds the five Green River Archaic photo-hero slugs. Rice Wave 3 adds the eight body slugs so rebuilt prose counts and search text stay in sync. Rice Wave 4 adds the next eight body slugs the same way. Rice Wave 5 adds the next eight body slugs the same way. Rice Wave 6 adds the next eight body slugs the same way. Rice Wave 7 adds the last two body slugs the same way. Approvals 108 held. Earlier housekeeping patterns stay so unrelated generated rows are unchanged. Oct 31 closed Good Eats removals allow the four place rows to drop and the search-index counts object to follow. Soft pack #413 adds Mount Sterling and Treaty of Greenville so those link-audit edits are not treated as generated-diff noise. Monday 2026-11-16 link audit allowlists Hartford, Jacob Spears, and Treaty of Fort McIntosh, plus eight story files already different from origin/v2 on main (Cane Ridge, Carrollton, Chickamauga, Cornstalk, Hugh McGary, Jacob Beam, Little Turtle, Mingo camps). Soft pack retire Dee Felice allows place:dee-felice-covington to drop (counts already allowlisted). Nov 17 drift-source fix allowlists the Bryan Station story summary and the bryans-station-siege-1782 History pin text. Nov 27 pack adds its five slugs, five History pin ids and eight people ids. Dec 1 pack adds its five slugs, four History pin ids and twelve people ids. Monday 2026-12-07 link audit allowlists the L&N story and the pins whose website or history text changed (Grokipedia swaps, the L&N history page, and the Snowden pension URL). Dec 4 pack adds its five slugs and four History pin ids. Dec 8 pack adds its five slugs, four History pin ids and five people ids. MilkWood removal allowlists place:milkwood so that Good Eats pin can drop (counts already allowlisted). Dec 11 pack adds its five slugs, four History pin ids and seven people ids.",
   "patterns": [
     "sweet-lick-knob-fort-ancient-gathering-place",
     "sweet-lick-knob-fort-ancient-estill",
@@ -345,7 +345,23 @@
     "painted-stone-long-run",
     "lebanon-civil-war",
     "paducah-battle-tilghman",
-    "louisville-nashville-railroad-opens-the-interior"
+    "louisville-nashville-railroad-opens-the-interior",
+    "major-david-leitch-and-leitchs-station-on-the-licking",
+    "franklin-a-simpson-county-seat-and-a-well-primed-overnight",
+    "horse-series-mambrino-chief-the-trotter-who-came-to-ashland",
+    "kentucky-stone-serpent-mound-15bd6-in-boyd-county",
+    "the-choctaw-academy-at-blue-spring-scott-county",
+    "leitchs-station-campbell-1789-1794",
+    "franklin-simpson-county-seat-1819-1820",
+    "ashland-mambrino-chief-lexington-1854-1862",
+    "choctaw-academy-blue-spring-scott-1825-1848",
+    "keturah-moss-leitch-taylor",
+    "benjamin-franklin",
+    "james-b-clay",
+    "mambrino-chief",
+    "lady-thorn",
+    "mambrino-patchen",
+    "peter-pitchlynn"
   ],
   "storyFiles": [
     "sweet-lick-knob-fort-ancient-gathering-place.json",

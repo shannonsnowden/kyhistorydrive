@@ -79,6 +79,12 @@ export const NO_AUTO_STORY_PHOTOS = [
   'bourbon-series-the-ripys-of-tyrone',
   'rosenberger-15jf18-late-archaic-camps-in-jefferson-county',
   'treaty-of-fort-finney-1786-the-shawnee-peace-that-failed',
+  // Dec 11 2026 pack. Hand-placed photos; do not fetch a stand-in.
+  'major-david-leitch-and-leitchs-station-on-the-licking',
+  'franklin-a-simpson-county-seat-and-a-well-primed-overnight',
+  'horse-series-mambrino-chief-the-trotter-who-came-to-ashland',
+  'kentucky-stone-serpent-mound-15bd6-in-boyd-county',
+  'the-choctaw-academy-at-blue-spring-scott-county',
 ]
 
 const blocked = new Set(NO_AUTO_STORY_PHOTOS)

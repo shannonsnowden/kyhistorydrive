@@ -1457,7 +1457,8 @@
       "stories": [
         "capt-robert-johnson-and-big-crossing-station",
         "william-whitley-sportsmans-hill",
-        "tecumseh-falls-at-the-thames-oct-5-1813"
+        "tecumseh-falls-at-the-thames-oct-5-1813",
+        "the-choctaw-academy-at-blue-spring-scott-county"
       ],
       "role": "Senator, U.S. vice president",
       "native": false,
@@ -3117,7 +3118,8 @@
       "stories": [
         "kentucky-association-1826-lexington-race-course",
         "the-maysville-road-and-jacksons-veto-1830",
-        "grey-eagle-and-wagner-at-the-oakland-course"
+        "grey-eagle-and-wagner-at-the-oakland-course",
+        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
       ],
       "role": "Statesman, Kentucky Association founder",
       "native": false,
@@ -4404,7 +4406,8 @@
       "aliases": [],
       "lifeDates": null,
       "stories": [
-        "newport-at-the-licking-mouth"
+        "newport-at-the-licking-mouth",
+        "major-david-leitch-and-leitchs-station-on-the-licking"
       ],
       "role": "Newport founder, general",
       "native": false,
@@ -7575,7 +7578,8 @@
       "aliases": [],
       "lifeDates": null,
       "stories": [
-        "mount-washington-grows-from-the-crossroads"
+        "mount-washington-grows-from-the-crossroads",
+        "major-david-leitch-and-leitchs-station-on-the-licking"
       ],
       "role": "Revolutionary War veteran and Mount Washington landholder",
       "native": false,
@@ -10379,6 +10383,164 @@
       "verified": false,
       "notes": "Native leader: no known likeness; treat any online \"portrait\" as suspect unless sourced to a life sitting. Dates not documented. AI portrait v1 (512 jpg sha256 f9eac70c…, 96 jpg 3cc3db46…), Dec 8 2026, History CLEAR and Design PASS.",
       "ai": true
+    },
+    {
+      "id": "keturah-moss-leitch-taylor",
+      "name": "Keturah Moss",
+      "aliases": [
+        "Keturah Moss Leitch",
+        "Keturah Leitch Taylor",
+        "Keturah Moss Leitch Taylor"
+      ],
+      "lifeDates": "1773\u20131866",
+      "stories": [
+        "major-david-leitch-and-leitchs-station-on-the-licking"
+      ],
+      "role": "Wife of Maj. David Leitch; later wife of Gen. James Taylor Jr.; gave land for the Leitchfield county seat",
+      "native": false,
+      "likeness": "drawing",
+      "timing": "posthumous",
+      "image": "/people/portraits/keturah-moss-leitch-taylor__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Sketch_of_Mrs._Keturah_Leitch_Taylor_(1886).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Unknown artist, 1886 \u00b7 The History of Kentucky \u00b7 public domain \u00b7 via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Engraved sketch labeled \"MRS. KETURAH LEITCH TAYLOR\" from The History of Kentucky (1886). Local files keturah-moss-leitch-taylor__photo-512.{jpg,webp}; caption strip cropped off. Dec 11 2026 pack."
+    },
+    {
+      "id": "benjamin-franklin",
+      "name": "Benjamin Franklin",
+      "aliases": [],
+      "lifeDates": "1706\u20131790",
+      "stories": [
+        "franklin-a-simpson-county-seat-and-a-well-primed-overnight"
+      ],
+      "role": "American statesman; namesake of Franklin, Simpson County",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "/people/portraits/benjamin-franklin__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Joseph-Siffred Duplessis, c. 1785 \u00b7 public domain \u00b7 via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Duplessis portrait, c. 1785. Local files benjamin-franklin__photo-512.{jpg,webp}. Dec 11 2026 pack."
+    },
+    {
+      "id": "james-b-clay",
+      "name": "James B. Clay",
+      "aliases": [
+        "James Brown Clay"
+      ],
+      "lifeDates": "1817\u20131864",
+      "stories": [
+        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
+      ],
+      "role": "Son of Henry Clay; owner of Ashland; brought Mambrino Chief to Kentucky in 1854",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "uncertain",
+      "image": "/people/portraits/james-b-clay__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:James-B.-Clay.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Unknown artist \u00b7 The Clay Family by Z. F. Smith et al. (1899) \u00b7 public domain \u00b7 via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "From The Clay Family (1899). Local files james-b-clay__photo-512.{jpg,webp}. Dec 11 2026 pack."
+    },
+    {
+      "id": "mambrino-chief",
+      "name": "Mambrino Chief",
+      "aliases": [],
+      "lifeDates": "1844\u20131862",
+      "stories": [
+        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
+      ],
+      "role": "Trotting stallion brought to Ashland in 1854; foundation sire of Kentucky trotting families",
+      "native": false,
+      "likeness": "drawing",
+      "timing": "posthumous",
+      "image": "/people/portraits/mambrino-chief__photo-512.jpg",
+      "sourcePage": "https://archive.org/details/trottingthepacin00busbrich",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Hamilton Busbey, The Trotting and the Pacing Horse in America (1904), plate facing p. 144, lower engraving \u00b7 public domain \u00b7 via Internet Archive",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Lower engraving on the plate facing p. 144. The plate's printed caption \"Rysdyk's Hambletonian\" belongs to the upper photograph; the illustrations list pairs \"Rysdyk's Hambletonian\" and \"Mambrino Chief\" facing p. 144. Tales of Legendary Trotters reproduces the same drawing as \"the only known representation of Mambrino Chief, drawn after the stallion's death.\" Local files mambrino-chief__photo-512.{jpg,webp}. Dec 11 2026 pack."
+    },
+    {
+      "id": "lady-thorn",
+      "name": "Lady Thorn",
+      "aliases": [
+        "Maid of Ashland"
+      ],
+      "lifeDates": "foaled 1856",
+      "stories": [
+        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
+      ],
+      "role": "Trotting mare, daughter of Mambrino Chief",
+      "native": false,
+      "likeness": "drawing",
+      "timing": "life",
+      "image": "/people/portraits/lady-thorn__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_queen_of_the_turf_%22Lady_Thorn%22_driven_by_Dan_Pfifer-_trotting_a_mile_heat_in_harness_in_2-08_3-4,_at_Narragansett_Park,_Providence,_October_8th,_1869_LCCN2001703788.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Currier & Ives, 1871 \u00b7 Library of Congress via Wikimedia Commons \u00b7 public domain",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Currier & Ives print, \"The Queen of the turf 'Lady Thorn' driven by Dan Pfifer,\" 1871. Local files lady-thorn__photo-512.{jpg,webp}. Dec 11 2026 pack."
+    },
+    {
+      "id": "mambrino-patchen",
+      "name": "Mambrino Patchen",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
+      ],
+      "role": "Trotting stallion, son of Mambrino Chief",
+      "native": false,
+      "likeness": "photo",
+      "timing": "life",
+      "image": "/people/portraits/mambrino-patchen__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:(Horse_named)_Mambrino_Patchen,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Unknown photographer, stereoscopic view \u00b7 New York Public Library via Wikimedia Commons \u00b7 public domain",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Left half of a stereoscopic view labeled \"Mambrino Patchen\" on the card. Local files mambrino-patchen__photo-512.{jpg,webp}. Dec 11 2026 pack."
+    },
+    {
+      "id": "peter-pitchlynn",
+      "name": "Peter Pitchlynn",
+      "aliases": [
+        "Peter Perkins Pitchlynn",
+        "P. P. Pitchlynn"
+      ],
+      "lifeDates": "1806\u20131881",
+      "stories": [
+        "the-choctaw-academy-at-blue-spring-scott-county"
+      ],
+      "role": "Choctaw leader who inspected the Choctaw Academy in 1840 and became its superintendent in 1841",
+      "native": true,
+      "likeness": "drawing",
+      "timing": "life",
+      "image": "/people/portraits/peter-pitchlynn__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:P.P._Pitchlynn,_Speaker_of_the_National_Council_of_the_Choctaw_Nation_and_Choctaw_delegate_to_the_government_of_the_United_States_-_from_life_on_stone_by_Chs._Fenderich_1842._LCCN2017657773.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Charles Fenderich, 1842 \u00b7 Library of Congress via Wikimedia Commons \u00b7 public domain",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Lithograph \"from life on stone by Chs. Fenderich 1842.\" Local files peter-pitchlynn__photo-512.{jpg,webp}. Dec 11 2026 pack."
     }
   ]
 }

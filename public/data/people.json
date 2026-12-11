@@ -1137,7 +1137,8 @@
       "stories": [
         "capt-robert-johnson-and-big-crossing-station",
         "william-whitley-sportsmans-hill",
-        "tecumseh-falls-at-the-thames-oct-5-1813"
+        "tecumseh-falls-at-the-thames-oct-5-1813",
+        "the-choctaw-academy-at-blue-spring-scott-county"
       ],
       "sourceFile": "John Neagle, Richard Mentor Johnson, 1843, NGA 166465.jpg"
     },
@@ -2366,7 +2367,8 @@
       "stories": [
         "kentucky-association-1826-lexington-race-course",
         "the-maysville-road-and-jacksons-veto-1830",
-        "grey-eagle-and-wagner-at-the-oakland-course"
+        "grey-eagle-and-wagner-at-the-oakland-course",
+        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
       ],
       "sourceFile": "Clay 1848.jpg"
     },
@@ -3232,7 +3234,8 @@
       "license": "Public domain",
       "licenseUrl": null,
       "stories": [
-        "newport-at-the-licking-mouth"
+        "newport-at-the-licking-mouth",
+        "major-david-leitch-and-leitchs-station-on-the-licking"
       ],
       "sourceFile": "James-Taylor,-Jr..jpg"
     },
@@ -5496,7 +5499,8 @@
       "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
-        "mount-washington-grows-from-the-crossroads"
+        "mount-washington-grows-from-the-crossroads",
+        "major-david-leitch-and-leitchs-station-on-the-licking"
       ],
       "sourceFile": null
     },
@@ -7604,6 +7608,125 @@
         "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed"
       ],
       "sourceFile": null
+    },
+    {
+      "id": "keturah-moss-leitch-taylor",
+      "name": "Keturah Moss",
+      "dates": "1773–1866",
+      "image": {
+        "webp": "/people/portraits/keturah-moss-leitch-taylor__photo-512.webp",
+        "jpg": "/people/portraits/keturah-moss-leitch-taylor__photo-512.jpg"
+      },
+      "credit": "Unknown artist, 1886 · The History of Kentucky · public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "major-david-leitch-and-leitchs-station-on-the-licking"
+      ],
+      "sourceFile": "Sketch of Mrs. Keturah Leitch Taylor (1886).jpg"
+    },
+    {
+      "id": "benjamin-franklin",
+      "name": "Benjamin Franklin",
+      "dates": "1706–1790",
+      "image": {
+        "webp": "/people/portraits/benjamin-franklin__photo-512.webp",
+        "jpg": "/people/portraits/benjamin-franklin__photo-512.jpg"
+      },
+      "credit": "Joseph-Siffred Duplessis, c. 1785 · public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "franklin-a-simpson-county-seat-and-a-well-primed-overnight"
+      ],
+      "sourceFile": "Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg"
+    },
+    {
+      "id": "james-b-clay",
+      "name": "James B. Clay",
+      "dates": "1817–1864",
+      "image": {
+        "webp": "/people/portraits/james-b-clay__photo-512.webp",
+        "jpg": "/people/portraits/james-b-clay__photo-512.jpg"
+      },
+      "credit": "Unknown artist · The Clay Family by Z. F. Smith et al. (1899) · public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
+      ],
+      "sourceFile": "James-B.-Clay.jpg"
+    },
+    {
+      "id": "mambrino-chief",
+      "name": "Mambrino Chief",
+      "dates": "1844–1862",
+      "image": {
+        "webp": "/people/portraits/mambrino-chief__photo-512.webp",
+        "jpg": "/people/portraits/mambrino-chief__photo-512.jpg"
+      },
+      "credit": "Hamilton Busbey, The Trotting and the Pacing Horse in America (1904), plate facing p. 144, lower engraving · public domain · via Internet Archive",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "lady-thorn",
+      "name": "Lady Thorn",
+      "dates": "foaled 1856",
+      "image": {
+        "webp": "/people/portraits/lady-thorn__photo-512.webp",
+        "jpg": "/people/portraits/lady-thorn__photo-512.jpg"
+      },
+      "credit": "Currier & Ives, 1871 · Library of Congress via Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
+      ],
+      "sourceFile": "The queen of the turf \"Lady Thorn\" driven by Dan Pfifer- trotting a mile heat in harness in 2-08 3-4, at Narragansett Park, Providence, October 8th, 1869 LCCN2001703788.jpg"
+    },
+    {
+      "id": "mambrino-patchen",
+      "name": "Mambrino Patchen",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/mambrino-patchen__photo-512.webp",
+        "jpg": "/people/portraits/mambrino-patchen__photo-512.jpg"
+      },
+      "credit": "Unknown photographer, stereoscopic view · New York Public Library via Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
+      ],
+      "sourceFile": "(Horse named) Mambrino Patchen, from Robert N. Dennis collection of stereoscopic views.jpg"
+    },
+    {
+      "id": "peter-pitchlynn",
+      "name": "Peter Pitchlynn",
+      "dates": "1806–1881",
+      "image": {
+        "webp": "/people/portraits/peter-pitchlynn__photo-512.webp",
+        "jpg": "/people/portraits/peter-pitchlynn__photo-512.jpg"
+      },
+      "credit": "Charles Fenderich, 1842 · Library of Congress via Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "the-choctaw-academy-at-blue-spring-scott-county"
+      ],
+      "sourceFile": "P.P. Pitchlynn, Speaker of the National Council of the Choctaw Nation and Choctaw delegate to the government of the United States - from life on stone by Chs. Fenderich 1842. LCCN2017657773.jpg"
     }
   ],
   "storySubjects": {
@@ -7676,6 +7799,7 @@
     "william-whitley-sportsmans-hill": "william-whitley",
     "col-james-smith-captive-scout-and-cane-ridge-elder": "james-smith",
     "jenny-wileys-captivity-and-escape": "jenny-wiley",
+    "major-david-leitch-and-leitchs-station-on-the-licking": "david-leitch",
     "jacob-spears-early-bourbon-whiskey": "jacob-spears",
     "little-turtle-and-hardins-defeat-1790": "little-turtle",
     "capt-william-hubbells-ohio-flatboat-stand-1791": "william-hubbell",
@@ -7691,6 +7815,7 @@
     "j-w-dant-runs-it-on-a-log-1836": "j-w-dant",
     "denmark-and-gaines-denmark-the-saddlebreds-foundation": "denmark-1839",
     "lexington-blind-hero-of-woodburn": "lexington-stallion",
+    "horse-series-mambrino-chief-the-trotter-who-came-to-ashland": "mambrino-chief",
     "henry-mckennas-fairfield-sour-mash": "henry-mckenna",
     "i-w-bernheim-from-peddler-to-i-w-harper": "isaac-w-bernheim",
     "george-garvin-brown-and-old-forester": "george-garvin-brown",

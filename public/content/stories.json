@@ -1,9 +1,9 @@
 {
   "generatedAt": "2026-11-13T10:51:38.872Z",
-  "count": 286,
+  "count": 291,
   "briefDateRange": {
     "start": "2026-08-27",
-    "end": "2026-12-08"
+    "end": "2026-12-11"
   },
   "eras": [
     "early-commonwealth",
@@ -555,6 +555,35 @@
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
       }
+    },
+    {
+      "slug": "kentucky-stone-serpent-mound-15bd6-in-boyd-county",
+      "title": "Kentucky Stone Serpent Mound (15Bd6) in Boyd County",
+      "publishedDate": "2026-12-11",
+      "summary": "In Boyd County, the Kentucky Stone Serpent Mound (15Bd6) is a 630-foot serpent laid out in sandstone cobbles, one of the very few effigy mounds in Kentucky. Its resemblance to Ohio's earthen Serpent Mound suggests a Middle Woodland date, about 200 BC to AD 500, but that is a comparison, not a dated result.",
+      "proseChars": 3686,
+      "yearStart": -200,
+      "yearEnd": 500,
+      "era": "prehistoric",
+      "tags": [
+        "prehistoric",
+        "kentucky",
+        "archaeology"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-11",
+      "county": "Boyd",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-hopewell-middle-woodland__ai-v2.2-1280.jpg",
+        "title": "AI illustration: a Middle Woodland woman beside a square earthen enclosure, reconstructed for a Greenup County site; not a view of the Kentucky Stone Serpent Mound. No known likeness exists.",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      },
+      "lat": null,
+      "lon": null,
+      "mapConfidence": null,
+      "matchedPlace": null
     },
     {
       "slug": "old-fort-earthworks-15gp1-greenup-county",
@@ -5577,6 +5606,39 @@
       "matchedPlace": "Lebanon / Hardin's Creek Meeting House"
     },
     {
+      "slug": "major-david-leitch-and-leitchs-station-on-the-licking",
+      "title": "Major David Leitch and Leitch's Station on the Licking",
+      "publishedDate": "2026-12-11",
+      "summary": "In 1789 Maj. David Leitch led about twenty settlers to the east bank of the Licking River, about six miles south of the Ohio, and built the blockhouse of Leitch's Station. His widow Keturah later gave land so that the Grayson County seat, Leitchfield, would carry his name.",
+      "proseChars": 3378,
+      "yearStart": 1789,
+      "yearEnd": 1794,
+      "era": "frontier",
+      "tags": [
+        "frontier",
+        "kentucky",
+        "settlement"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-11",
+      "county": "Campbell",
+      "photo": {
+        "image_url": "/content/photos/stories/major-david-leitch-and-leitchs-station-on-the-licking.jpg",
+        "title": "View of the Mouth of Licking River, between Newport and Covington, an 1865 engraving by John Barber and Henry Howe. Leitch's Station stood about six miles up the Licking from this mouth.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_the_Mouth_of_Licking_River,_between_Newport_and_Covington.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "John Barber and Henry Howe, 1865 · Wikimedia Commons · public domain",
+        "year": 1865,
+        "credit": "John Barber and Henry Howe",
+        "license": "Public domain",
+        "artwork": "engraving"
+      },
+      "lat": 39.00981667,
+      "lon": -84.47021667,
+      "mapConfidence": "override",
+      "matchedPlace": "Leitch's Station"
+    },
+    {
       "slug": "covington-at-the-point",
       "title": "Covington at the Point",
       "publishedDate": "2026-09-13",
@@ -7381,6 +7443,39 @@
       "matchedPlace": "Chickasaw / Jackson Purchase"
     },
     {
+      "slug": "franklin-a-simpson-county-seat-and-a-well-primed-overnight",
+      "title": "Franklin — a Simpson County seat and a well primed overnight",
+      "publishedDate": "2026-12-11",
+      "summary": "Simpson County was created on January 28, 1819, and Franklin became its seat. The town was founded that year on 62 acres bought from William Hudspeth, who, local tradition says, primed a dry well with creek water the night before the commissioners chose a site.",
+      "proseChars": 3634,
+      "yearStart": 1819,
+      "yearEnd": 1820,
+      "era": "early-commonwealth",
+      "tags": [
+        "early-commonwealth",
+        "kentucky",
+        "town-founding",
+        "county-seats"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-11",
+      "county": "Simpson",
+      "photo": {
+        "image_url": "/content/photos/stories/franklin-a-simpson-county-seat-and-a-well-primed-overnight.jpg",
+        "title": "The Simpson County courthouse in Franklin, Kentucky",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Simpson_County_Kentucky_courthouse_closeup.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Bedford at English Wikipedia · Wikimedia Commons · public domain",
+        "year": 2008,
+        "credit": "Bedford",
+        "license": "Public domain"
+      },
+      "lat": 36.7223167,
+      "lon": -86.5788,
+      "mapConfidence": "override",
+      "matchedPlace": "Franklin, Simpson County seat"
+    },
+    {
       "slug": "mclean-drift-bank-kentuckys-first-commercial-coal-mine",
       "title": "McLean Drift Bank: Kentucky’s first commercial coal mine (1820)",
       "seoTitle": "McLean Drift Bank: Kentucky’s First Commercial Coal Mine",
@@ -7411,6 +7506,40 @@
       "lon": -86.98,
       "mapConfidence": "override",
       "matchedPlace": "McLean Drift Bank, old Paradise on the Green River (generalized)"
+    },
+    {
+      "slug": "the-choctaw-academy-at-blue-spring-scott-county",
+      "title": "The Choctaw Academy at Blue Spring, Scott County",
+      "publishedDate": "2026-12-11",
+      "summary": "The Choctaw Academy opened in November 1825 on Richard M. Johnson's Scott County farm at Blue Spring, paid for by a Choctaw education annuity. It was the first boarding school for Native Americans controlled and funded by the federal government, and it closed in 1848.",
+      "proseChars": 3950,
+      "yearStart": 1825,
+      "yearEnd": 1848,
+      "era": "early-commonwealth",
+      "tags": [
+        "early-commonwealth",
+        "kentucky",
+        "native-history"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-11",
+      "county": "Scott",
+      "photo": {
+        "image_url": "/content/photos/stories/the-choctaw-academy-at-blue-spring-scott-county.jpg",
+        "title": "P. P. Pitchlynn, Speaker of the National Council of the Choctaw Nation, lithograph by Charles Fenderich, 1842. Pitchlynn inspected the Choctaw Academy in 1840 and became its superintendent in 1841.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:P.P._Pitchlynn,_Speaker_of_the_National_Council_of_the_Choctaw_Nation_and_Choctaw_delegate_to_the_government_of_the_United_States_-_from_life_on_stone_by_Chs._Fenderich_1842._LCCN2017657773.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Charles Fenderich, 1842 · Library of Congress via Wikimedia Commons · public domain",
+        "year": 1842,
+        "credit": "Charles Fenderich",
+        "license": "Public domain",
+        "artwork": "lithograph",
+        "fit": "contain"
+      },
+      "lat": 38.231932,
+      "lon": -84.634177,
+      "mapConfidence": "override",
+      "matchedPlace": "Choctaw Academy at Blue Spring"
     },
     {
       "slug": "kentucky-association-1826-lexington-race-course",
@@ -7885,6 +8014,39 @@
       "lon": -85.76889,
       "mapConfidence": "override",
       "matchedPlace": "Louisville & Nashville Railroad (main line opens)"
+    },
+    {
+      "slug": "horse-series-mambrino-chief-the-trotter-who-came-to-ashland",
+      "title": "Horse series: Mambrino Chief, the trotter who came to Ashland",
+      "publishedDate": "2026-12-11",
+      "summary": "Mambrino Chief, a bay trotting stallion foaled in 1844 in Dutchess County, New York, reached James B. Clay's Ashland farm near Lexington on February 21, 1854. Sold in 1857 to Willis Jones of Woodford County, he died there in 1862 and became a foundation sire of Kentucky's trotting families.",
+      "proseChars": 3645,
+      "yearStart": 1854,
+      "yearEnd": 1862,
+      "era": "other",
+      "tags": [
+        "kentucky",
+        "horses",
+        "horse-racing"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-11",
+      "county": "Fayette",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-mambrino-chief-the-trotter-who-came-to-ashland.jpg",
+        "title": "Ashland, the Henry Clay estate in Lexington, photographed in 2007",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ashland_HC.JPG",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Analogue Kid at English Wikipedia · Wikimedia Commons · CC BY 2.5",
+        "year": 2007,
+        "credit": "Analogue Kid",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5/"
+      },
+      "lat": 38.0294918,
+      "lon": -84.4799414,
+      "mapConfidence": "override",
+      "matchedPlace": "Mambrino Chief at Ashland"
     },
     {
       "slug": "henry-mckennas-fairfield-sour-mash",
