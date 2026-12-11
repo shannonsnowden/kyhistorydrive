@@ -46,12 +46,14 @@ for (const person of people) {
 }
 for (const id of IDS) {
   const stories = byId.get(id).stories
-  assert.deepEqual(stories, id === 'braxton-bragg' ? [SLUG, GLASGOW] : [SLUG], `${id} stories`)
+  const expectedStories = id === 'braxton-bragg' ? [SLUG, GLASGOW] : id === 'david-leitch' ? [SLUG, 'major-david-leitch-and-leitchs-station-on-the-licking'] : [SLUG]
+  assert.deepEqual(stories, expectedStories, `${id} stories`)
 }
 for (const id of ['david-leitch', 'catherine-drake', 'joseph-hough']) {
   const person = byId.get(id)
   assert.equal(person.likeness, 'none-known', id)
-  assert.equal(person.lifeDates, null, id)
+  // Dec 11 2026 (Editor ruling 8): David Leitch's dates are known for the Leitch's Station story.
+  assert.equal(person.lifeDates, id === 'david-leitch' ? '1753 to 1794' : null, id)
 }
 const catherine = byId.get('catherine-drake')
 assert.equal(catherine.role, 'Mount Washington town-lot seller, 1818')

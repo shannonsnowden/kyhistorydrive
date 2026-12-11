@@ -231,6 +231,8 @@ const MANUAL_OVERRIDES = {
   'when-the-cumberland-was-the-river-of-the-shawnees': {},
   // Dec 8 2026: Rosenberger (15Jf18) is a protected site with burials. Explicit no-place: no History pin, no county-level point. Do not fuzzy-match Louisville, the Falls or any Jefferson County pin.
   'rosenberger-15jf18-late-archaic-camps-in-jefferson-county': {},
+  // Dec 11 2026: Kentucky Stone Serpent Mound (15Bd6) is a protected site. Explicit no-place: no History pin, no county-level point. Do not fuzzy-match any Boyd County pin.
+  'kentucky-stone-serpent-mound-15bd6-in-boyd-county': {},
   // #346: Grokipedia link swaps let fuzzy body matching attach these to Newport / Lower Shawneetown
   // (a protected site). v2 has them unpinned with historyId null; keep that explicitly.
   'covington-at-the-point': {},
@@ -1193,6 +1195,13 @@ Object.assign(NOV6_PIN_NAMES, {
   'irvine-a-river-seat-named-for-an-estills-defeat-survivor': 'Irvine, Estill County seat',
   'bourbon-series-the-ripys-of-tyrone': 'Tyrone and the Ripy distilleries',
   'treaty-of-fort-finney-1786-the-shawnee-peace-that-failed': 'Fort Finney (Treaty of Fort Finney)',
+})
+// Dec 11 pins live in story-overrides.json too. Leitch's Station pins the former roadside location of removed KHS #117; Franklin pins KHS #912; Mambrino Chief pins KHS #1 at Ashland; Choctaw Academy pins the public roadside KHS Marker 135 (never the private-land dormitory). The Stone Serpent Mound is a protected site and unpinned.
+Object.assign(NOV6_PIN_NAMES, {
+  'major-david-leitch-and-leitchs-station-on-the-licking': "Leitch's Station",
+  'franklin-a-simpson-county-seat-and-a-well-primed-overnight': 'Franklin, Simpson County seat',
+  'horse-series-mambrino-chief-the-trotter-who-came-to-ashland': 'Mambrino Chief at Ashland',
+  'the-choctaw-academy-at-blue-spring-scott-county': 'Choctaw Academy at Blue Spring',
 })
 for (const [slug, matchName] of Object.entries(NOV6_PIN_NAMES)) {
   const pin = STORY_PIN_OVERRIDES[slug]

@@ -2,12 +2,12 @@
   "generatedAt": "2026-12-01T13:53:42.769Z",
   "version": 2,
   "counts": {
-    "places": 2979,
-    "stories": 286,
-    "total": 3265,
+    "places": 2983,
+    "stories": 291,
+    "total": 3274,
     "byLayer": {
       "markers": 1921,
-      "history": 235,
+      "history": 239,
       "museums": 94,
       "national": 36,
       "war": 50,
@@ -32368,6 +32368,66 @@
       ]
     },
     {
+      "id": "place:leitchs-station-campbell-1789-1794",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Leitch's Station",
+      "text": "Leitch's Station In 1789 Maj. David Leitch (1753–1794), a Scottish-born Revolutionary War veteran, led about twenty settlers to the east bank of the Licking River, about six miles south of the Ohio. They built a blockhouse, and the settlement was named Leitch's Station. In 1790 Leitch married Keturah Moss, whose family lived at Bryan's Station. He died on November 9, 1794. Several years later Keturah donated part of his land in what became Grayson County on the condition that the county seat be named for him; that seat is Leitchfield. The pin marks the former roadside location of Kentucky Historical Marker No. 117, which has been permanently removed. Campbell History",
+      "snippet": "In 1789 Maj. David Leitch (1753–1794), a Scottish-born Revolutionary War veteran, led about twenty settlers to the east bank of the Licking…",
+      "lat": 39.00981667,
+      "lon": -84.47021667,
+      "shareId": "leitchs-station-campbell-1789-1794",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "place:franklin-simpson-county-seat-1819-1820",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Franklin, Simpson County seat",
+      "text": "Franklin, Simpson County seat On January 28, 1819, the Kentucky legislature created Simpson County from parts of Allen, Logan, and Warren counties and made Franklin the county seat. The town was founded that year on a 62-acre tract bought from William Hudspeth and named for Benjamin Franklin. Local tradition says Hudspeth primed a dry well with creek water the night before the commissioners chose a site, and his land won the vote. The legislature incorporated Franklin on November 2, 1820. The pin marks the state marker on the courthouse lawn. Simpson History",
+      "snippet": "On January 28, 1819, the Kentucky legislature created Simpson County from parts of Allen, Logan, and Warren counties and made Franklin the…",
+      "lat": 36.7223167,
+      "lon": -86.5788,
+      "shareId": "franklin-simpson-county-seat-1819-1820",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "place:ashland-mambrino-chief-lexington-1854-1862",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Mambrino Chief at Ashland",
+      "text": "Mambrino Chief at Ashland Part of the Horse series. Mambrino Chief, a bay trotting stallion foaled in 1844 in Dutchess County, New York, was bought by James B. Clay, a son of Henry Clay. Josiah Downing rode him to Kentucky and reached Ashland on February 21, 1854. Five days later Clay wrote that twenty mares had been engaged to the stallion within an hour. In 1857 Clay sold him for $5,025 to buyers from Woodford County, where he died on March 28, 1862. His daughter Lady Thorn was one of the best American trotters of the late 1860s. The pin marks the state marker at Ashland. Fayette History",
+      "snippet": "Part of the Horse series. Mambrino Chief, a bay trotting stallion foaled in 1844 in Dutchess County, New York, was bought by James B. Clay,…",
+      "lat": 38.0294918,
+      "lon": -84.4799414,
+      "shareId": "ashland-mambrino-chief-lexington-1854-1862",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "place:choctaw-academy-blue-spring-scott-1825-1848",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Choctaw Academy at Blue Spring",
+      "text": "Choctaw Academy at Blue Spring In 1825 Choctaw leaders negotiated a treaty in Washington that included an education payment of $6,000 a year. Through an Indian agent who was a brother-in-law of Richard M. Johnson, the money was steered toward a school on Johnson's Scott County farm at Blue Spring. The Choctaw Academy opened in November 1825, when the first Choctaw students arrived. It was the first boarding school for Native Americans controlled and funded by the federal government. Baptist minister Thomas Henderson was its first and longest-serving superintendent. The Choctaw cut their ties to the school in 1842, and the academy closed in 1848, when the final 13 Chickasaw students left. The",
+      "snippet": "In 1825 Choctaw leaders negotiated a treaty in Washington that included an education payment of $6,000 a year. Through an Indian agent who…",
+      "lat": 38.2107851,
+      "lon": -84.6046981,
+      "shareId": "choctaw-academy-blue-spring-scott-1825-1848",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
       "id": "place:louisville-slugger-museum",
       "type": "place",
       "layerId": "museums",
@@ -45324,6 +45384,16 @@
       "lon": -84.8655544
     },
     {
+      "id": "story:franklin-a-simpson-county-seat-and-a-well-primed-overnight",
+      "type": "story",
+      "title": "Franklin — a Simpson County seat and a well primed overnight",
+      "text": "Franklin — a Simpson County seat and a well primed overnight Franklin became the Simpson County seat in 1819 on land bought from William Hudspeth, who by tradition primed a dry well overnight to win the vote. Franklin, Kentucky, exists because a county needed a seat. On January 28, 1819, the General Assembly cut a new county out of Allen, Logan and Warren counties along the Tennessee line. It was the 63rd county in the state, and the legislature named it for Capt. John Simpson, a Shelby County lawyer and former Speaker of the Kentucky House who had been killed six years earlier at the River Raisin. The same man gave his name to Simpsonville in Shelby County. The county then needed a place to",
+      "snippet": "Franklin became the Simpson County seat in 1819 on land bought from William Hudspeth, who by tradition primed a dry well overnight to win t…",
+      "slug": "franklin-a-simpson-county-seat-and-a-well-primed-overnight",
+      "lat": 36.7223167,
+      "lon": -86.5788
+    },
+    {
       "id": "story:frederick-stitzels-barrel-racks-1879",
       "type": "story",
       "title": "Frederick Stitzel’s barrel racks, 1879",
@@ -45562,6 +45632,16 @@
       "slug": "horse-series-longfellow-king-of-the-turf-at-nantura",
       "lat": 38.13405,
       "lon": -84.71901
+    },
+    {
+      "id": "story:horse-series-mambrino-chief-the-trotter-who-came-to-ashland",
+      "type": "story",
+      "title": "Horse series: Mambrino Chief, the trotter who came to Ashland",
+      "text": "Horse series: Mambrino Chief, the trotter who came to Ashland Mambrino Chief, a trotting stallion brought to Ashland in Fayette County in 1854, founded one of Kentucky's great trotting families. Part of the Horse series. Kentucky's fame in horses rests on the Thoroughbred, but the state also has a trotting line, and it begins with a bay stallion that arrived at Lexington in February 1854. His name was Mambrino Chief. He was foaled in 1844 at Mabbettsville in Dutchess County, New York, and he was no beauty. He was a sire, and in his years in Kentucky he left a family that mattered. ## A purchase by letter The buyer was James B. Clay, son of Henry Clay and the new master of Ashland after his f",
+      "snippet": "Mambrino Chief, a trotting stallion brought to Ashland in Fayette County in 1854, founded one of Kentucky's great trotting families.",
+      "slug": "horse-series-mambrino-chief-the-trotter-who-came-to-ashland",
+      "lat": 38.0294918,
+      "lon": -84.4799414
     },
     {
       "id": "story:howard-site-late-fort-ancient",
@@ -45820,6 +45900,14 @@
       "lon": -84.71933333333334
     },
     {
+      "id": "story:kentucky-stone-serpent-mound-15bd6-in-boyd-county",
+      "type": "story",
+      "title": "Kentucky Stone Serpent Mound (15Bd6) in Boyd County",
+      "text": "Kentucky Stone Serpent Mound (15Bd6) in Boyd County In Boyd County, the Kentucky Stone Serpent Mound (15Bd6) is a 630-foot serpent laid out in sandstone cobbles, one of the very few effigy mounds in Kentucky. Its resemblance to Ohio's earthen Serpent Mound suggests a Middle Woodland date, about 200 BC to AD 500, but that is a comparison, not a dated result. Most of Kentucky's prehistoric mounds are heaps of earth. In Boyd County, the Kentucky Stone Serpent Mound (15Bd6) is different. It is a snake 630 feet long, laid out in sandstone cobbles. The Kentucky Archaeological Survey calls it one of the very few effigy mounds in the state. It is a protected archaeological site, and its location is ",
+      "snippet": "In Boyd County, the Kentucky Stone Serpent Mound (15Bd6) is a 630-foot serpent laid out in sandstone cobbles, one of the very few effigy mo…",
+      "slug": "kentucky-stone-serpent-mound-15bd6-in-boyd-county"
+    },
+    {
       "id": "story:kickapoo-on-the-kentucky-frontier",
       "type": "story",
       "title": "Kickapoo on the Kentucky frontier",
@@ -46024,6 +46112,16 @@
       "slug": "maj-silas-harlan",
       "lat": 37.66,
       "lon": -84.83
+    },
+    {
+      "id": "story:major-david-leitch-and-leitchs-station-on-the-licking",
+      "type": "story",
+      "title": "Major David Leitch and Leitch's Station on the Licking",
+      "text": "Major David Leitch and Leitch's Station on the Licking In 1789 Maj. David Leitch, a Revolutionary War officer, built Leitch's Station on the Licking River, one of the first settlements in Campbell County. In 1789 a Revolutionary War officer put a raft in the Ohio and turned up the mouth of the Licking River. Major David Leitch was looking for the land his service had earned him. What he built there, near present-day Wilder in Campbell County, is usually called the first permanent settlement in that part of northern Kentucky. ## A raft from Fort Pitt Leitch was born in Glasgow, Scotland, on September 11, 1753, according to the monument in Evergreen Cemetery, and came to America at an early ag",
+      "snippet": "In 1789 Maj. David Leitch, a Revolutionary War officer, built Leitch's Station on the Licking River, one of the first settlements in Campbe…",
+      "slug": "major-david-leitch-and-leitchs-station-on-the-licking",
+      "lat": 39.00981667,
+      "lon": -84.47021667
     },
     {
       "id": "story:john-breckinridge-of-cabells-dale",
@@ -47489,6 +47587,16 @@
       "text": "The Catawba and the northern war parties For half a century after the Great Peace of 1701, Iroquois and other northern war parties crossed the mountains to strike the Catawba of the Carolina Piedmont, some by way of Kentucky. The Catawba never lived in Kentucky, whatever some nineteenth-century writers claimed. For much of the eighteenth century, though, they were the reason northern war parties kept crossing the mountains, and some of those parties walked through the Kentucky country to reach them. ## People of the river The Catawba are a Siouan-speaking people whose homeland lay along the Catawba River in the Piedmont of the present Carolinas, where Juan Pardo’s Spanish expedition met thei",
       "snippet": "For half a century after the Great Peace of 1701, Iroquois and other northern war parties crossed the mountains to strike the Catawba of th…",
       "slug": "the-catawba-and-the-northern-war-parties"
+    },
+    {
+      "id": "story:the-choctaw-academy-at-blue-spring-scott-county",
+      "type": "story",
+      "title": "The Choctaw Academy at Blue Spring, Scott County",
+      "text": "The Choctaw Academy at Blue Spring, Scott County The Choctaw Academy at Blue Spring in Scott County, open 1825 to 1848, was the first federally funded boarding school for Native Americans. The first federally funded boarding school for Native Americans in the United States was not in the West or the North. It stood in Scott County, Kentucky, on the farm of a congressman who would later be vice president. The Choctaw Academy opened in November 1825 at Blue Spring, near Great Crossing, and by the time it closed in 1848 more than 600 students had passed through it. ## How a Choctaw school came to Kentucky In 1825 Choctaw leaders went to Washington and signed a treaty under which the United Stat",
+      "snippet": "The Choctaw Academy at Blue Spring in Scott County, open 1825 to 1848, was the first federally funded boarding school for Native Americans.",
+      "slug": "the-choctaw-academy-at-blue-spring-scott-county",
+      "lat": 38.2107851,
+      "lon": -84.6046981
     }
   ]
 }

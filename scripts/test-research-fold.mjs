@@ -11,7 +11,7 @@ const all = fs.readdirSync(dir).filter((f) => f.endsWith('.json')).map((f) => JS
 const folded = all.filter(isFoldedResearch)
 const culture = all.filter((n) => !isFoldedResearch(n))
 assert.equal(folded.length, 17, '17 research outlines fold')
-assert.equal(culture.length, 7, '7 culture evidence pages stay')
+assert.equal(culture.length, 8, '8 culture evidence pages stay')
 const hopewell = culture.find((n) => n.slug === 'culture-hopewell-image-evidence')
 const oldFort = folded.find((n) => n.slug === 'old-fort-earthworks-15gp1-greenup-county')
 assert.equal(hopewell.storySlug, oldFort.storySlug)

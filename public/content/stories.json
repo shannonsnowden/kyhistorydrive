@@ -1,9 +1,9 @@
 {
   "generatedAt": "2026-11-13T10:51:38.872Z",
-  "count": 286,
+  "count": 291,
   "briefDateRange": {
     "start": "2026-08-27",
-    "end": "2026-12-08"
+    "end": "2026-12-11"
   },
   "eras": [
     "early-commonwealth",
@@ -555,6 +555,35 @@
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
       }
+    },
+    {
+      "slug": "kentucky-stone-serpent-mound-15bd6-in-boyd-county",
+      "title": "Kentucky Stone Serpent Mound (15Bd6) in Boyd County",
+      "publishedDate": "2026-12-11",
+      "summary": "In Boyd County, the Kentucky Stone Serpent Mound (15Bd6) is a 630-foot serpent laid out in sandstone cobbles, one of the very few effigy mounds in Kentucky. Its resemblance to Ohio's earthen Serpent Mound suggests a Middle Woodland date, about 200 BC to AD 500, but that is a comparison, not a dated result.",
+      "proseChars": 3773,
+      "yearStart": -200,
+      "yearEnd": 500,
+      "era": "prehistoric",
+      "tags": [
+        "prehistoric",
+        "kentucky",
+        "archaeology"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-11",
+      "county": "Boyd",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-middle-woodland-effigy-ridge__ai-v1-1280.jpg",
+        "title": "AI illustration of Middle Woodland people building an effigy mound, reconstructed from archaeological evidence for the Ohio Valley; not a view of the Stone Serpent Mound; no known likeness exists",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      },
+      "lat": null,
+      "lon": null,
+      "mapConfidence": null,
+      "matchedPlace": null
     },
     {
       "slug": "old-fort-earthworks-15gp1-greenup-county",
@@ -5577,6 +5606,39 @@
       "matchedPlace": "Lebanon / Hardin's Creek Meeting House"
     },
     {
+      "slug": "major-david-leitch-and-leitchs-station-on-the-licking",
+      "title": "Major David Leitch and Leitch's Station on the Licking",
+      "publishedDate": "2026-12-11",
+      "summary": "In 1789 Maj. David Leitch, a Revolutionary War officer, built Leitch's Station on the Licking River, one of the first settlements in Campbell County.",
+      "proseChars": 4255,
+      "yearStart": 1789,
+      "yearEnd": 1794,
+      "era": "frontier",
+      "tags": [
+        "frontier",
+        "kentucky",
+        "settlement"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-11",
+      "county": "Campbell",
+      "photo": {
+        "image_url": "/content/photos/stories/major-david-leitch-and-leitchs-station-on-the-licking.jpg",
+        "title": "View of the Mouth of Licking River, between Newport and Covington, an 1865 engraving by John Barber and Henry Howe. Leitch's Station stood about six miles up the Licking from this mouth.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_the_Mouth_of_Licking_River,_between_Newport_and_Covington.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "John Barber and Henry Howe, 1865 · Wikimedia Commons · public domain",
+        "year": 1865,
+        "credit": "John Barber and Henry Howe",
+        "license": "Public domain",
+        "artwork": "engraving"
+      },
+      "lat": 39.00981667,
+      "lon": -84.47021667,
+      "mapConfidence": "override",
+      "matchedPlace": "Leitch's Station"
+    },
+    {
       "slug": "covington-at-the-point",
       "title": "Covington at the Point",
       "publishedDate": "2026-09-13",
@@ -7381,6 +7443,39 @@
       "matchedPlace": "Chickasaw / Jackson Purchase"
     },
     {
+      "slug": "franklin-a-simpson-county-seat-and-a-well-primed-overnight",
+      "title": "Franklin — a Simpson County seat and a well primed overnight",
+      "publishedDate": "2026-12-11",
+      "summary": "Franklin became the Simpson County seat in 1819 on land bought from William Hudspeth, who by tradition primed a dry well overnight to win the vote.",
+      "proseChars": 3495,
+      "yearStart": 1819,
+      "yearEnd": 1820,
+      "era": "early-commonwealth",
+      "tags": [
+        "early-commonwealth",
+        "kentucky",
+        "town-founding",
+        "county-seats"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-11",
+      "county": "Simpson",
+      "photo": {
+        "image_url": "/content/photos/stories/franklin-a-simpson-county-seat-and-a-well-primed-overnight.jpg",
+        "title": "The Simpson County courthouse in Franklin, Kentucky",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Simpson_County_Kentucky_courthouse_closeup.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Bedford at English Wikipedia · Wikimedia Commons · public domain",
+        "year": 2008,
+        "credit": "Bedford",
+        "license": "Public domain"
+      },
+      "lat": 36.7223167,
+      "lon": -86.5788,
+      "mapConfidence": "override",
+      "matchedPlace": "Franklin, Simpson County seat"
+    },
+    {
       "slug": "mclean-drift-bank-kentuckys-first-commercial-coal-mine",
       "title": "McLean Drift Bank: Kentucky’s first commercial coal mine (1820)",
       "seoTitle": "McLean Drift Bank: Kentucky’s First Commercial Coal Mine",
@@ -7411,6 +7506,35 @@
       "lon": -86.98,
       "mapConfidence": "override",
       "matchedPlace": "McLean Drift Bank, old Paradise on the Green River (generalized)"
+    },
+    {
+      "slug": "the-choctaw-academy-at-blue-spring-scott-county",
+      "title": "The Choctaw Academy at Blue Spring, Scott County",
+      "publishedDate": "2026-12-11",
+      "summary": "The Choctaw Academy at Blue Spring in Scott County, open 1825 to 1848, was the first federally funded boarding school for Native Americans.",
+      "proseChars": 4520,
+      "yearStart": 1825,
+      "yearEnd": 1848,
+      "era": "early-commonwealth",
+      "tags": [
+        "early-commonwealth",
+        "kentucky",
+        "native-history"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-11",
+      "county": "Scott",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/choctaw-academy-schoolroom__ai-v1-1280.jpg",
+        "title": "AI illustration of an 1830s Choctaw Academy schoolroom, reconstructed from written descriptions; not a view of the school itself; no known likeness exists",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      },
+      "lat": 38.2107851,
+      "lon": -84.6046981,
+      "mapConfidence": "override",
+      "matchedPlace": "Choctaw Academy at Blue Spring"
     },
     {
       "slug": "kentucky-association-1826-lexington-race-course",
@@ -7885,6 +8009,40 @@
       "lon": -85.76889,
       "mapConfidence": "override",
       "matchedPlace": "Louisville & Nashville Railroad (main line opens)"
+    },
+    {
+      "slug": "horse-series-mambrino-chief-the-trotter-who-came-to-ashland",
+      "title": "Horse series: Mambrino Chief, the trotter who came to Ashland",
+      "seoTitle": "Mambrino Chief, the trotter who came to Ashland",
+      "publishedDate": "2026-12-11",
+      "summary": "Mambrino Chief, a trotting stallion brought to Ashland in Fayette County in 1854, founded one of Kentucky's great trotting families.",
+      "proseChars": 4063,
+      "yearStart": 1854,
+      "yearEnd": 1862,
+      "era": "other",
+      "tags": [
+        "kentucky",
+        "horses",
+        "horse-racing"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-11",
+      "county": "Fayette",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-mambrino-chief-the-trotter-who-came-to-ashland.jpg",
+        "title": "Ashland, the Henry Clay estate in Lexington, photographed in 2007",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ashland_HC.JPG",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Analogue Kid at English Wikipedia · Wikimedia Commons · CC BY 2.5",
+        "year": 2007,
+        "credit": "Analogue Kid",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5/"
+      },
+      "lat": 38.0294918,
+      "lon": -84.4799414,
+      "mapConfidence": "override",
+      "matchedPlace": "Mambrino Chief at Ashland"
     },
     {
       "slug": "henry-mckennas-fairfield-sour-mash",

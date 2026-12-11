@@ -1235,6 +1235,148 @@
           "w": 1280
         }
       ]
+    },
+    "/content/photos/stories/major-david-leitch-and-leitchs-station-on-the-licking.jpg": {
+      "sha256": "7da5e472c6b98304309f684d620c170ef7c52cd7778caaf3016baebff17a386b",
+      "width": 620,
+      "height": 430,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/major-david-leitch-and-leitchs-station-on-the-licking-620.avif",
+          "w": 620
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/major-david-leitch-and-leitchs-station-on-the-licking-620.webp",
+          "w": 620
+        }
+      ]
+    },
+    "/content/photos/stories/franklin-a-simpson-county-seat-and-a-well-primed-overnight.jpg": {
+      "sha256": "ca08c2a1a881d4ebded498df16d80e4f808684579bb976bbc5dec29a4638a6aa",
+      "width": 1280,
+      "height": 960,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/franklin-a-simpson-county-seat-and-a-well-primed-overnight-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/franklin-a-simpson-county-seat-and-a-well-primed-overnight-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/franklin-a-simpson-county-seat-and-a-well-primed-overnight-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/franklin-a-simpson-county-seat-and-a-well-primed-overnight-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/horse-series-mambrino-chief-the-trotter-who-came-to-ashland.jpg": {
+      "sha256": "c86d814d2eef69783e278192ea6001ca8476ea7f8cca833e0865e719b105024d",
+      "width": 1280,
+      "height": 960,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/horse-series-mambrino-chief-the-trotter-who-came-to-ashland-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/horse-series-mambrino-chief-the-trotter-who-came-to-ashland-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/horse-series-mambrino-chief-the-trotter-who-came-to-ashland-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/horse-series-mambrino-chief-the-trotter-who-came-to-ashland-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/figures/culture-hopewell-middle-woodland__ai-v2.2-1280.jpg": {
+      "sha256": "483522591323c4fffe5c20ceeea6355ccb9e7dcce5ea3e7d76893b83c5e9edb2",
+      "width": 1280,
+      "height": 720,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-hopewell-middle-woodland__ai-v2.2-1280-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-hopewell-middle-woodland__ai-v2.2-1280-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-hopewell-middle-woodland__ai-v2.2-1280-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-hopewell-middle-woodland__ai-v2.2-1280-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/figures/culture-middle-woodland-effigy-ridge__ai-v1-1280.jpg": {
+      "sha256": "aa5f8b0067df50d7fd236590bc3a0fb9a66fa2117ff6ed67fb9288357d7806f5",
+      "width": 1280,
+      "height": 720,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-middle-woodland-effigy-ridge__ai-v1-1280-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-middle-woodland-effigy-ridge__ai-v1-1280-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-middle-woodland-effigy-ridge__ai-v1-1280-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-middle-woodland-effigy-ridge__ai-v1-1280-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/figures/choctaw-academy-schoolroom__ai-v1-1280.jpg": {
+      "sha256": "c8ef52ef5bf27daa8b57d0a6f9794a314ca8faa4933650701493ca0b369fd6a2",
+      "width": 1280,
+      "height": 720,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/figures/choctaw-academy-schoolroom__ai-v1-1280-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/choctaw-academy-schoolroom__ai-v1-1280-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/figures/choctaw-academy-schoolroom__ai-v1-1280-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/choctaw-academy-schoolroom__ai-v1-1280-1280.webp",
+          "w": 1280
+        }
+      ]
     }
   }
 }

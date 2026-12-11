@@ -4,8 +4,8 @@
     "exact": 12,
     "fuzzy": 48,
     "county": 4,
-    "override": 175,
-    "none": 47
+    "override": 179,
+    "none": 48
   },
   "locations": {
     "carlston-annis-shell-mound": {
@@ -2308,6 +2308,46 @@
       "mapConfidence": "override",
       "matchedPlace": "Dant Station",
       "historyId": "dant-station-marion-1836-1902"
+    },
+    "major-david-leitch-and-leitchs-station-on-the-licking": {
+      "slug": "major-david-leitch-and-leitchs-station-on-the-licking",
+      "lat": 39.00981667,
+      "lon": -84.47021667,
+      "mapConfidence": "override",
+      "matchedPlace": "Leitch's Station",
+      "historyId": "leitchs-station-campbell-1789-1794"
+    },
+    "franklin-a-simpson-county-seat-and-a-well-primed-overnight": {
+      "slug": "franklin-a-simpson-county-seat-and-a-well-primed-overnight",
+      "lat": 36.7223167,
+      "lon": -86.5788,
+      "mapConfidence": "override",
+      "matchedPlace": "Franklin, Simpson County seat",
+      "historyId": "franklin-simpson-county-seat-1819-1820"
+    },
+    "horse-series-mambrino-chief-the-trotter-who-came-to-ashland": {
+      "slug": "horse-series-mambrino-chief-the-trotter-who-came-to-ashland",
+      "lat": 38.0294918,
+      "lon": -84.4799414,
+      "mapConfidence": "override",
+      "matchedPlace": "Mambrino Chief at Ashland",
+      "historyId": "ashland-mambrino-chief-lexington-1854-1862"
+    },
+    "kentucky-stone-serpent-mound-15bd6-in-boyd-county": {
+      "slug": "kentucky-stone-serpent-mound-15bd6-in-boyd-county",
+      "lat": null,
+      "lon": null,
+      "mapConfidence": null,
+      "matchedPlace": null,
+      "historyId": null
+    },
+    "the-choctaw-academy-at-blue-spring-scott-county": {
+      "slug": "the-choctaw-academy-at-blue-spring-scott-county",
+      "lat": 38.2107851,
+      "lon": -84.6046981,
+      "mapConfidence": "override",
+      "matchedPlace": "Choctaw Academy at Blue Spring",
+      "historyId": "choctaw-academy-blue-spring-scott-1825-1848"
     }
   }
 }
