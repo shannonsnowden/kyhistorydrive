@@ -230,6 +230,7 @@ export const PORTRAIT_ALTS = {
   'jean-du-charleville': "Jean du Charleville, the French trader who lived in a deserted Shawnee fort near French Lick around 1710, imagined in a blanket capot; no known likeness exists",
   'jacques-marquette': 'Imagined posthumous portrait of Jacques Marquette',
   // Dec 11 2026 pack. Studio AI portraits v1, History CLEAR + Design PASS. None-known.
+  'david-leitch': "David Leitch, Revolutionary War major and founder of Leitch's Station, imagined around 1789 with curly dark hair, a loose white cravat and a green frontier coat; no known likeness exists",
   'william-hudspeth': "William Hudspeth, the Simpson County landowner who sold the land for Franklin in 1819, imagined in a plain waistcoat and short coat; no known likeness exists",
   'john-simpson': "Capt. John Simpson, Shelby County lawyer, Speaker of the Kentucky House and namesake of Simpson County, imagined around 1811 in a dark civilian coat and white stock; no known likeness exists",
   'josiah-downing': "Josiah Downing, the horseman sent to ride Mambrino Chief from New York to Ashland in 1854, imagined in a plain wool coat and brimmed felt hat; no known likeness exists",

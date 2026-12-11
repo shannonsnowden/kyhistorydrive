@@ -4856,6 +4856,11 @@
           "href": "/people/#henry-clay"
         },
         {
+          "id": "hamilton-busbey",
+          "name": "Hamilton Busbey",
+          "href": "/people/#hamilton-busbey"
+        },
+        {
           "id": "josiah-downing",
           "name": "Josiah Downing",
           "href": "/people/#josiah-downing"
@@ -4879,6 +4884,7 @@
       "portraits": [
         "james-b-clay",
         "henry-clay",
+        "hamilton-busbey",
         "josiah-downing",
         "lady-thorn",
         "mambrino-patchen",

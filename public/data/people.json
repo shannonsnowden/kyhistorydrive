@@ -5452,7 +5452,8 @@
       "license": "Public domain",
       "licenseUrl": null,
       "stories": [
-        "lexington-blind-hero-of-woodburn"
+        "lexington-blind-hero-of-woodburn",
+        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
       ],
       "sourceFile": "Lexington (Edward Troye).jpg"
     },
@@ -7623,7 +7624,7 @@
         "webp": "/people/portraits/keturah-moss-leitch-taylor__photo-512.webp",
         "jpg": "/people/portraits/keturah-moss-leitch-taylor__photo-512.jpg"
       },
-      "credit": "Unknown artist, 1886 · The History of Kentucky · public domain · via Wikimedia Commons",
+      "credit": "Unknown artist, 1886 engraving of her later in life · The History of Kentucky · public domain · via Wikimedia Commons",
       "ai": false,
       "license": "Public domain",
       "licenseUrl": null,
@@ -7818,6 +7819,23 @@
         "the-choctaw-academy-at-blue-spring-scott-county"
       ],
       "sourceFile": null
+    },
+    {
+      "id": "hamilton-busbey",
+      "name": "Hamilton Busbey",
+      "dates": "1840–1924",
+      "image": {
+        "webp": "/people/portraits/hamilton-busbey__photo-512.webp",
+        "jpg": "/people/portraits/hamilton-busbey__photo-512.jpg"
+      },
+      "credit": "Unknown photographer, 1914 · Empire State Notables, 1914, p. 674 · public domain · via Wikimedia Commons and Internet Archive",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
+      ],
+      "sourceFile": "Hamilton Busbey (1840–1924).png"
     }
   ],
   "storySubjects": {

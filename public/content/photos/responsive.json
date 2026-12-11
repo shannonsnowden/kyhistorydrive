@@ -1303,23 +1303,6 @@
         }
       ]
     },
-    "/content/photos/stories/the-choctaw-academy-at-blue-spring-scott-county.jpg": {
-      "sha256": "ae6a17e30076df9421d464e5883bda5ef20151070c44625b39fbd499c6416d99",
-      "width": 855,
-      "height": 950,
-      "avif": [
-        {
-          "src": "/content/photos/opt/stories/the-choctaw-academy-at-blue-spring-scott-county-855.avif",
-          "w": 855
-        }
-      ],
-      "webp": [
-        {
-          "src": "/content/photos/opt/stories/the-choctaw-academy-at-blue-spring-scott-county-855.webp",
-          "w": 855
-        }
-      ]
-    },
     "/content/photos/stories/figures/culture-hopewell-middle-woodland__ai-v2.2-1280.jpg": {
       "sha256": "483522591323c4fffe5c20ceeea6355ccb9e7dcce5ea3e7d76893b83c5e9edb2",
       "width": 1280,

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T10:53:10.392Z",
+  "generatedAt": "2026-12-11T14:09:42.651Z",
   "briefDate": "2026-12-11",
   "displayDate": "Friday, December 11, 2026",
   "howToRefresh": "Ingest the KY History morning email to public/content/raw-briefs/YYYY-MM-DD.md, run npm run parse-briefs, then npm run build (includes build-home-preview). The homepage also re-reads stories.json in the browser.",
@@ -7,7 +7,7 @@
     {
       "slug": "major-david-leitch-and-leitchs-station-on-the-licking",
       "title": "Major David Leitch and Leitch's Station on the Licking",
-      "summary": "In 1789 Maj. David Leitch, a Glasgow-born Revolutionary War officer, brought about twenty settlers from Fort Pitt to the east bank of the Licking River and built the blockhouse of Leitch's Station near present-day Wilder. His widow Keturah later gave land so that the Grayson County seat, Leitchfield, would carry his name.",
+      "summary": "In 1789 Maj. David Leitch, a Revolutionary War officer, built Leitch's Station on the Licking River, one of the first settlements in Campbell County.",
       "era": "frontier",
       "yearStart": 1789,
       "county": "Campbell",
@@ -22,7 +22,7 @@
       "photo": {
         "image_url": "/people/portraits/david-leitch__ai-portrait-v1-512.jpg",
         "webp": "/people/portraits/david-leitch__ai-portrait-v1-512.webp",
-        "title": "AI illustration of David Leitch",
+        "title": "David Leitch, Revolutionary War major and founder of Leitch's Station, imagined around 1789 with curly dark hair, a loose white cravat and a green frontier coat; no known likeness exists",
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
       },
@@ -31,7 +31,7 @@
     {
       "slug": "franklin-a-simpson-county-seat-and-a-well-primed-overnight",
       "title": "Franklin — a Simpson County seat and a well primed overnight",
-      "summary": "Simpson County was created on January 28, 1819, and Franklin became its seat. The town was founded that year on about 62 acres bought from William Hudspeth, who, local tradition says, primed a dry well with creek water the night before the commissioners chose a site.",
+      "summary": "Franklin became the Simpson County seat in 1819 on land bought from William Hudspeth, who by tradition primed a dry well overnight to win the vote.",
       "era": "early-commonwealth",
       "yearStart": 1819,
       "county": "Simpson",
@@ -135,7 +135,7 @@
   "hero": {
     "slug": "major-david-leitch-and-leitchs-station-on-the-licking",
     "title": "Major David Leitch and Leitch's Station on the Licking",
-    "summary": "In 1789 Maj. David Leitch led about twenty settlers to the east bank of the Licking River, about six miles south of the Ohio, and built the blockhouse of Leitch's Station. His widow Keturah later gave land so that the Grayson County seat, Leitchfield, would carry his name.",
+    "summary": "In 1789 Maj. David Leitch, a Revolutionary War officer, built Leitch's Station on the Licking River, one of the first settlements in Campbell County.",
     "era": "frontier",
     "yearStart": 1789,
     "county": "Campbell",
@@ -146,21 +146,21 @@
     "lon": -84.47021667,
     "historyId": "leitchs-station-campbell-1789-1794",
     "mapHref": "/#map/history/leitchs-station-campbell-1789-1794",
-    "quote": "In 1789 a Scottish-born major of the Revolution led about twenty settlers up the Licking River and built a blockhouse on its east bank.",
+    "quote": "In 1789 a Revolutionary War officer put a raft in the Ohio and turned up the mouth of the Licking River.",
     "photo": {
       "image_url": "/people/portraits/david-leitch__ai-portrait-v1-512.jpg",
       "webp": "/people/portraits/david-leitch__ai-portrait-v1-512.webp",
-      "title": "AI illustration of David Leitch",
+      "title": "David Leitch, Revolutionary War major and founder of Leitch's Station, imagined around 1789 with curly dark hair, a loose white cravat and a green frontier coat; no known likeness exists",
       "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "license": "Original AI illustration"
     },
-    "heroDeck": "In 1789 a Scottish-born major of the Revolution led about twenty settlers up the Licking River and built a blockhouse on its east bank."
+    "heroDeck": "In 1789 a Revolutionary War officer put a raft in the Ohio and turned up the mouth of the Licking River."
   },
   "features": [
     {
       "slug": "franklin-a-simpson-county-seat-and-a-well-primed-overnight",
       "title": "Franklin — a Simpson County seat and a well primed overnight",
-      "summary": "Simpson County was created on January 28, 1819, and Franklin became its seat. The town was founded that year on about 62 acres bought from William Hudspeth, who, local tradition says, primed a dry well with creek water the night before the commissioners chose a site.",
+      "summary": "Franklin became the Simpson County seat in 1819 on land bought from William Hudspeth, who by tradition primed a dry well overnight to win the vote.",
       "era": "early-commonwealth",
       "yearStart": 1819,
       "county": "Simpson",
@@ -531,7 +531,7 @@
     }
   ],
   "quote": {
-    "text": "In 1789 a Scottish-born major of the Revolution led about twenty settlers up the Licking River and built a blockhouse on its east bank.",
+    "text": "In 1789 a Revolutionary War officer put a raft in the Ohio and turned up the mouth of the Licking River.",
     "source": "Major David Leitch and Leitch's Station on the Licking",
     "href": "/stories/major-david-leitch-and-leitchs-station-on-the-licking/"
   }
