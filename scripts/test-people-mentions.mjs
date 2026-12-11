@@ -46,7 +46,8 @@ for (const person of people) {
 }
 for (const id of IDS) {
   const stories = byId.get(id).stories
-  assert.deepEqual(stories, id === 'braxton-bragg' ? [SLUG, GLASGOW] : [SLUG], `${id} stories`)
+  const expectedStories = id === 'braxton-bragg' ? [SLUG, GLASGOW] : id === 'david-leitch' ? [SLUG, 'major-david-leitch-and-leitchs-station-on-the-licking'] : [SLUG]
+  assert.deepEqual(stories, expectedStories, `${id} stories`)
 }
 for (const id of ['david-leitch', 'catherine-drake', 'joseph-hough']) {
   const person = byId.get(id)
