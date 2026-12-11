@@ -1,0 +1,143 @@
+{
+  "slug": "culture-middle-woodland-effigy-image-evidence",
+  "storySlug": "kentucky-stone-serpent-mound-15bd6-in-boyd-county",
+  "title": "Image evidence: Middle Woodland effigy-mound building (about 200 BCE–500 CE, Ohio Valley)",
+  "seoTitle": "Middle Woodland effigy mound: image evidence notes",
+  "updated": "2026-12-11",
+  "summary": "Notes behind the AI illustration of Middle Woodland people laying out a stone effigy in the Ohio Valley, made for the Kentucky Stone Serpent Mound story. The picture is reconstructed from regional evidence and does not show the site.",
+  "displayNote": "This picture is an AI illustration reconstructed from the archaeological evidence for Middle Woodland life in the Ohio Valley. It is not a view of the Stone Serpent Mound, and details without direct evidence are informed guesses. AI illustration · Kentucky History Drive.",
+  "sections": [
+    {
+      "heading": "Physical build",
+      "items": [
+        {
+          "text": "[Speculative] No open Kentucky skeletal study of build was confirmed; show ordinary builds and varied ages.",
+          "sources": [
+            "v1"
+          ],
+          "confidence": "low"
+        }
+      ]
+    },
+    {
+      "heading": "Hair and adornment",
+      "items": [
+        {
+          "text": "Copper and mica ornaments are documented at Kentucky Hopewell-related sites; use only a few, since this is a working scene.",
+          "sources": [
+            "v1"
+          ],
+          "confidence": "high"
+        }
+      ]
+    },
+    {
+      "heading": "Clothing and materials",
+      "items": [
+        {
+          "text": "[Speculative] Fabric technology likely continued Adena twining; specific Middle Woodland garments in Kentucky are not documented. Show plain fiber and hide wraps and skirts, with cloaks or leggings only where the weather suggests it.",
+          "sources": [
+            "v1",
+            "ade"
+          ],
+          "confidence": "low"
+        }
+      ]
+    },
+    {
+      "heading": "Tools carried",
+      "items": [
+        {
+          "text": "[Speculative] Woven baskets and hide slings for carrying stone are plausible but not documented for this work; no metal tools, no horses, no draft animals.",
+          "sources": [
+            "v1"
+          ],
+          "confidence": "low"
+        }
+      ]
+    },
+    {
+      "heading": "Setting and landscape",
+      "items": [
+        {
+          "text": "The Kentucky Archaeological Survey describes the Kentucky effigy as a serpent about 630 feet long, laid out in sandstone cobbles, with its head facing east; the Ohio Serpent Mound is cited only as a comparison.",
+          "sources": [
+            "ser"
+          ],
+          "confidence": "high"
+        },
+        {
+          "text": "The Survey suggests the Kentucky effigy may belong to the Middle Woodland period (about 200 BCE–500 CE) on the strength of its resemblance to the Ohio mound; that dating is an inference, not a measured date.",
+          "sources": [
+            "ser"
+          ],
+          "confidence": "medium"
+        },
+        {
+          "text": "Show a broad forested river valley in the Ohio Valley with a long, sinuous line of pale cobbles partly laid, a squarish head end facing east and a split tail not yet laid. The picture does not show the real site, and no place name below “Ohio Valley” and “Kentucky” belongs in its file name, alt text or caption.",
+          "sources": [
+            "ser"
+          ],
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "heading": "Image brief",
+      "items": [
+        {
+          "text": "Six to eight Middle Woodland people of varied ages and sexes laying cobbles by hand, carrying them in baskets and hide slings, one elder directing, a child with a small stone. No human remains, burials or skeletons; no ritual violence; no visible text; no modern objects.",
+          "sources": [
+            "ser",
+            "v1"
+          ],
+          "confidence": "medium"
+        }
+      ]
+    },
+    {
+      "heading": "Display note (draft)",
+      "items": [
+        {
+          "text": "This picture is an AI illustration reconstructed from the archaeological evidence for Middle Woodland life in the Ohio Valley. It is not a view of the Stone Serpent Mound, and details without direct evidence are informed guesses. AI illustration · Kentucky History Drive.",
+          "sources": []
+        }
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "year": "about 200 BCE–500 CE",
+      "text": "Middle Woodland (Ohio Valley)"
+    }
+  ],
+  "people": [],
+  "openQuestions": [
+    "The Kentucky effigy has no measured date; the Middle Woodland attribution rests on resemblance to the Ohio mound.",
+    "Items marked [Speculative] should stay generic in the image."
+  ],
+  "sources": [
+    {
+      "id": "ade",
+      "citation": "Henderson et al., Woodland Period Moundbuilders of the Bluegrass (KAS Education Series 9, 2007)",
+      "url": "https://heritage.ky.gov/Documents/Adena-Booklet.pdf",
+      "type": "state agency booklet",
+      "accessed": "2026-10-13"
+    },
+    {
+      "id": "v1",
+      "citation": "Pollack (ed.), The Archaeology of Kentucky: An Update, Vol. 1 (Paleoindian, Archaic, Woodland chapters), Kentucky Heritage Council 2008",
+      "url": "https://heritage.ky.gov/Documents/TheArchaeologyofKYAnUpdateVol1.pdf",
+      "type": "state archaeology plan",
+      "accessed": "2026-10-13"
+    },
+    {
+      "id": "ser",
+      "citation": "Kentucky Archaeological Survey, Kentucky Stone Serpent Mound (15Bd6)",
+      "url": "https://archaeology.ky.gov/Find-a-Site/Pages/Serpent-Mound-New.aspx",
+      "type": "state agency site page",
+      "accessed": "2026-12-11"
+    }
+  ],
+  "imageSha256": "5b2550c554ec306458b2a60a907bf8f8c294cfb30883de1ede4f496a81cff0e6"
+}

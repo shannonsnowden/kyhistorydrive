@@ -4186,23 +4186,25 @@
       "id": "john-simpson",
       "name": "John Simpson",
       "aliases": [],
-      "lifeDates": null,
+      "lifeDates": "c. 1781–1813",
       "stories": [
         "simpsonville-takes-shape-on-the-louisville-road",
-        "river-raisin-1813-kentuckys-winter-defeat-in-michigan"
+        "river-raisin-1813-kentuckys-winter-defeat-in-michigan",
+        "franklin-a-simpson-county-seat-and-a-well-primed-overnight"
       ],
-      "role": "Lawyer, Speaker, Simpsonville namesake",
+      "role": "Lawyer, Speaker of the Kentucky House, namesake of Simpson County and Simpsonville",
       "native": false,
       "likeness": "none-known",
       "timing": null,
       "image": null,
       "sourcePage": null,
-      "license": null,
+      "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "freeToUse": false,
       "verified": false,
-      "notes": "No image on Wikipedia/Commons for the matching article."
+      "notes": "No image on Wikipedia or Commons for him. Killed January 22, 1813 at the River Raisin. Imagined portrait v1. Approved imagined portrait v1, 2026-12-11. Source sha256 a9a6f601405d76cd06cbfe084d14522a1bd81f3089e467cd6ac68bb48270e43c.",
+      "ai": true
     },
     {
       "id": "richard-radford",
@@ -6809,7 +6811,8 @@
         "chickasaw-hunting-grounds",
         "russellville-from-big-boiling-spring-to-county-seat",
         "the-maysville-road-and-jacksons-veto-1830",
-        "zanes-trace-ends-at-maysville"
+        "zanes-trace-ends-at-maysville",
+        "the-choctaw-academy-at-blue-spring-scott-county"
       ],
       "role": "President, Jackson Purchase",
       "native": false,
@@ -7576,12 +7579,12 @@
       "id": "david-leitch",
       "name": "David Leitch",
       "aliases": [],
-      "lifeDates": null,
+      "lifeDates": "1753 to 1794",
       "stories": [
         "mount-washington-grows-from-the-crossroads",
         "major-david-leitch-and-leitchs-station-on-the-licking"
       ],
-      "role": "Revolutionary War veteran and Mount Washington landholder",
+      "role": "Revolutionary War major, founder of Leitch's Station",
       "native": false,
       "likeness": "none-known",
       "timing": null,
@@ -7592,7 +7595,7 @@
       "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "freeToUse": false,
       "verified": false,
-      "notes": "History confirmed this identity via the Kentucky Historical Society marker, https://explorekyhistory.ky.gov/items/show/531. The Bullitt County History Museum identifies him as the Leitchfield namesake. No historical likeness found in Commons/LOC/KHS/Find a Grave targeted searches; modern film director is a different person. Approved imagined portrait v1, Nov 8 2026.",
+      "notes": "History confirmed this identity via the Kentucky Historical Society marker, https://explorekyhistory.ky.gov/items/show/531. The Bullitt County History Museum identifies him as the Leitchfield namesake. No historical likeness found in Commons/LOC/KHS/Find a Grave targeted searches; modern film director is a different person. Approved imagined portrait v1, Nov 8 2026. Dec 11 2026: lifeDates and role updated for the Leitch's Station story (Evergreen Cemetery marker, HMDB m=281051: born Glasgow, September 11, 1753; died November 9, 1794). Birth year is given as 1755 by some sources. AI portrait and credit unchanged.",
       "ai": true
     },
     {
@@ -10436,28 +10439,28 @@
       "aliases": [
         "James Brown Clay"
       ],
-      "lifeDates": "1817\u20131864",
+      "lifeDates": "1817–1864",
       "stories": [
         "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
       ],
       "role": "Son of Henry Clay; owner of Ashland; brought Mambrino Chief to Kentucky in 1854",
       "native": false,
-      "likeness": "portrait",
-      "timing": "uncertain",
+      "likeness": "photo",
+      "timing": "life",
       "image": "/people/portraits/james-b-clay__photo-512.jpg",
-      "sourcePage": "https://commons.wikimedia.org/wiki/File:James-B.-Clay.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Hon._James_C._Clay,_Ky_-_NARA_-_528502.jpg",
       "license": "Public domain",
       "licenseUrl": null,
-      "credit": "Unknown artist \u00b7 The Clay Family by Z. F. Smith et al. (1899) \u00b7 public domain \u00b7 via Wikimedia Commons",
+      "credit": "Mathew Brady (Brady-Handy Collection), c. 1860–1865 · U.S. National Archives (NARA 528502) · public domain · via Wikimedia Commons",
       "freeToUse": true,
       "verified": true,
-      "notes": "From The Clay Family (1899). Local files james-b-clay__photo-512.{jpg,webp}. Dec 11 2026 pack."
+      "notes": "Brady-Handy glass negative, NARA 528502, 2542 x 3000. The NARA title reads \"Hon. James C. Clay, Ky\"; the \"C.\" is a typo for James Brown Clay (Kentucky congressman 1857–59), confirmed by the Editor Dec 11 2026. Replaces the 1899 Clay Family copy. Local files james-b-clay__photo-512.{jpg,webp}. Dec 11 2026 pack."
     },
     {
       "id": "mambrino-chief",
       "name": "Mambrino Chief",
       "aliases": [],
-      "lifeDates": "1844\u20131862",
+      "lifeDates": "1844–1862",
       "stories": [
         "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
       ],
@@ -10466,13 +10469,13 @@
       "likeness": "drawing",
       "timing": "posthumous",
       "image": "/people/portraits/mambrino-chief__photo-512.jpg",
-      "sourcePage": "https://archive.org/details/trottingthepacin00busbrich",
+      "sourcePage": "https://archive.org/details/trottingpacingho00busb/page/n188",
       "license": "Public domain",
       "licenseUrl": null,
-      "credit": "Hamilton Busbey, The Trotting and the Pacing Horse in America (1904), plate facing p. 144, lower engraving \u00b7 public domain \u00b7 via Internet Archive",
+      "credit": "Engraving made after the stallion's death · Hamilton Busbey, The Trotting and the Pacing Horse in America (Macmillan, 1904), plate facing p. 144 · public domain · via Internet Archive",
       "freeToUse": true,
       "verified": true,
-      "notes": "Lower engraving on the plate facing p. 144. The plate's printed caption \"Rysdyk's Hambletonian\" belongs to the upper photograph; the illustrations list pairs \"Rysdyk's Hambletonian\" and \"Mambrino Chief\" facing p. 144. Tales of Legendary Trotters reproduces the same drawing as \"the only known representation of Mambrino Chief, drawn after the stallion's death.\" Local files mambrino-chief__photo-512.{jpg,webp}. Dec 11 2026 pack."
+      "notes": "Lower engraving, \"Mambrino Chief, A Foundation Sire,\" on the plate facing p. 144 (Internet Archive leaf n188 of trottingpacingho00busb, rights status NOT_IN_COPYRIGHT; 1904 publication, so public domain in the United States). The plate's upper picture, \"Rysdyk's Hambletonian,\" is a different horse and was cropped off. Tales of Legendary Trotters reproduces the same drawing as \"the only known representation of Mambrino Chief, drawn after the stallion's death.\" No photograph or from-life image exists. Not on Wikimedia Commons; no upload needed. Crop made from the 2347 x 3638 leaf, padded to a square. Local files mambrino-chief__photo-512.{jpg,webp}. Dec 11 2026 pack."
     },
     {
       "id": "lady-thorn",
@@ -10501,7 +10504,7 @@
       "id": "mambrino-patchen",
       "name": "Mambrino Patchen",
       "aliases": [],
-      "lifeDates": null,
+      "lifeDates": "c. 1863–1885",
       "stories": [
         "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
       ],
@@ -10513,7 +10516,7 @@
       "sourcePage": "https://commons.wikimedia.org/wiki/File:(Horse_named)_Mambrino_Patchen,_from_Robert_N._Dennis_collection_of_stereoscopic_views.jpg",
       "license": "Public domain",
       "licenseUrl": null,
-      "credit": "Unknown photographer, stereoscopic view \u00b7 New York Public Library via Wikimedia Commons \u00b7 public domain",
+      "credit": "Unknown photographer, stereoscopic view · New York Public Library via Wikimedia Commons · public domain",
       "freeToUse": true,
       "verified": true,
       "notes": "Left half of a stereoscopic view labeled \"Mambrino Patchen\" on the card. Local files mambrino-patchen__photo-512.{jpg,webp}. Dec 11 2026 pack."
@@ -10541,6 +10544,117 @@
       "freeToUse": true,
       "verified": true,
       "notes": "Lithograph \"from life on stone by Chs. Fenderich 1842.\" Local files peter-pitchlynn__photo-512.{jpg,webp}. Dec 11 2026 pack."
+    },
+    {
+      "id": "woodford-mambrino",
+      "name": "Woodford Mambrino",
+      "aliases": [],
+      "lifeDates": "1863–1879",
+      "stories": [
+        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
+      ],
+      "role": "Trotting stallion, son of Mambrino Chief; stood at Woodburn until 1877",
+      "native": false,
+      "likeness": "drawing",
+      "timing": "life",
+      "image": "/people/portraits/woodford-mambrino__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:The_celebrated_trotting_Stallion_Woodford_Mambrino-_Sired_by_Mambrino_Chief,_dam_Woodbine_by_Woodford,_by_Kosciusko_LCCN90715698.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Currier & Ives, 1878 · Library of Congress via Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Currier & Ives lithograph, 1878 (LCCN 90715698), titled \"The celebrated trotting Stallion Woodford Mambrino.\" Foaled 1863 (bred spring 1862); died March 1879 (Busbey). Picture panel cropped from the sheet and padded to a square. Local files woodford-mambrino__photo-512.{jpg,webp}. Dec 11 2026 pack."
+    },
+    {
+      "id": "william-hudspeth",
+      "name": "William Hudspeth",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "franklin-a-simpson-county-seat-and-a-well-primed-overnight"
+      ],
+      "role": "Simpson County landowner who sold the land for Franklin; one of its first trustees",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": "https://archives.simpsoncounty.us/founding-of-franklin-simpson-county/",
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Sold about 62 acres for the town of Franklin in 1819; named a trustee in 1820. No historical likeness found. Not related to the later Hudspeth family of Texas or Hudspeth County. Imagined portrait v1. Approved imagined portrait v1, 2026-12-11. Source sha256 1faded4ceb9a97ce6c9bff0608cf3d863958341ac41a85d965c1c82da1db862c.",
+      "ai": true
+    },
+    {
+      "id": "josiah-downing",
+      "name": "Josiah Downing",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
+      ],
+      "role": "Horseman sent by James B. Clay to buy and ride Mambrino Chief to Kentucky in 1854",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": "https://archive.org/details/trottingpacingho00busb",
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Named in Busbey (1904) as a good judge of horse flesh. His appearance, race and background are undocumented; the portrait is a neutral, plain period-horseman illustration, not a documented likeness, and is not tied to any remark attributed to him. Imagined portrait v1 (Editor ruling Dec 11 2026). Approved imagined portrait v1, 2026-12-11. Source sha256 61593d6c5d7908eb2c491cf4fb2617a5875294f8e1d85304621c6991caeaf6a8.",
+      "ai": true
+    },
+    {
+      "id": "thomas-henderson",
+      "name": "Thomas Henderson",
+      "aliases": [
+        "Rev. Thomas Henderson"
+      ],
+      "lifeDates": null,
+      "stories": [
+        "the-choctaw-academy-at-blue-spring-scott-county"
+      ],
+      "role": "Baptist minister, first superintendent of the Choctaw Academy",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": "https://explorekyhistory.ky.gov/items/show/594",
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Local Baptist minister and friend of Richard M. Johnson; first superintendent of the Choctaw Academy from 1825. No historical likeness found; not the New Jersey congressman of the same name. Imagined portrait v1. Approved imagined portrait v1, 2026-12-11. Source sha256 a3b429bf61637da49bb6ddfaea513704c6de41f30a4d24e794d225e28c52c5e0.",
+      "ai": true
+    },
+    {
+      "id": "julia-chinn",
+      "name": "Julia Chinn",
+      "aliases": [],
+      "lifeDates": "c. 1790s–1833",
+      "stories": [
+        "the-choctaw-academy-at-blue-spring-scott-county"
+      ],
+      "role": "Enslaved by Richard M. Johnson; managed the Blue Spring plantation, where the Choctaw Academy stood",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": "https://grokipedia.com/page/Julia_Chinn",
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Died in the June 1833 cholera outbreak. The only image that circulates online is a racialized 1830s political caricature, which is deliberately not used or echoed. Imagined portrait v1. Approved imagined portrait v1, 2026-12-11. Source sha256 36925b96e22d7ee150414653464b002d2ac78d29925530fe10ace6c0fda65de3.",
+      "ai": true
     }
   ]
 }

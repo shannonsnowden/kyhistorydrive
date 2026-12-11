@@ -1196,7 +1196,7 @@ Object.assign(NOV6_PIN_NAMES, {
   'bourbon-series-the-ripys-of-tyrone': 'Tyrone and the Ripy distilleries',
   'treaty-of-fort-finney-1786-the-shawnee-peace-that-failed': 'Fort Finney (Treaty of Fort Finney)',
 })
-// Dec 11 pins live in story-overrides.json too. Leitch's Station pins the former roadside location of removed KHS #117; Franklin pins KHS #912; Mambrino Chief pins KHS #1 at Ashland; Choctaw Academy pins the Wikipedia academy coordinate. The Stone Serpent Mound is a protected site and unpinned.
+// Dec 11 pins live in story-overrides.json too. Leitch's Station pins the former roadside location of removed KHS #117; Franklin pins KHS #912; Mambrino Chief pins KHS #1 at Ashland; Choctaw Academy pins the public roadside KHS Marker 135 (never the private-land dormitory). The Stone Serpent Mound is a protected site and unpinned.
 Object.assign(NOV6_PIN_NAMES, {
   'major-david-leitch-and-leitchs-station-on-the-licking': "Leitch's Station",
   'franklin-a-simpson-county-seat-and-a-well-primed-overnight': 'Franklin, Simpson County seat',

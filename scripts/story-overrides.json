@@ -1480,11 +1480,11 @@
     "county": "Boyd"
   },
   "the-choctaw-academy-at-blue-spring-scott-county": {
-    "reason": "Dec 11 2026: pin the Wikipedia coordinate for the Choctaw Academy at Blue Spring, Scott County. KHS marker #135 is a directional marker ('2 Miles') and is not used. Years 1825 (opened)\u20131848 (closed). County Scott.",
+    "reason": "Dec 11 2026 (Editor ruling 10): pin the public roadside KHS Marker 135 on U.S. 460 near its U.S. 227 junction at Georgetown (38.2107851, -84.6046981; repo markers.geojson), a directional marker reading 'Choctaw Indian Academy 1825-1843, 2 Miles'. The private-land dormitory location is deliberately not used. The marker's 1843 end date is reconciled in the story with the 1848 close. Years 1825 (opened)\u20131848 (closed). County Scott.",
     "date": "2026-12-11",
     "historyId": "choctaw-academy-blue-spring-scott-1825-1848",
-    "lat": 38.231932,
-    "lon": -84.634177,
+    "lat": 38.2107851,
+    "lon": -84.6046981,
     "yearStart": 1825,
     "yearEnd": 1848,
     "county": "Scott"

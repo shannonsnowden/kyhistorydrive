@@ -4817,17 +4817,34 @@
     "franklin-a-simpson-county-seat-and-a-well-primed-overnight": {
       "links": [
         {
+          "id": "john-simpson",
+          "name": "John Simpson",
+          "href": "/people/#john-simpson"
+        },
+        {
+          "id": "william-hudspeth",
+          "name": "William Hudspeth",
+          "href": "/people/#william-hudspeth"
+        },
+        {
           "id": "benjamin-franklin",
           "name": "Benjamin Franklin",
           "href": "/people/#benjamin-franklin"
         }
       ],
       "portraits": [
+        "john-simpson",
+        "william-hudspeth",
         "benjamin-franklin"
       ]
     },
     "horse-series-mambrino-chief-the-trotter-who-came-to-ashland": {
       "links": [
+        {
+          "id": "mambrino-chief",
+          "name": "Mambrino Chief",
+          "href": "/people/#mambrino-chief"
+        },
         {
           "id": "james-b-clay",
           "name": "James B. Clay",
@@ -4839,9 +4856,9 @@
           "href": "/people/#henry-clay"
         },
         {
-          "id": "mambrino-chief",
-          "name": "Mambrino Chief",
-          "href": "/people/#mambrino-chief"
+          "id": "josiah-downing",
+          "name": "Josiah Downing",
+          "href": "/people/#josiah-downing"
         },
         {
           "id": "lady-thorn",
@@ -4852,13 +4869,20 @@
           "id": "mambrino-patchen",
           "name": "Mambrino Patchen",
           "href": "/people/#mambrino-patchen"
+        },
+        {
+          "id": "woodford-mambrino",
+          "name": "Woodford Mambrino",
+          "href": "/people/#woodford-mambrino"
         }
       ],
       "portraits": [
         "james-b-clay",
         "henry-clay",
+        "josiah-downing",
         "lady-thorn",
-        "mambrino-patchen"
+        "mambrino-patchen",
+        "woodford-mambrino"
       ]
     },
     "kentucky-stone-serpent-mound-15bd6-in-boyd-county": {
@@ -4896,13 +4920,32 @@
           "href": "/people/#richard-m-johnson"
         },
         {
+          "id": "thomas-henderson",
+          "name": "Thomas Henderson",
+          "href": "/people/#thomas-henderson"
+        },
+        {
+          "id": "julia-chinn",
+          "name": "Julia Chinn",
+          "href": "/people/#julia-chinn"
+        },
+        {
+          "id": "andrew-jackson",
+          "name": "Andrew Jackson",
+          "href": "/people/#andrew-jackson"
+        },
+        {
           "id": "peter-pitchlynn",
           "name": "Peter Pitchlynn",
           "href": "/people/#peter-pitchlynn"
         }
       ],
       "portraits": [
-        "richard-m-johnson"
+        "richard-m-johnson",
+        "thomas-henderson",
+        "julia-chinn",
+        "andrew-jackson",
+        "peter-pitchlynn"
       ]
     }
   }
