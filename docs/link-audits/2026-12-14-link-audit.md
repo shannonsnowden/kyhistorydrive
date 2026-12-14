@@ -13,10 +13,10 @@ Place and story descriptions were read from the OTA pack and the built layers, w
   - **2,135** `history.ky.gov` URLs are in today's live KHS sitemap (3,102 URLs across the seven child sitemaps). None of the pack URLs on that host were missing. A 25-URL live sample, including `/about/history`, `/markers`, the long-hunters essay, and marker pages added since Dec 7 (Matthew Lyon, Irvine, Choctaw Academy, the two county-named markers, Estill Springs), all returned HTTP 200. Marker HTML is client-rendered, so those titles were empty except pages that render a title.
   - Everything else was fetched live: GET, redirects followed, title read. All 225 Wikipedia articles were read from the REST summary API (HTTP 200), including Turk Site, which timed out on the first try and returned "Turk Site" / "The Turk Site (15CE6)…" on the retry. No summary said "may refer to". No `type: disambiguation`.
   - A parked/spam scan of the non-KHS, non-wiki 200 responses found no slot, gacor, togel, GoDaddy `/lander`, or searchvity frameset. `barn8.com` is not in this week's new set.
-- After edits: **4,286 unique outbound (10,140 occurrences)**.
+- After edits: **4,286 unique outbound (10,146 occurrences)**. The three marker-page corrections add a `sources` pair on each pin.
 - Fixed: **0**.
 - Removed: **1**. locals / `bn-food-market` sources entry `https://maps.apple/ug/r~_n8D5TZ0pA-zGGYr--4C`. Live title is "Local Restaurants - Apple Maps", a guide list, not the Bagdad store. The pin stays. Its website stays the Visit ShelbyKY B&N story. Locals stay 275.
-- Wikipedia → Grokipedia swaps: **25 articles (38 occurrences)**. Five of the lower-case slugs were already in the pack, so Grokipedia unique rose by 20, not 25.
+- Wikipedia → Grokipedia swaps: **22 articles (32 occurrences)**. Saltpeter Cave (marker 209), Bryan Station (marker 21), and Simpsonville (marker 1128, Capt. John Simpson) each have a live `history.ky.gov` marker page (HTTP 200). That page is the pin website. The Grokipedia article stays as the second `sources` entry.
 - Wikipedia remaining: **200 unique (452 occurrences)**. Last week ended at 220 unique / 480 occurrences. This week started at 225 / 490.
 - Held for judgment (new): **1**. The Dec 7 five, the three older broader-scope Wikipedia redirects, and the five Nov 30 broader redirects still redirect the same way. They stay held.
 - History-ruled holds unchanged: Green Clay ×3, Catawba, Moluntha's Tecumseh sentence, Whitney Young birthplace. Bernheim Arboretum, Fort Jefferson, Hopkins County, and Six Nations stay on Wikipedia. The #436 Wikipedia links (Black Hoof, Gaines' Denmark, John Breckinridge) stay parked. The Louisville and Portland Canal "first major improvement" sentence and the Moluntha "one account" sentence stay on Wikipedia.
@@ -26,18 +26,15 @@ Place and story descriptions were read from the OTA pack and the built layers, w
 
 - locals / `bn-food-market`: dropped the Apple Maps "Local Restaurants" source. The Visit ShelbyKY page and the Birdeye review stay. The pin stays.
 
-## Grokipedia swaps (25)
+## Grokipedia swaps (22)
 
-Each target was fetched today (HTTP 200). The title matches the Wikipedia article, and the page text contains the place's distinguishing name (county, river, or park). These are pin `website` fields or `sources` / Learn-more rows, not inline sentences. Labels that were the bare Wikipedia URL now use the article name. Parentheses are not in these slugs; the working form is the lower-case slug.
+Each target was fetched today (HTTP 200). The title matches the Wikipedia article, and the page text contains the place's distinguishing name (county, river, or park). These are pin `website` fields or `sources` / Learn-more rows, not inline sentences. Labels that were the bare Wikipedia URL now use the article name. Parentheses are not in these slugs; the working form is the lower-case slug. Saltpeter Cave, Bryan Station, and Simpsonville are not in this list: each marker page on history.ky.gov returns HTTP 200, so that page is the pin website and Grokipedia is only the second source.
 
-- `Saltpeter_Cave` (2) → `https://grokipedia.com/page/saltpeter_cave` — Saltpeter Cave in Carter Caves State Resort Park.
 - `Tolu_Site` (2) → `https://grokipedia.com/page/tolu_site` — Mississippian site near Tolu, Crittenden County.
 - `Rowlandton_Mound_Site` (2) → `https://grokipedia.com/page/rowlandton_mound_site` — 15MCN3, Paducah, McCracken County.
 - `Hansen_site` (2) → `https://grokipedia.com/page/hansen_site` — 15GP14, Greenup County.
 - `Edward_Worthington` (2) → `https://grokipedia.com/page/edward_worthington` — the frontiersman at Worthington's Fort.
 - `Buckner_site` (2) → `https://grokipedia.com/page/buckner_site` — 15BB12, Bourbon County, Fort Ancient.
-- `Bryan_Station` (2) → `https://grokipedia.com/page/bryan_station` — the fortified settlement on Elkhorn Creek.
-- `Simpsonville,_Kentucky` (2) → `https://grokipedia.com/page/simpsonville_kentucky` — the Shelby County city.
 - `Battle_of_Sacramento_(Kentucky)` (2) → `https://grokipedia.com/page/battle_of_sacramento_kentucky` — 28 December 1861, Forrest at Sacramento.
 - `Mill_Springs_Mill` (2) → `https://grokipedia.com/page/mill_springs_mill` — the 1877 mill in Wayne County.
 - `Perryville_Battlefield_State_Historic_Site` (2) → `https://grokipedia.com/page/perryville_battlefield_state_historic_site` — the state historic site. The pin's own website stays `perryvillebattlefield.org`.
@@ -97,12 +94,12 @@ Same-subject Wikipedia title changes were read and left. They are not the broade
 OTA-only. These eight History pin `website` values are in `public/data/app/ky-history.json` and `public/data/layers/history.geojson`. They are not committed to ky-markers-drive. The next History pack should carry the same websites or it will overwrite them.
 
 - `hansen-site-15gp14-greenup-county`: `https://en.wikipedia.org/wiki/Hansen_site` → `https://grokipedia.com/page/hansen_site`
-- `simpsonville-laid-out-1816`: `https://en.wikipedia.org/wiki/Simpsonville,_Kentucky` → `https://grokipedia.com/page/simpsonville_kentucky`
+- `simpsonville-laid-out-1816` (marker 1128, Capt. John Simpson): website `https://history.ky.gov/markers/capt-john-simpson`; secondary source `https://grokipedia.com/page/simpsonville_kentucky`
 - `tolu-site-15cn1-crittenden-county`: `https://en.wikipedia.org/wiki/Tolu_Site` → `https://grokipedia.com/page/tolu_site`
-- `saltpeter-cave-carter-caves-15cr99`: `https://en.wikipedia.org/wiki/Saltpeter_Cave` → `https://grokipedia.com/page/saltpeter_cave`
+- `saltpeter-cave-carter-caves-15cr99` (marker 209): website `https://history.ky.gov/markers/saltpeter-cave`; secondary source `https://grokipedia.com/page/saltpeter_cave`
 - `buckner-site-15bb12-bourbon-county`: `https://en.wikipedia.org/wiki/Buckner_site` → `https://grokipedia.com/page/buckner_site`
 - `worthingtons-fort-danville`: `https://en.wikipedia.org/wiki/Edward_Worthington` → `https://grokipedia.com/page/edward_worthington`
-- `bryans-station-siege-1782`: `https://en.wikipedia.org/wiki/Bryan_Station` → `https://grokipedia.com/page/bryan_station`
+- `bryans-station-siege-1782` (marker 21): website `https://history.ky.gov/markers/bryans-station`; secondary source `https://grokipedia.com/page/bryan_station`
 - `rowlandton-mound-site-15mcn3-mccracken`: `https://en.wikipedia.org/wiki/Rowlandton_Mound_Site` → `https://grokipedia.com/page/rowlandton_mound_site`
 
 Two History story Learn-more rows, in the story JSON only:
