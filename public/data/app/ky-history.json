@@ -1401,7 +1401,7 @@
     "marker_title": null,
     "geocode_source": "manual-wikipedia-hansen-site",
     "category": "archaeology",
-    "website": "https://en.wikipedia.org/wiki/Hansen_site",
+    "website": "https://grokipedia.com/page/hansen_site",
     "year_start": -2000,
     "year_end": 1500
   },
@@ -1580,7 +1580,7 @@
     "marker_title": "Capt. John Simpson",
     "geocode_source": "khs-marker-1128-capt-john-simpson",
     "category": "town",
-    "website": "https://en.wikipedia.org/wiki/Simpsonville,_Kentucky",
+    "website": "https://history.ky.gov/markers/capt-john-simpson",
     "year_start": 1816,
     "year_end": 1816,
     "photo": {
@@ -1591,7 +1591,11 @@
       "attribution": "Publichall · Wikimedia Commons · CC BY-SA 3.0",
       "year": 1902,
       "local_image_path": "/content/photos/stories/simpsonville-takes-shape-on-the-louisville-road.jpg"
-    }
+    },
+    "sources": [
+      "https://history.ky.gov/markers/capt-john-simpson",
+      "https://grokipedia.com/page/simpsonville_kentucky"
+    ]
   },
   {
     "id": "tolu-site-15cn1-crittenden-county",
@@ -1604,7 +1608,7 @@
     "marker_title": null,
     "geocode_source": "wikipedia-tolu-site",
     "category": "archaeology",
-    "website": "https://en.wikipedia.org/wiki/Tolu_Site",
+    "website": "https://grokipedia.com/page/tolu_site",
     "year_start": 1200,
     "year_end": 1300
   },
@@ -1620,7 +1624,7 @@
     "marker_title": "Saltpeter Cave",
     "geocode_source": "khs-marker-209-saltpeter-cave",
     "category": "industry",
-    "website": "https://en.wikipedia.org/wiki/Saltpeter_Cave",
+    "website": "https://history.ky.gov/markers/saltpeter-cave",
     "year_start": 1812,
     "year_end": 1815,
     "photo": {
@@ -1630,7 +1634,11 @@
       "source_label": "Wikimedia Commons",
       "attribution": "Wikimedia Commons",
       "local_image_path": "/content/photos/stories/saltpeter-cave-at-carter-caves.jpg"
-    }
+    },
+    "sources": [
+      "https://history.ky.gov/markers/saltpeter-cave",
+      "https://grokipedia.com/page/saltpeter_cave"
+    ]
   },
   {
     "id": "jenny-wiley-state-resort-park",
@@ -1667,7 +1675,7 @@
     "geocode_source": "nominatim-paris-bourbon-nearest-city-nrhp-restricted",
     "geocode_note": "NRHP address restricted; the public pin is generalized within Bourbon County.",
     "category": "archaeology",
-    "website": "https://en.wikipedia.org/wiki/Buckner_site",
+    "website": "https://grokipedia.com/page/buckner_site",
     "year_start": 1200,
     "year_end": 1550
   },
@@ -1824,7 +1832,7 @@
     "geocode_source": "approx-4mi-se-of-danville",
     "geocode_note": "Approximate: Wikipedia places Worthington's Fort about four miles southeast of Danville; computed 6.4 km SE of Danville center. Exact stockade site not published.",
     "category": "frontier",
-    "website": "https://en.wikipedia.org/wiki/Edward_Worthington",
+    "website": "https://grokipedia.com/page/edward_worthington",
     "year_start": 1779,
     "year_end": 1781,
     "photo": null
@@ -2227,7 +2235,7 @@
     "geocode_source": "wikipedia-coordinates-bryan-station",
     "geocode_note": "Bryan Station site on the south bank of Elkhorn Creek (Wikipedia coordinates 38.0759, -84.4153), near the Bryan Station Memorial. No existing History-pack pin; the Blue Licks pin is the later, separate battle of Aug 19, 1782. KHS marker #21 (Bryan's Station) is in the markers layer.",
     "category": "frontier",
-    "website": "https://en.wikipedia.org/wiki/Bryan_Station",
+    "website": "https://history.ky.gov/markers/bryans-station",
     "year_start": 1782,
     "year_end": 1782,
     "photo": {
@@ -2237,7 +2245,11 @@
       "source_label": "Wikimedia Commons",
       "attribution": "Kurt W. Krouse · Wikimedia Commons · CC BY-SA 4.0",
       "year": 2019
-    }
+    },
+    "sources": [
+      "https://history.ky.gov/markers/bryans-station",
+      "https://grokipedia.com/page/bryan_station"
+    ]
   },
   {
     "id": "james-knox-skinhouse-camp-knox-1770",
@@ -2697,7 +2709,7 @@
     "geocode_source": "wikipedia-rowlandton-rounded-2dp",
     "geocode_note": "Generalized within McCracken County. Occupation years ~1100–1350 CE (not the 2006 Wesler excavation).",
     "category": "archaeology",
-    "website": "https://en.wikipedia.org/wiki/Rowlandton_Mound_Site",
+    "website": "https://grokipedia.com/page/rowlandton_mound_site",
     "year_start": 1100,
     "year_end": 1350,
     "photo": {
