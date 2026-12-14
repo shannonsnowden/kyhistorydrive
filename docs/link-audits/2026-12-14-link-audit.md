@@ -15,8 +15,8 @@ Place and story descriptions were read from the OTA pack and the built layers, w
   - A parked/spam scan of the non-KHS, non-wiki 200 responses found no slot, gacor, togel, GoDaddy `/lander`, or searchvity frameset. `barn8.com` is not in this week's new set.
 - After edits: **4,286 unique outbound (10,146 occurrences)**. The three marker-page corrections add a `sources` pair on each pin.
 - Fixed: **0**.
-- Removed: **1**. locals / `bn-food-market` sources entry `https://maps.apple/ug/r~_n8D5TZ0pA-zGGYr--4C`. Live title is "Local Restaurants - Apple Maps", a guide list, not the Bagdad store. The pin stays. Its website stays the Visit ShelbyKY B&N story. Locals stay 275.
-- Wikipedia → Grokipedia swaps: **22 articles (32 occurrences)**. Saltpeter Cave (marker 209), Bryan Station (marker 21), and Simpsonville (marker 1128, Capt. John Simpson) each have a live `history.ky.gov` marker page (HTTP 200). That page is the pin website. The Grokipedia article stays as the second `sources` entry.
+- Removed: **1**. locals / `bn-food-market` sources entry `https://maps.apple/ug/r~_n8D5TZ0pA-zGGYr--4C`. Live title is "Local Restaurants - Apple Maps", a guide list, not the B&N store. The pin stays. Its website stays the Visit ShelbyKY B&N story. Locals stay 275.
+- Wikipedia → Grokipedia swaps: **22 articles (32 occurrences)**, counted on app data (`public/data/app`) and story bodies (`public/content/stories`). That is the set of Wikipedia URLs replaced in those files after Saltpeter Cave, Bryan Station, and Simpsonville were pointed at their history.ky.gov marker pages. A count that also includes the same URLs where layer geojson repeats them is **38** removed Wikipedia URLs. The same removal count without the layer geojson is **28**. Saltpeter Cave (marker 209), Bryan Station (marker 21), and Simpsonville (marker 1128, Capt. John Simpson) each have a live `history.ky.gov` marker page (HTTP 200). That page is the pin website. The Grokipedia article stays as the second `sources` entry.
 - Wikipedia remaining: **200 unique (452 occurrences)**. Last week ended at 220 unique / 480 occurrences. This week started at 225 / 490.
 - Held for judgment (new): **1**. The Dec 7 five, the three older broader-scope Wikipedia redirects, and the five Nov 30 broader redirects still redirect the same way. They stay held.
 - History-ruled holds unchanged: Green Clay ×3, Catawba, Moluntha's Tecumseh sentence, Whitney Young birthplace. Bernheim Arboretum, Fort Jefferson, Hopkins County, and Six Nations stay on Wikipedia. The #436 Wikipedia links (Black Hoof, Gaines' Denmark, John Breckinridge) stay parked. The Louisville and Portland Canal "first major improvement" sentence and the Moluntha "one account" sentence stay on Wikipedia.
@@ -107,9 +107,9 @@ Two History story Learn-more rows, in the story JSON only:
 - `hodgenville-from-hodgens-mill-to-county-seat`: Statue of Abraham Lincoln (Hodgenville, Kentucky) → `https://grokipedia.com/page/statue_of_abraham_lincoln_hodgenville_kentucky`
 - `treaty-of-fort-mcintosh-1785`: Treaty of Fort McIntosh → `https://grokipedia.com/page/treaty_of_fort_mcintosh`
 
-## Needs Shannon's decision
+## Needs Editor/owner decision
 
-- MilkWood (Louisville, 316 W Main). The locals site was removed on Dec 7 and the pin was taken off the map in that audit. It is still absent. This audit did not restore the pin and did not add a Facebook page. Shannon's call is whether the pin comes back.
+- MilkWood (Louisville, 316 W Main). The locals site was removed on Dec 7 and the pin was taken off the map in that audit. It is still absent. This audit did not restore the pin and did not add a Facebook page. The owner decision is whether the pin comes back.
 
 No other business pin looked closed on this pass. Sites that only failed TLS or a bot wall were left on the pin.
 
@@ -120,7 +120,7 @@ No other business pin looked closed on this pass. Sites that only failed TLS or 
 - `https://maps.apple.com/place?place-id=ICB412289ACB1FF26` is "Wallace Station Deli and Bakery in Midway, KY", the place itself. Kept.
 - Same-business redirects were left: `greenriverdistilling.com` → `greenriverwhiskey.com`, `pinemountainsettlementschool.com` → `pinemtn.org`, `kirchhoffsbakery.com` → `kirchhoffsbakery.net`, `ale-8-one.com` → `ale8one.com`, `capitalcitymuseum.com` → `capitalcitymuseum.org`, `aph.org/museum` → `thedotexperience.org`, `explorium.com` → `lexingtonchildrensmuseum.org`. A DOI for the Newt Kash article still lands on the Cambridge record.
 - The home-preview "Find a Site" card points at `archaeology.ky.gov/.../default.aspx` because the card is that directory. `history.ky.gov/markers` and `kygenweb.net/` are the same kind of related-site card. Left in place.
-- MilkWood is listed under Needs Shannon's decision. The pin stays off the map until that call.
+- MilkWood is listed under Needs Editor/owner decision. The pin stays off the map until that call.
 - `Meriwether_Lewis_Clark_Jr.` with the trailing period is still HTTP 200, "Meriwether Lewis Clark Jr." The period-stripped slug 404s and is not the stored URL.
 
 ## New pack links kept
