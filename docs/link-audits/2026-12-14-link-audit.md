@@ -1,6 +1,8 @@
 # KY outbound link audit: Monday 2026-12-14
 
-Started from origin/main `b94ce76a`. Live OTA was re-read as `data_version` 126 (`last_brief_date` 2026-12-11). Repo packs matched live `https://kyhistorydrive.com/data/app/*.json` byte for byte (all 16 files). No open content pull request claimed a `data_version`. This audit ships as **127**. History pins: **239**. Locals stay **275**.
+Started from origin/main `b94ce76a`. Live OTA was re-read as `data_version` 126 (`last_brief_date` 2026-12-11) again immediately before the pull request. Repo packs matched live `https://kyhistorydrive.com/data/app/*.json` byte for byte (all 16 files). No open content pull request claimed a `data_version`. This audit ships as **127**. History pins: **239**. Locals stay **275**.
+
+Place and story descriptions were read from the OTA pack and the built layers, which is how both kyhistorydrive and ky-markers-drive show them. Changes ship in `/data/app/` and the rebuilt layers only. Nothing was committed to ky-markers-drive.
 
 ## Counts
 
@@ -90,6 +92,30 @@ New, not changed:
 
 Same-subject Wikipedia title changes were read and left. They are not the broader redirects above. Examples: `Battery_Hooper` → "Hooper Battery", `George_Nicholas_(lawyer)` → "George Nicholas (politician)", `Lazarus_W._Powell` → "Lazarus Powell", `Ephraim_Brank` → "Ephraim McLean Brank", `Pleasant_Hill,_Kentucky` → "Shaker Village of Pleasant Hill", `General_Burnside_State_Park` → "General Burnside Island State Park", `William_S._Webb` → "William Snyder Webb", `Locust_Grove_(Louisville,_Kentucky)` → "Historic Locust Grove".
 
+## What KY History needs to ingest
+
+OTA-only. These eight History pin `website` values are in `public/data/app/ky-history.json` and `public/data/layers/history.geojson`. They are not committed to ky-markers-drive. The next History pack should carry the same websites or it will overwrite them.
+
+- `hansen-site-15gp14-greenup-county`: `https://en.wikipedia.org/wiki/Hansen_site` → `https://grokipedia.com/page/hansen_site`
+- `simpsonville-laid-out-1816`: `https://en.wikipedia.org/wiki/Simpsonville,_Kentucky` → `https://grokipedia.com/page/simpsonville_kentucky`
+- `tolu-site-15cn1-crittenden-county`: `https://en.wikipedia.org/wiki/Tolu_Site` → `https://grokipedia.com/page/tolu_site`
+- `saltpeter-cave-carter-caves-15cr99`: `https://en.wikipedia.org/wiki/Saltpeter_Cave` → `https://grokipedia.com/page/saltpeter_cave`
+- `buckner-site-15bb12-bourbon-county`: `https://en.wikipedia.org/wiki/Buckner_site` → `https://grokipedia.com/page/buckner_site`
+- `worthingtons-fort-danville`: `https://en.wikipedia.org/wiki/Edward_Worthington` → `https://grokipedia.com/page/edward_worthington`
+- `bryans-station-siege-1782`: `https://en.wikipedia.org/wiki/Bryan_Station` → `https://grokipedia.com/page/bryan_station`
+- `rowlandton-mound-site-15mcn3-mccracken`: `https://en.wikipedia.org/wiki/Rowlandton_Mound_Site` → `https://grokipedia.com/page/rowlandton_mound_site`
+
+Two History story Learn-more rows, in the story JSON only:
+
+- `hodgenville-from-hodgens-mill-to-county-seat`: Statue of Abraham Lincoln (Hodgenville, Kentucky) → `https://grokipedia.com/page/statue_of_abraham_lincoln_hodgenville_kentucky`
+- `treaty-of-fort-mcintosh-1785`: Treaty of Fort McIntosh → `https://grokipedia.com/page/treaty_of_fort_mcintosh`
+
+## Needs Shannon's decision
+
+- MilkWood (Louisville, 316 W Main). The locals site was removed on Dec 7 and the pin was taken off the map in that audit. It is still absent. This audit did not restore the pin and did not add a Facebook page. Shannon's call is whether the pin comes back.
+
+No other business pin looked closed on this pass. Sites that only failed TLS or a bot wall were left on the pin.
+
 ## Judgment calls
 
 - `https://www.eddyvilleky.com/aboutus.html` is the city's own history page (HTTP 200, "City of Eddyville"). The Matthew Lyon sentence cites it for how Lyon heard of the town. Kept.
@@ -97,7 +123,7 @@ Same-subject Wikipedia title changes were read and left. They are not the broade
 - `https://maps.apple.com/place?place-id=ICB412289ACB1FF26` is "Wallace Station Deli and Bakery in Midway, KY", the place itself. Kept.
 - Same-business redirects were left: `greenriverdistilling.com` → `greenriverwhiskey.com`, `pinemountainsettlementschool.com` → `pinemtn.org`, `kirchhoffsbakery.com` → `kirchhoffsbakery.net`, `ale-8-one.com` → `ale8one.com`, `capitalcitymuseum.com` → `capitalcitymuseum.org`, `aph.org/museum` → `thedotexperience.org`, `explorium.com` → `lexingtonchildrensmuseum.org`. A DOI for the Newt Kash article still lands on the Cambridge record.
 - The home-preview "Find a Site" card points at `archaeology.ky.gov/.../default.aspx` because the card is that directory. `history.ky.gov/markers` and `kygenweb.net/` are the same kind of related-site card. Left in place.
-- MilkWood: the Dec 7 audit already removed the pin after the locals site came down. It is still absent. No further change. The pending call, if any, is whether to bring the pin back, not a link to fix.
+- MilkWood is listed under Needs Shannon's decision. The pin stays off the map until that call.
 - `Meriwether_Lewis_Clark_Jr.` with the trailing period is still HTTP 200, "Meriwether Lewis Clark Jr." The period-stripped slug 404s and is not the stored URL.
 
 ## New pack links kept
