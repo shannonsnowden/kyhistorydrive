@@ -3630,6 +3630,11 @@
     "barbourville-the-knox-county-seat-on-the-cumberland": {
       "links": [
         {
+          "id": "henry-knox",
+          "name": "Henry Knox",
+          "href": "/people/#henry-knox"
+        },
+        {
           "id": "james-knox",
           "name": "James Knox",
           "href": "/stories/james-knox/"
@@ -3641,6 +3646,7 @@
         }
       ],
       "portraits": [
+        "henry-knox",
         "james-knox",
         "thomas-walker"
       ]
@@ -4458,7 +4464,7 @@
         {
           "id": "benjamin-sebastian",
           "name": "Benjamin Sebastian",
-          "href": "/people/#benjamin-sebastian"
+          "href": "/stories/benjamin-sebastian-the-judge-on-spains-payroll/"
         },
         {
           "id": "priscilla-christian-bullitt",
@@ -4952,6 +4958,158 @@
         "julia-chinn",
         "andrew-jackson",
         "peter-pitchlynn"
+      ]
+    },
+    "benjamin-sebastian-the-judge-on-spains-payroll": {
+      "links": [
+        {
+          "id": "benjamin-sebastian",
+          "name": "Benjamin Sebastian",
+          "href": "/people/#benjamin-sebastian"
+        },
+        {
+          "id": "james-wilkinson",
+          "name": "James Wilkinson",
+          "href": "/stories/gen-james-wilkinson-kentuckys-agent-13/"
+        },
+        {
+          "id": "harry-innes",
+          "name": "Harry Innes",
+          "href": "/stories/harry-innes/"
+        },
+        {
+          "id": "christopher-greenup",
+          "name": "Christopher Greenup",
+          "href": "/people/#christopher-greenup"
+        },
+        {
+          "id": "felix-grundy",
+          "name": "Felix Grundy",
+          "href": "/people/#felix-grundy"
+        }
+      ],
+      "portraits": [
+        "james-wilkinson",
+        "harry-innes",
+        "christopher-greenup",
+        "felix-grundy"
+      ]
+    },
+    "bourbon-series-jack-beam-and-early-times": {
+      "links": [
+        {
+          "id": "jacob-beam",
+          "name": "Jacob Beam",
+          "href": "/stories/jacob-beam-on-hardin-creek/"
+        },
+        {
+          "id": "a-g-nall",
+          "name": "A. G. Nall",
+          "href": "/people/#a-g-nall"
+        },
+        {
+          "id": "jack-beam",
+          "name": "Jack Beam",
+          "href": "/people/#jack-beam"
+        }
+      ],
+      "portraits": [
+        "jacob-beam",
+        "a-g-nall"
+      ]
+    },
+    "burkesville-cumberland-crossing-on-the-river": {
+      "links": [
+        {
+          "id": "daniel-boone",
+          "name": "Daniel Boone",
+          "href": "/people/#daniel-boone"
+        },
+        {
+          "id": "samuel-burks",
+          "name": "Samuel Burks",
+          "href": "/people/#samuel-burks"
+        },
+        {
+          "id": "thomas-lincoln",
+          "name": "Thomas Lincoln",
+          "href": "/people/#thomas-lincoln"
+        },
+        {
+          "id": "john-hunt-morgan",
+          "name": "John Hunt Morgan",
+          "href": "/people/#john-hunt-morgan"
+        },
+        {
+          "id": "hylan-b-lyon",
+          "name": "Hylan B. Lyon",
+          "href": "/people/#hylan-b-lyon"
+        }
+      ],
+      "portraits": [
+        "daniel-boone",
+        "samuel-burks",
+        "thomas-lincoln",
+        "john-hunt-morgan",
+        "hylan-b-lyon"
+      ]
+    },
+    "crumps-sink-4-000-years-of-fire-on-the-big-barrens": {
+      "links": [],
+      "portraits": []
+    },
+    "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town": {
+      "links": [
+        {
+          "id": "josiah-harmar",
+          "name": "Josiah Harmar",
+          "href": "/people/#josiah-harmar"
+        },
+        {
+          "id": "little-turtle",
+          "name": "Little Turtle",
+          "href": "/stories/little-turtle-and-hardins-defeat-1790/"
+        },
+        {
+          "id": "henry-knox",
+          "name": "Henry Knox",
+          "href": "/people/#henry-knox"
+        },
+        {
+          "id": "arthur-st-clair",
+          "name": "Arthur St. Clair",
+          "href": "/people/#arthur-st-clair"
+        },
+        {
+          "id": "charles-scott",
+          "name": "Charles Scott",
+          "href": "/stories/gen-charles-scott-and-petersburg/"
+        },
+        {
+          "id": "james-wilkinson",
+          "name": "James Wilkinson",
+          "href": "/stories/gen-james-wilkinson-kentuckys-agent-13/"
+        },
+        {
+          "id": "william-wells",
+          "name": "William Wells",
+          "href": "/stories/william-wells-the-beargrass-boy-who-became-blacksnake/"
+        },
+        {
+          "id": "george-washington",
+          "name": "George Washington",
+          "href": "/people/#george-washington"
+        }
+      ],
+      "portraits": [
+        "josiah-harmar",
+        "little-turtle",
+        "henry-knox",
+        "arthur-st-clair",
+        "charles-scott",
+        "james-wilkinson",
+        "william-wells",
+        "george-washington"
       ]
     }
   }

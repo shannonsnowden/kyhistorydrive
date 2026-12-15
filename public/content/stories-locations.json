@@ -2348,6 +2348,46 @@
       "mapConfidence": "override",
       "matchedPlace": "Choctaw Academy at Blue Spring",
       "historyId": "choctaw-academy-blue-spring-scott-1825-1848"
+    },
+    "crumps-sink-4-000-years-of-fire-on-the-big-barrens": {
+      "slug": "crumps-sink-4-000-years-of-fire-on-the-big-barrens",
+      "lat": null,
+      "lon": null,
+      "mapConfidence": null,
+      "matchedPlace": null,
+      "historyId": null
+    },
+    "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town": {
+      "slug": "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
+      "lat": 40.80422,
+      "lon": -86.246,
+      "mapConfidence": "override",
+      "matchedPlace": "Kenapacomaqua (Wilkinson's raid, 1791)",
+      "historyId": "kenapacomaqua-wilkinson-raid-cass-indiana-1791"
+    },
+    "benjamin-sebastian-the-judge-on-spains-payroll": {
+      "slug": "benjamin-sebastian-the-judge-on-spains-payroll",
+      "lat": 37.59,
+      "lon": -86.54889,
+      "mapConfidence": "override",
+      "matchedPlace": "Benjamin Sebastian at Falls of Rough",
+      "historyId": "falls-of-rough-benjamin-sebastian-grayson-1792-1832"
+    },
+    "burkesville-cumberland-crossing-on-the-river": {
+      "slug": "burkesville-cumberland-crossing-on-the-river",
+      "lat": 36.7903,
+      "lon": -85.3704833,
+      "mapConfidence": "override",
+      "matchedPlace": "Burkesville, Cumberland County seat",
+      "historyId": "burkesville-cumberland-county-seat-1798-1865"
+    },
+    "bourbon-series-jack-beam-and-early-times": {
+      "slug": "bourbon-series-jack-beam-and-early-times",
+      "lat": 37.8242281,
+      "lon": -85.4091243,
+      "mapConfidence": "override",
+      "matchedPlace": "Early Times Station",
+      "historyId": "early-times-station-nelson-1860-1936"
     }
   }
 }
