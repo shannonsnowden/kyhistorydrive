@@ -4458,7 +4458,7 @@
         {
           "id": "benjamin-sebastian",
           "name": "Benjamin Sebastian",
-          "href": "/people/#benjamin-sebastian"
+          "href": "/stories/benjamin-sebastian-the-judge-on-spains-payroll/"
         },
         {
           "id": "priscilla-christian-bullitt",
@@ -5048,6 +5048,11 @@
           "href": "/stories/little-turtle-and-hardins-defeat-1790/"
         },
         {
+          "id": "henry-knox",
+          "name": "Henry Knox",
+          "href": "/people/#henry-knox"
+        },
+        {
           "id": "arthur-st-clair",
           "name": "Arthur St. Clair",
           "href": "/people/#arthur-st-clair"
@@ -5076,6 +5081,7 @@
       "portraits": [
         "josiah-harmar",
         "little-turtle",
+        "henry-knox",
         "arthur-st-clair",
         "charles-scott",
         "james-wilkinson",

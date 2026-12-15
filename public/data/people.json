@@ -7886,6 +7886,23 @@
       "sourceFile": "Felix Grundy, Attorney General of the United States LCCN2003655027.jpg"
     },
     {
+      "id": "henry-knox",
+      "name": "Henry Knox",
+      "dates": "1750–1806",
+      "image": {
+        "webp": "/people/portraits/henry-knox__photo-512.webp",
+        "jpg": "/people/portraits/henry-knox__photo-512.jpg"
+      },
+      "credit": "Charles Peale Polk, 1783 · National Portrait Gallery via Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
+      ],
+      "sourceFile": "Charles Peale Polk - Henry Knox - NPG.73.11 - National Portrait Gallery.jpg"
+    },
+    {
       "id": "hylan-b-lyon",
       "name": "Hylan B. Lyon",
       "dates": "1836–1907",
@@ -7979,7 +7996,6 @@
     "jacob-spears-early-bourbon-whiskey": "jacob-spears",
     "little-turtle-and-hardins-defeat-1790": "little-turtle",
     "capt-william-hubbells-ohio-flatboat-stand-1791": "william-hubbell",
-    "benjamin-sebastian-the-judge-on-spains-payroll": "benjamin-sebastian",
     "john-breckinridge-of-cabells-dale": "john-breckinridge",
     "peter-cartwright-the-backwoods-preacher-from-logan-county": "peter-cartwright",
     "jacob-beam-on-hardin-creek": "jacob-beam",
@@ -8000,6 +8016,7 @@
     "frederick-stitzels-barrel-racks-1879": "frederick-stitzel",
     "e-h-taylor-jr-and-the-bottled-in-bond-act-1897": "e-h-taylor-jr",
     "the-woman-from-short-cave": "woman-from-short-cave",
+    "benjamin-sebastian-the-judge-on-spains-payroll": "benjamin-sebastian",
     "zanes-trace-ends-at-maysville": "ebenezer-zane",
     "greenville-a-hilltop-seat-on-william-campbells-land": "william-campbell-muhlenberg"
   }

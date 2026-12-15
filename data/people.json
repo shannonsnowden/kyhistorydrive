@@ -10747,6 +10747,29 @@
       "notes": "Lithograph of Grundy as U.S. attorney general (1838–39); LOC LCCN 2003655027, PGA shelflist names Ch. Fenderich. Cropped square from the 1920 px Commons rendition. Local files felix-grundy__photo-{512,96}.{jpg,webp}. Dec 15 2026 pack."
     },
     {
+      "id": "henry-knox",
+      "name": "Henry Knox",
+      "aliases": [
+        "Secretary of War Henry Knox"
+      ],
+      "lifeDates": "1750–1806",
+      "stories": [
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
+      ],
+      "role": "First U.S. secretary of war (1789–1794); planned the 1791 mounted Kentucky raids on the Wabash and Eel River towns",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "/people/portraits/henry-knox__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Charles_Peale_Polk_-_Henry_Knox_-_NPG.73.11_-_National_Portrait_Gallery.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Charles Peale Polk, 1783 · National Portrait Gallery via Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Oil portrait by Charles Peale Polk, 1783, National Portrait Gallery NPG.73.11. Cropped square from the 1280 px Commons rendition. Local files henry-knox__photo-{512,96}.{jpg,webp}. Dec 15 2026 pack."
+    },
+    {
       "id": "hylan-b-lyon",
       "name": "Hylan B. Lyon",
       "aliases": [
