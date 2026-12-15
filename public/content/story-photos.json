@@ -3060,6 +3060,76 @@
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
       }
+    },
+    "benjamin-sebastian-the-judge-on-spains-payroll": {
+      "slug": "benjamin-sebastian-the-judge-on-spains-payroll",
+      "historyId": "falls-of-rough-benjamin-sebastian-grayson-1792-1832",
+      "photo": {
+        "image_url": "/content/photos/stories/benjamin-sebastian-the-judge-on-spains-payroll.jpg",
+        "title": "The abandoned grist mill at Falls of Rough on the Rough River, photographed in 2015. Sebastian built a grist mill and a sawmill at Falls of Rough in 1813.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Falls_of_Rough.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Bbadgett · Wikimedia Commons · CC BY-SA 4.0",
+        "year": 2015,
+        "credit": "Bbadgett",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    "bourbon-series-jack-beam-and-early-times": {
+      "slug": "bourbon-series-jack-beam-and-early-times",
+      "historyId": "early-times-station-nelson-1860-1936",
+      "photo": {
+        "image_url": "/content/photos/stories/bourbon-series-jack-beam-and-early-times.jpg",
+        "title": "An 1894 advertisement for the Early Times Distillery Co., with J. H. Beam listed as vice president, from the Pacific Wine and Spirit Review",
+        "source_url": "https://commons.wikimedia.org/wiki/File:EARLY_TIMES_DISTILLERY_CO,_-_Pacific_wine_and_spirit_review_(1894)_(14781695394)_(cropped).jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Pacific Wine and Spirit Review, 1894 · Internet Archive Book Images · Wikimedia Commons · public domain",
+        "year": 1894,
+        "credit": "Pacific Wine and Spirit Review",
+        "license": "Public domain",
+        "artwork": "print"
+      }
+    },
+    "burkesville-cumberland-crossing-on-the-river": {
+      "slug": "burkesville-cumberland-crossing-on-the-river",
+      "historyId": "burkesville-cumberland-county-seat-1798-1865",
+      "photo": {
+        "image_url": "/content/photos/stories/burkesville-cumberland-crossing-on-the-river.jpg",
+        "title": "The American Oil Well near Burkesville, \"said to be the oldest well in America,\" photographed by Caufield & Shook of Louisville in the early 1900s",
+        "source_url": "https://commons.wikimedia.org/wiki/File:American_oil_well_said_to_be_the_oldest_well_in_America_LCCN2012647899.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Caufield & Shook · Library of Congress · Wikimedia Commons · public domain",
+        "year": 1900,
+        "credit": "Caufield & Shook",
+        "license": "Public domain"
+      }
+    },
+    "crumps-sink-4-000-years-of-fire-on-the-big-barrens": {
+      "slug": "crumps-sink-4-000-years-of-fire-on-the-big-barrens",
+      "historyId": null,
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-cold-oak-late-archaic__ai-v1-1280.jpg",
+        "title": "AI illustration of Late Archaic people in Kentucky storing seed and nuts, reconstructed from archaeological evidence; not a view of Crumps Sink; no known likeness exists",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town": {
+      "slug": "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
+      "historyId": "kenapacomaqua-wilkinson-raid-cass-indiana-1791",
+      "photo": {
+        "image_url": "/content/photos/stories/kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town.jpg",
+        "title": "The Eel River at Logansport, Indiana, in 2006. Kenapacomaqua stood on the Eel about six miles upstream.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eel_River.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Chris Light · Wikimedia Commons · CC BY-SA 4.0",
+        "year": 2006,
+        "credit": "Chris Light",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
     }
   },
   "byHistoryId": {
@@ -5506,6 +5576,65 @@
         "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
+      }
+    },
+    "falls-of-rough-benjamin-sebastian-grayson-1792-1832": {
+      "slug": "benjamin-sebastian-the-judge-on-spains-payroll",
+      "historyId": "falls-of-rough-benjamin-sebastian-grayson-1792-1832",
+      "photo": {
+        "image_url": "/content/photos/stories/benjamin-sebastian-the-judge-on-spains-payroll.jpg",
+        "title": "The abandoned grist mill at Falls of Rough on the Rough River, photographed in 2015. Sebastian built a grist mill and a sawmill at Falls of Rough in 1813.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Falls_of_Rough.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Bbadgett · Wikimedia Commons · CC BY-SA 4.0",
+        "year": 2015,
+        "credit": "Bbadgett",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    "early-times-station-nelson-1860-1936": {
+      "slug": "bourbon-series-jack-beam-and-early-times",
+      "historyId": "early-times-station-nelson-1860-1936",
+      "photo": {
+        "image_url": "/content/photos/stories/bourbon-series-jack-beam-and-early-times.jpg",
+        "title": "An 1894 advertisement for the Early Times Distillery Co., with J. H. Beam listed as vice president, from the Pacific Wine and Spirit Review",
+        "source_url": "https://commons.wikimedia.org/wiki/File:EARLY_TIMES_DISTILLERY_CO,_-_Pacific_wine_and_spirit_review_(1894)_(14781695394)_(cropped).jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Pacific Wine and Spirit Review, 1894 · Internet Archive Book Images · Wikimedia Commons · public domain",
+        "year": 1894,
+        "credit": "Pacific Wine and Spirit Review",
+        "license": "Public domain",
+        "artwork": "print"
+      }
+    },
+    "burkesville-cumberland-county-seat-1798-1865": {
+      "slug": "burkesville-cumberland-crossing-on-the-river",
+      "historyId": "burkesville-cumberland-county-seat-1798-1865",
+      "photo": {
+        "image_url": "/content/photos/stories/burkesville-cumberland-crossing-on-the-river.jpg",
+        "title": "The American Oil Well near Burkesville, \"said to be the oldest well in America,\" photographed by Caufield & Shook of Louisville in the early 1900s",
+        "source_url": "https://commons.wikimedia.org/wiki/File:American_oil_well_said_to_be_the_oldest_well_in_America_LCCN2012647899.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Caufield & Shook · Library of Congress · Wikimedia Commons · public domain",
+        "year": 1900,
+        "credit": "Caufield & Shook",
+        "license": "Public domain"
+      }
+    },
+    "kenapacomaqua-wilkinson-raid-cass-indiana-1791": {
+      "slug": "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
+      "historyId": "kenapacomaqua-wilkinson-raid-cass-indiana-1791",
+      "photo": {
+        "image_url": "/content/photos/stories/kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town.jpg",
+        "title": "The Eel River at Logansport, Indiana, in 2006. Kenapacomaqua stood on the Eel about six miles upstream.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eel_River.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Chris Light · Wikimedia Commons · CC BY-SA 4.0",
+        "year": 2006,
+        "credit": "Chris Light",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
       }
     }
   }

@@ -54,7 +54,8 @@
         "wyandot-name-kah-ten-tah-teh-fair-land-of-tomorrow",
         "capt-billy-bush-and-the-bush-settlement",
         "isaac-hite-of-cave-spring",
-        "pontiacs-war-and-the-proclamation-line-of-1763"
+        "pontiacs-war-and-the-proclamation-line-of-1763",
+        "burkesville-cumberland-crossing-on-the-river"
       ],
       "sourceFile": null
     },
@@ -669,7 +670,8 @@
         "jacob-beam-on-hardin-creek",
         "basil-haydens-high-rye-trail",
         "henry-mckennas-fairfield-sour-mash",
-        "j-w-dant-runs-it-on-a-log-1836"
+        "j-w-dant-runs-it-on-a-log-1836",
+        "bourbon-series-jack-beam-and-early-times"
       ],
       "sourceFile": null
     },
@@ -818,7 +820,8 @@
         "little-turtle-and-hardins-defeat-1790",
         "mascouten-fire-nation-on-the-wabash",
         "potawatomi-fire-keepers-and-the-ohio-valley-wars",
-        "wea-waayaahtanwa-on-the-wabash"
+        "wea-waayaahtanwa-on-the-wabash",
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
       ],
       "sourceFile": "Portrait of Charles Scott.jpg"
     },
@@ -862,7 +865,9 @@
         "kickapoo-on-the-kentucky-frontier",
         "smithland-zachariah-coxs-town-on-the-cumberland",
         "brandenburg-from-falling-springs-tavern-to-county-seat",
-        "william-wells-the-beargrass-boy-who-became-blacksnake"
+        "william-wells-the-beargrass-boy-who-became-blacksnake",
+        "benjamin-sebastian-the-judge-on-spains-payroll",
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
       ],
       "sourceFile": "James Wilkinson (NPG).jpg"
     },
@@ -1042,7 +1047,8 @@
         "elizabethtown-from-severns-valley",
         "miami-hunters-return-north-of-the-ohio",
         "black-hoof-the-shawnee-warrior-who-chose-peace",
-        "william-wells-the-beargrass-boy-who-became-blacksnake"
+        "william-wells-the-beargrass-boy-who-became-blacksnake",
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
       ],
       "sourceFile": "Little Turtle.jpg"
     },
@@ -2044,7 +2050,8 @@
       "license": "Public domain",
       "licenseUrl": null,
       "stories": [
-        "harry-innes"
+        "harry-innes",
+        "benjamin-sebastian-the-judge-on-spains-payroll"
       ],
       "sourceFile": "Harry Innes portrait.jpg"
     },
@@ -2102,7 +2109,8 @@
         "georgetown-and-royal-spring",
         "capt-thomas-bullitts-1773-survey-party",
         "mount-washington-grows-from-the-crossroads",
-        "pontiacs-war-and-the-proclamation-line-of-1763"
+        "pontiacs-war-and-the-proclamation-line-of-1763",
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
       ],
       "sourceFile": "Gilbert Stuart Williamstown Portrait of George Washington.jpg"
     },
@@ -2814,7 +2822,8 @@
       "licenseUrl": null,
       "stories": [
         "springfield-founding-and-washington-county-seat",
-        "elizabethtown-from-severns-valley"
+        "elizabethtown-from-severns-valley",
+        "burkesville-cumberland-crossing-on-the-river"
       ],
       "sourceFile": "Thomas Herring Lincoln (cropped3x4).jpg"
     },
@@ -4845,7 +4854,8 @@
       "stories": [
         "little-turtle-and-hardins-defeat-1790",
         "black-hoof-the-shawnee-warrior-who-chose-peace",
-        "william-wells-the-beargrass-boy-who-became-blacksnake"
+        "william-wells-the-beargrass-boy-who-became-blacksnake",
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
       ],
       "sourceFile": "Josiah Harmar by Raphaelle Peale.jpeg"
     },
@@ -4867,7 +4877,8 @@
         "egushawa-and-the-odawa-in-kentuckys-war-years",
         "john-filson-kentucke-1784",
         "black-hoof-the-shawnee-warrior-who-chose-peace",
-        "william-wells-the-beargrass-boy-who-became-blacksnake"
+        "william-wells-the-beargrass-boy-who-became-blacksnake",
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
       ],
       "sourceFile": "ArthurStClairOfficialPortrait-restored.jpg"
     },
@@ -5920,7 +5931,8 @@
       "licenseUrl": null,
       "stories": [
         "denmark-and-gaines-denmark-the-saddlebreds-foundation",
-        "brandenburg-from-falling-springs-tavern-to-county-seat"
+        "brandenburg-from-falling-springs-tavern-to-county-seat",
+        "burkesville-cumberland-crossing-on-the-river"
       ],
       "sourceFile": "Library Company of Philadelphia (I)P.9100.12f John Hunt Morgan.jpg"
     },
@@ -6783,7 +6795,8 @@
       "license": "Public domain",
       "licenseUrl": null,
       "stories": [
-        "william-wells-the-beargrass-boy-who-became-blacksnake"
+        "william-wells-the-beargrass-boy-who-became-blacksnake",
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
       ],
       "sourceFile": "William Wells (soldier).jpg"
     },
@@ -7034,7 +7047,7 @@
     {
       "id": "benjamin-sebastian",
       "name": "Benjamin Sebastian",
-      "dates": null,
+      "dates": "1741–1832",
       "image": {
         "webp": "/people/portraits/benjamin-sebastian__ai-portrait-v1-512.webp",
         "jpg": "/people/portraits/benjamin-sebastian__ai-portrait-v1-512.jpg"
@@ -7044,7 +7057,8 @@
       "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
-        "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor"
+        "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
+        "benjamin-sebastian-the-judge-on-spains-payroll"
       ],
       "sourceFile": null
     },
@@ -7836,6 +7850,59 @@
         "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
       ],
       "sourceFile": "Hamilton Busbey (1840–1924).png"
+    },
+    {
+      "id": "christopher-greenup",
+      "name": "Christopher Greenup",
+      "dates": "c. 1750–1818",
+      "image": {
+        "webp": "/people/portraits/christopher-greenup__photo-512.webp",
+        "jpg": "/people/portraits/christopher-greenup__photo-512.jpg"
+      },
+      "credit": "William T. Hundleigh, 1907 · public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "benjamin-sebastian-the-judge-on-spains-payroll"
+      ],
+      "sourceFile": "Christopher Greenup.jpg"
+    },
+    {
+      "id": "felix-grundy",
+      "name": "Felix Grundy",
+      "dates": "1777–1840",
+      "image": {
+        "webp": "/people/portraits/felix-grundy__photo-512.webp",
+        "jpg": "/people/portraits/felix-grundy__photo-512.jpg"
+      },
+      "credit": "Charles Fenderich, lithograph, c. 1838–1839 · Library of Congress via Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "benjamin-sebastian-the-judge-on-spains-payroll"
+      ],
+      "sourceFile": "Felix Grundy, Attorney General of the United States LCCN2003655027.jpg"
+    },
+    {
+      "id": "hylan-b-lyon",
+      "name": "Hylan B. Lyon",
+      "dates": "1836–1907",
+      "image": {
+        "webp": "/people/portraits/hylan-b-lyon__photo-512.webp",
+        "jpg": "/people/portraits/hylan-b-lyon__photo-512.jpg"
+      },
+      "credit": "Unknown photographer, 1861–1865 · public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "burkesville-cumberland-crossing-on-the-river",
+        "hopkinsville",
+        "madisonville-a-courthouse-town-on-mcgary-and-silkwood-land"
+      ],
+      "sourceFile": "Hylan B. Lyon.jpg"
     }
   ],
   "storySubjects": {
@@ -7912,6 +7979,7 @@
     "jacob-spears-early-bourbon-whiskey": "jacob-spears",
     "little-turtle-and-hardins-defeat-1790": "little-turtle",
     "capt-william-hubbells-ohio-flatboat-stand-1791": "william-hubbell",
+    "benjamin-sebastian-the-judge-on-spains-payroll": "benjamin-sebastian",
     "john-breckinridge-of-cabells-dale": "john-breckinridge",
     "peter-cartwright-the-backwoods-preacher-from-logan-county": "peter-cartwright",
     "jacob-beam-on-hardin-creek": "jacob-beam",

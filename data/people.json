@@ -54,7 +54,8 @@
         "wyandot-name-kah-ten-tah-teh-fair-land-of-tomorrow",
         "capt-billy-bush-and-the-bush-settlement",
         "isaac-hite-of-cave-spring",
-        "pontiacs-war-and-the-proclamation-line-of-1763"
+        "pontiacs-war-and-the-proclamation-line-of-1763",
+        "burkesville-cumberland-crossing-on-the-river"
       ],
       "role": "Long hunter, explorer, Boonesborough founder",
       "native": false,
@@ -840,7 +841,8 @@
         "jacob-beam-on-hardin-creek",
         "basil-haydens-high-rye-trail",
         "henry-mckennas-fairfield-sour-mash",
-        "j-w-dant-runs-it-on-a-log-1836"
+        "j-w-dant-runs-it-on-a-log-1836",
+        "bourbon-series-jack-beam-and-early-times"
       ],
       "role": "Distiller, Beam family founder",
       "native": false,
@@ -1040,7 +1042,8 @@
         "little-turtle-and-hardins-defeat-1790",
         "mascouten-fire-nation-on-the-wabash",
         "potawatomi-fire-keepers-and-the-ohio-valley-wars",
-        "wea-waayaahtanwa-on-the-wabash"
+        "wea-waayaahtanwa-on-the-wabash",
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
       ],
       "role": "Revolutionary general, fourth governor",
       "native": false,
@@ -1093,7 +1096,9 @@
         "kickapoo-on-the-kentucky-frontier",
         "smithland-zachariah-coxs-town-on-the-cumberland",
         "brandenburg-from-falling-springs-tavern-to-county-seat",
-        "william-wells-the-beargrass-boy-who-became-blacksnake"
+        "william-wells-the-beargrass-boy-who-became-blacksnake",
+        "benjamin-sebastian-the-judge-on-spains-payroll",
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
       ],
       "role": "General, Spanish agent (\"Agent 13\"), Frankfort founder",
       "native": false,
@@ -1334,7 +1339,8 @@
         "elizabethtown-from-severns-valley",
         "miami-hunters-return-north-of-the-ohio",
         "black-hoof-the-shawnee-warrior-who-chose-peace",
-        "william-wells-the-beargrass-boy-who-became-blacksnake"
+        "william-wells-the-beargrass-boy-who-became-blacksnake",
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
       ],
       "role": "Miami war leader",
       "native": true,
@@ -2701,7 +2707,8 @@
       "aliases": [],
       "lifeDates": null,
       "stories": [
-        "harry-innes"
+        "harry-innes",
+        "benjamin-sebastian-the-judge-on-spains-payroll"
       ],
       "role": "First U.S. district judge for Kentucky",
       "native": false,
@@ -2775,7 +2782,8 @@
         "georgetown-and-royal-spring",
         "capt-thomas-bullitts-1773-survey-party",
         "mount-washington-grows-from-the-crossroads",
-        "pontiacs-war-and-the-proclamation-line-of-1763"
+        "pontiacs-war-and-the-proclamation-line-of-1763",
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
       ],
       "role": "President (mention)",
       "native": false,
@@ -3762,7 +3770,8 @@
       "lifeDates": null,
       "stories": [
         "springfield-founding-and-washington-county-seat",
-        "elizabethtown-from-severns-valley"
+        "elizabethtown-from-severns-valley",
+        "burkesville-cumberland-crossing-on-the-river"
       ],
       "role": "Father of President Lincoln",
       "native": false,
@@ -6694,7 +6703,8 @@
       "stories": [
         "little-turtle-and-hardins-defeat-1790",
         "black-hoof-the-shawnee-warrior-who-chose-peace",
-        "william-wells-the-beargrass-boy-who-became-blacksnake"
+        "william-wells-the-beargrass-boy-who-became-blacksnake",
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
       ],
       "role": "General, 1790 campaign",
       "native": false,
@@ -6722,7 +6732,8 @@
         "egushawa-and-the-odawa-in-kentuckys-war-years",
         "john-filson-kentucke-1784",
         "black-hoof-the-shawnee-warrior-who-chose-peace",
-        "william-wells-the-beargrass-boy-who-became-blacksnake"
+        "william-wells-the-beargrass-boy-who-became-blacksnake",
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
       ],
       "role": "General, 1791 defeat",
       "native": false,
@@ -8152,7 +8163,8 @@
       "lifeDates": "1825–1864",
       "stories": [
         "denmark-and-gaines-denmark-the-saddlebreds-foundation",
-        "brandenburg-from-falling-springs-tavern-to-county-seat"
+        "brandenburg-from-falling-springs-tavern-to-county-seat",
+        "burkesville-cumberland-crossing-on-the-river"
       ],
       "role": "Confederate cavalry general from Lexington",
       "native": false,
@@ -9297,7 +9309,8 @@
       ],
       "lifeDates": "c. 1770–1812",
       "stories": [
-        "william-wells-the-beargrass-boy-who-became-blacksnake"
+        "william-wells-the-beargrass-boy-who-became-blacksnake",
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
       ],
       "role": "Beargrass Creek captive raised Miami (Apekonit), scout for Anthony Wayne, Indian agent at Fort Wayne, killed at Fort Dearborn",
       "native": false,
@@ -9637,16 +9650,17 @@
       "id": "benjamin-sebastian",
       "name": "Benjamin Sebastian",
       "aliases": [],
-      "lifeDates": null,
+      "lifeDates": "1741–1832",
       "stories": [
-        "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor"
+        "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
+        "benjamin-sebastian-the-judge-on-spains-payroll"
       ],
-      "role": "Earlier buyer of the western 1,000 acres of the Ware tract, which he sold to Bullitt in January 1787",
+      "role": "Judge of the Kentucky Court of Appeals 1792–1806, who resigned over a Spanish pension; earlier sold the land that became Oxmoor",
       "native": false,
       "likeness": "none-known",
       "timing": null,
       "image": null,
-      "sourcePage": null,
+      "sourcePage": "https://grokipedia.com/page/benjamin_sebastian",
       "license": "Original AI illustration",
       "licenseUrl": null,
       "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
@@ -9906,7 +9920,10 @@
     {
       "id": "jacques-marquette",
       "name": "Jacques Marquette",
-      "aliases": ["Marquette", "Père Marquette"],
+      "aliases": [
+        "Marquette",
+        "Père Marquette"
+      ],
       "lifeDates": "1637–1675",
       "stories": [
         "when-the-cumberland-was-the-river-of-the-shawnees"
@@ -9929,7 +9946,11 @@
     {
       "id": "william-augustus-duke-of-cumberland",
       "name": "Prince William Augustus, Duke of Cumberland",
-      "aliases": ["Duke of Cumberland", "the Duke of Cumberland", "William Augustus"],
+      "aliases": [
+        "Duke of Cumberland",
+        "the Duke of Cumberland",
+        "William Augustus"
+      ],
       "lifeDates": "1721–1765",
       "stories": [
         "when-the-cumberland-was-the-river-of-the-shawnees",
@@ -9953,7 +9974,10 @@
     {
       "id": "john-d-wickliffe",
       "name": "John D. Wickliffe",
-      "aliases": ["Capt. John D. Wickliffe", "Captain John D. Wickliffe"],
+      "aliases": [
+        "Capt. John D. Wickliffe",
+        "Captain John D. Wickliffe"
+      ],
       "lifeDates": "d. 1923",
       "stories": [
         "kincheloes-station-the-burnt-station-of-1782"
@@ -10396,7 +10420,7 @@
         "Keturah Leitch Taylor",
         "Keturah Moss Leitch Taylor"
       ],
-      "lifeDates": "1773\u20131866",
+      "lifeDates": "1773–1866",
       "stories": [
         "major-david-leitch-and-leitchs-station-on-the-licking"
       ],
@@ -10408,7 +10432,7 @@
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Sketch_of_Mrs._Keturah_Leitch_Taylor_(1886).jpg",
       "license": "Public domain",
       "licenseUrl": null,
-      "credit": "Unknown artist, 1886 engraving of her later in life \u00b7 The History of Kentucky \u00b7 public domain \u00b7 via Wikimedia Commons",
+      "credit": "Unknown artist, 1886 engraving of her later in life · The History of Kentucky · public domain · via Wikimedia Commons",
       "freeToUse": true,
       "verified": true,
       "notes": "Engraved sketch of her later in life (she died in 1866; the book is 1886), labeled \"MRS. KETURAH LEITCH TAYLOR\" from The History of Kentucky (1886). Local files keturah-moss-leitch-taylor__photo-512.{jpg,webp}; caption strip cropped off. Dec 11 2026 pack."
@@ -10417,7 +10441,7 @@
       "id": "benjamin-franklin",
       "name": "Benjamin Franklin",
       "aliases": [],
-      "lifeDates": "1706\u20131790",
+      "lifeDates": "1706–1790",
       "stories": [
         "franklin-a-simpson-county-seat-and-a-well-primed-overnight"
       ],
@@ -10429,7 +10453,7 @@
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg",
       "license": "Public domain",
       "licenseUrl": null,
-      "credit": "Joseph-Siffred Duplessis, c. 1785 \u00b7 public domain \u00b7 via Wikimedia Commons",
+      "credit": "Joseph-Siffred Duplessis, c. 1785 · public domain · via Wikimedia Commons",
       "freeToUse": true,
       "verified": true,
       "notes": "Duplessis portrait, c. 1785. Local files benjamin-franklin__photo-512.{jpg,webp}. Dec 11 2026 pack."
@@ -10496,7 +10520,7 @@
       "sourcePage": "https://commons.wikimedia.org/wiki/File:The_queen_of_the_turf_%22Lady_Thorn%22_driven_by_Dan_Pfifer-_trotting_a_mile_heat_in_harness_in_2-08_3-4,_at_Narragansett_Park,_Providence,_October_8th,_1869_LCCN2001703788.jpg",
       "license": "Public domain",
       "licenseUrl": null,
-      "credit": "Currier & Ives, 1871 \u00b7 Library of Congress via Wikimedia Commons \u00b7 public domain",
+      "credit": "Currier & Ives, 1871 · Library of Congress via Wikimedia Commons · public domain",
       "freeToUse": true,
       "verified": true,
       "notes": "Currier & Ives print, \"The Queen of the turf 'Lady Thorn' driven by Dan Pfifer,\" 1871. Local files lady-thorn__photo-512.{jpg,webp}. Dec 11 2026 pack."
@@ -10529,7 +10553,7 @@
         "Peter Perkins Pitchlynn",
         "P. P. Pitchlynn"
       ],
-      "lifeDates": "1806\u20131881",
+      "lifeDates": "1806–1881",
       "stories": [
         "the-choctaw-academy-at-blue-spring-scott-county"
       ],
@@ -10541,7 +10565,7 @@
       "sourcePage": "https://commons.wikimedia.org/wiki/File:P.P._Pitchlynn,_Speaker_of_the_National_Council_of_the_Choctaw_Nation_and_Choctaw_delegate_to_the_government_of_the_United_States_-_from_life_on_stone_by_Chs._Fenderich_1842._LCCN2017657773.jpg",
       "license": "Public domain",
       "licenseUrl": null,
-      "credit": "Charles Fenderich, 1842 \u00b7 Library of Congress via Wikimedia Commons \u00b7 public domain",
+      "credit": "Charles Fenderich, 1842 · Library of Congress via Wikimedia Commons · public domain",
       "freeToUse": true,
       "verified": true,
       "notes": "Lithograph \"from life on stone by Chs. Fenderich 1842.\" Local files peter-pitchlynn__photo-512.{jpg,webp}. Dec 11 2026 pack."
@@ -10677,6 +10701,76 @@
       "freeToUse": true,
       "verified": true,
       "notes": "Studio portrait printed on p. 674 of Empire State Notables (1914), captioned \"HAMILTON BUSBEY, Author 'Recollections of Men and Horses' and Other Standard Works, New York City\" (Internet Archive empirestatenotab00staf, leaf n679, rights status NOT_IN_COPYRIGHT; 1914 publication, so public domain in the United States). Same image is on Wikimedia Commons as File:Hamilton Busbey (1840–1924).png (PD-US). Local files cropped from the 2101 x 3212 plate leaf and padded to a square (hamilton-busbey__photo-{512,96}.{jpg,webp}). Life dates 1 April 1840 to 1 August 1924 per Commons, Wikidata Q110938979 and Who's Who in America (1912); an earlier brief gave 1839. Dec 11 2026 pack."
+    },
+    {
+      "id": "christopher-greenup",
+      "name": "Christopher Greenup",
+      "aliases": [
+        "Gov. Christopher Greenup"
+      ],
+      "lifeDates": "c. 1750–1818",
+      "stories": [
+        "benjamin-sebastian-the-judge-on-spains-payroll"
+      ],
+      "role": "Third governor of Kentucky (1804–1808); named Felix Grundy to Sebastian's Court of Appeals seat in 1806",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "posthumous",
+      "image": "/people/portraits/christopher-greenup__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Christopher_Greenup.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "William T. Hundleigh, 1907 · public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Posthumous oil portrait by William T. Hundleigh (1848–1916), 1907, 400 x 485, cropped square. Local files christopher-greenup__photo-{512,96}.{jpg,webp}. Dec 15 2026 pack."
+    },
+    {
+      "id": "felix-grundy",
+      "name": "Felix Grundy",
+      "aliases": [],
+      "lifeDates": "1777–1840",
+      "stories": [
+        "benjamin-sebastian-the-judge-on-spains-payroll"
+      ],
+      "role": "Kentucky criminal lawyer and legislator named to the Court of Appeals in Sebastian's place in 1806; later U.S. senator from Tennessee and U.S. attorney general",
+      "native": false,
+      "likeness": "drawing",
+      "timing": "life",
+      "image": "/people/portraits/felix-grundy__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Felix_Grundy,_Attorney_General_of_the_United_States_LCCN2003655027.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Charles Fenderich, lithograph, c. 1838–1839 · Library of Congress via Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Lithograph of Grundy as U.S. attorney general (1838–39); LOC LCCN 2003655027, PGA shelflist names Ch. Fenderich. Cropped square from the 1920 px Commons rendition. Local files felix-grundy__photo-{512,96}.{jpg,webp}. Dec 15 2026 pack."
+    },
+    {
+      "id": "hylan-b-lyon",
+      "name": "Hylan B. Lyon",
+      "aliases": [
+        "Hylan Benton Lyon",
+        "Gen. Hylan B. Lyon"
+      ],
+      "lifeDates": "1836–1907",
+      "stories": [
+        "burkesville-cumberland-crossing-on-the-river",
+        "hopkinsville",
+        "madisonville-a-courthouse-town-on-mcgary-and-silkwood-land"
+      ],
+      "role": "Confederate brigadier general whose December 1864 raid burned Kentucky courthouses; he left the state through Burkesville on January 3, 1865",
+      "native": false,
+      "likeness": "photo",
+      "timing": "life",
+      "image": "/people/portraits/hylan-b-lyon__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Hylan_B._Lyon.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Unknown photographer, 1861–1865 · public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Civil War-era photograph, 274 x 354, cropped square and upscaled to 512. Local files hylan-b-lyon__photo-{512,96}.{jpg,webp}. Dec 15 2026 pack."
     }
   ]
 }

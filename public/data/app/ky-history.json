@@ -4899,5 +4899,119 @@
     },
     "marker_title": "Choctaw Indian Academy 1825-1843 - 2 Miles",
     "marker_number": 135
+  },
+  {
+    "id": "falls-of-rough-benjamin-sebastian-grayson-1792-1832",
+    "name": "Benjamin Sebastian at Falls of Rough",
+    "subtitle": "Grayson County · Falls of Rough on the Rough River, Grayson–Breckinridge county line (USGS GNIS 507976) · 1792–1832",
+    "latitude": 37.59,
+    "longitude": -86.54889,
+    "history": "Benjamin Sebastian (1741–1832) was one of the first judges of the Kentucky Court of Appeals, serving from 1792 until 1806. He had been drawn into the Spanish Conspiracy talks of the 1780s, and in 1806 it came out that he had been drawing a pension of $2,000 a year from the King of Spain. On December 6, 1806, the Kentucky House voted articles of impeachment, and he resigned the same day. Gov. Christopher Greenup named Felix Grundy to the seat.\n\nSebastian then bought land at Falls of Rough, where he built a grist mill and a sawmill in 1813. He died in Meade County on November 20, 1832.\n\nThe pin marks the Falls of Rough community.",
+    "source_date": "2026-12-15",
+    "geocode_source": "gnis-507976",
+    "geocode_note": "Falls of Rough, USGS GNIS feature 507976 (37°35′24″N 86°32′56″W = 37.59000, -86.54889), the community on the Rough River at the Grayson–Breckinridge county line where Sebastian built mills in 1813. No state marker for Sebastian. Years 1792 (Court of Appeals)–1832 (death).",
+    "category": "person",
+    "website": "https://grokipedia.com/page/benjamin_sebastian",
+    "year_start": 1792,
+    "year_end": 1832,
+    "photo": {
+      "image_url": "/content/photos/stories/benjamin-sebastian-the-judge-on-spains-payroll.jpg",
+      "title": "The abandoned grist mill at Falls of Rough on the Rough River, photographed in 2015. Sebastian built a grist mill and a sawmill at Falls of Rough in 1813.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Falls_of_Rough.jpg",
+      "source_label": "Wikimedia Commons",
+      "attribution": "Bbadgett · Wikimedia Commons · CC BY-SA 4.0",
+      "year": 2015,
+      "credit": "Bbadgett",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
+  },
+  {
+    "id": "burkesville-cumberland-county-seat-1798-1865",
+    "name": "Burkesville, Cumberland County seat",
+    "subtitle": "Cumberland County · Courthouse lawn, Burkesville (KHS #959 marker) · 1798–1865",
+    "latitude": 36.7903,
+    "longitude": -85.3704833,
+    "history": "Cumberland County was formed from Green County in 1798, and Burkesville, first called Cumberland Crossing, was laid out that year on land owned by Samuel Burks. The town grew as a Cumberland River port for timber and farm produce and was incorporated in 1846.\n\nIn March 1829 a well bored for salt brine about three miles north of town struck oil instead. The gusher covered the Cumberland with oil, and the oil was bottled and sold as medicine under the name \"American Oil.\" Confederate raiders under Gen. Hylan B. Lyon burned the courthouse on January 3, 1865.\n\nThe pin marks the state marker on the courthouse lawn.",
+    "source_date": "2026-12-15",
+    "marker_title": "Cumberland County",
+    "marker_number": 959,
+    "geocode_source": "khs-marker-959",
+    "geocode_note": "KHS marker #959 (Cumberland County), courthouse lawn, Burkesville (36.7903, -85.3704833; repo markers.geojson). Years 1798 (county formed, town laid out)–1865 (courthouse burned).",
+    "category": "town",
+    "website": "https://history.ky.gov/markers/cumberland-county",
+    "sources": [
+      "https://history.ky.gov/markers/cumberland-county",
+      "https://grokipedia.com/page/Burkesville,_Kentucky"
+    ],
+    "year_start": 1798,
+    "year_end": 1865,
+    "photo": {
+      "image_url": "/content/photos/stories/burkesville-cumberland-crossing-on-the-river.jpg",
+      "title": "The American Oil Well near Burkesville, \"said to be the oldest well in America,\" photographed by Caufield & Shook of Louisville in the early 1900s",
+      "source_url": "https://commons.wikimedia.org/wiki/File:American_oil_well_said_to_be_the_oldest_well_in_America_LCCN2012647899.jpg",
+      "source_label": "Wikimedia Commons",
+      "attribution": "Caufield & Shook · Library of Congress · Wikimedia Commons · public domain",
+      "year": 1900,
+      "credit": "Caufield & Shook",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "early-times-station-nelson-1860-1936",
+    "name": "Early Times Station",
+    "subtitle": "Nelson County · Early Times, the old L&N station east of Bardstown (USGS GNIS 491422) · 1860–1936",
+    "latitude": 37.8242281,
+    "longitude": -85.4091243,
+    "history": "John Henry \"Jack\" Beam, a grandson of Jacob Beam, kept the family's farm still running after his older brother left about 1856. The Early Times brand dates to 1860 or 1863, when Jack went into partnership with A. G. Nall. In 1866 Jack moved the distillery to the Louisville and Nashville Railroad about four miles east of Bardstown, and the stop became known as Early Times Station. Its brands were Early Times, Jack Beam and A. G. Nall.\n\nJack Beam died on May 11, 1915. Prohibition closed the plant, and in 1923 Brown-Forman bought the remaining whiskey and the Early Times name. In 1936 Brown-Forman renamed its Shively plant the Early Times Distillery.\n\nThe pin marks the Early Times locale on the USGS map.",
+    "source_date": "2026-12-15",
+    "geocode_source": "gnis-491422",
+    "geocode_note": "Early Times, Nelson County, USGS GNIS locale 491422 on the Bardstown 7.5′ quadrangle (37.8242281, -85.4091243), the former L&N stop east of Bardstown where Jack Beam built the Early Times distillery in 1866. Years 1860 (brand)–1936 (Early Times Distillery name moves to Shively).",
+    "category": "bourbon",
+    "website": "https://grokipedia.com/page/Early_Times",
+    "year_start": 1860,
+    "year_end": 1936,
+    "photo": {
+      "image_url": "/content/photos/stories/bourbon-series-jack-beam-and-early-times.jpg",
+      "title": "An 1894 advertisement for the Early Times Distillery Co., with J. H. Beam listed as vice president, from the Pacific Wine and Spirit Review",
+      "source_url": "https://commons.wikimedia.org/wiki/File:EARLY_TIMES_DISTILLERY_CO,_-_Pacific_wine_and_spirit_review_(1894)_(14781695394)_(cropped).jpg",
+      "source_label": "Wikimedia Commons",
+      "attribution": "Pacific Wine and Spirit Review, 1894 · Internet Archive Book Images · Wikimedia Commons · public domain",
+      "year": 1894,
+      "credit": "Pacific Wine and Spirit Review",
+      "license": "Public domain",
+      "artwork": "print"
+    }
+  },
+  {
+    "id": "kenapacomaqua-wilkinson-raid-cass-indiana-1791",
+    "name": "Kenapacomaqua (Wilkinson's raid, 1791)",
+    "subtitle": "Cass County, Indiana · \"Wilkinson's Expedition\" marker (1966), E 250 N near Adamsboro, on the Eel River above Logansport · 1791",
+    "latitude": 40.80422,
+    "longitude": -86.246,
+    "history": "On August 7, 1791, Lt. Col. James Wilkinson and 523 mounted Kentucky militiamen struck Kenapacomaqua, a Miami town on the Eel River about six miles above present-day Logansport, Indiana. Most of its warriors were away and many of its people were sick. Nine Miami were killed, among them two women and a child, and 34 were taken prisoner, mostly women and children.\n\nTwo Kentuckians died. The militia burned the town and cut its corn.\n\nThe raid was meant to distract the Native confederacy before Gov. Arthur St. Clair's march on Kekionga. News of it broke up a peace council, and the warriors went to defend Kekionga, where they destroyed St. Clair's army on November 4, 1791.\n\nThe pin marks the 1966 roadside marker.",
+    "source_date": "2026-12-15",
+    "marker_title": "Wilkinson's Expedition",
+    "geocode_source": "hmdb-224660",
+    "geocode_note": "HMDB marker 224660 (Wilkinson's Expedition, erected 1966 by the L'Anguille (Long Eel) Valley Historical Association), County Road E 250 N near Adamsboro, Cass County, Indiana (40°48.253′N 86°14.76′W ≈ 40.80422, -86.24600). Out-of-state pin. Year 1791.",
+    "category": "battle",
+    "website": "https://grokipedia.com/page/battle_of_kenapacomaqua",
+    "sources": [
+      "https://grokipedia.com/page/battle_of_kenapacomaqua",
+      "https://www.hmdb.org/m.asp?m=224660"
+    ],
+    "year_start": 1791,
+    "year_end": 1791,
+    "photo": {
+      "image_url": "/content/photos/stories/kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town.jpg",
+      "title": "The Eel River at Logansport, Indiana, in 2006. Kenapacomaqua stood on the Eel about six miles upstream.",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Eel_River.jpg",
+      "source_label": "Wikimedia Commons",
+      "attribution": "Chris Light · Wikimedia Commons · CC BY-SA 4.0",
+      "year": 2006,
+      "credit": "Chris Light",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+    }
   }
 ]

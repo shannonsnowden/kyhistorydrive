@@ -233,6 +233,8 @@ const MANUAL_OVERRIDES = {
   'rosenberger-15jf18-late-archaic-camps-in-jefferson-county': {},
   // Dec 11 2026: Kentucky Stone Serpent Mound (15Bd6) is a protected site. Explicit no-place: no History pin, no county-level point. Do not fuzzy-match any Boyd County pin.
   'kentucky-stone-serpent-mound-15bd6-in-boyd-county': {},
+  // Dec 15 2026: Crumps Sink is a protected Archaic site. Explicit no-place: no History pin, no county-level point. Do not fuzzy-match any Warren County pin.
+  'crumps-sink-4-000-years-of-fire-on-the-big-barrens': {},
   // #346: Grokipedia link swaps let fuzzy body matching attach these to Newport / Lower Shawneetown
   // (a protected site). v2 has them unpinned with historyId null; keep that explicitly.
   'covington-at-the-point': {},
@@ -1202,6 +1204,13 @@ Object.assign(NOV6_PIN_NAMES, {
   'franklin-a-simpson-county-seat-and-a-well-primed-overnight': 'Franklin, Simpson County seat',
   'horse-series-mambrino-chief-the-trotter-who-came-to-ashland': 'Mambrino Chief at Ashland',
   'the-choctaw-academy-at-blue-spring-scott-county': 'Choctaw Academy at Blue Spring',
+})
+// Dec 15 pins live in story-overrides.json too. Sebastian pins Falls of Rough (GNIS 507976); Burkesville pins KHS #959 on the courthouse lawn; Early Times pins the Early Times locale (GNIS 491422); Kenapacomaqua pins HMDB 224660 in Cass County, Indiana. Crumps Sink is a protected site and unpinned.
+Object.assign(NOV6_PIN_NAMES, {
+  'benjamin-sebastian-the-judge-on-spains-payroll': 'Benjamin Sebastian at Falls of Rough',
+  'burkesville-cumberland-crossing-on-the-river': 'Burkesville, Cumberland County seat',
+  'bourbon-series-jack-beam-and-early-times': 'Early Times Station',
+  'kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town': "Kenapacomaqua (Wilkinson's raid, 1791)",
 })
 for (const [slug, matchName] of Object.entries(NOV6_PIN_NAMES)) {
   const pin = STORY_PIN_OVERRIDES[slug]

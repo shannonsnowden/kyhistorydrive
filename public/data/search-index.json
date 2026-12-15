@@ -47597,6 +47597,114 @@
       "slug": "the-choctaw-academy-at-blue-spring-scott-county",
       "lat": 38.2107851,
       "lon": -84.6046981
+    },
+    {
+      "id": "place:falls-of-rough-benjamin-sebastian-grayson-1792-1832",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Benjamin Sebastian at Falls of Rough",
+      "text": "Benjamin Sebastian at Falls of Rough Benjamin Sebastian (1741–1832) was one of the first judges of the Kentucky Court of Appeals, serving from 1792 until 1806. He had been drawn into the Spanish Conspiracy talks of the 1780s, and in 1806 it came out that he had been drawing a pension of $2,000 a year from the King of Spain. On December 6, 1806, the Kentucky House voted articles of impeachment, and he resigned the same day. Gov. Christopher Greenup named Felix Grundy to the seat. Sebastian then bought land at Falls of Rough, where he built a grist mill and a sawmill in 1813. He died in Meade County on November 20, 1832. The pin marks the Falls of Rough community. History",
+      "snippet": "Benjamin Sebastian (1741–1832) was one of the first judges of the Kentucky Court of Appeals, serving from 1792 until 1806. He had been draw…",
+      "lat": 37.59,
+      "lon": -86.54889,
+      "shareId": "falls-of-rough-benjamin-sebastian-grayson-1792-1832",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "place:burkesville-cumberland-county-seat-1798-1865",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Burkesville, Cumberland County seat",
+      "text": "Burkesville, Cumberland County seat Cumberland County was formed from Green County in 1798, and Burkesville, first called Cumberland Crossing, was laid out that year on land owned by Samuel Burks. The town grew as a Cumberland River port for timber and farm produce and was incorporated in 1846. In March 1829 a well bored for salt brine about three miles north of town struck oil instead. The gusher covered the Cumberland with oil, and the oil was bottled and sold as medicine under the name \"American Oil.\" Confederate raiders under Gen. Hylan B. Lyon burned the courthouse on January 3, 1865. The pin marks the state marker on the courthouse lawn. History",
+      "snippet": "Cumberland County was formed from Green County in 1798, and Burkesville, first called Cumberland Crossing, was laid out that year on land o…",
+      "lat": 36.7903,
+      "lon": -85.3704833,
+      "shareId": "burkesville-cumberland-county-seat-1798-1865",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "place:early-times-station-nelson-1860-1936",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Early Times Station",
+      "text": "Early Times Station John Henry \"Jack\" Beam, a grandson of Jacob Beam, kept the family's farm still running after his older brother left about 1856. The Early Times brand dates to 1860 or 1863, when Jack went into partnership with A. G. Nall. In 1866 Jack moved the distillery to the Louisville and Nashville Railroad about four miles east of Bardstown, and the stop became known as Early Times Station. Its brands were Early Times, Jack Beam and A. G. Nall. Jack Beam died on May 11, 1915. Prohibition closed the plant, and in 1923 Brown-Forman bought the remaining whiskey and the Early Times name. In 1936 Brown-Forman renamed its Shively plant the Early Times Distillery. The pin marks the Early T",
+      "snippet": "John Henry \"Jack\" Beam, a grandson of Jacob Beam, kept the family's farm still running after his older brother left about 1856. The Early T…",
+      "lat": 37.8242281,
+      "lon": -85.4091243,
+      "shareId": "early-times-station-nelson-1860-1936",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "place:kenapacomaqua-wilkinson-raid-cass-indiana-1791",
+      "type": "place",
+      "layerId": "history",
+      "layerLabel": "History",
+      "title": "Kenapacomaqua (Wilkinson's raid, 1791)",
+      "text": "Kenapacomaqua (Wilkinson's raid, 1791) On August 7, 1791, Lt. Col. James Wilkinson and 523 mounted Kentucky militiamen struck Kenapacomaqua, a Miami town on the Eel River about six miles above present-day Logansport, Indiana. Most of its warriors were away and many of its people were sick. Nine Miami were killed, among them two women and a child, and 34 were taken prisoner, mostly women and children. Two Kentuckians died. The militia burned the town and cut its corn. The raid was meant to distract the Native confederacy before Gov. Arthur St. Clair's march on Kekionga. News of it broke up a peace council, and the warriors went to defend Kekionga, where they destroyed St. Clair's army on Nove",
+      "snippet": "On August 7, 1791, Lt. Col. James Wilkinson and 523 mounted Kentucky militiamen struck Kenapacomaqua, a Miami town on the Eel River about s…",
+      "lat": 40.80422,
+      "lon": -86.246,
+      "shareId": "kenapacomaqua-wilkinson-raid-cass-indiana-1791",
+      "layerIds": [
+        "history"
+      ]
+    },
+    {
+      "id": "story:benjamin-sebastian-the-judge-on-spains-payroll",
+      "type": "story",
+      "title": "Benjamin Sebastian, the judge on Spain's payroll",
+      "text": "Benjamin Sebastian, the judge on Spain's payroll Benjamin Sebastian sat on Kentucky's first Court of Appeals from 1792 until 1806, when it came out that he drew a $2,000-a-year Spanish pension. He resigned the day the House impeached him and built mills at Falls of Rough in 1813. Benjamin Sebastian helped build Kentucky's first state government, and he is remembered for leaving it in disgrace. Born in Virginia in 1741, he worked as a preacher, served as a private in the 1st Virginia Regiment during the Revolution and was practicing law in Louisville by 1785. He also traded in land. In 1787 he sold the 1,000 acres east of Louisville that became Oxmoor. ## The river question Kentucky in the 17",
+      "snippet": "Benjamin Sebastian sat on Kentucky's first Court of Appeals from 1792 until 1806, when it came out that he drew a $2,000-a-year Spanish pen…",
+      "slug": "benjamin-sebastian-the-judge-on-spains-payroll",
+      "lat": 37.59,
+      "lon": -86.54889
+    },
+    {
+      "id": "story:bourbon-series-jack-beam-and-early-times",
+      "type": "story",
+      "title": "Bourbon series: Jack Beam and Early Times",
+      "text": "Bourbon series: Jack Beam and Early Times Jack Beam, a grandson of Jacob Beam, launched Early Times in the 1860s and in 1866 moved his distillery to the railroad stop east of Bardstown that became Early Times Station. Brown-Forman bought the brand in 1923 and gave it a Shively distillery in 1936. John Henry Beam, better known as Jack, came from Kentucky's best-known distilling family. He was a grandson of Jacob Beam, whose family had been making whiskey in Kentucky since the 1790s. Jack's branch of the family took a different road, and its whiskey carried a name that still sells today: Early Times. ## A half barrel a day Around 1856, Jack's older brother left the family farm near Mooresville",
+      "snippet": "Jack Beam, a grandson of Jacob Beam, launched Early Times in the 1860s and in 1866 moved his distillery to the railroad stop east of Bardst…",
+      "slug": "bourbon-series-jack-beam-and-early-times",
+      "lat": 37.8242281,
+      "lon": -85.4091243
+    },
+    {
+      "id": "story:burkesville-cumberland-crossing-on-the-river",
+      "type": "story",
+      "title": "Burkesville — Cumberland Crossing on the river",
+      "text": "Burkesville — Cumberland Crossing on the river Burkesville, the Cumberland County seat, was laid out in 1798 on Samuel Burks's land at a river crossing. In March 1829 a salt well north of town struck oil, the American Oil Well, which was bottled and sold as medicine. Burkesville began as a small settlement on the Cumberland River, at a place early settlers called Cumberland Crossing. Daniel Boone explored the country in 1771. When the legislature cut Cumberland County out of Green County in 1798, the new county needed a seat, and the town was laid out that year on land owned by Samuel Burks. For decades the name was spelled several ways, Burksville among them. ## A county seat on the river T",
+      "snippet": "Burkesville, the Cumberland County seat, was laid out in 1798 on Samuel Burks's land at a river crossing. In March 1829 a salt well north o…",
+      "slug": "burkesville-cumberland-crossing-on-the-river",
+      "lat": 36.7903,
+      "lon": -85.3704833
+    },
+    {
+      "id": "story:crumps-sink-4-000-years-of-fire-on-the-big-barrens",
+      "type": "story",
+      "title": "Crumps Sink — 4,000 years of fire on the Big Barrens",
+      "text": "Crumps Sink — 4,000 years of fire on the Big Barrens In Warren County, sediment in Crumps Sink sealed a layered record of Middle and Late Archaic hunter-gatherers from about 5000 to 1000 BC. Rising ash in its layers points to fires set on purpose that helped make the Big Barrens grasslands. Crumps Sink is a sinkhole in Warren County more than 350 feet across. Water drains out of its floor into a cave. Over about 4,000 years, sediment slowly filled the bowl and sealed what people left behind. The result is a rare layered record of Native hunter-gatherers who visited the sink from about 5000 to 1000 BC, in the Middle and Late Archaic periods. It is a protected archaeological site, and its loca",
+      "snippet": "In Warren County, sediment in Crumps Sink sealed a layered record of Middle and Late Archaic hunter-gatherers from about 5000 to 1000 BC. R…",
+      "slug": "crumps-sink-4-000-years-of-fire-on-the-big-barrens"
+    },
+    {
+      "id": "story:kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
+      "type": "story",
+      "title": "Kenapacomaqua, 1791 — Kentucky's raid on the Eel River town",
+      "text": "Kenapacomaqua, 1791 — Kentucky's raid on the Eel River town On August 7, 1791, James Wilkinson's 523 Kentucky militiamen struck Kenapacomaqua, a lightly defended Miami town on the Eel River near present-day Logansport, Indiana, killing nine and taking 34 prisoners. The raid helped send the confederacy to destroy St. Clair's army that November. Kenapacomaqua was a Miami town on the Eel River in what is now Indiana, and in August 1791 Kentucky militia burned it. That summer the United States was planning its second march on the Miami towns at Kekionga, where Fort Wayne stands now. The first, under Gen. Josiah Harmar, had ended in defeat the fall before, a story told in Little Turtle and Kentuc",
+      "snippet": "On August 7, 1791, James Wilkinson's 523 Kentucky militiamen struck Kenapacomaqua, a lightly defended Miami town on the Eel River near pres…",
+      "slug": "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
+      "lat": 40.80422,
+      "lon": -86.246
     }
   ]
 }

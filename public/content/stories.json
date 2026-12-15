@@ -9048,6 +9048,169 @@
       "lon": null,
       "mapConfidence": null,
       "matchedPlace": null
+    },
+    {
+      "slug": "crumps-sink-4-000-years-of-fire-on-the-big-barrens",
+      "title": "Crumps Sink — 4,000 years of fire on the Big Barrens",
+      "publishedDate": "2026-12-15",
+      "summary": "In Warren County, sediment in Crumps Sink sealed a layered record of Middle and Late Archaic hunter-gatherers from about 5000 to 1000 BC. Rising ash in its layers points to fires set on purpose that helped make the Big Barrens grasslands.",
+      "proseChars": 3614,
+      "yearStart": -5000,
+      "yearEnd": -1000,
+      "era": "prehistoric",
+      "tags": [
+        "prehistoric",
+        "kentucky",
+        "archaeology"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-15",
+      "county": "Warren",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-cold-oak-late-archaic__ai-v1-1280.jpg",
+        "title": "AI illustration of Late Archaic people in Kentucky storing seed and nuts, reconstructed from archaeological evidence; not a view of Crumps Sink; no known likeness exists",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      },
+      "lat": null,
+      "lon": null,
+      "mapConfidence": null,
+      "matchedPlace": null
+    },
+    {
+      "slug": "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
+      "title": "Kenapacomaqua, 1791 — Kentucky's raid on the Eel River town",
+      "publishedDate": "2026-12-15",
+      "summary": "On August 7, 1791, James Wilkinson's 523 Kentucky militiamen struck Kenapacomaqua, a lightly defended Miami town on the Eel River near present-day Logansport, Indiana, killing nine and taking 34 prisoners. The raid helped send the confederacy to destroy St. Clair's army that November.",
+      "proseChars": 4326,
+      "yearStart": 1791,
+      "yearEnd": 1791,
+      "era": "native",
+      "tags": [
+        "native",
+        "kentucky",
+        "native-history",
+        "miami",
+        "frontier-war"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-15",
+      "county": "Cass County, Indiana",
+      "photo": {
+        "image_url": "/content/photos/stories/kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town.jpg",
+        "title": "The Eel River at Logansport, Indiana, in 2006. Kenapacomaqua stood on the Eel about six miles upstream.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eel_River.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Chris Light · Wikimedia Commons · CC BY-SA 4.0",
+        "year": 2006,
+        "credit": "Chris Light",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "lat": 40.80422,
+      "lon": -86.246,
+      "mapConfidence": "override",
+      "matchedPlace": "Kenapacomaqua (Wilkinson's raid, 1791)"
+    },
+    {
+      "slug": "benjamin-sebastian-the-judge-on-spains-payroll",
+      "title": "Benjamin Sebastian, the judge on Spain's payroll",
+      "publishedDate": "2026-12-15",
+      "summary": "Benjamin Sebastian sat on Kentucky's first Court of Appeals from 1792 until 1806, when it came out that he drew a $2,000-a-year Spanish pension. He resigned the day the House impeached him and built mills at Falls of Rough in 1813.",
+      "proseChars": 3813,
+      "yearStart": 1792,
+      "yearEnd": 1832,
+      "era": "early-commonwealth",
+      "tags": [
+        "early-commonwealth",
+        "kentucky",
+        "spanish-conspiracy"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-15",
+      "county": "Grayson",
+      "photo": {
+        "image_url": "/content/photos/stories/benjamin-sebastian-the-judge-on-spains-payroll.jpg",
+        "title": "The abandoned grist mill at Falls of Rough on the Rough River, photographed in 2015. Sebastian built a grist mill and a sawmill at Falls of Rough in 1813.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Falls_of_Rough.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Bbadgett · Wikimedia Commons · CC BY-SA 4.0",
+        "year": 2015,
+        "credit": "Bbadgett",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      },
+      "lat": 37.59,
+      "lon": -86.54889,
+      "mapConfidence": "override",
+      "matchedPlace": "Benjamin Sebastian at Falls of Rough"
+    },
+    {
+      "slug": "burkesville-cumberland-crossing-on-the-river",
+      "title": "Burkesville — Cumberland Crossing on the river",
+      "publishedDate": "2026-12-15",
+      "summary": "Burkesville, the Cumberland County seat, was laid out in 1798 on Samuel Burks's land at a river crossing. In March 1829 a salt well north of town struck oil, the American Oil Well, which was bottled and sold as medicine.",
+      "proseChars": 4264,
+      "yearStart": 1798,
+      "yearEnd": 1865,
+      "era": "early-commonwealth",
+      "tags": [
+        "early-commonwealth",
+        "kentucky",
+        "town-founding",
+        "county-seats"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-15",
+      "county": "Cumberland",
+      "photo": {
+        "image_url": "/content/photos/stories/burkesville-cumberland-crossing-on-the-river.jpg",
+        "title": "The American Oil Well near Burkesville, \"said to be the oldest well in America,\" photographed by Caufield & Shook of Louisville in the early 1900s",
+        "source_url": "https://commons.wikimedia.org/wiki/File:American_oil_well_said_to_be_the_oldest_well_in_America_LCCN2012647899.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Caufield & Shook · Library of Congress · Wikimedia Commons · public domain",
+        "year": 1900,
+        "credit": "Caufield & Shook",
+        "license": "Public domain"
+      },
+      "lat": 36.7903,
+      "lon": -85.3704833,
+      "mapConfidence": "override",
+      "matchedPlace": "Burkesville, Cumberland County seat"
+    },
+    {
+      "slug": "bourbon-series-jack-beam-and-early-times",
+      "title": "Bourbon series: Jack Beam and Early Times",
+      "publishedDate": "2026-12-15",
+      "summary": "Jack Beam, a grandson of Jacob Beam, launched Early Times in the 1860s and in 1866 moved his distillery to the railroad stop east of Bardstown that became Early Times Station. Brown-Forman bought the brand in 1923 and gave it a Shively distillery in 1936.",
+      "proseChars": 3426,
+      "yearStart": 1860,
+      "yearEnd": 1936,
+      "era": "other",
+      "tags": [
+        "other",
+        "kentucky",
+        "bourbon"
+      ],
+      "source": "ky-history",
+      "briefDate": "2026-12-15",
+      "county": "Nelson",
+      "photo": {
+        "image_url": "/content/photos/stories/bourbon-series-jack-beam-and-early-times.jpg",
+        "title": "An 1894 advertisement for the Early Times Distillery Co., with J. H. Beam listed as vice president, from the Pacific Wine and Spirit Review",
+        "source_url": "https://commons.wikimedia.org/wiki/File:EARLY_TIMES_DISTILLERY_CO,_-_Pacific_wine_and_spirit_review_(1894)_(14781695394)_(cropped).jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Pacific Wine and Spirit Review, 1894 · Internet Archive Book Images · Wikimedia Commons · public domain",
+        "year": 1894,
+        "credit": "Pacific Wine and Spirit Review",
+        "license": "Public domain",
+        "artwork": "print"
+      },
+      "lat": 37.8242281,
+      "lon": -85.4091243,
+      "mapConfidence": "override",
+      "matchedPlace": "Early Times Station"
     }
   ]
 }
