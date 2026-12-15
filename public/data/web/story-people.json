@@ -3630,6 +3630,11 @@
     "barbourville-the-knox-county-seat-on-the-cumberland": {
       "links": [
         {
+          "id": "henry-knox",
+          "name": "Henry Knox",
+          "href": "/people/#henry-knox"
+        },
+        {
           "id": "james-knox",
           "name": "James Knox",
           "href": "/stories/james-knox/"
@@ -3641,6 +3646,7 @@
         }
       ],
       "portraits": [
+        "henry-knox",
         "james-knox",
         "thomas-walker"
       ]
