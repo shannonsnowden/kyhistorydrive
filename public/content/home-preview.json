@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T12:50:21.944Z",
+  "generatedAt": "2026-12-15T13:26:32.591Z",
   "briefDate": "2026-12-15",
   "displayDate": "Tuesday, December 15, 2026",
   "howToRefresh": "Ingest the KY History morning email to public/content/raw-briefs/YYYY-MM-DD.md, run npm run parse-briefs, then npm run build (includes build-home-preview). The homepage also re-reads stories.json in the browser.",
@@ -7,7 +7,7 @@
     {
       "slug": "benjamin-sebastian-the-judge-on-spains-payroll",
       "title": "Benjamin Sebastian, the judge on Spain's payroll",
-      "summary": "Benjamin Sebastian sat on Kentucky's first Court of Appeals from 1792 until 1806, when it came out that he drew a $2,000-a-year Spanish pension. He resigned the day the House impeached him and built mills at Falls of Rough in 1813.",
+      "summary": "Benjamin Sebastian, a judge on Kentucky's first Court of Appeals, resigned in 1806 over a secret Spanish pension and later built mills at Falls of Rough.",
       "era": "early-commonwealth",
       "yearStart": 1792,
       "county": "Grayson",
@@ -31,7 +31,7 @@
     {
       "slug": "burkesville-cumberland-crossing-on-the-river",
       "title": "Burkesville — Cumberland Crossing on the river",
-      "summary": "Burkesville, the Cumberland County seat, was laid out in 1798 on Samuel Burks's land at a river crossing. In March 1829 a salt well north of town struck oil, the American Oil Well, which was bottled and sold as medicine.",
+      "summary": "Burkesville, laid out in 1798 as the Cumberland County seat, grew at a river crossing where an 1829 salt well struck one of the nation's first oil gushers.",
       "era": "early-commonwealth",
       "yearStart": 1798,
       "county": "Cumberland",
@@ -45,7 +45,7 @@
       "quote": "Burkesville began as a small settlement on the Cumberland River, at a place early settlers called Cumberland Crossing.",
       "photo": {
         "image_url": "/content/photos/stories/burkesville-cumberland-crossing-on-the-river.jpg",
-        "title": "The American Oil Well near Burkesville, \"said to be the oldest well in America,\" photographed by Caufield & Shook of Louisville in the early 1900s",
+        "title": "The American Oil Well near Burkesville, \"said to be the oldest well in America,\" photographed by Caufield & Shook of Louisville",
         "source_url": "https://commons.wikimedia.org/wiki/File:American_oil_well_said_to_be_the_oldest_well_in_America_LCCN2012647899.jpg",
         "source_label": "Wikimedia Commons",
         "attribution": "Caufield & Shook · Library of Congress · Wikimedia Commons · public domain",
@@ -75,7 +75,7 @@
         "title": "An 1894 advertisement for the Early Times Distillery Co., with J. H. Beam listed as vice president, from the Pacific Wine and Spirit Review",
         "source_url": "https://commons.wikimedia.org/wiki/File:EARLY_TIMES_DISTILLERY_CO,_-_Pacific_wine_and_spirit_review_(1894)_(14781695394)_(cropped).jpg",
         "source_label": "Wikimedia Commons",
-        "attribution": "Pacific Wine and Spirit Review, 1894 · Internet Archive Book Images · Wikimedia Commons · public domain",
+        "attribution": "Internet Archive Book Images · Wikimedia Commons · public domain",
         "year": 1894,
         "credit": "Pacific Wine and Spirit Review",
         "license": "Public domain",
@@ -86,7 +86,7 @@
     {
       "slug": "crumps-sink-4-000-years-of-fire-on-the-big-barrens",
       "title": "Crumps Sink — 4,000 years of fire on the Big Barrens",
-      "summary": "In Warren County, sediment in Crumps Sink sealed a layered record of Middle and Late Archaic hunter-gatherers from about 5000 to 1000 BC. Rising ash in its layers points to fires set on purpose that helped make the Big Barrens grasslands.",
+      "summary": "Sediment in Crumps Sink, a Warren County sinkhole, sealed 4,000 years of Archaic camps and ash from fires that helped shape the Big Barrens grasslands.",
       "era": "prehistoric",
       "yearStart": -5000,
       "county": "Warren",
@@ -110,7 +110,7 @@
     {
       "slug": "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
       "title": "Kenapacomaqua, 1791 — Kentucky's raid on the Eel River town",
-      "summary": "On August 7, 1791, James Wilkinson's 523 Kentucky militiamen struck Kenapacomaqua, a lightly defended Miami town on the Eel River near present-day Logansport, Indiana, killing nine and taking 34 prisoners. The raid helped send the confederacy to destroy St. Clair's army that November.",
+      "summary": "In August 1791 Kentucky militia under James Wilkinson burned Kenapacomaqua, a Miami town on the Eel River in Indiana, and took 34 prisoners.",
       "era": "native",
       "yearStart": 1791,
       "county": "Cass County, Indiana",
@@ -139,7 +139,7 @@
   "hero": {
     "slug": "benjamin-sebastian-the-judge-on-spains-payroll",
     "title": "Benjamin Sebastian, the judge on Spain's payroll",
-    "summary": "Benjamin Sebastian sat on Kentucky's first Court of Appeals from 1792 until 1806, when it came out that he drew a $2,000-a-year Spanish pension. He resigned the day the House impeached him and built mills at Falls of Rough in 1813.",
+    "summary": "Benjamin Sebastian, a judge on Kentucky's first Court of Appeals, resigned in 1806 over a secret Spanish pension and later built mills at Falls of Rough.",
     "era": "early-commonwealth",
     "yearStart": 1792,
     "county": "Grayson",
@@ -164,7 +164,7 @@
     {
       "slug": "burkesville-cumberland-crossing-on-the-river",
       "title": "Burkesville — Cumberland Crossing on the river",
-      "summary": "Burkesville, the Cumberland County seat, was laid out in 1798 on Samuel Burks's land at a river crossing. In March 1829 a salt well north of town struck oil, the American Oil Well, which was bottled and sold as medicine.",
+      "summary": "Burkesville, laid out in 1798 as the Cumberland County seat, grew at a river crossing where an 1829 salt well struck one of the nation's first oil gushers.",
       "era": "early-commonwealth",
       "yearStart": 1798,
       "county": "Cumberland",
@@ -178,7 +178,7 @@
       "quote": "Burkesville began as a small settlement on the Cumberland River, at a place early settlers called Cumberland Crossing.",
       "photo": {
         "image_url": "/content/photos/stories/burkesville-cumberland-crossing-on-the-river.jpg",
-        "title": "The American Oil Well near Burkesville, \"said to be the oldest well in America,\" photographed by Caufield & Shook of Louisville in the early 1900s",
+        "title": "The American Oil Well near Burkesville, \"said to be the oldest well in America,\" photographed by Caufield & Shook of Louisville",
         "source_url": "https://commons.wikimedia.org/wiki/File:American_oil_well_said_to_be_the_oldest_well_in_America_LCCN2012647899.jpg",
         "source_label": "Wikimedia Commons",
         "attribution": "Caufield & Shook · Library of Congress · Wikimedia Commons · public domain",
@@ -208,7 +208,7 @@
         "title": "An 1894 advertisement for the Early Times Distillery Co., with J. H. Beam listed as vice president, from the Pacific Wine and Spirit Review",
         "source_url": "https://commons.wikimedia.org/wiki/File:EARLY_TIMES_DISTILLERY_CO,_-_Pacific_wine_and_spirit_review_(1894)_(14781695394)_(cropped).jpg",
         "source_label": "Wikimedia Commons",
-        "attribution": "Pacific Wine and Spirit Review, 1894 · Internet Archive Book Images · Wikimedia Commons · public domain",
+        "attribution": "Internet Archive Book Images · Wikimedia Commons · public domain",
         "year": 1894,
         "credit": "Pacific Wine and Spirit Review",
         "license": "Public domain",
@@ -219,7 +219,7 @@
     {
       "slug": "crumps-sink-4-000-years-of-fire-on-the-big-barrens",
       "title": "Crumps Sink — 4,000 years of fire on the Big Barrens",
-      "summary": "In Warren County, sediment in Crumps Sink sealed a layered record of Middle and Late Archaic hunter-gatherers from about 5000 to 1000 BC. Rising ash in its layers points to fires set on purpose that helped make the Big Barrens grasslands.",
+      "summary": "Sediment in Crumps Sink, a Warren County sinkhole, sealed 4,000 years of Archaic camps and ash from fires that helped shape the Big Barrens grasslands.",
       "era": "prehistoric",
       "yearStart": -5000,
       "county": "Warren",
@@ -243,7 +243,7 @@
     {
       "slug": "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
       "title": "Kenapacomaqua, 1791 — Kentucky's raid on the Eel River town",
-      "summary": "On August 7, 1791, James Wilkinson's 523 Kentucky militiamen struck Kenapacomaqua, a lightly defended Miami town on the Eel River near present-day Logansport, Indiana, killing nine and taking 34 prisoners. The raid helped send the confederacy to destroy St. Clair's army that November.",
+      "summary": "In August 1791 Kentucky militia under James Wilkinson burned Kenapacomaqua, a Miami town on the Eel River in Indiana, and took 34 prisoners.",
       "era": "native",
       "yearStart": 1791,
       "county": "Cass County, Indiana",
