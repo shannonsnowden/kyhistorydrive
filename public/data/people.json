@@ -7921,6 +7921,57 @@
         "madisonville-a-courthouse-town-on-mcgary-and-silkwood-land"
       ],
       "sourceFile": "Hylan B. Lyon.jpg"
+    },
+    {
+      "id": "samuel-burks",
+      "name": "Samuel Burks",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/samuel-burks__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/samuel-burks__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "burkesville-cumberland-crossing-on-the-river"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "jack-beam",
+      "name": "Jack Beam",
+      "dates": "c. 1839–1915",
+      "image": {
+        "webp": "/people/portraits/jack-beam__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/jack-beam__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "bourbon-series-jack-beam-and-early-times"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "a-g-nall",
+      "name": "A. G. Nall",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/a-g-nall__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/a-g-nall__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "bourbon-series-jack-beam-and-early-times"
+      ],
+      "sourceFile": null
     }
   ],
   "storySubjects": {
@@ -8018,6 +8069,7 @@
     "e-h-taylor-jr-and-the-bottled-in-bond-act-1897": "e-h-taylor-jr",
     "the-woman-from-short-cave": "woman-from-short-cave",
     "benjamin-sebastian-the-judge-on-spains-payroll": "benjamin-sebastian",
+    "bourbon-series-jack-beam-and-early-times": "jack-beam",
     "zanes-trace-ends-at-maysville": "ebenezer-zane",
     "greenville-a-hilltop-seat-on-william-campbells-land": "william-campbell-muhlenberg"
   }

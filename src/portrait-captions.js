@@ -236,6 +236,10 @@ export const PORTRAIT_ALTS = {
   'josiah-downing': "Josiah Downing, the horseman sent to ride Mambrino Chief from New York to Ashland in 1854, imagined in a plain wool coat and brimmed felt hat; no known likeness exists",
   'thomas-henderson': "Rev. Thomas Henderson, Baptist minister and first superintendent of the Choctaw Academy, imagined around 1830 in a black coat and white collar; no known likeness exists",
   'julia-chinn': "Julia Chinn, who managed Richard M. Johnson's Blue Spring plantation where the Choctaw Academy stood, imagined around 1825 in a white head wrap and plain dark dress; no known likeness exists",
+  // Dec 15 2026 pack. Studio AI portraits v1. None-known.
+  'samuel-burks': "Samuel Burks, the landowner on whose land Burkesville was laid out in 1798, imagined in a homespun shirt, waistcoat and plain coat; no known likeness exists",
+  'jack-beam': "Jack Beam, the Nelson County distiller who founded Early Times, imagined around 1870 in shirtsleeves and a dark vest; no known likeness exists",
+  'a-g-nall': "A. G. Nall, Jack Beam's partner in the Early Times whiskey business, imagined around 1863 in a dark frock coat and cravat; no known likeness exists",
   'william-augustus-duke-of-cumberland': 'Prince William Augustus, Duke of Cumberland, in Garter robes, painted by Joshua Reynolds in 1764',
 }
 

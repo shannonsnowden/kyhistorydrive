@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T10:48:16.898Z",
+  "generatedAt": "2026-12-15T12:14:46.982Z",
   "briefDate": "2026-12-15",
   "displayDate": "Tuesday, December 15, 2026",
   "howToRefresh": "Ingest the KY History morning email to public/content/raw-briefs/YYYY-MM-DD.md, run npm run parse-briefs, then npm run build (includes build-home-preview). The homepage also re-reads stories.json in the browser.",
@@ -99,8 +99,8 @@
       "mapHref": null,
       "quote": "Crumps Sink is a sinkhole in Warren County more than 350 feet across.",
       "photo": {
-        "image_url": "/content/photos/stories/figures/culture-cold-oak-late-archaic__ai-v1-1280.jpg",
-        "title": "AI illustration of Late Archaic people in Kentucky storing seed and nuts, reconstructed from archaeological evidence; not a view of Crumps Sink; no known likeness exists",
+        "image_url": "/content/photos/stories/figures/culture-crumps-sink-archaic-fire__ai-v1-1280.jpg",
+        "title": "AI illustration of Late Archaic people managing open woodland with fire in south-central Kentucky, reconstructed from archaeological evidence; not a view of Crumps Sink; no known likeness exists",
         "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
@@ -124,7 +124,7 @@
       "quote": "Kenapacomaqua was a Miami town on the Eel River in what is now Indiana, and in August 1791 Kentucky militia burned it.",
       "photo": {
         "image_url": "/content/photos/stories/kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town.jpg",
-        "title": "The Eel River at Logansport, Indiana, in 2006. Kenapacomaqua stood on the Eel about six miles upstream.",
+        "title": "The Eel River at Logansport, Indiana, in 2006. Kenapacomaqua stood near Logansport, about six miles upstream, which is why its History pin sits outside Kentucky.",
         "source_url": "https://commons.wikimedia.org/wiki/File:Eel_River.jpg",
         "source_label": "Wikimedia Commons",
         "attribution": "Chris Light · Wikimedia Commons · CC BY-SA 4.0",
@@ -232,8 +232,8 @@
       "mapHref": null,
       "quote": "Crumps Sink is a sinkhole in Warren County more than 350 feet across.",
       "photo": {
-        "image_url": "/content/photos/stories/figures/culture-cold-oak-late-archaic__ai-v1-1280.jpg",
-        "title": "AI illustration of Late Archaic people in Kentucky storing seed and nuts, reconstructed from archaeological evidence; not a view of Crumps Sink; no known likeness exists",
+        "image_url": "/content/photos/stories/figures/culture-crumps-sink-archaic-fire__ai-v1-1280.jpg",
+        "title": "AI illustration of Late Archaic people managing open woodland with fire in south-central Kentucky, reconstructed from archaeological evidence; not a view of Crumps Sink; no known likeness exists",
         "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
@@ -257,7 +257,7 @@
       "quote": "Kenapacomaqua was a Miami town on the Eel River in what is now Indiana, and in August 1791 Kentucky militia burned it.",
       "photo": {
         "image_url": "/content/photos/stories/kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town.jpg",
-        "title": "The Eel River at Logansport, Indiana, in 2006. Kenapacomaqua stood on the Eel about six miles upstream.",
+        "title": "The Eel River at Logansport, Indiana, in 2006. Kenapacomaqua stood near Logansport, about six miles upstream, which is why its History pin sits outside Kentucky.",
         "source_url": "https://commons.wikimedia.org/wiki/File:Eel_River.jpg",
         "source_label": "Wikimedia Commons",
         "attribution": "Chris Light · Wikimedia Commons · CC BY-SA 4.0",

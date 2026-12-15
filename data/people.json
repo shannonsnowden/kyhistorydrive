@@ -10795,6 +10795,78 @@
       "freeToUse": true,
       "verified": true,
       "notes": "Civil War-era photograph, 274 x 354, cropped square and upscaled to 512. Local files hylan-b-lyon__photo-{512,96}.{jpg,webp}. Dec 15 2026 pack."
+    },
+    {
+      "id": "samuel-burks",
+      "name": "Samuel Burks",
+      "aliases": [
+        "Samuel Burk"
+      ],
+      "lifeDates": null,
+      "stories": [
+        "burkesville-cumberland-crossing-on-the-river"
+      ],
+      "role": "Landowner on whose land Burkesville, the Cumberland County seat, was laid out in 1798",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": "https://history.ky.gov/markers/cumberland-county",
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Named on KHS marker 959. Some accounts give the namesake as Isham Burk; the story follows the state marker. No known likeness. Imagined portrait v1 (Dec 15 2026 pack).",
+      "ai": true
+    },
+    {
+      "id": "jack-beam",
+      "name": "Jack Beam",
+      "aliases": [
+        "John Henry Beam",
+        "J. H. Beam",
+        "John H. \"Jack\" Beam"
+      ],
+      "lifeDates": "c. 1839–1915",
+      "stories": [
+        "bourbon-series-jack-beam-and-early-times"
+      ],
+      "role": "Distiller; founder of Early Times, built the Early Times Station distillery in Nelson County in 1866",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": "https://grokipedia.com/page/Early_Times",
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Grandson of Jacob Beam, uncle of Jim Beam. Died May 11, 1915, at 75. Whiskey University states no known photographs exist. Imagined portrait v1 (Dec 15 2026 pack).",
+      "ai": true
+    },
+    {
+      "id": "a-g-nall",
+      "name": "A. G. Nall",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "bourbon-series-jack-beam-and-early-times"
+      ],
+      "role": "Jack Beam's partner when the Early Times brand was formed in 1863; a whiskey brand carried his name",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": "https://bourbonveach.com/2020/06/22/brand-history-early-times-bourbon/",
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Full given names not established in the sources used. No known likeness. Imagined portrait v1 (Dec 15 2026 pack).",
+      "ai": true
     }
   ]
 }

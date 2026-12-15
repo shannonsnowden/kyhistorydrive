@@ -5001,10 +5001,21 @@
           "id": "jacob-beam",
           "name": "Jacob Beam",
           "href": "/stories/jacob-beam-on-hardin-creek/"
+        },
+        {
+          "id": "a-g-nall",
+          "name": "A. G. Nall",
+          "href": "/people/#a-g-nall"
+        },
+        {
+          "id": "jack-beam",
+          "name": "Jack Beam",
+          "href": "/people/#jack-beam"
         }
       ],
       "portraits": [
-        "jacob-beam"
+        "jacob-beam",
+        "a-g-nall"
       ]
     },
     "burkesville-cumberland-crossing-on-the-river": {
@@ -5013,6 +5024,11 @@
           "id": "daniel-boone",
           "name": "Daniel Boone",
           "href": "/people/#daniel-boone"
+        },
+        {
+          "id": "samuel-burks",
+          "name": "Samuel Burks",
+          "href": "/people/#samuel-burks"
         },
         {
           "id": "thomas-lincoln",
@@ -5032,6 +5048,7 @@
       ],
       "portraits": [
         "daniel-boone",
+        "samuel-burks",
         "thomas-lincoln",
         "john-hunt-morgan",
         "hylan-b-lyon"
