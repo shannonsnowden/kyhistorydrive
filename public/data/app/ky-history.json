@@ -5057,11 +5057,11 @@
     "geocode_source": "khs-803",
     "geocode_note": "KHS Marker 803 (County Named, 1806), Vanceburg Courthouse Lawn, Lewis County (38.600817, -83.316333).",
     "category": "town",
-    "website": "https://grokipedia.com/page/vanceburg_kentucky",
+    "website": "https://history.ky.gov/markers/county-named-1806-2",
     "sources": [
-      "https://grokipedia.com/page/vanceburg_kentucky",
       "https://history.ky.gov/markers/county-named-1806-2",
-      "https://history.ky.gov/markers/union-memorial"
+      "https://history.ky.gov/markers/union-memorial",
+      "https://grokipedia.com/page/vanceburg_kentucky"
     ],
     "year_start": 1797,
     "year_end": 1937,
@@ -5139,19 +5139,19 @@
   {
     "id": "pickawillany-raid-piqua-miami-ohio-1752",
     "name": "Pickawillany (1752 raid)",
-    "subtitle": "Miami County, Ohio · DAR Marker, N. Hardin Rd near Piqua · 1747–1752",
+    "subtitle": "Miami County, Ohio · DAR Marker, N. Hardin Rd near Piqua · c. 1747–1752",
     "latitude": 40.17952,
     "longitude": -84.26242,
-    "history": "Founded in 1747 on the Great Miami River by Miami chief Memeskia (Old Briton), Pickawillany welcomed English traders like George Croghan and scout Christopher Gist, linking the Ohio Country trade network directly to early Kentucky trails.\n\nAt dawn on June 21, 1752, Charles Michel de Langlade led roughly 240 Odawa and Ojibwe warriors and French militia against the town while most Miami men were hunting. Memeskia was killed, the trading post burned, and English traders were driven from the Ohio Valley—the opening blow of the French and Indian War.\n\nThe site is near Piqua, Ohio, which is why this pin sits outside Kentucky. It marks the Piqua DAR marker.",
+    "history": "Founded about 1747–48 on the Great Miami River by Miami chief Memeskia (Old Briton), Pickawillany welcomed English traders like George Croghan and scout Christopher Gist, linking the Ohio Country trade network directly to early Kentucky trails.\n\nAt dawn on June 21, 1752, Charles Michel de Langlade led roughly 240 Odawa and Ojibwe warriors and French militia against the town while most Miami men were hunting. Memeskia was killed, the trading post burned, and English traders were driven from the Ohio Valley—the opening blow of the French and Indian War.\n\nThe site is near Piqua, Ohio, which is why this pin sits outside Kentucky. It marks the Piqua DAR marker.",
     "source_date": "2026-12-18",
     "marker_title": "Pickawillany",
     "geocode_source": "hmdb-19876",
     "geocode_note": "HMDB marker 19876 (Pickawillany, Piqua Chapter DAR), N. Hardin Rd in front of Piqua Historical Area, Miami County, Ohio (40°10.771′N 84°15.745′W = 40.17952, -84.26242). Out-of-state pin.",
     "category": "battle",
-    "website": "https://grokipedia.com/page/pickawillany",
+    "website": "https://www.hmdb.org/m.asp?m=19876",
     "sources": [
-      "https://grokipedia.com/page/pickawillany",
-      "https://www.hmdb.org/m.asp?m=19876"
+      "https://www.hmdb.org/m.asp?m=19876",
+      "https://grokipedia.com/page/pickawillany"
     ],
     "year_start": 1747,
     "year_end": 1752,
