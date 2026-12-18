@@ -241,14 +241,14 @@ export const PORTRAIT_ALTS = {
   'jack-beam': "Jack Beam, the Nelson County distiller who founded Early Times, imagined around 1870 in shirtsleeves and a dark vest; no known likeness exists",
   'a-g-nall': "A. G. Nall, Jack Beam's partner in the Early Times whiskey business, imagined around 1863 in a dark frock coat and cravat; no known likeness exists",
   // Dec 18 2026 pack. AI portraits v1. None-known.
-  'william-vance': "William Vance, co-founder and namesake of Vanceburg on the Ohio River in 1797, imagined in a linen shirt, homespun waistcoat and dark wool coat; no known likeness exists",
-  'joseph-baird': "Joseph Baird, co-founder of Vanceburg in 1797, imagined in a linen neckcloth and dark brown frontier wool coat; no known likeness exists",
-  'jacob-myers': "Jacob Myers, the German-born ironmaster who built the Bourbon Iron Works in 1791, imagined in a plain linen shirt and dark work waistcoat; no known likeness exists",
-  'john-cockey-owings': "John Cockey Owings, Maryland-born merchant and partner in the Bourbon Iron Works, imagined around 1791 in a white cravat and dark frock coat; no known likeness exists",
-  'thomas-dye-owings': "Thomas Dye Owings, Kentucky ironmaster and War of 1812 militia colonel, imagined around 1812 in a high white collar, dark cravat and wool coat; no known likeness exists",
-  'memeskia': "Memeskia, the Miami chief known as Old Briton who led Pickawillany until 1752, imagined in a dark trade coat, linen shirt and silver gorget; no known likeness exists",
-  'charles-michel-de-langlade': "Charles Michel de Langlade, the Odawa-French trader and militia officer who led the 1752 raid on Pickawillany, imagined in a dark frontier wool coat and linen shirt; no known likeness exists",
-  'george-croghan': "George Croghan, the Irish-born frontier trader who established the English post at Pickawillany, imagined in a dark wool coat and linen neckcloth; no known likeness exists",
+  'william-vance': "William Vance, co-founder and namesake of Vanceburg on the Ohio River in 1797, imagined as a weathered man with dark hair tied back, in an open white shirt, tan waistcoat and brown coat, head turned to the left; no known likeness exists",
+  'joseph-baird': "Joseph Baird, co-founder of Vanceburg in 1797, imagined with wavy blond hair to his shoulders, in an open-collared white shirt and a dark waistcoat with brass buttons, facing forward; no known likeness exists",
+  'jacob-myers': "Jacob Myers, the German-born ironmaster who built the Bourbon Iron Works in 1791, imagined with dark wavy hair graying at the temples, in a white cravat and a dark high-collared double-breasted coat, looking up to the right; no known likeness exists",
+  'john-cockey-owings': "John Cockey Owings, Maryland-born merchant and partner in the Bourbon Iron Works, imagined around 1791 with gray hair tied back, in a white stock and jabot and a navy double-breasted coat with brass buttons, turned slightly left; no known likeness exists",
+  'thomas-dye-owings': "Thomas Dye Owings, Kentucky ironmaster and War of 1812 militia colonel, imagined around 1812 with reddish-brown hair and sideburns, in a high white collar, black cravat, brown waistcoat and dark coat, looking to the right; no known likeness exists",
+  'memeskia': "Memeskia, the Miami chief known as Old Briton who led Pickawillany until 1752, imagined with two long braids tied with red cloth, a silver earring and crescent gorget, a white shirt, and blue and red trade blankets, looking to the left; no known likeness exists",
+  'charles-michel-de-langlade': "Charles Michel de Langlade, the Odawa-French trader and militia officer who led the 1752 raid on Pickawillany, imagined as a young man with long dark curly hair, in an open white shirt, a blue hooded coat and a red patterned sash across his chest; no known likeness exists",
+  'george-croghan': "George Croghan, the Irish-born frontier trader who established the English post at Pickawillany, imagined with reddish hair tied back, in a white neckcloth, buff waistcoat and brown coat with a broad collar, turned left and looking toward the viewer; no known likeness exists",
   'william-augustus-duke-of-cumberland': 'Prince William Augustus, Duke of Cumberland, in Garter robes, painted by Joshua Reynolds in 1764',
 }
 
