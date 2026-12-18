@@ -1073,7 +1073,26 @@
       "portraits": [
         "memeskia",
         "christopher-gist",
-        "charles-michel-de-langlade"
+        "charles-michel-de-langlade",
+        "george-croghan"
+      ]
+    },
+    "thomas-metcalfe-old-stone-hammer-and-forest-retreat": {
+      "links": [
+        "thomas-metcalfe",
+        "jacob-spears",
+        "henry-clay",
+        "joseph-desha",
+        "andrew-jackson",
+        "john-j-crittenden"
+      ],
+      "portraits": [
+        "thomas-metcalfe",
+        "jacob-spears",
+        "henry-clay",
+        "joseph-desha",
+        "andrew-jackson",
+        "john-j-crittenden"
       ]
     }
   }

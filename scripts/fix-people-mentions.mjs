@@ -18,8 +18,18 @@ export function fullNames(person) {
 }
 
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
+/** "Meriwether Lewis" inside "Meriwether Lewis Clark Jr." is a different, longer name. */
+const LONGER_SUFFIXED_NAME = /^\s+\p{Lu}[\p{L}.'’-]*(?:\s+\p{Lu}[\p{L}.'’-]*)?\s+(?:Jr|Sr|II|III|IV)\b\.?/u
+function mentionsName(text, n) {
+  const re = new RegExp(`(^|[^\\p{L}])${esc(n).replace(/\\?\s+/g, '\\s+')}(?![\\p{L}])`, 'gu')
+  for (let m = re.exec(text); m; m = re.exec(text)) {
+    if (!LONGER_SUFFIXED_NAME.test(text.slice(m.index + m[0].length))) return true
+    re.lastIndex = m.index + m[1].length + 1
+  }
+  return false
+}
 export function mentions(text, person) {
-  return fullNames(person).some((n) => new RegExp(`(^|[^\\p{L}])${esc(n).replace(/\\?\s+/g, '\\s+')}(?![\\p{L}])`, 'u').test(text))
+  return fullNames(person).some((n) => mentionsName(text, n))
 }
 
 export function findUnlinked(people, stories, exceptions = {}) {

@@ -5035,7 +5035,7 @@
     "year_end": 1849,
     "photo": {
       "image_url": "/content/photos/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat.jpg",
-      "title": "Forest Retreat, the Nicholas County home Thomas Metcalfe built in 1820, photographed in 2012",
+      "title": "Forest Retreat, the Nicholas County home Thomas Metcalfe built between 1817 and 1820, photographed in 2012",
       "source_url": "https://commons.wikimedia.org/wiki/File:FOREST_RETREAT_FARM_AND_TAVERN.jpg",
       "source_label": "Wikimedia Commons",
       "attribution": "Jerrye & Roy Klotz MD · Wikimedia Commons · CC BY-SA 3.0",
@@ -5082,15 +5082,14 @@
     "subtitle": "Bourbon County · U.S. 27 north of Paris · 1867–1920",
     "latitude": 38.2477,
     "longitude": -84.2871,
-    "history": "Founded in 1867 by Col. Ezekiel Field Clay on 365 acres north of Paris, Runnymede Farm is Kentucky's oldest continuously owned and operated Thoroughbred nursery.\n\nFrom its pastures came Hall of Fame champions Hanover (1887 Belmont Stakes winner by about thirty lengths), Ben Brush (1896 Kentucky Derby winner and foundational sire) and Roamer, along with 1905 Derby winner Agile and later classic winners in 1951 and 2023.\n\nThe farm remains in Clay family hands today. The pin marks the farm along U.S. 27.",
+    "history": "Founded in 1867 by Col. Ezekiel Field Clay on 365 acres north of Paris, Runnymede Farm is Kentucky's oldest continuously owned and operated Thoroughbred nursery.\n\nFrom its pastures came Hall of Fame champions Hanover (1887 Belmont Stakes winner by 15 lengths), Ben Brush (1896 Kentucky Derby winner and foundational sire) and Roamer, along with 1905 Derby winner Agile and later classic winners in 1951 and 2023.\n\nThe farm remains in Clay family hands today. The pin marks the farm along U.S. 27.",
     "source_date": "2026-12-18",
     "geocode_source": "wikidata-Q17026685",
     "geocode_note": "Wikidata Q17026685 (Runnymede Farm, U.S. Route 27 north of Paris, Bourbon County: 38.2477, -84.2871).",
     "category": "horses",
     "website": "https://grokipedia.com/page/runnymede_farm",
     "sources": [
-      "https://grokipedia.com/page/runnymede_farm",
-      "https://en.wikipedia.org/wiki/Runnymede_Farm"
+      "https://grokipedia.com/page/runnymede_farm"
     ],
     "year_start": 1867,
     "year_end": 1920,

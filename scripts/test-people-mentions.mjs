@@ -156,4 +156,14 @@ assert.deepEqual(read('public/data/web/story-people.json').stories[GLASGOW].port
   assert.ok(!JSON.stringify(gv).includes('william-campbell"') && !JSON.stringify(gv).includes('william-campbell__ai'), 'Greenville people strip has no Kings Mountain Campbell')
 }
 
+
+// "Meriwether Lewis" inside "Meriwether Lewis Clark Jr." is not a mention of the explorer.
+{
+  const lewis = { id: 'meriwether-lewis', name: 'Meriwether Lewis', aliases: ['Capt. Meriwether Lewis'], stories: [] }
+  assert.ok(!mentions('organized in 1874 by [Meriwether Lewis Clark Jr.](https://grokipedia.com/page/Meriwether_Lewis_Clark_Jr.)', lewis))
+  assert.ok(mentions('Meriwether Lewis Clark Jr. organized it. Later Meriwether Lewis gathered fossils.', lewis))
+  assert.ok(mentions('In 1803 Meriwether Lewis met William Clark at the Falls.', lewis))
+  assert.deepEqual(findUnlinked([lewis], [{ slug: 'aristides-winner-of-the-first-kentucky-derby', title: '', bodyMarkdown: 'organized in 1874 by Meriwether Lewis Clark Jr.' }]), [])
+}
+
 console.log('test-people-mentions: OK')

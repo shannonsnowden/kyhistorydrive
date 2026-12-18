@@ -2080,18 +2080,12 @@
           "href": "/people/#evan-williams"
         },
         {
-          "id": "jacob-myers",
-          "name": "Jacob Myers",
-          "href": "/people/#jacob-myers"
-        },
-        {
           "id": "jacob-spears",
           "name": "Jacob Spears",
           "href": "/stories/jacob-spears-early-bourbon-whiskey/"
         }
       ],
       "portraits": [
-        "jacob-myers",
         "jacob-spears"
       ]
     },
@@ -3654,16 +3648,8 @@
       "portraits": []
     },
     "aristides-winner-of-the-first-kentucky-derby": {
-      "links": [
-        {
-          "id": "meriwether-lewis",
-          "name": "Meriwether Lewis",
-          "href": "/people/#meriwether-lewis"
-        }
-      ],
-      "portraits": [
-        "meriwether-lewis"
-      ]
+      "links": [],
+      "portraits": []
     },
     "barbourville-the-knox-county-seat-on-the-cumberland": {
       "links": [
@@ -5260,7 +5246,8 @@
       "portraits": [
         "memeskia",
         "christopher-gist",
-        "charles-michel-de-langlade"
+        "charles-michel-de-langlade",
+        "george-croghan"
       ]
     },
     "thomas-metcalfe-old-stone-hammer-and-forest-retreat": {
@@ -5297,6 +5284,7 @@
         }
       ],
       "portraits": [
+        "thomas-metcalfe",
         "jacob-spears",
         "henry-clay",
         "joseph-desha",

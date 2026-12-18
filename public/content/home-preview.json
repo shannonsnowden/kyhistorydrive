@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T10:36:46.367Z",
+  "generatedAt": "2026-12-18T11:40:57.810Z",
   "briefDate": "2026-12-18",
   "displayDate": "Friday, December 18, 2026",
   "howToRefresh": "Ingest the KY History morning email to public/content/raw-briefs/YYYY-MM-DD.md, run npm run parse-briefs, then npm run build (includes build-home-preview). The homepage also re-reads stories.json in the browser.",
@@ -45,7 +45,7 @@
       "quote": "Thomas Metcalfe learned his trade with a hammer and chisel before he ever held public office.",
       "photo": {
         "image_url": "/content/photos/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat.jpg",
-        "title": "Forest Retreat, the Nicholas County home Thomas Metcalfe built in 1820, photographed in 2012",
+        "title": "Forest Retreat, the Nicholas County home Thomas Metcalfe built between 1817 and 1820, photographed in 2012",
         "source_url": "https://commons.wikimedia.org/wiki/File:FOREST_RETREAT_FARM_AND_TAVERN.jpg",
         "source_label": "Wikimedia Commons",
         "attribution": "Jerrye & Roy Klotz MD · Wikimedia Commons · CC BY-SA 3.0",
@@ -113,7 +113,7 @@
     {
       "slug": "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery",
       "title": "Horse series: Runnymede Farm, Bourbon County's 1867 nursery",
-      "summary": "Founded in 1867 by Col. Ezekiel F. Clay north of Paris in Bourbon County, Runnymede Farm is Kentucky's oldest continuously operated Thoroughbred nursery.",
+      "summary": "Founded in 1867 by Col. Ezekiel F. Clay north of Paris in Bourbon County, Runnymede Farm is Kentucky's oldest owned and operated Thoroughbred nursery.",
       "era": "other",
       "yearStart": 1867,
       "county": "Bourbon",
@@ -156,7 +156,7 @@
     "quote": "Two decades before settlers cut the Wilderness Road into Kentucky, the struggle over who would control the Ohio Valley—and the hunting grounds south of the Ohio River—broke open at a Miami town called Pickawillany.",
     "photo": {
       "image_url": "/content/photos/stories/figures/pickawillany-trading-town__ai-v1-1280.jpg",
-      "title": "AI illustration of Pickawillany and its palisaded English trading post on the Great Miami River near Piqua, Ohio, around 1751; not a view of the town itself, and its History pin sits outside Kentucky; no known likeness exists",
+      "title": "AI illustration of Pickawillany on the Great Miami River near Piqua, Ohio, around 1751: bark-roofed longhouses behind a tall pointed-log palisade and gate, a packhorse train on the forest trail, traders and townspeople with baskets, and two canoes drawn up on the misty riverbank; not a view of the town itself, and its History pin sits outside Kentucky; no known likeness exists",
       "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
       "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "license": "Original AI illustration"
@@ -181,7 +181,7 @@
       "quote": "Thomas Metcalfe learned his trade with a hammer and chisel before he ever held public office.",
       "photo": {
         "image_url": "/content/photos/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat.jpg",
-        "title": "Forest Retreat, the Nicholas County home Thomas Metcalfe built in 1820, photographed in 2012",
+        "title": "Forest Retreat, the Nicholas County home Thomas Metcalfe built between 1817 and 1820, photographed in 2012",
         "source_url": "https://commons.wikimedia.org/wiki/File:FOREST_RETREAT_FARM_AND_TAVERN.jpg",
         "source_label": "Wikimedia Commons",
         "attribution": "Jerrye & Roy Klotz MD · Wikimedia Commons · CC BY-SA 3.0",
@@ -249,7 +249,7 @@
     {
       "slug": "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery",
       "title": "Horse series: Runnymede Farm, Bourbon County's 1867 nursery",
-      "summary": "Founded in 1867 by Col. Ezekiel F. Clay north of Paris in Bourbon County, Runnymede Farm is Kentucky's oldest continuously operated Thoroughbred nursery.",
+      "summary": "Founded in 1867 by Col. Ezekiel F. Clay north of Paris in Bourbon County, Runnymede Farm is Kentucky's oldest owned and operated Thoroughbred nursery.",
       "era": "other",
       "yearStart": 1867,
       "county": "Bourbon",
