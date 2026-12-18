@@ -1535,6 +1535,56 @@
     "yearStart": 1791,
     "yearEnd": 1791,
     "county": "Cass County, Indiana"
+  },
+  "thomas-metcalfe-old-stone-hammer-and-forest-retreat": {
+    "reason": "Dec 18 2026: pin KHS Marker 660 (Forest Retreat), U.S. 68 / KY 32, Nicholas County (38.335733, -84.060217).",
+    "date": "2026-12-18",
+    "historyId": "forest-retreat-thomas-metcalfe-nicholas-1820-1849",
+    "lat": 38.335733,
+    "lon": -84.060217,
+    "yearStart": 1780,
+    "yearEnd": 1849,
+    "county": "Nicholas"
+  },
+  "vanceburg-salt-lick-creek-and-the-ohio-river-seat": {
+    "reason": "Dec 18 2026: pin KHS Marker 803 (County Named, 1806), Vanceburg Courthouse Lawn, Lewis County (38.600817, -83.316333).",
+    "date": "2026-12-18",
+    "historyId": "vanceburg-lewis-county-seat-1797-1937",
+    "lat": 38.600817,
+    "lon": -83.316333,
+    "yearStart": 1797,
+    "yearEnd": 1937,
+    "county": "Lewis"
+  },
+  "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery": {
+    "reason": "Dec 18 2026: pin Runnymede Farm (Wikidata Q17026685), U.S. 27 north of Paris, Bourbon County (38.2477, -84.2871).",
+    "date": "2026-12-18",
+    "historyId": "runnymede-farm-paris-bourbon-1867-1920",
+    "lat": 38.2477,
+    "lon": -84.2871,
+    "yearStart": 1867,
+    "yearEnd": 1920,
+    "county": "Bourbon"
+  },
+  "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies": {
+    "reason": "Dec 18 2026: pin KHS Marker 993 (Bourbon Iron Works), KY 36 / KY 965, Bath County (38.1144, -83.7475).",
+    "date": "2026-12-18",
+    "historyId": "bourbon-iron-works-slate-creek-bath-1791-1838",
+    "lat": 38.1144,
+    "lon": -83.7475,
+    "yearStart": 1791,
+    "yearEnd": 1838,
+    "county": "Bath"
+  },
+  "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley": {
+    "reason": "Dec 18 2026: pin HMDB marker 19876 (Pickawillany, Piqua Chapter DAR), N. Hardin Rd near Piqua, Miami County, Ohio (40.17952, -84.26242). Out-of-state pin.",
+    "date": "2026-12-18",
+    "historyId": "pickawillany-raid-piqua-miami-ohio-1752",
+    "lat": 40.17952,
+    "lon": -84.26242,
+    "yearStart": 1747,
+    "yearEnd": 1752,
+    "county": "Miami County, Ohio"
   }
   }
 }

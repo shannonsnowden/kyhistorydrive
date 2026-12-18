@@ -83,4 +83,16 @@ assert.match(
   'plain-quote body text still matches',
 )
 
+
+// A shorter full name inside a longer suffixed name is a different person:
+// "Meriwether Lewis" inside "Meriwether Lewis Clark Jr." (Aristides story).
+{
+  const lewis = { id: 'meriwether-lewis', name: 'Meriwether Lewis', stories: ['aristides-winner-of-the-first-kentucky-derby', 'falls-of-the-ohio'] }
+  const aristides = 'aristides-winner-of-the-first-kentucky-derby'
+  assert.deepEqual(ids([lewis], aristides, 'The Louisville Jockey Club, organized in 1874 by [Meriwether Lewis Clark Jr.](https://grokipedia.com/page/Meriwether_Lewis_Clark_Jr.), modeled its new race on England.'), [], 'name inside "Meriwether Lewis Clark Jr." is not Meriwether Lewis')
+  assert.deepEqual(ids([lewis], aristides, 'Meriwether Lewis Clark Jr. organized the club. Meriwether Lewis gathered fossils.'), ['meriwether-lewis'], 'a later standalone mention still counts')
+  assert.deepEqual(ids([lewis], 'falls-of-the-ohio', 'In 1803 Meriwether Lewis met William Clark at the Falls.'), ['meriwether-lewis'], 'plain mention still counts')
+  assert.deepEqual(ids([lewis], aristides, 'Meriwether Lewis, Jr., spoke at the meeting.'), ['meriwether-lewis'], 'a suffix right after the name itself still counts')
+}
+
 console.log('test-story-people: OK')

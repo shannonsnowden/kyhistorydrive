@@ -1,9 +1,9 @@
 {
   "generatedAt": "2026-11-13T10:51:38.872Z",
-  "count": 291,
+  "count": 301,
   "briefDateRange": {
     "start": "2026-08-27",
-    "end": "2026-12-11"
+    "end": "2026-12-18"
   },
   "eras": [
     "early-commonwealth",
@@ -9211,6 +9211,165 @@
       "lon": -85.4091243,
       "mapConfidence": "override",
       "matchedPlace": "Early Times Station"
+    },
+    {
+      "slug": "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley",
+      "title": "Pickawillany, 1752 — the raid that broke the Ohio trade",
+      "publishedDate": "2026-12-18",
+      "summary": "On June 21, 1752, French-allied raiders destroyed Pickawillany near Piqua, Ohio, killing Chief Memeskia and closing the Ohio Valley to English traders.",
+      "proseChars": 3591,
+      "yearStart": 1747,
+      "yearEnd": 1752,
+      "era": "native",
+      "tags": [
+        "native",
+        "kentucky",
+        "french-and-indian-war"
+      ],
+      "source": "KY History Morning Update",
+      "briefDate": "2026-12-18",
+      "county": "Miami County, Ohio",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/pickawillany-trading-town__ai-v1-1280.jpg",
+        "title": "AI illustration of Pickawillany on the Great Miami River near Piqua, Ohio, around 1751: bark-roofed longhouses behind a tall pointed-log palisade and gate, a packhorse train on the forest trail, traders and townspeople with baskets, and two canoes drawn up on the misty riverbank; not a view of the town itself, and its History pin sits outside Kentucky; no known likeness exists",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      },
+      "lat": 40.17952,
+      "lon": -84.26242,
+      "mapConfidence": "override",
+      "matchedPlace": "Pickawillany (1752 raid)"
+    },
+    {
+      "slug": "thomas-metcalfe-old-stone-hammer-and-forest-retreat",
+      "title": "Thomas Metcalfe — \"Old Stone Hammer\" and Forest Retreat",
+      "publishedDate": "2026-12-18",
+      "summary": "Stonemason Thomas Metcalfe, known as \"Old Stone Hammer,\" built Kentucky courthouses and Forest Retreat in Nicholas County before serving as governor.",
+      "proseChars": 3393,
+      "yearStart": 1780,
+      "yearEnd": 1849,
+      "era": "early-commonwealth",
+      "tags": [
+        "early-commonwealth",
+        "kentucky",
+        "politics"
+      ],
+      "source": "KY History Morning Update",
+      "briefDate": "2026-12-18",
+      "county": "Nicholas",
+      "photo": {
+        "image_url": "/content/photos/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat.jpg",
+        "title": "Forest Retreat, the Nicholas County home Thomas Metcalfe built between 1817 and 1820, photographed in 2012",
+        "source_url": "https://commons.wikimedia.org/wiki/File:FOREST_RETREAT_FARM_AND_TAVERN.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Jerrye & Roy Klotz MD · Wikimedia Commons · CC BY-SA 3.0",
+        "year": 2012,
+        "credit": "Jerrye & Roy Klotz MD",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      "lat": 38.335733,
+      "lon": -84.060217,
+      "mapConfidence": "override",
+      "matchedPlace": "Forest Retreat (Thomas Metcalfe)"
+    },
+    {
+      "slug": "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies",
+      "title": "Bourbon Iron Works — first furnace west of the Alleghenies",
+      "publishedDate": "2026-12-18",
+      "summary": "Built on Slate Creek in Bath County in 1791, the Bourbon Iron Works was the first blast furnace west of the Alleghenies and cast War of 1812 shot.",
+      "proseChars": 3763,
+      "yearStart": 1791,
+      "yearEnd": 1838,
+      "era": "early-commonwealth",
+      "tags": [
+        "early-commonwealth",
+        "kentucky",
+        "industry"
+      ],
+      "source": "KY History Morning Update",
+      "briefDate": "2026-12-18",
+      "county": "Bath",
+      "photo": {
+        "image_url": "/content/photos/stories/bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies.jpg",
+        "title": "The surviving stone blast furnace stack of the Bourbon Iron Works on Slate Creek in Bath County, photographed in 1987",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bourbon_Iron_Works_front.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Jeff Bates · Wikimedia Commons · public domain",
+        "year": 1987,
+        "credit": "Jeff Bates",
+        "license": "Public domain"
+      },
+      "lat": 38.1144,
+      "lon": -83.7475,
+      "mapConfidence": "override",
+      "matchedPlace": "Bourbon Iron Works"
+    },
+    {
+      "slug": "vanceburg-salt-lick-creek-and-the-ohio-river-seat",
+      "title": "Vanceburg — Salt Lick Creek and the Ohio River seat",
+      "publishedDate": "2026-12-18",
+      "summary": "Founded in 1797 at the mouth of Salt Lick Creek on the Ohio River, Vanceburg became the Lewis County seat and survived the great 1937 flood.",
+      "proseChars": 3338,
+      "yearStart": 1797,
+      "yearEnd": 1937,
+      "era": "early-commonwealth",
+      "tags": [
+        "early-commonwealth",
+        "kentucky",
+        "town-founding"
+      ],
+      "source": "KY History Morning Update",
+      "briefDate": "2026-12-18",
+      "county": "Lewis",
+      "photo": {
+        "image_url": "/content/photos/stories/vanceburg-salt-lick-creek-and-the-ohio-river-seat.jpg",
+        "title": "Second Street looking from Market Street in downtown Vanceburg, Lewis County, in 2016",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Second_from_Market_in_Vanceburg.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2016,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      },
+      "lat": 38.600817,
+      "lon": -83.316333,
+      "mapConfidence": "override",
+      "matchedPlace": "Vanceburg, Lewis County seat"
+    },
+    {
+      "slug": "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery",
+      "title": "Horse series: Runnymede Farm, Bourbon County's 1867 nursery",
+      "publishedDate": "2026-12-18",
+      "summary": "Founded in 1867 by Col. Ezekiel F. Clay north of Paris in Bourbon County, Runnymede Farm is Kentucky's oldest owned and operated Thoroughbred nursery.",
+      "proseChars": 3407,
+      "yearStart": 1867,
+      "yearEnd": 1920,
+      "era": "other",
+      "tags": [
+        "kentucky",
+        "horses",
+        "horse-racing"
+      ],
+      "source": "KY History Morning Update",
+      "briefDate": "2026-12-18",
+      "county": "Bourbon",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery.jpg",
+        "title": "Thoroughbred horses grazing on Bluegrass pasture in Kentucky, photographed in 2005",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kentucky_horse_farm.JPEG",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Peterfitzgerald · Wikimedia Commons · CC BY-SA 2.5",
+        "year": 2005,
+        "credit": "Peterfitzgerald",
+        "license": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5/"
+      },
+      "lat": 38.2477,
+      "lon": -84.2871,
+      "mapConfidence": "override",
+      "matchedPlace": "Runnymede Farm"
     }
   ]
 }

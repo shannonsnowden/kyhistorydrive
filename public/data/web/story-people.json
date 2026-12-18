@@ -1654,6 +1654,11 @@
     "big-bone-lick-older-cycle": {
       "links": [
         {
+          "id": "meriwether-lewis",
+          "name": "Meriwether Lewis",
+          "href": "/people/#meriwether-lewis"
+        },
+        {
           "id": "thomas-jefferson",
           "name": "Thomas Jefferson",
           "href": "/people/#thomas-jefferson"
@@ -1665,6 +1670,7 @@
         }
       ],
       "portraits": [
+        "meriwether-lewis",
         "thomas-jefferson",
         "william-clark"
       ]
@@ -1817,12 +1823,18 @@
           "href": "/people/#christopher-gist"
         },
         {
+          "id": "george-croghan",
+          "name": "George Croghan",
+          "href": "/people/#george-croghan"
+        },
+        {
           "id": "thomas-walker",
           "name": "Thomas Walker",
           "href": "/stories/thomas-walker-and-cumberland-gap/"
         }
       ],
       "portraits": [
+        "george-croghan",
         "thomas-walker"
       ]
     },
@@ -2090,6 +2102,11 @@
           "href": "/people/#louis-xvi"
         },
         {
+          "id": "meriwether-lewis",
+          "name": "Meriwether Lewis",
+          "href": "/people/#meriwether-lewis"
+        },
+        {
           "id": "william-clark",
           "name": "William Clark",
           "href": "/people/#william-clark"
@@ -2098,6 +2115,7 @@
       "portraits": [
         "george-rogers-clark",
         "louis-xvi",
+        "meriwether-lewis",
         "william-clark"
       ]
     },
@@ -2625,6 +2643,11 @@
           "href": "/people/#william-trent"
         },
         {
+          "id": "george-croghan",
+          "name": "George Croghan",
+          "href": "/people/#george-croghan"
+        },
+        {
           "id": "christopher-gist",
           "name": "Christopher Gist",
           "href": "/stories/christopher-gist-1750-51/"
@@ -2637,6 +2660,7 @@
       ],
       "portraits": [
         "william-trent",
+        "george-croghan",
         "christopher-gist",
         "mary-draper-ingles"
       ]
@@ -3571,7 +3595,7 @@
         {
           "id": "thomas-metcalfe",
           "name": "Thomas Metcalfe",
-          "href": "/people/#thomas-metcalfe"
+          "href": "/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat/"
         }
       ],
       "portraits": [
@@ -5110,6 +5134,186 @@
         "james-wilkinson",
         "william-wells",
         "george-washington"
+      ]
+    },
+    "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies": {
+      "links": [
+        {
+          "id": "jacob-myers",
+          "name": "Jacob Myers",
+          "href": "/people/#jacob-myers"
+        },
+        {
+          "id": "john-cockey-owings",
+          "name": "John Cockey Owings",
+          "href": "/people/#john-cockey-owings"
+        },
+        {
+          "id": "thomas-dye-owings",
+          "name": "Thomas Dye Owings",
+          "href": "/people/#thomas-dye-owings"
+        },
+        {
+          "id": "andrew-jackson",
+          "name": "Andrew Jackson",
+          "href": "/people/#andrew-jackson"
+        }
+      ],
+      "portraits": [
+        "jacob-myers",
+        "john-cockey-owings",
+        "thomas-dye-owings",
+        "andrew-jackson"
+      ]
+    },
+    "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery": {
+      "links": [
+        {
+          "id": "ezekiel-field-clay",
+          "name": "Ezekiel Field Clay",
+          "href": "/people/#ezekiel-field-clay"
+        },
+        {
+          "id": "brutus-j-clay",
+          "name": "Brutus J. Clay",
+          "href": "/people/#brutus-j-clay"
+        },
+        {
+          "id": "cassius-marcellus-clay",
+          "name": "Cassius Marcellus Clay",
+          "href": "/people/#cassius-marcellus-clay"
+        },
+        {
+          "id": "henry-clay",
+          "name": "Henry Clay",
+          "href": "/people/#henry-clay"
+        },
+        {
+          "id": "hanover-horse",
+          "name": "Hanover",
+          "href": "/people/#hanover-horse"
+        },
+        {
+          "id": "ben-brush-horse",
+          "name": "Ben Brush",
+          "href": "/people/#ben-brush-horse"
+        },
+        {
+          "id": "agile-horse",
+          "name": "Agile",
+          "href": "/people/#agile-horse"
+        },
+        {
+          "id": "roamer-horse",
+          "name": "Roamer",
+          "href": "/people/#roamer-horse"
+        }
+      ],
+      "portraits": [
+        "ezekiel-field-clay",
+        "brutus-j-clay",
+        "cassius-marcellus-clay",
+        "henry-clay",
+        "hanover-horse",
+        "ben-brush-horse",
+        "agile-horse",
+        "roamer-horse"
+      ]
+    },
+    "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley": {
+      "links": [
+        {
+          "id": "memeskia",
+          "name": "Memeskia",
+          "href": "/people/#memeskia"
+        },
+        {
+          "id": "george-croghan",
+          "name": "George Croghan",
+          "href": "/people/#george-croghan"
+        },
+        {
+          "id": "christopher-gist",
+          "name": "Christopher Gist",
+          "href": "/stories/christopher-gist-1750-51/"
+        },
+        {
+          "id": "charles-michel-de-langlade",
+          "name": "Charles Michel de Langlade",
+          "href": "/people/#charles-michel-de-langlade"
+        }
+      ],
+      "portraits": [
+        "memeskia",
+        "christopher-gist",
+        "charles-michel-de-langlade",
+        "george-croghan"
+      ]
+    },
+    "thomas-metcalfe-old-stone-hammer-and-forest-retreat": {
+      "links": [
+        {
+          "id": "thomas-metcalfe",
+          "name": "Thomas Metcalfe",
+          "href": "/people/#thomas-metcalfe"
+        },
+        {
+          "id": "jacob-spears",
+          "name": "Jacob Spears",
+          "href": "/stories/jacob-spears-early-bourbon-whiskey/"
+        },
+        {
+          "id": "henry-clay",
+          "name": "Henry Clay",
+          "href": "/people/#henry-clay"
+        },
+        {
+          "id": "joseph-desha",
+          "name": "Joseph Desha",
+          "href": "/people/#joseph-desha"
+        },
+        {
+          "id": "andrew-jackson",
+          "name": "Andrew Jackson",
+          "href": "/people/#andrew-jackson"
+        },
+        {
+          "id": "john-j-crittenden",
+          "name": "John J. Crittenden",
+          "href": "/people/#john-j-crittenden"
+        }
+      ],
+      "portraits": [
+        "thomas-metcalfe",
+        "jacob-spears",
+        "henry-clay",
+        "joseph-desha",
+        "andrew-jackson",
+        "john-j-crittenden"
+      ]
+    },
+    "vanceburg-salt-lick-creek-and-the-ohio-river-seat": {
+      "links": [
+        {
+          "id": "william-vance",
+          "name": "William Vance",
+          "href": "/people/#william-vance"
+        },
+        {
+          "id": "joseph-baird",
+          "name": "Joseph Baird",
+          "href": "/people/#joseph-baird"
+        },
+        {
+          "id": "meriwether-lewis",
+          "name": "Meriwether Lewis",
+          "href": "/people/#meriwether-lewis"
+        }
+      ],
+      "portraits": [
+        "william-vance",
+        "joseph-baird",
+        "meriwether-lewis"
       ]
     }
   }

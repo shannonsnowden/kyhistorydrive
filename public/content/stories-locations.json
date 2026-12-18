@@ -4,8 +4,8 @@
     "exact": 12,
     "fuzzy": 48,
     "county": 4,
-    "override": 179,
-    "none": 48
+    "override": 188,
+    "none": 49
   },
   "locations": {
     "carlston-annis-shell-mound": {
@@ -2388,6 +2388,46 @@
       "mapConfidence": "override",
       "matchedPlace": "Early Times Station",
       "historyId": "early-times-station-nelson-1860-1936"
+    },
+    "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley": {
+      "slug": "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley",
+      "lat": 40.17952,
+      "lon": -84.26242,
+      "mapConfidence": "override",
+      "matchedPlace": "Pickawillany (1752 raid)",
+      "historyId": "pickawillany-raid-piqua-miami-ohio-1752"
+    },
+    "thomas-metcalfe-old-stone-hammer-and-forest-retreat": {
+      "slug": "thomas-metcalfe-old-stone-hammer-and-forest-retreat",
+      "lat": 38.335733,
+      "lon": -84.060217,
+      "mapConfidence": "override",
+      "matchedPlace": "Forest Retreat (Thomas Metcalfe)",
+      "historyId": "forest-retreat-thomas-metcalfe-nicholas-1820-1849"
+    },
+    "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies": {
+      "slug": "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies",
+      "lat": 38.1144,
+      "lon": -83.7475,
+      "mapConfidence": "override",
+      "matchedPlace": "Bourbon Iron Works",
+      "historyId": "bourbon-iron-works-slate-creek-bath-1791-1838"
+    },
+    "vanceburg-salt-lick-creek-and-the-ohio-river-seat": {
+      "slug": "vanceburg-salt-lick-creek-and-the-ohio-river-seat",
+      "lat": 38.600817,
+      "lon": -83.316333,
+      "mapConfidence": "override",
+      "matchedPlace": "Vanceburg, Lewis County seat",
+      "historyId": "vanceburg-lewis-county-seat-1797-1937"
+    },
+    "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery": {
+      "slug": "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery",
+      "lat": 38.2477,
+      "lon": -84.2871,
+      "mapConfidence": "override",
+      "matchedPlace": "Runnymede Farm",
+      "historyId": "runnymede-farm-paris-bourbon-1867-1920"
     }
   }
 }

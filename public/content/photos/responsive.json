@@ -1377,6 +1377,123 @@
           "w": 1280
         }
       ]
+    },
+    "/content/photos/stories/figures/pickawillany-trading-town__ai-v1-1280.jpg": {
+      "sha256": "c85c3e65c2c102b9d2eeb117efd4f6a1f0b64f68ca45799df71e72c649399fe0",
+      "width": 1280,
+      "height": 720,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/figures/pickawillany-trading-town__ai-v1-1280-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/pickawillany-trading-town__ai-v1-1280-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/figures/pickawillany-trading-town__ai-v1-1280-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/pickawillany-trading-town__ai-v1-1280-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat.jpg": {
+      "sha256": "eba7f04eff8aeb7e1461f1b9aa3fd1ee4024fa625b1f13f1a7d7a83d54bf3b37",
+      "width": 1280,
+      "height": 849,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies.jpg": {
+      "sha256": "aa76bacac27dfb71d67e10abdb955cb7056296668ecb62fe724e2e8580d0c0c0",
+      "width": 1280,
+      "height": 884,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/vanceburg-salt-lick-creek-and-the-ohio-river-seat.jpg": {
+      "sha256": "d399d9b595a82ee74dc5424377c3d4635b5c600e3b1938ebddaa95778fa9bd21",
+      "width": 1280,
+      "height": 851,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/vanceburg-salt-lick-creek-and-the-ohio-river-seat-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/vanceburg-salt-lick-creek-and-the-ohio-river-seat-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/vanceburg-salt-lick-creek-and-the-ohio-river-seat-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/vanceburg-salt-lick-creek-and-the-ohio-river-seat-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery.jpg": {
+      "sha256": "39590f3fd0ed03a53f45a0938eba2cca16a2abba584b6747e4eb4b65cba40819",
+      "width": 640,
+      "height": 480,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery-640.avif",
+          "w": 640
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery-640.webp",
+          "w": 640
+        }
+      ]
     }
   }
 }

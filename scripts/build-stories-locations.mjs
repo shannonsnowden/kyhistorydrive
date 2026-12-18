@@ -1212,6 +1212,14 @@ Object.assign(NOV6_PIN_NAMES, {
   'bourbon-series-jack-beam-and-early-times': 'Early Times Station',
   'kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town': "Kenapacomaqua (Wilkinson's raid, 1791)",
 })
+// Dec 18 2026 pins live in story-overrides.json too.
+Object.assign(NOV6_PIN_NAMES, {
+  'thomas-metcalfe-old-stone-hammer-and-forest-retreat': 'Forest Retreat (Thomas Metcalfe)',
+  'vanceburg-salt-lick-creek-and-the-ohio-river-seat': 'Vanceburg, Lewis County seat',
+  'horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery': 'Runnymede Farm',
+  'bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies': 'Bourbon Iron Works',
+  'pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley': 'Pickawillany (1752 raid)',
+})
 for (const [slug, matchName] of Object.entries(NOV6_PIN_NAMES)) {
   const pin = STORY_PIN_OVERRIDES[slug]
   if (pin && pin.lat != null && pin.lon != null) {

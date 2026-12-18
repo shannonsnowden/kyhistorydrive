@@ -1062,6 +1062,38 @@
         "jacques-marquette": "Marquette",
         "william-augustus-duke-of-cumberland": "the Duke of Cumberland"
       }
+    },
+    "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley": {
+      "links": [
+        "memeskia",
+        "george-croghan",
+        "christopher-gist",
+        "charles-michel-de-langlade"
+      ],
+      "portraits": [
+        "memeskia",
+        "christopher-gist",
+        "charles-michel-de-langlade",
+        "george-croghan"
+      ]
+    },
+    "thomas-metcalfe-old-stone-hammer-and-forest-retreat": {
+      "links": [
+        "thomas-metcalfe",
+        "jacob-spears",
+        "henry-clay",
+        "joseph-desha",
+        "andrew-jackson",
+        "john-j-crittenden"
+      ],
+      "portraits": [
+        "thomas-metcalfe",
+        "jacob-spears",
+        "henry-clay",
+        "joseph-desha",
+        "andrew-jackson",
+        "john-j-crittenden"
+      ]
     }
   }
 }

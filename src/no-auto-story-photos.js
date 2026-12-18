@@ -91,6 +91,11 @@ export const NO_AUTO_STORY_PHOTOS = [
   'bourbon-series-jack-beam-and-early-times',
   'crumps-sink-4-000-years-of-fire-on-the-big-barrens',
   'kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town',
+  'thomas-metcalfe-old-stone-hammer-and-forest-retreat',
+  'vanceburg-salt-lick-creek-and-the-ohio-river-seat',
+  'horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery',
+  'bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies',
+  'pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley',
 ]
 
 const blocked = new Set(NO_AUTO_STORY_PHOTOS)

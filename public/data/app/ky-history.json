@@ -5013,5 +5013,153 @@
       "license": "CC BY-SA 4.0",
       "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
     }
+  },
+  {
+    "id": "forest-retreat-thomas-metcalfe-nicholas-1820-1849",
+    "name": "Forest Retreat (Thomas Metcalfe)",
+    "subtitle": "Nicholas County · KHS Marker 660, U.S. 68 / KY 32 · 1820–1849",
+    "latitude": 38.335733,
+    "longitude": -84.060217,
+    "history": "Stonemason Thomas Metcalfe—nicknamed \"Old Stone Hammer\" by political rivals—built Forest Retreat in Nicholas County between 1817 and 1820. Henry Clay gave the estate its name on his first visit.\n\nMetcalfe commanded a volunteer company at Fort Meigs in the War of 1812, served five terms in Congress, and became Kentucky's tenth governor (1828–1832). When President Andrew Jackson vetoed federal aid for the Maysville Road in 1830, Metcalfe pushed Kentucky to build the turnpike with state funds.\n\nHe later served in the U.S. Senate (1848–1849) and is buried here. The pin marks KHS Marker 660.",
+    "source_date": "2026-12-18",
+    "marker_title": "Forest Retreat",
+    "geocode_source": "khs-660",
+    "geocode_note": "KHS Marker 660 (Forest Retreat), U.S. 68 / KY 32, Nicholas County (38.335733, -84.060217).",
+    "category": "person",
+    "website": "https://history.ky.gov/markers/forest-retreat",
+    "sources": [
+      "https://history.ky.gov/markers/forest-retreat",
+      "https://en.wikipedia.org/wiki/Thomas_Metcalfe_(Kentucky_politician)"
+    ],
+    "year_start": 1780,
+    "year_end": 1849,
+    "photo": {
+      "image_url": "/content/photos/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat.jpg",
+      "title": "Forest Retreat, the Nicholas County home Thomas Metcalfe built between 1817 and 1820, photographed in 2012",
+      "source_url": "https://commons.wikimedia.org/wiki/File:FOREST_RETREAT_FARM_AND_TAVERN.jpg",
+      "source_label": "Wikimedia Commons",
+      "attribution": "Jerrye & Roy Klotz MD · Wikimedia Commons · CC BY-SA 3.0",
+      "year": 2012,
+      "credit": "Jerrye & Roy Klotz MD",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+    }
+  },
+  {
+    "id": "vanceburg-lewis-county-seat-1797-1937",
+    "name": "Vanceburg, Lewis County seat",
+    "subtitle": "Lewis County · Courthouse Lawn, KHS Markers 803 & 215 · 1797–1937",
+    "latitude": 38.600817,
+    "longitude": -83.316333,
+    "history": "William Vance and Joseph Baird laid out this Ohio River town at the mouth of Salt Lick Creek in 1797. First called Bairdstown, it was renamed Vanceburg to avoid confusion with Bardstown and became the seat of Lewis County (named for Meriwether Lewis in 1806).\n\nIn 1884 residents dedicated a Union Memorial on the courthouse lawn to 107 Lewis County soldiers killed in the Civil War—the only public-subscription Union monument south of the Mason-Dixon line outside a cemetery. In 1937 the Ohio crested at 75 feet, washing away First Street.\n\nThe pin marks KHS Marker 803 on the courthouse lawn.",
+    "source_date": "2026-12-18",
+    "marker_title": "County Named, 1806",
+    "geocode_source": "khs-803",
+    "geocode_note": "KHS Marker 803 (County Named, 1806), Vanceburg Courthouse Lawn, Lewis County (38.600817, -83.316333).",
+    "category": "town",
+    "website": "https://history.ky.gov/markers/county-named-1806-2",
+    "sources": [
+      "https://history.ky.gov/markers/county-named-1806-2",
+      "https://history.ky.gov/markers/union-memorial",
+      "https://grokipedia.com/page/vanceburg_kentucky"
+    ],
+    "year_start": 1797,
+    "year_end": 1937,
+    "photo": {
+      "image_url": "/content/photos/stories/vanceburg-salt-lick-creek-and-the-ohio-river-seat.jpg",
+      "title": "Second Street looking from Market Street in downtown Vanceburg, Lewis County, in 2016",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Second_from_Market_in_Vanceburg.jpg",
+      "source_label": "Wikimedia Commons",
+      "attribution": "Nyttend · Wikimedia Commons · public domain",
+      "year": 2016,
+      "credit": "Nyttend",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "runnymede-farm-paris-bourbon-1867-1920",
+    "name": "Runnymede Farm",
+    "subtitle": "Bourbon County · U.S. 27 north of Paris · 1867–1920",
+    "latitude": 38.2477,
+    "longitude": -84.2871,
+    "history": "Founded in 1867 by Col. Ezekiel Field Clay on 365 acres north of Paris, Runnymede Farm is Kentucky's oldest continuously owned and operated Thoroughbred nursery.\n\nFrom its pastures came Hall of Fame champions Hanover (1887 Belmont Stakes winner by 15 lengths), Ben Brush (1896 Kentucky Derby winner and foundational sire) and Roamer, along with 1905 Derby winner Agile and later classic winners in 1951 and 2023.\n\nThe farm remains in Clay family hands today. The pin marks the farm along U.S. 27.",
+    "source_date": "2026-12-18",
+    "geocode_source": "wikidata-Q17026685",
+    "geocode_note": "Wikidata Q17026685 (Runnymede Farm, U.S. Route 27 north of Paris, Bourbon County: 38.2477, -84.2871).",
+    "category": "horses",
+    "website": "https://grokipedia.com/page/runnymede_farm",
+    "sources": [
+      "https://grokipedia.com/page/runnymede_farm"
+    ],
+    "year_start": 1867,
+    "year_end": 1920,
+    "photo": {
+      "image_url": "/content/photos/stories/horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery.jpg",
+      "title": "Thoroughbred horses grazing on Bluegrass pasture in Kentucky, photographed in 2005",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Kentucky_horse_farm.JPEG",
+      "source_label": "Wikimedia Commons",
+      "attribution": "Peterfitzgerald · Wikimedia Commons · CC BY-SA 2.5",
+      "year": 2005,
+      "credit": "Peterfitzgerald",
+      "license": "CC BY-SA 2.5",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.5/"
+    }
+  },
+  {
+    "id": "bourbon-iron-works-slate-creek-bath-1791-1838",
+    "name": "Bourbon Iron Works",
+    "subtitle": "Bath County · KHS Marker 993, KY 36 / KY 965 south of Owingsville · 1791–1838",
+    "latitude": 38.1144,
+    "longitude": -83.7475,
+    "history": "In 1791 Jacob Myers began building a charcoal blast furnace on Slate Creek—the first west of the Allegheny Mountains. Operated by John Cockey Owings and Co. from 1792, Bourbon Furnace cast kettles, axes and plowshares for frontier settlers.\n\nUnder Col. Thomas Dye Owings, the works cast cannonballs and grapeshot for the U.S. Navy during the War of 1812, supplying Andrew Jackson's army at the Battle of New Orleans in 1815. It ran its last blast in August 1838; the stone furnace stack still stands.\n\nThe pin marks KHS Marker 993.",
+    "source_date": "2026-12-18",
+    "marker_title": "Bourbon Iron Works",
+    "geocode_source": "khs-993",
+    "geocode_note": "KHS Marker 993 (Bourbon Iron Works), KY 36 / KY 965, Bath County (38.1144, -83.7475).",
+    "category": "industry",
+    "website": "https://history.ky.gov/markers/bourbon-iron-works",
+    "sources": [
+      "https://history.ky.gov/markers/bourbon-iron-works",
+      "https://grokipedia.com/page/bourbon_iron_works"
+    ],
+    "year_start": 1791,
+    "year_end": 1838,
+    "photo": {
+      "image_url": "/content/photos/stories/bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies.jpg",
+      "title": "The surviving stone blast furnace stack of the Bourbon Iron Works on Slate Creek in Bath County, photographed in 1987",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Bourbon_Iron_Works_front.jpg",
+      "source_label": "Wikimedia Commons",
+      "attribution": "Jeff Bates · Wikimedia Commons · public domain",
+      "year": 1987,
+      "credit": "Jeff Bates",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "pickawillany-raid-piqua-miami-ohio-1752",
+    "name": "Pickawillany (1752 raid)",
+    "subtitle": "Miami County, Ohio · DAR Marker, N. Hardin Rd near Piqua · c. 1747–1752",
+    "latitude": 40.17952,
+    "longitude": -84.26242,
+    "history": "Founded about 1747–48 on the Great Miami River by Miami chief Memeskia (Old Briton), Pickawillany welcomed English traders like George Croghan and scout Christopher Gist, linking the Ohio Country trade network directly to early Kentucky trails.\n\nAt dawn on June 21, 1752, Charles Michel de Langlade led roughly 240 Odawa and Ojibwe warriors and French militia against the town while most Miami men were hunting. Memeskia was killed, the trading post burned, and English traders were driven from the Ohio Valley—the opening blow of the French and Indian War.\n\nThe site is near Piqua, Ohio, which is why this pin sits outside Kentucky. It marks the Piqua DAR marker.",
+    "source_date": "2026-12-18",
+    "marker_title": "Pickawillany",
+    "geocode_source": "hmdb-19876",
+    "geocode_note": "HMDB marker 19876 (Pickawillany, Piqua Chapter DAR), N. Hardin Rd in front of Piqua Historical Area, Miami County, Ohio (40°10.771′N 84°15.745′W = 40.17952, -84.26242). Out-of-state pin.",
+    "category": "battle",
+    "website": "https://www.hmdb.org/m.asp?m=19876",
+    "sources": [
+      "https://www.hmdb.org/m.asp?m=19876",
+      "https://grokipedia.com/page/pickawillany"
+    ],
+    "year_start": 1747,
+    "year_end": 1752,
+    "photo": {
+      "image_url": "/content/photos/stories/figures/pickawillany-trading-town__ai-v1-1280.jpg",
+      "title": "AI illustration of Pickawillany on the Great Miami River near Piqua, Ohio, around 1751: bark-roofed longhouses behind a tall pointed-log palisade and gate, a packhorse train on the forest trail, traders and townspeople with baskets, and two canoes drawn up on the misty riverbank; not a view of the town itself, and its History pin sits outside Kentucky; no known likeness exists",
+      "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "license": "Original AI illustration"
+    }
   }
 ]

@@ -53,6 +53,20 @@ function maskOneWordNonProse(body) {
  * word in the body prose. Multi-word names, title subjects, and per-story aliases keep
  * the previous match text.
  */
+/**
+ * A full name that is only the start of a longer person's name with a generational suffix
+ * ("Meriwether Lewis" inside "Meriwether Lewis Clark Jr.") names that other person, not this one.
+ */
+const LONGER_SUFFIXED_NAME = /^[ \t]+\p{Lu}[\p{L}.'’-]*(?:[ \t]+\p{Lu}[\p{L}.'’-]*)?[ \t]+(?:Jr|Sr|II|III|IV)\b\.?/u
+export function findNameMention(name, text) {
+  const re = new RegExp(nameRegex(name).source, 'gu')
+  for (let m = re.exec(text); m; m = re.exec(text)) {
+    if (!LONGER_SUFFIXED_NAME.test(text.slice(m.index + m[0].length))) return m
+    re.lastIndex = m.index + m[1].length + 1
+  }
+  return null
+}
+
 export function selectStoryPeople({ people, slug, body, subjectId = null, aliases = {}, allowedIds = null }) {
   const text = strip(body)
   const cands = (people || []).filter((p) => (p.stories || []).includes(slug) && (!allowedIds || allowedIds.has(p.id)))
@@ -65,7 +79,7 @@ export function selectStoryPeople({ people, slug, body, subjectId = null, aliase
     const titleSubject = subjectId != null && subjectId === p.id
     const proseOnly = one && !alias && !titleSubject
     const matchText = proseOnly ? maskOneWordNonProse(text) : text
-    const m = nameRegex(name).exec(matchText)
+    const m = findNameMention(name, matchText)
     if (!m) { skipped.push(`${p.name} (${proseOnly ? 'one-word name not in prose' : 'full name not in body'})`); continue }
     const after = matchText.slice(m.index + m[0].length)
     if (PLACE_WORD.test(after)) { skipped.push(`${p.name} (followed by a place word)`); continue }
@@ -176,6 +190,12 @@ function main() {
       if (subject && p.id === subject.id && !explicitPortrait) continue
       if (sidebar && p.sourceFile && p.sourceFile.replace(/_/g, ' ').toLowerCase() === sidebar) { skipped.push(`${p.name} portrait (same as Photos sidebar)`); continue }
       portraits.push(p.id)
+    }
+    // Dec 18 pack: Pickawillany lists George Croghan for the People strip but keeps the
+    // Editor-approved inline portraits (Memeskia, Gist, Langlade). Inline portraits follow
+    // this list order, so the curated sweep order puts Croghan after the three inline faces.
+    if (slug === 'pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley' && keepCurated) {
+      portraits.sort((a, b) => curatedPortraits.indexOf(a) - curatedPortraits.indexOf(b))
     }
     out.stories[slug] = { links, portraits }
     // Guard: renders, only adds links/figures, never changes the text.

@@ -3130,6 +3130,75 @@
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
       }
+    },
+    "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley": {
+      "slug": "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley",
+      "historyId": "pickawillany-raid-piqua-miami-ohio-1752",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/pickawillany-trading-town__ai-v1-1280.jpg",
+        "title": "AI illustration of Pickawillany on the Great Miami River near Piqua, Ohio, around 1751: bark-roofed longhouses behind a tall pointed-log palisade and gate, a packhorse train on the forest trail, traders and townspeople with baskets, and two canoes drawn up on the misty riverbank; not a view of the town itself, and its History pin sits outside Kentucky; no known likeness exists",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "thomas-metcalfe-old-stone-hammer-and-forest-retreat": {
+      "slug": "thomas-metcalfe-old-stone-hammer-and-forest-retreat",
+      "historyId": "forest-retreat-thomas-metcalfe-nicholas-1820-1849",
+      "photo": {
+        "image_url": "/content/photos/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat.jpg",
+        "title": "Forest Retreat, the Nicholas County home Thomas Metcalfe built between 1817 and 1820, photographed in 2012",
+        "source_url": "https://commons.wikimedia.org/wiki/File:FOREST_RETREAT_FARM_AND_TAVERN.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Jerrye & Roy Klotz MD · Wikimedia Commons · CC BY-SA 3.0",
+        "year": 2012,
+        "credit": "Jerrye & Roy Klotz MD",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies": {
+      "slug": "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies",
+      "historyId": "bourbon-iron-works-slate-creek-bath-1791-1838",
+      "photo": {
+        "image_url": "/content/photos/stories/bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies.jpg",
+        "title": "The surviving stone blast furnace stack of the Bourbon Iron Works on Slate Creek in Bath County, photographed in 1987",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bourbon_Iron_Works_front.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Jeff Bates · Wikimedia Commons · public domain",
+        "year": 1987,
+        "credit": "Jeff Bates",
+        "license": "Public domain"
+      }
+    },
+    "vanceburg-salt-lick-creek-and-the-ohio-river-seat": {
+      "slug": "vanceburg-salt-lick-creek-and-the-ohio-river-seat",
+      "historyId": "vanceburg-lewis-county-seat-1797-1937",
+      "photo": {
+        "image_url": "/content/photos/stories/vanceburg-salt-lick-creek-and-the-ohio-river-seat.jpg",
+        "title": "Second Street looking from Market Street in downtown Vanceburg, Lewis County, in 2016",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Second_from_Market_in_Vanceburg.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2016,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      }
+    },
+    "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery": {
+      "slug": "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery",
+      "historyId": "runnymede-farm-paris-bourbon-1867-1920",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery.jpg",
+        "title": "Thoroughbred horses grazing on Bluegrass pasture in Kentucky, photographed in 2005",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kentucky_horse_farm.JPEG",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Peterfitzgerald · Wikimedia Commons · CC BY-SA 2.5",
+        "year": 2005,
+        "credit": "Peterfitzgerald",
+        "license": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5/"
+      }
     }
   },
   "byHistoryId": {
@@ -5635,6 +5704,75 @@
         "credit": "Chris Light",
         "license": "CC BY-SA 4.0",
         "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    "forest-retreat-thomas-metcalfe-nicholas-1820-1849": {
+      "slug": "thomas-metcalfe-old-stone-hammer-and-forest-retreat",
+      "historyId": "forest-retreat-thomas-metcalfe-nicholas-1820-1849",
+      "photo": {
+        "image_url": "/content/photos/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat.jpg",
+        "title": "Forest Retreat, the Nicholas County home Thomas Metcalfe built between 1817 and 1820, photographed in 2012",
+        "source_url": "https://commons.wikimedia.org/wiki/File:FOREST_RETREAT_FARM_AND_TAVERN.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Jerrye & Roy Klotz MD · Wikimedia Commons · CC BY-SA 3.0",
+        "year": 2012,
+        "credit": "Jerrye & Roy Klotz MD",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    "vanceburg-lewis-county-seat-1797-1937": {
+      "slug": "vanceburg-salt-lick-creek-and-the-ohio-river-seat",
+      "historyId": "vanceburg-lewis-county-seat-1797-1937",
+      "photo": {
+        "image_url": "/content/photos/stories/vanceburg-salt-lick-creek-and-the-ohio-river-seat.jpg",
+        "title": "Second Street looking from Market Street in downtown Vanceburg, Lewis County, in 2016",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Second_from_Market_in_Vanceburg.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2016,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      }
+    },
+    "runnymede-farm-paris-bourbon-1867-1920": {
+      "slug": "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery",
+      "historyId": "runnymede-farm-paris-bourbon-1867-1920",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery.jpg",
+        "title": "Thoroughbred horses grazing on Bluegrass pasture in Kentucky, photographed in 2005",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kentucky_horse_farm.JPEG",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Peterfitzgerald · Wikimedia Commons · CC BY-SA 2.5",
+        "year": 2005,
+        "credit": "Peterfitzgerald",
+        "license": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5/"
+      }
+    },
+    "bourbon-iron-works-slate-creek-bath-1791-1838": {
+      "slug": "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies",
+      "historyId": "bourbon-iron-works-slate-creek-bath-1791-1838",
+      "photo": {
+        "image_url": "/content/photos/stories/bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies.jpg",
+        "title": "The surviving stone blast furnace stack of the Bourbon Iron Works on Slate Creek in Bath County, photographed in 1987",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bourbon_Iron_Works_front.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Jeff Bates · Wikimedia Commons · public domain",
+        "year": 1987,
+        "credit": "Jeff Bates",
+        "license": "Public domain"
+      }
+    },
+    "pickawillany-raid-piqua-miami-ohio-1752": {
+      "slug": "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley",
+      "historyId": "pickawillany-raid-piqua-miami-ohio-1752",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/pickawillany-trading-town__ai-v1-1280.jpg",
+        "title": "AI illustration of Pickawillany on the Great Miami River near Piqua, Ohio, around 1751: bark-roofed longhouses behind a tall pointed-log palisade and gate, a packhorse train on the forest trail, traders and townspeople with baskets, and two canoes drawn up on the misty riverbank; not a view of the town itself, and its History pin sits outside Kentucky; no known likeness exists",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
       }
     }
   }
