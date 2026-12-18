@@ -1,7 +1,224 @@
 {
-  "generatedAt": "2026-11-13T10:44:01.684Z",
+  "generatedAt": "2026-12-18T10:36:48.641Z",
   "maxBytes": 204800,
   "images": {
+    "/content/photos/stories/figures/pickawillany-trading-town__ai-v1-1280.jpg": {
+      "sha256": "b354c36de6cda640a83098feba781e32b23685842cdd555fc99069e0c97c9927",
+      "width": 1280,
+      "height": 720,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/figures/pickawillany-trading-town__ai-v1-1280-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/pickawillany-trading-town__ai-v1-1280-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/figures/pickawillany-trading-town__ai-v1-1280-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/pickawillany-trading-town__ai-v1-1280-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat.jpg": {
+      "sha256": "eba7f04eff8aeb7e1461f1b9aa3fd1ee4024fa625b1f13f1a7d7a83d54bf3b37",
+      "width": 1280,
+      "height": 849,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies.jpg": {
+      "sha256": "aa76bacac27dfb71d67e10abdb955cb7056296668ecb62fe724e2e8580d0c0c0",
+      "width": 1280,
+      "height": 884,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/vanceburg-salt-lick-creek-and-the-ohio-river-seat.jpg": {
+      "sha256": "d399d9b595a82ee74dc5424377c3d4635b5c600e3b1938ebddaa95778fa9bd21",
+      "width": 1280,
+      "height": 851,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/vanceburg-salt-lick-creek-and-the-ohio-river-seat-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/vanceburg-salt-lick-creek-and-the-ohio-river-seat-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/vanceburg-salt-lick-creek-and-the-ohio-river-seat-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/vanceburg-salt-lick-creek-and-the-ohio-river-seat-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery.jpg": {
+      "sha256": "39590f3fd0ed03a53f45a0938eba2cca16a2abba584b6747e4eb4b65cba40819",
+      "width": 640,
+      "height": 480,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery-640.avif",
+          "w": 640
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery-640.webp",
+          "w": 640
+        }
+      ]
+    },
+    "/content/photos/stories/figures/culture-crumps-sink-archaic-fire__ai-v1-1280.jpg": {
+      "sha256": "369023453587afc59a859248dbc2359d98cc92409f14d652a09263c90f982853",
+      "width": 1280,
+      "height": 720,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-crumps-sink-archaic-fire__ai-v1-1280-480.avif",
+          "w": 480
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-crumps-sink-archaic-fire__ai-v1-1280-720.avif",
+          "w": 720
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-crumps-sink-archaic-fire__ai-v1-1280-480.webp",
+          "w": 480
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-crumps-sink-archaic-fire__ai-v1-1280-720.webp",
+          "w": 720
+        }
+      ]
+    },
+    "/content/photos/stories/kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town.jpg": {
+      "sha256": "966dcd80c75ebf6d50a8861c41dad1f4807ac2efb4ea786e8dfc917b41229535",
+      "width": 1280,
+      "height": 960,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town-480.avif",
+          "w": 480
+        },
+        {
+          "src": "/content/photos/opt/stories/kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town-720.avif",
+          "w": 720
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town-480.webp",
+          "w": 480
+        },
+        {
+          "src": "/content/photos/opt/stories/kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town-720.webp",
+          "w": 720
+        }
+      ]
+    },
+    "/content/photos/stories/major-david-leitch-and-leitchs-station-on-the-licking.jpg": {
+      "sha256": "7da5e472c6b98304309f684d620c170ef7c52cd7778caaf3016baebff17a386b",
+      "width": 620,
+      "height": 430,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/major-david-leitch-and-leitchs-station-on-the-licking-480.avif",
+          "w": 480
+        },
+        {
+          "src": "/content/photos/opt/stories/major-david-leitch-and-leitchs-station-on-the-licking-620.avif",
+          "w": 620
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/major-david-leitch-and-leitchs-station-on-the-licking-480.webp",
+          "w": 480
+        },
+        {
+          "src": "/content/photos/opt/stories/major-david-leitch-and-leitchs-station-on-the-licking-620.webp",
+          "w": 620
+        }
+      ]
+    },
+    "/content/photos/stories/benjamin-sebastian-the-judge-on-spains-payroll.jpg": {
+      "sha256": "51985366e768ee39c9717d8807c8ea7712f78eb61c8afb2aa4b5ba767c5a3a4d",
+      "width": 1280,
+      "height": 822,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/benjamin-sebastian-the-judge-on-spains-payroll-480.avif",
+          "w": 480
+        },
+        {
+          "src": "/content/photos/opt/stories/benjamin-sebastian-the-judge-on-spains-payroll-720.avif",
+          "w": 720
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/benjamin-sebastian-the-judge-on-spains-payroll-480.webp",
+          "w": 480
+        },
+        {
+          "src": "/content/photos/opt/stories/benjamin-sebastian-the-judge-on-spains-payroll-720.webp",
+          "w": 720
+        }
+      ]
+    },
     "/content/photos/stories/barbourville-the-knox-county-seat-on-the-cumberland.jpg": {
       "sha256": "a5b47c71e967ade6f4be9141c6a8ec1db73236ede0610107cf20665635ae4b05",
       "width": 1280,
@@ -58,19 +275,11 @@
       "height": 379,
       "avif": [
         {
-          "src": "/content/photos/opt/stories/capt-billy-bush-and-the-bush-settlement-480.avif",
-          "w": 480
-        },
-        {
           "src": "/content/photos/opt/stories/capt-billy-bush-and-the-bush-settlement-559.avif",
           "w": 559
         }
       ],
       "webp": [
-        {
-          "src": "/content/photos/opt/stories/capt-billy-bush-and-the-bush-settlement-480.webp",
-          "w": 480
-        },
         {
           "src": "/content/photos/opt/stories/capt-billy-bush-and-the-bush-settlement-559.webp",
           "w": 559
@@ -83,22 +292,14 @@
       "height": 1280,
       "avif": [
         {
-          "src": "/content/photos/opt/stories/col-james-smith-captive-scout-and-cane-ridge-elder-480.avif",
-          "w": 480
-        },
-        {
-          "src": "/content/photos/opt/stories/col-james-smith-captive-scout-and-cane-ridge-elder-720.avif",
-          "w": 720
+          "src": "/content/photos/opt/stories/col-james-smith-captive-scout-and-cane-ridge-elder-799.avif",
+          "w": 799
         }
       ],
       "webp": [
         {
-          "src": "/content/photos/opt/stories/col-james-smith-captive-scout-and-cane-ridge-elder-480.webp",
-          "w": 480
-        },
-        {
-          "src": "/content/photos/opt/stories/col-james-smith-captive-scout-and-cane-ridge-elder-720.webp",
-          "w": 720
+          "src": "/content/photos/opt/stories/col-james-smith-captive-scout-and-cane-ridge-elder-799.webp",
+          "w": 799
         }
       ]
     },
@@ -1233,23 +1434,6 @@
         {
           "src": "/content/photos/opt/stories/matthew-lyon-the-jailed-congressman-who-built-eddyville-1280.webp",
           "w": 1280
-        }
-      ]
-    },
-    "/content/photos/stories/major-david-leitch-and-leitchs-station-on-the-licking.jpg": {
-      "sha256": "7da5e472c6b98304309f684d620c170ef7c52cd7778caaf3016baebff17a386b",
-      "width": 620,
-      "height": 430,
-      "avif": [
-        {
-          "src": "/content/photos/opt/stories/major-david-leitch-and-leitchs-station-on-the-licking-620.avif",
-          "w": 620
-        }
-      ],
-      "webp": [
-        {
-          "src": "/content/photos/opt/stories/major-david-leitch-and-leitchs-station-on-the-licking-620.webp",
-          "w": 620
         }
       ]
     },

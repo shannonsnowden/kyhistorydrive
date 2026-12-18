@@ -23,11 +23,6 @@
     },
     {
       "slug": "bardstown",
-      "id": "john-cockey-owings",
-      "reason": "no portrait"
-    },
-    {
-      "slug": "bardstown",
       "id": "william-bard",
       "reason": "no portrait"
     },
@@ -509,11 +504,6 @@
     {
       "slug": "owensboro-yellow-banks",
       "id": "william-smeathers",
-      "reason": "no portrait"
-    },
-    {
-      "slug": "owingsville-a-town-named-on-a-wager",
-      "id": "thomas-dye-owings",
       "reason": "no portrait"
     },
     {

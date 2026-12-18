@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-13T11:19:12.138Z",
+  "generatedAt": "2026-10-29T13:14:25.317Z",
   "bySlug": {
     "adams-site-15fu4": {
       "slug": "adams-site-15fu4",
@@ -9,20 +9,6 @@
         "title": "AI illustration: Mississippian people in a farming village with a platform mound and plaza; reconstructed from archaeological evidence",
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
-      }
-    },
-    "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor": {
-      "slug": "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
-      "historyId": "oxmoor-jefferson-1787-1816",
-      "photo": {
-        "image_url": "/content/photos/stories/alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor.jpg",
-        "title": "Oxmoor, the Bullitt family home on Shelbyville Road, Louisville, photographed for the Historic American Buildings Survey in May 1940",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Oxmoor.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Lester Jones · Historic American Buildings Survey, Library of Congress · public domain",
-        "year": 1940,
-        "credit": "Lester Jones",
-        "license": "Public domain"
       }
     },
     "andalex-village-15hk22-hopkins-county": {
@@ -194,20 +180,6 @@
         "fit": "contain"
       }
     },
-    "bourbon-series-the-ripys-of-tyrone": {
-      "slug": "bourbon-series-the-ripys-of-tyrone",
-      "historyId": "tyrone-ripy-distilleries-anderson-1868-1920",
-      "photo": {
-        "image_url": "/content/photos/stories/bourbon-series-the-ripys-of-tyrone.jpg",
-        "title": "The T. B. Ripy House on Main Street in Lawrenceburg, completed in 1888",
-        "source_url": "https://commons.wikimedia.org/wiki/File:T.B._Ripy_House.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Nyttend · Wikimedia Commons · public domain",
-        "year": 2014,
-        "credit": "Nyttend",
-        "license": "Public domain"
-      }
-    },
     "bowling-green-takes-shape-on-the-barren-1798": {
       "slug": "bowling-green-takes-shape-on-the-barren-1798",
       "historyId": "bowling-green-founding-bolin-green-1798",
@@ -218,20 +190,6 @@
         "source_label": "Wikimedia Commons",
         "attribution": "OPMaster · Wikimedia Commons · CC BY-SA 3.0",
         "year": 2008
-      }
-    },
-    "brandenburg-from-falling-springs-tavern-to-county-seat": {
-      "slug": "brandenburg-from-falling-springs-tavern-to-county-seat",
-      "historyId": "brandenburg-riverfront-meade-1804-1863",
-      "photo": {
-        "image_url": "/content/photos/stories/brandenburg-from-falling-springs-tavern-to-county-seat.jpg",
-        "title": "The Ohio River and the Indiana shore near Mauckport, seen from Brandenburg, where Morgan's raiders crossed in July 1863 (photographed 2011)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Heth_Township_from_Brandenburg.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Nyttend · Wikimedia Commons · public domain",
-        "year": 2011,
-        "credit": "Nyttend",
-        "license": "Public domain"
       }
     },
     "bryan-station-siege-august-1782": {
@@ -908,19 +866,6 @@
         "license": "Original AI illustration"
       }
     },
-    "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat": {
-      "slug": "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat",
-      "historyId": "hardins-fort-hardinsburg-breckinridge-1780-1800",
-      "photo": {
-        "image_url": "/content/photos/stories/hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat.jpg",
-        "title": "The Breckinridge County courthouse in Hardinsburg, the county seat chosen in 1800; the present building replaced the log courthouse of 1801",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Breckinridge_County,_Kentucky_courthouse.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "W.marsh · Wikimedia Commons · CC BY-SA 3.0",
-        "credit": "W.marsh",
-        "license": "CC BY-SA 3.0"
-      }
-    },
     "harry-innes": {
       "slug": "harry-innes",
       "historyId": "harry-innes-frankfort-1783-1816",
@@ -993,21 +938,6 @@
         "year": 2010
       }
     },
-    "horse-series-longfellow-king-of-the-turf-at-nantura": {
-      "slug": "horse-series-longfellow-king-of-the-turf-at-nantura",
-      "historyId": "nantura-farm-woodford-1867-1893",
-      "photo": {
-        "image_url": "/content/photos/stories/horse-series-longfellow-king-of-the-turf-at-nantura.jpg",
-        "title": "Longfellow, \"the property of John Harper of Kentucky,\" in a Currier & Ives lithograph by J. Cameron, 1871",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Longfellow_-_J._Cameron._LCCN92501101.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "J. Cameron · Currier & Ives, 1871 · Library of Congress via Wikimedia Commons · public domain",
-        "year": 1871,
-        "credit": "J. Cameron, Currier & Ives",
-        "license": "Public domain",
-        "artwork": "engraving"
-      }
-    },
     "howard-site-late-fort-ancient": {
       "slug": "howard-site-late-fort-ancient",
       "historyId": "howard-site-15ma427-late-fort-ancient-madison-county",
@@ -1057,20 +987,6 @@
         "artwork": "print"
       }
     },
-    "irvine-a-river-seat-named-for-an-estills-defeat-survivor": {
-      "slug": "irvine-a-river-seat-named-for-an-estills-defeat-survivor",
-      "historyId": "irvine-estill-1812-1849",
-      "photo": {
-        "image_url": "/content/photos/stories/irvine-a-river-seat-named-for-an-estills-defeat-survivor.jpg",
-        "title": "Downtown Irvine, the Estill County seat, in 2023",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Irvine,_Kentucky.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Quintin Soloviev · Wikimedia Commons · CC BY 4.0",
-        "year": 2023,
-        "credit": "Quintin Soloviev",
-        "license": "CC BY 4.0"
-      }
-    },
     "isaac-ruddell-and-the-guns-at-ruddells-station": {
       "slug": "isaac-ruddell-and-the-guns-at-ruddells-station",
       "historyId": "ruddells-station-harrison-county",
@@ -1081,21 +997,6 @@
         "source_label": "Wikimedia Commons",
         "attribution": "Cynthianakentucky · Wikimedia Commons · CC BY-SA 4.0",
         "year": 2012
-      }
-    },
-    "j-w-dant-runs-it-on-a-log-1836": {
-      "slug": "j-w-dant-runs-it-on-a-log-1836",
-      "historyId": "dant-station-marion-1836-1902",
-      "photo": {
-        "image_url": "/content/photos/stories/j-w-dant-runs-it-on-a-log-1836.jpg",
-        "title": "R. Monarch's Distillery at Owensboro, from an 1876 Daviess County atlas: a Kentucky distillery of the years when Dant built his own; stand-in, not the Dant Station plant",
-        "source_url": "https://commons.wikimedia.org/wiki/File:(View)_R._Monarch%27s_Distillery,_Owensboro,_Ky._Buckingham,_Artist._(IA_dr_view-r-monarchs-distillery-owensboro-ky-buckingham-artist-3389030).jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Leo McDonough & Co., 1876 · David Rumsey Map Collection via Wikimedia Commons · public domain",
-        "year": 1876,
-        "credit": "Leo McDonough & Co.",
-        "license": "Public domain",
-        "artwork": "engraving"
       }
     },
     "jack-jouett-kentuckys-midnight-rider": {
@@ -1279,20 +1180,6 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
       }
     },
-    "kincheloes-station-the-burnt-station-of-1782": {
-      "slug": "kincheloes-station-the-burnt-station-of-1782",
-      "historyId": "kincheloes-station-nelson-1782",
-      "photo": {
-        "image_url": "/content/photos/stories/kincheloes-station-the-burnt-station-of-1782.jpg",
-        "title": "Reconstructed Fort Boonesborough, Madison County—a stand-in for a Kentucky pioneer station of the 1780s; not Kincheloe's Station",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Fort_Boonesborough_reproduction,_KY,_US_(03).jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Bubba73 · Wikimedia Commons · CC BY-SA 3.0",
-        "year": 2017,
-        "credit": "Bubba73",
-        "license": "CC BY-SA 3.0"
-      }
-    },
     "la-grange-the-oldham-county-seat-with-trains-on-main-street": {
       "slug": "la-grange-the-oldham-county-seat-with-trains-on-main-street",
       "historyId": "la-grange-oldham-1827-1840",
@@ -1444,19 +1331,6 @@
         "fit": "contain"
       }
     },
-    "low-dutch-station-and-the-low-dutch-tract": {
-      "slug": "low-dutch-station-and-the-low-dutch-tract",
-      "historyId": "low-dutch-station-jefferson-1780-1783",
-      "photo": {
-        "image_url": "/content/photos/stories/low-dutch-station-and-the-low-dutch-tract.jpg",
-        "title": "The state historical marker for Low Dutch Station in St. Matthews, Jefferson County",
-        "source_url": "https://commons.wikimedia.org/wiki/File:LOWDUTCHSTATIONMARKER.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "STONE8HENGE · Wikimedia Commons · public domain",
-        "credit": "STONE8HENGE",
-        "license": "Public domain"
-      }
-    },
     "maj-joseph-bowman": {
       "slug": "maj-joseph-bowman",
       "historyId": "maj-joseph-bowman-harrodsburg",
@@ -1518,21 +1392,6 @@
         "source_label": "Wikimedia Commons",
         "attribution": "Mattguyver · Wikimedia Commons · CC BY 3.0",
         "year": null
-      }
-    },
-    "matthew-lyon-the-jailed-congressman-who-built-eddyville": {
-      "slug": "matthew-lyon-the-jailed-congressman-who-built-eddyville",
-      "historyId": "matthew-lyon-old-eddyville-lyon-1799-1833",
-      "photo": {
-        "image_url": "/content/photos/stories/matthew-lyon-the-jailed-congressman-who-built-eddyville.jpg",
-        "title": "\"Congressional Pugilists,\" a 1798 cartoon of Roger Griswold's cane attack on Matthew Lyon, who fights back with fire tongs, in Congress Hall, Philadelphia",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Congressional_pugilists_LCCN2008661719.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Unknown artist, 1798 · Library of Congress via Wikimedia Commons · public domain",
-        "year": 1798,
-        "credit": "Unknown artist",
-        "license": "Public domain",
-        "artwork": "engraving"
       }
     },
     "mcafee-station-on-the-salt-river": {
@@ -1820,21 +1679,6 @@
         "year": 2014
       }
     },
-    "pontiacs-war-and-the-proclamation-line-of-1763": {
-      "slug": "pontiacs-war-and-the-proclamation-line-of-1763",
-      "historyId": null,
-      "photo": {
-        "image_url": "/content/photos/stories/pontiacs-war-and-the-proclamation-line-of-1763.jpg",
-        "title": "Thomas Kitchin's 1763 map of the British Dominions in North America, showing the governments settled by the Proclamation of October 7, 1763",
-        "source_url": "https://commons.wikimedia.org/wiki/File:A_new_map_of_the_British_Dominions_in_North_America;_with_the_limits_of_the_governments_annexed_thereto_by_the_late_Treaty_of_Peace,_and_settled_by_Proclamation,_October_7th_1763._LOC_75696331.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Thomas Kitchin, 1763 · Library of Congress via Wikimedia Commons · public domain",
-        "year": 1763,
-        "credit": "Thomas Kitchin · Library of Congress",
-        "license": "Public domain",
-        "artwork": "map"
-      }
-    },
     "potawatomi-fire-keepers-and-the-ohio-valley-wars": {
       "slug": "potawatomi-fire-keepers-and-the-ohio-valley-wars",
       "historyId": null,
@@ -1932,17 +1776,6 @@
         "source_label": "Wikimedia Commons",
         "attribution": "Notorious4life · Wikimedia Commons · public domain",
         "year": 2010
-      }
-    },
-    "rosenberger-15jf18-late-archaic-camps-in-jefferson-county": {
-      "slug": "rosenberger-15jf18-late-archaic-camps-in-jefferson-county",
-      "historyId": null,
-      "photo": {
-        "image_url": "/content/photos/stories/figures/culture-cold-oak-late-archaic__ai-v1-1280.jpg",
-        "title": "AI illustration: Late Archaic people in Kentucky storing seed and nuts, reconstructed from archaeological evidence for an eastern Kentucky rockshelter; not a view of Rosenberger. No known likeness exists.",
-        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "license": "Original AI illustration"
       }
     },
     "rowlandton-mound-site-15mcn3": {
@@ -2261,20 +2094,6 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
       }
     },
-    "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed": {
-      "slug": "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed",
-      "historyId": "fort-finney-hamilton-ohio-1785-1786",
-      "photo": {
-        "image_url": "/content/photos/stories/treaty-of-fort-finney-1786-the-shawnee-peace-that-failed.jpg",
-        "title": "Flannery Island at the mouth of the Great Miami River on the Ohio, seen in 2013 from the Carroll Cropper Bridge. Fort Finney stood near this confluence in 1785 and 1786.",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Flannery_Island_at_Ohio-Miami_confluence.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Nyttend · Wikimedia Commons · public domain",
-        "year": 2013,
-        "credit": "Nyttend",
-        "license": "Public domain"
-      }
-    },
     "treaty-of-fort-mcintosh-1785": {
       "slug": "treaty-of-fort-mcintosh-1785",
       "historyId": null,
@@ -2430,21 +2249,6 @@
         "year": 2017
       }
     },
-    "william-wells-the-beargrass-boy-who-became-blacksnake": {
-      "slug": "william-wells-the-beargrass-boy-who-became-blacksnake",
-      "historyId": null,
-      "photo": {
-        "image_url": "/content/photos/stories/william-wells-the-beargrass-boy-who-became-blacksnake.jpg",
-        "title": "Attack of Indians at Fort Dearborn, 1812, an engraving of about 1874 showing the fight in which William Wells was killed",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Attack_of_Indians_at_Fort_Dearborn,_1812.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Unknown engraver, c. 1874 · Wikimedia Commons · public domain",
-        "year": 1874,
-        "credit": "Unknown engraver",
-        "license": "Public domain",
-        "artwork": "engraving"
-      }
-    },
     "william-whitley-sportsmans-hill": {
       "slug": "william-whitley-sportsmans-hill",
       "historyId": "william-whitley-sportsmans-hill",
@@ -2500,6 +2304,165 @@
         "fit": "contain"
       }
     },
+    "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor": {
+      "slug": "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
+      "historyId": "oxmoor-jefferson-1787-1816",
+      "photo": {
+        "image_url": "/content/photos/stories/alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor.jpg",
+        "title": "Oxmoor, the Bullitt family home on Shelbyville Road, Louisville, photographed for the Historic American Buildings Survey in May 1940",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oxmoor.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Lester Jones · Historic American Buildings Survey, Library of Congress · public domain",
+        "year": 1940,
+        "credit": "Lester Jones",
+        "license": "Public domain"
+      }
+    },
+    "aristides-winner-of-the-first-kentucky-derby": {
+      "slug": "aristides-winner-of-the-first-kentucky-derby",
+      "historyId": "aristides-first-kentucky-derby-churchill-downs-1875",
+      "photo": {
+        "image_url": "/content/photos/stories/aristides-winner-of-the-first-kentucky-derby.jpg",
+        "title": "Churchill Downs in 1901, the Louisville track where Aristides won the first Kentucky Derby in 1875; the twin-spired grandstand dates from 1895",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Churchill_Downs_1901.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Unknown photographer · Wikimedia Commons · public domain",
+        "year": 1901,
+        "credit": "Unknown photographer",
+        "license": "Public domain"
+      }
+    },
+    "barbourville-the-knox-county-seat-on-the-cumberland": {
+      "slug": "barbourville-the-knox-county-seat-on-the-cumberland",
+      "historyId": "barbourville-court-square-knox-1799-1800",
+      "photo": {
+        "image_url": "/content/photos/stories/barbourville-the-knox-county-seat-on-the-cumberland.jpg",
+        "title": "The Knox County Courthouse on Barbourville’s court square, the public square James Barbour gave the county (photographed 2007)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Knox_County_Kentucky_Courthouse.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "W.marsh · Wikimedia Commons · CC BY-SA 3.0",
+        "year": 2007,
+        "credit": "W.marsh",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    "benjamin-sebastian-the-judge-on-spains-payroll": {
+      "slug": "benjamin-sebastian-the-judge-on-spains-payroll",
+      "historyId": "falls-of-rough-benjamin-sebastian-grayson-1792-1832",
+      "photo": {
+        "image_url": "/content/photos/stories/benjamin-sebastian-the-judge-on-spains-payroll.jpg",
+        "title": "The abandoned grist mill at Falls of Rough on the Rough River, photographed in 2015. Sebastian had built a grist mill and a sawmill at Falls of Rough by about 1813.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Falls_of_Rough.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Bbadgett · Wikimedia Commons · CC BY-SA 4.0",
+        "year": 2015,
+        "credit": "Bbadgett",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    "black-hoof-the-shawnee-warrior-who-chose-peace": {
+      "slug": "black-hoof-the-shawnee-warrior-who-chose-peace",
+      "historyId": null,
+      "photo": {
+        "image_url": "/content/photos/stories/black-hoof-the-shawnee-warrior-who-chose-peace.jpg",
+        "title": "Memorial to Black Hoof (Catahecassa) at Chief Blackhoof Memorial Park in Saint Johns, Ohio, where he died in 1831 (photographed 2021)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Black_Hoof_headstone.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Kevin1776 · Wikimedia Commons · CC BY-SA 4.0",
+        "year": 2021,
+        "credit": "Kevin1776",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "fit": "contain"
+      }
+    },
+    "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies": {
+      "slug": "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies",
+      "historyId": "bourbon-iron-works-slate-creek-bath-1791-1838",
+      "photo": {
+        "image_url": "/content/photos/stories/bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies.jpg",
+        "title": "The surviving stone blast furnace stack of the Bourbon Iron Works on Slate Creek in Bath County, photographed in 1987",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bourbon_Iron_Works_front.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Jeff Bates · Wikimedia Commons · public domain",
+        "year": 1987,
+        "credit": "Jeff Bates",
+        "license": "Public domain"
+      }
+    },
+    "bourbon-series-jack-beam-and-early-times": {
+      "slug": "bourbon-series-jack-beam-and-early-times",
+      "historyId": "early-times-station-nelson-1860-1936",
+      "photo": {
+        "image_url": "/content/photos/stories/bourbon-series-jack-beam-and-early-times.jpg",
+        "title": "An 1894 advertisement for the Early Times Distillery Co., with J. H. Beam listed as vice president, from the Pacific Wine and Spirit Review",
+        "source_url": "https://commons.wikimedia.org/wiki/File:EARLY_TIMES_DISTILLERY_CO,_-_Pacific_wine_and_spirit_review_(1894)_(14781695394)_(cropped).jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Internet Archive Book Images · Wikimedia Commons · public domain",
+        "year": 1894,
+        "credit": "Pacific Wine and Spirit Review",
+        "license": "Public domain",
+        "artwork": "print"
+      }
+    },
+    "bourbon-series-the-ripys-of-tyrone": {
+      "slug": "bourbon-series-the-ripys-of-tyrone",
+      "historyId": "tyrone-ripy-distilleries-anderson-1868-1920",
+      "photo": {
+        "image_url": "/content/photos/stories/bourbon-series-the-ripys-of-tyrone.jpg",
+        "title": "The T. B. Ripy House on Main Street in Lawrenceburg, completed in 1888",
+        "source_url": "https://commons.wikimedia.org/wiki/File:T.B._Ripy_House.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2014,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      }
+    },
+    "brandenburg-from-falling-springs-tavern-to-county-seat": {
+      "slug": "brandenburg-from-falling-springs-tavern-to-county-seat",
+      "historyId": "brandenburg-riverfront-meade-1804-1863",
+      "photo": {
+        "image_url": "/content/photos/stories/brandenburg-from-falling-springs-tavern-to-county-seat.jpg",
+        "title": "The Ohio River and the Indiana shore near Mauckport, seen from Brandenburg, where Morgan's raiders crossed in July 1863 (photographed 2011)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Heth_Township_from_Brandenburg.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2011,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      }
+    },
+    "burkesville-cumberland-crossing-on-the-river": {
+      "slug": "burkesville-cumberland-crossing-on-the-river",
+      "historyId": "burkesville-cumberland-county-seat-1798-1865",
+      "photo": {
+        "image_url": "/content/photos/stories/burkesville-cumberland-crossing-on-the-river.jpg",
+        "title": "The American Oil Well near Burkesville, \"said to be the oldest well in America,\" photographed by Caufield & Shook of Louisville",
+        "source_url": "https://commons.wikimedia.org/wiki/File:American_oil_well_said_to_be_the_oldest_well_in_America_LCCN2012647899.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Caufield & Shook · Library of Congress · Wikimedia Commons · public domain",
+        "year": 1900,
+        "credit": "Caufield & Shook",
+        "license": "Public domain"
+      }
+    },
+    "capt-billy-bush-and-the-bush-settlement": {
+      "slug": "capt-billy-bush-and-the-bush-settlement",
+      "historyId": "bush-settlement-lower-howards-creek-clark-1783",
+      "photo": {
+        "image_url": "/content/photos/stories/capt-billy-bush-and-the-bush-settlement.jpg",
+        "title": "Old Providence Church, Clark County",
+        "source_url": "https://commons.wikimedia.org/wiki/File:OldKyChurch.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "GRChistory · Wikimedia Commons · CC BY-SA 4.0",
+        "year": null,
+        "credit": "GRChistory",
+        "license": "CC BY-SA 4.0"
+      }
+    },
     "capt-thomas-bullitts-1773-survey-party": {
       "slug": "capt-thomas-bullitts-1773-survey-party",
       "historyId": "bullitt-survey-falls-of-the-ohio-jefferson-1773",
@@ -2513,6 +2476,352 @@
         "credit": "Thomas Hutchins",
         "license": "Public domain",
         "artwork": "map"
+      }
+    },
+    "col-james-smith-captive-scout-and-cane-ridge-elder": {
+      "slug": "col-james-smith-captive-scout-and-cane-ridge-elder",
+      "historyId": "col-james-smith-cane-ridge-bourbon-1788-1812",
+      "photo": {
+        "image_url": "/content/photos/stories/col-james-smith-captive-scout-and-cane-ridge-elder.jpg",
+        "title": "Title page of Smith’s 1799 Lexington narrative, from the University of Pittsburgh copy catalogued as the first edition",
+        "source_url": "https://archive.org/details/accountofremarka00smit",
+        "source_label": "Internet Archive",
+        "attribution": "University of Pittsburgh Library System · Internet Archive · public domain",
+        "year": 1799,
+        "credit": "University of Pittsburgh Library System",
+        "license": "Public domain",
+        "fit": "contain"
+      }
+    },
+    "cold-oak-shelter-lee-county": {
+      "slug": "cold-oak-shelter-lee-county",
+      "historyId": "cold-oak-shelter-lee-county",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-cold-oak-late-archaic__ai-v1-1280.jpg",
+        "title": "AI illustration: Late Archaic people storing garden seed under a rock overhang in eastern Kentucky; reconstructed from archaeological evidence, not a view of Cold Oak. No known likeness exists.",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "crigler-mounds-adena-burial-mounds-in-boone-county": {
+      "slug": "crigler-mounds-adena-burial-mounds-in-boone-county",
+      "historyId": null,
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-adena__ai-v1-1280.jpg",
+        "title": "AI illustration: Adena people near a conical burial mound; reconstructed from archaeological evidence",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "crumps-sink-4-000-years-of-fire-on-the-big-barrens": {
+      "slug": "crumps-sink-4-000-years-of-fire-on-the-big-barrens",
+      "historyId": null,
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-crumps-sink-archaic-fire__ai-v1-1280.jpg",
+        "title": "AI illustration of Late Archaic people managing open woodland with fire in south-central Kentucky, reconstructed from archaeological evidence; not a view of Crumps Sink; no known likeness exists",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "denmark-and-gaines-denmark-the-saddlebreds-foundation": {
+      "slug": "denmark-and-gaines-denmark-the-saddlebreds-foundation",
+      "historyId": "gaines-denmark-lexington-fayette-1851",
+      "photo": {
+        "image_url": "/people/portraits/gaines-denmark__ai-portrait-v1-512.jpg",
+        "webp": "/people/portraits/gaines-denmark__ai-portrait-v1-512.webp",
+        "title": "AI illustration: imagined portrait of Gaines' Denmark, a black saddle-type stallion with two white hind socks, standing in profile in the manner of 1850s American horse painting; no known likeness exists.",
+        "alt": "AI illustration: imagined portrait of Gaines' Denmark, a black saddle-type stallion with two white hind socks, standing in profile in the manner of 1850s American horse painting; no known likeness exists.",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration",
+        "fit": "contain"
+      }
+    },
+    "fort-jefferson-clarks-fort-on-chickasaw-ground": {
+      "slug": "fort-jefferson-clarks-fort-on-chickasaw-ground",
+      "historyId": null,
+      "photo": {
+        "image_url": "/content/photos/stories/fort-jefferson-clarks-fort-on-chickasaw-ground.jpg",
+        "title": "Looking south over the river bottoms of Ballard County (photographed 2018)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wickliffe-Ft-Jefferson-Mississippi-River-south-ky.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Brian Stansberry · Wikimedia Commons · CC BY 4.0",
+        "year": 2018,
+        "credit": "Brian Stansberry",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/"
+      }
+    },
+    "franklin-a-simpson-county-seat-and-a-well-primed-overnight": {
+      "slug": "franklin-a-simpson-county-seat-and-a-well-primed-overnight",
+      "historyId": "franklin-simpson-county-seat-1819-1820",
+      "photo": {
+        "image_url": "/content/photos/stories/franklin-a-simpson-county-seat-and-a-well-primed-overnight.jpg",
+        "title": "The Simpson County courthouse in Franklin, Kentucky",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Simpson_County_Kentucky_courthouse_closeup.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Bedford at English Wikipedia · Wikimedia Commons · public domain",
+        "year": 2008,
+        "credit": "Bedford",
+        "license": "Public domain"
+      }
+    },
+    "gen-green-clay-the-surveyor-who-built-clermont": {
+      "slug": "gen-green-clay-the-surveyor-who-built-clermont",
+      "historyId": "green-clay-clermont-white-hall-madison-1780-1813",
+      "photo": {
+        "image_url": "/content/photos/stories/gen-green-clay-the-surveyor-who-built-clermont.jpg",
+        "title": "White Hall before its restoration, photographed for the Historic American Buildings Survey in 1968; Green Clay’s Clermont of 1799 was remodeled into this house in the 1860s",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Whitehall_near_Richmond.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Charles N. Bayless, Historic American Buildings Survey · Library of Congress · public domain",
+        "year": 1968,
+        "credit": "Charles N. Bayless, Historic American Buildings Survey",
+        "license": "Public domain"
+      }
+    },
+    "greensburg-takes-shape-on-the-green-river": {
+      "slug": "greensburg-takes-shape-on-the-green-river",
+      "historyId": "greensburg-green-river-green-1794",
+      "photo": {
+        "image_url": "/content/photos/stories/greensburg-takes-shape-on-the-green-river.jpg",
+        "title": "Old Courthouse, Greensburg, photographed for the Historic American Buildings Survey in 1934",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Theodore_Webb,_Photographer,_Jan._31,_1934_GENERAL_VIEW_(SOUTHWEST)_-_Old_Courthouse,_Main_Street,_Greensburg,_Green_County,_KY_HABS_KY,44-GREBU,1-3.tif",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Theodore Webb, HABS · Wikimedia Commons · public domain",
+        "year": 1934,
+        "credit": "Theodore Webb, Historic American Buildings Survey",
+        "license": "Public domain"
+      }
+    },
+    "greenville-a-hilltop-seat-on-william-campbells-land": {
+      "slug": "greenville-a-hilltop-seat-on-william-campbells-land",
+      "historyId": "greenville-courthouse-square-muhlenberg-1799",
+      "photo": {
+        "image_url": "/content/photos/stories/greenville-a-hilltop-seat-on-william-campbells-land.jpg",
+        "title": "The Muhlenberg County Courthouse (1907) on the square in Greenville (photographed 2013)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Muhlenberg_County_Courthouse.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Acdixon · Wikimedia Commons · CC0",
+        "year": 2013,
+        "credit": "Acdixon",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    "grey-eagle-and-wagner-at-the-oakland-course": {
+      "slug": "grey-eagle-and-wagner-at-the-oakland-course",
+      "historyId": "grey-eagle-wagner-oakland-course-louisville-1839",
+      "photo": {
+        "image_url": "/content/photos/stories/grey-eagle-and-wagner-at-the-oakland-course.jpg",
+        "title": "Oakland House and Race Course, Louisville, oil painting by Robert Brammer and Augustus A. Von Smith, c. 1840 (Speed Art Museum)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oakland_House_and_Race_Course_by_Robert_Brammer_and_Augustus_Von_Smith.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Robert Brammer and Augustus A. Von Smith, c. 1840 · Speed Art Museum via Wikimedia Commons · public domain",
+        "year": 1840,
+        "credit": "Robert Brammer and Augustus A. Von Smith · Speed Art Museum",
+        "license": "Public domain",
+        "artwork": "painting"
+      }
+    },
+    "guilfoil-village-15fa176-fayette-county": {
+      "slug": "guilfoil-village-15fa176-fayette-county",
+      "historyId": "guilfoil-village-15fa176-fayette-county",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-fort-ancient__ai-v2.6-1280.jpg",
+        "title": "AI illustration: Fort Ancient people in a village of houses around an open plaza; reconstructed from archaeological evidence",
+        "source_url": null,
+        "source_label": null,
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "year": null,
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat": {
+      "slug": "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat",
+      "historyId": "hardins-fort-hardinsburg-breckinridge-1780-1800",
+      "photo": {
+        "image_url": "/content/photos/stories/hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat.jpg",
+        "title": "The Breckinridge County courthouse in Hardinsburg, the county seat chosen in 1800; the present building replaced the log courthouse of 1801",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Breckinridge_County,_Kentucky_courthouse.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "W.marsh · Wikimedia Commons · CC BY-SA 3.0",
+        "credit": "W.marsh",
+        "license": "CC BY-SA 3.0"
+      }
+    },
+    "horse-series-longfellow-king-of-the-turf-at-nantura": {
+      "slug": "horse-series-longfellow-king-of-the-turf-at-nantura",
+      "historyId": "nantura-farm-woodford-1867-1893",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-longfellow-king-of-the-turf-at-nantura.jpg",
+        "title": "Longfellow, \"the property of John Harper of Kentucky,\" in a Currier & Ives lithograph by J. Cameron, 1871",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Longfellow_-_J._Cameron._LCCN92501101.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "J. Cameron · Currier & Ives, 1871 · Library of Congress via Wikimedia Commons · public domain",
+        "year": 1871,
+        "credit": "J. Cameron, Currier & Ives",
+        "license": "Public domain",
+        "artwork": "engraving"
+      }
+    },
+    "horse-series-mambrino-chief-the-trotter-who-came-to-ashland": {
+      "slug": "horse-series-mambrino-chief-the-trotter-who-came-to-ashland",
+      "historyId": "ashland-mambrino-chief-lexington-1854-1862",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-mambrino-chief-the-trotter-who-came-to-ashland.jpg",
+        "title": "Ashland, the Henry Clay estate in Lexington, photographed in 2007",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ashland_HC.JPG",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Analogue Kid at English Wikipedia · Wikimedia Commons · CC BY 2.5",
+        "year": 2007,
+        "credit": "Analogue Kid",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5/"
+      }
+    },
+    "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery": {
+      "slug": "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery",
+      "historyId": "runnymede-farm-paris-bourbon-1867-1920",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery.jpg",
+        "title": "Thoroughbred horses grazing on Bluegrass pasture in Kentucky, photographed in 2005",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kentucky_horse_farm.JPEG",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Peterfitzgerald · Wikimedia Commons · CC BY-SA 2.5",
+        "year": 2005,
+        "credit": "Peterfitzgerald",
+        "license": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5/"
+      }
+    },
+    "i-w-bernheim-from-peddler-to-i-w-harper": {
+      "slug": "i-w-bernheim-from-peddler-to-i-w-harper",
+      "historyId": "bernheim-bros-main-street-louisville-1888-1897",
+      "photo": {
+        "image_url": "/content/photos/stories/i-w-bernheim-from-peddler-to-i-w-harper.jpg",
+        "title": "Isaac W. Bernheim as a peddler in Pennsylvania, 1867, a plate in his The Story of the Bernheim Family (1910)",
+        "source_url": "https://archive.org/details/TheStoryOfTheBernheimFamily/page/n45/mode/1up",
+        "source_label": "Internet Archive",
+        "attribution": "Unknown photographer · The Story of the Bernheim Family (1910) · Internet Archive (University of Louisville) · public domain",
+        "year": 1867,
+        "credit": "Unknown photographer",
+        "license": "Public domain",
+        "fit": "contain"
+      }
+    },
+    "irvine-a-river-seat-named-for-an-estills-defeat-survivor": {
+      "slug": "irvine-a-river-seat-named-for-an-estills-defeat-survivor",
+      "historyId": "irvine-estill-1812-1849",
+      "photo": {
+        "image_url": "/content/photos/stories/irvine-a-river-seat-named-for-an-estills-defeat-survivor.jpg",
+        "title": "Downtown Irvine, the Estill County seat, in 2023",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Irvine,_Kentucky.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Quintin Soloviev · Wikimedia Commons · CC BY 4.0",
+        "year": 2023,
+        "credit": "Quintin Soloviev",
+        "license": "CC BY 4.0"
+      }
+    },
+    "isaac-hite-of-cave-spring": {
+      "slug": "isaac-hite-of-cave-spring",
+      "historyId": "isaac-hite-cave-spring-jefferson-1773-1794",
+      "photo": {
+        "image_url": "/content/photos/stories/isaac-hite-of-cave-spring.jpg",
+        "title": "The Hite-Foree Log House on Lucas Lane in Anchorage, a log house tied to the Hite family (photographed 2014)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hite-Foree_Log_House.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2014,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      }
+    },
+    "j-w-dant-runs-it-on-a-log-1836": {
+      "slug": "j-w-dant-runs-it-on-a-log-1836",
+      "historyId": "dant-station-marion-1836-1902",
+      "photo": {
+        "image_url": "/content/photos/stories/j-w-dant-runs-it-on-a-log-1836.jpg",
+        "title": "R. Monarch's Distillery at Owensboro, from an 1876 Daviess County atlas: a Kentucky distillery of the years when Dant built his own; stand-in, not the Dant Station plant",
+        "source_url": "https://commons.wikimedia.org/wiki/File:(View)_R._Monarch%27s_Distillery,_Owensboro,_Ky._Buckingham,_Artist._(IA_dr_view-r-monarchs-distillery-owensboro-ky-buckingham-artist-3389030).jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Leo McDonough & Co., 1876 · David Rumsey Map Collection via Wikimedia Commons · public domain",
+        "year": 1876,
+        "credit": "Leo McDonough & Co.",
+        "license": "Public domain",
+        "artwork": "engraving"
+      }
+    },
+    "john-breckinridge-of-cabells-dale": {
+      "slug": "john-breckinridge-of-cabells-dale",
+      "historyId": "cabells-dale-breckinridge-fayette-1793-1806",
+      "photo": {
+        "image_url": "/content/photos/stories/john-breckinridge-of-cabells-dale.jpg",
+        "title": "The Sedition Act of July 14, 1798, signed by John Adams, which the Kentucky Resolutions answered",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sedition_Act_(1798).png",
+        "source_label": "Wikimedia Commons",
+        "attribution": "United States Congress · U.S. National Archives via Wikimedia Commons · public domain",
+        "year": 1798,
+        "license": "Public domain",
+        "artwork": "document",
+        "fit": "contain"
+      }
+    },
+    "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town": {
+      "slug": "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
+      "historyId": "kenapacomaqua-wilkinson-raid-cass-indiana-1791",
+      "photo": {
+        "image_url": "/content/photos/stories/kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town.jpg",
+        "title": "The Eel River at Logansport, Indiana, in 2006. Kenapacomaqua stood near Logansport, about six miles upstream, which is why its History pin sits outside Kentucky.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eel_River.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Chris Light · Wikimedia Commons · CC BY-SA 4.0",
+        "year": 2006,
+        "credit": "Chris Light",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    "kentucky-stone-serpent-mound-15bd6-in-boyd-county": {
+      "slug": "kentucky-stone-serpent-mound-15bd6-in-boyd-county",
+      "historyId": null,
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-middle-woodland-effigy-ridge__ai-v1-1280.jpg",
+        "title": "AI illustration of Middle Woodland people building an effigy mound, reconstructed from archaeological evidence for the Ohio Valley; not a view of the Stone Serpent Mound; no known likeness exists",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "kincheloes-station-the-burnt-station-of-1782": {
+      "slug": "kincheloes-station-the-burnt-station-of-1782",
+      "historyId": "kincheloes-station-nelson-1782",
+      "photo": {
+        "image_url": "/content/photos/stories/kincheloes-station-the-burnt-station-of-1782.jpg",
+        "title": "Reconstructed Fort Boonesborough, Madison County—a stand-in for a Kentucky pioneer station of the 1780s; not Kincheloe's Station",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fort_Boonesborough_reproduction,_KY,_US_(03).jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Bubba73 · Wikimedia Commons · CC BY-SA 3.0",
+        "year": 2017,
+        "credit": "Bubba73",
+        "license": "CC BY-SA 3.0"
+      }
+    },
+    "lexington-blind-hero-of-woodburn": {
+      "slug": "lexington-blind-hero-of-woodburn",
+      "historyId": "lexington-horse-woodburn-woodford-1850-1875",
+      "photo": {
+        "image_url": "/content/photos/stories/lexington-blind-hero-of-woodburn--topic.jpg",
+        "title": "Lexington, photographed by James Mullen before 1875",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lexington_horse_Mullen.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "James Mullen · Wikimedia Commons · public domain",
+        "year": null,
+        "credit": "James Mullen",
+        "license": "Public domain"
       }
     },
     "lost-john-the-miner-under-the-boulder-in-mammoth-cave": {
@@ -2529,6 +2838,79 @@
         "license": "Public domain"
       }
     },
+    "low-dutch-station-and-the-low-dutch-tract": {
+      "slug": "low-dutch-station-and-the-low-dutch-tract",
+      "historyId": "low-dutch-station-jefferson-1780-1783",
+      "photo": {
+        "image_url": "/content/photos/stories/low-dutch-station-and-the-low-dutch-tract.jpg",
+        "title": "The state historical marker for Low Dutch Station in St. Matthews, Jefferson County",
+        "source_url": "https://commons.wikimedia.org/wiki/File:LOWDUTCHSTATIONMARKER.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "STONE8HENGE · Wikimedia Commons · public domain",
+        "credit": "STONE8HENGE",
+        "license": "Public domain"
+      }
+    },
+    "madisonville-a-courthouse-town-on-mcgary-and-silkwood-land": {
+      "slug": "madisonville-a-courthouse-town-on-mcgary-and-silkwood-land",
+      "historyId": "madisonville-courthouse-hopkins-1807",
+      "photo": {
+        "image_url": "/content/photos/stories/madisonville-a-courthouse-town-on-mcgary-and-silkwood-land.jpg",
+        "title": "The Hopkins County Courthouse in Madisonville, with the Confederate monument on the courthouse lawn (photographed 2017)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hopkins_County_Courthouse_statue_jeh.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Jim.henderson · Wikimedia Commons · CC0",
+        "year": 2017,
+        "credit": "Jim.henderson",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    "major-david-leitch-and-leitchs-station-on-the-licking": {
+      "slug": "major-david-leitch-and-leitchs-station-on-the-licking",
+      "historyId": "leitchs-station-campbell-1789-1794",
+      "photo": {
+        "image_url": "/content/photos/stories/major-david-leitch-and-leitchs-station-on-the-licking.jpg",
+        "title": "View of the Mouth of Licking River, between Newport and Covington, an 1865 engraving by John Barber and Henry Howe. Leitch's Station stood about six miles up the Licking from this mouth.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_the_Mouth_of_Licking_River,_between_Newport_and_Covington.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "John Barber and Henry Howe, 1865 · Wikimedia Commons · public domain",
+        "year": 1865,
+        "credit": "John Barber and Henry Howe",
+        "license": "Public domain",
+        "artwork": "engraving"
+      }
+    },
+    "matthew-lyon-the-jailed-congressman-who-built-eddyville": {
+      "slug": "matthew-lyon-the-jailed-congressman-who-built-eddyville",
+      "historyId": "matthew-lyon-old-eddyville-lyon-1799-1833",
+      "photo": {
+        "image_url": "/content/photos/stories/matthew-lyon-the-jailed-congressman-who-built-eddyville.jpg",
+        "title": "\"Congressional Pugilists,\" a 1798 cartoon of Roger Griswold's cane attack on Matthew Lyon, who fights back with fire tongs, in Congress Hall, Philadelphia",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Congressional_pugilists_LCCN2008661719.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Unknown artist, 1798 · Library of Congress via Wikimedia Commons · public domain",
+        "year": 1798,
+        "credit": "Unknown artist",
+        "license": "Public domain",
+        "artwork": "engraving"
+      }
+    },
+    "middlesboro-a-town-built-inside-a-meteor-crater": {
+      "slug": "middlesboro-a-town-built-inside-a-meteor-crater",
+      "historyId": "middlesboro-crater-basin-bell-1889",
+      "photo": {
+        "image_url": "/content/photos/stories/middlesboro-a-town-built-inside-a-meteor-crater.jpg",
+        "title": "Middlesboro in its crater basin, seen from the Pinnacle Overlook in Cumberland Gap National Historical Park (photographed 2025)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cumberland_Gap_Pinnacles_Overlook_2025b.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Antony-22 · Wikimedia Commons · CC BY-SA 4.0",
+        "year": 2025,
+        "credit": "Antony-22",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
     "mount-washington-grows-from-the-crossroads": {
       "slug": "mount-washington-grows-from-the-crossroads",
       "historyId": "mount-washington-crossroads-bullitt-1833",
@@ -2539,6 +2921,106 @@
         "source_label": "Wikimedia Commons",
         "attribution": "Nyttend · Wikimedia Commons · public domain",
         "year": null,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      }
+    },
+    "peter-cartwright-the-backwoods-preacher-from-logan-county": {
+      "slug": "peter-cartwright-the-backwoods-preacher-from-logan-county",
+      "historyId": "peter-cartwright-boyhood-home-logan-1793-1802",
+      "photo": {
+        "image_url": "/content/photos/stories/peter-cartwright-the-backwoods-preacher-from-logan-county.jpg",
+        "title": "Title page of the Autobiography of Peter Cartwright, the Backwoods Preacher (New York: Carlton & Porter, 1857 printing; first published 1856)",
+        "source_url": "https://archive.org/details/autobiographyofp00incart/page/n6/mode/1up",
+        "source_label": "Internet Archive",
+        "attribution": "Carlton & Porter, 1857 · Internet Archive (Lincoln Financial Foundation Collection) · public domain",
+        "year": 1857,
+        "credit": "Carlton & Porter, 1857",
+        "license": "Public domain",
+        "fit": "contain"
+      }
+    },
+    "peter-village-enclosure-15fa166": {
+      "slug": "peter-village-enclosure-15fa166",
+      "historyId": "peter-village-enclosure-15fa166-fayette-county",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-adena__ai-v1-1280.jpg",
+        "title": "AI illustration: Early Woodland (Adena) people near a conical burial mound; reconstructed from archaeological evidence",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley": {
+      "slug": "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley",
+      "historyId": "pickawillany-raid-piqua-miami-ohio-1752",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/pickawillany-trading-town__ai-v1-1280.jpg",
+        "title": "AI illustration of Pickawillany and its palisaded English trading post on the Great Miami River near Piqua, Ohio, around 1751; not a view of the town itself, and its History pin sits outside Kentucky; no known likeness exists",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "pontiacs-war-and-the-proclamation-line-of-1763": {
+      "slug": "pontiacs-war-and-the-proclamation-line-of-1763",
+      "historyId": null,
+      "photo": {
+        "image_url": "/content/photos/stories/pontiacs-war-and-the-proclamation-line-of-1763.jpg",
+        "title": "Thomas Kitchin's 1763 map of the British Dominions in North America, showing the governments settled by the Proclamation of October 7, 1763",
+        "source_url": "https://commons.wikimedia.org/wiki/File:A_new_map_of_the_British_Dominions_in_North_America;_with_the_limits_of_the_governments_annexed_thereto_by_the_late_Treaty_of_Peace,_and_settled_by_Proclamation,_October_7th_1763._LOC_75696331.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Thomas Kitchin, 1763 · Library of Congress via Wikimedia Commons · public domain",
+        "year": 1763,
+        "credit": "Thomas Kitchin · Library of Congress",
+        "license": "Public domain",
+        "artwork": "map"
+      }
+    },
+    "princeton-grows-from-the-big-spring-at-eddy-grove": {
+      "slug": "princeton-grows-from-the-big-spring-at-eddy-grove",
+      "historyId": "princeton-big-spring-caldwell-1797-1820",
+      "photo": {
+        "image_url": "/content/photos/stories/princeton-grows-from-the-big-spring-at-eddy-grove.jpg",
+        "title": "Big Spring in Princeton, where William Prince settled at Eddy Grove (photographed 2010)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Big_Spring_%28Princeton,_Kentucky%29_on_the_Trail_of_Tears_National_Historic_Trail_%282010%29_%28d4f42eea-3fe6-43b1-9b9e-c64510d0253f%29.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "National Park Service · Wikimedia Commons · public domain",
+        "year": 2010,
+        "credit": "National Park Service",
+        "license": "Public domain"
+      }
+    },
+    "robbins-mounds-boone-county": {
+      "slug": "robbins-mounds-boone-county",
+      "historyId": "robbins-mounds",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-adena__ai-v1-1280.jpg",
+        "title": "AI illustration: Adena people near a conical burial mound; reconstructed from archaeological evidence",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "rosenberger-15jf18-late-archaic-camps-in-jefferson-county": {
+      "slug": "rosenberger-15jf18-late-archaic-camps-in-jefferson-county",
+      "historyId": null,
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-cold-oak-late-archaic__ai-v1-1280.jpg",
+        "title": "AI illustration: Late Archaic people in Kentucky storing seed and nuts, reconstructed from archaeological evidence for an eastern Kentucky rockshelter; not a view of Rosenberger. No known likeness exists.",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "smithland-zachariah-coxs-town-on-the-cumberland": {
+      "slug": "smithland-zachariah-coxs-town-on-the-cumberland",
+      "historyId": "smithland-founding-livingston-1797-1805",
+      "photo": {
+        "image_url": "/content/photos/stories/smithland-zachariah-coxs-town-on-the-cumberland.jpg",
+        "title": "The Gower House, an early inn on the Smithland riverfront (photographed 2013)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gower_House_in_Smithland.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2013,
         "credit": "Nyttend",
         "license": "Public domain"
       }
@@ -2558,55 +3040,65 @@
         "artwork": "painting"
       }
     },
-    "zanes-trace-ends-at-maysville": {
-      "slug": "zanes-trace-ends-at-maysville",
-      "historyId": "zanes-trace-maysville-mason-1796-1797",
+    "the-catawba-and-the-northern-war-parties": {
+      "slug": "the-catawba-and-the-northern-war-parties",
+      "historyId": null,
       "photo": {
-        "image_url": "/content/photos/stories/zanes-trace-ends-at-maysville.jpg",
-        "title": "Map of Zane’s Trace from Wheeling to the Ohio River opposite Maysville",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Zane%27s_Trace.png",
+        "image_url": "/content/photos/stories/figures/culture-catawba__ai-v1-1280.jpg",
+        "title": "AI illustration: Catawba people on a path in the Carolina Piedmont, mid-1700s; imagined scene, no known likeness exists",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "the-choctaw-academy-at-blue-spring-scott-county": {
+      "slug": "the-choctaw-academy-at-blue-spring-scott-county",
+      "historyId": "choctaw-academy-blue-spring-scott-1825-1848",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/choctaw-academy-schoolroom__ai-v1-1280.jpg",
+        "title": "AI illustration of an 1830s Choctaw Academy schoolroom, reconstructed from written descriptions; not a view of the school itself; no known likeness exists",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "the-new-madrid-earthquakes-in-kentucky-1811-12": {
+      "slug": "the-new-madrid-earthquakes-in-kentucky-1811-12",
+      "historyId": "new-madrid-earthquake-fulton-1811-1812",
+      "photo": {
+        "image_url": "/content/photos/stories/the-new-madrid-earthquakes-in-kentucky-1811-12.jpg",
+        "title": "\"The Great Earthquake at New Madrid,\" engraving from Henry Howe's Historical Collections of the Great West (1851)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:The_Great_Earthquake_at_New_Madrid_(15_September_1811)_-_DPLA_-_c35a9703865889133609929fa82173dd.jpg",
         "source_label": "Wikimedia Commons",
-        "attribution": "Clement Martzloff · Wikimedia Commons · public domain",
-        "year": null,
-        "credit": "Clement Martzloff",
+        "attribution": "Henry Howe, 1851 · Missouri Historical Society via Wikimedia Commons · public domain (no known copyright)",
+        "year": 1851,
+        "credit": "Henry Howe · Missouri Historical Society",
         "license": "Public domain",
-        "artwork": "map"
+        "fit": "contain",
+        "artwork": "engraving"
       }
     },
-    "capt-billy-bush-and-the-bush-settlement": {
-      "slug": "capt-billy-bush-and-the-bush-settlement",
-      "historyId": "bush-settlement-lower-howards-creek-clark-1783",
+    "the-treaty-of-lancaster-1744-how-virginia-claimed-kentucky": {
+      "slug": "the-treaty-of-lancaster-1744-how-virginia-claimed-kentucky",
+      "historyId": null,
       "photo": {
-        "image_url": "/content/photos/stories/capt-billy-bush-and-the-bush-settlement.jpg",
-        "title": "Old Providence Church, Clark County",
-        "source_url": "https://commons.wikimedia.org/wiki/File:OldKyChurch.jpg",
+        "image_url": "/content/photos/stories/the-treaty-of-lancaster-1744-how-virginia-claimed-kentucky.jpg",
+        "title": "Title page of A Treaty, Held at the Town of Lancaster, in Pennsylvania … in June, 1744, printed and sold by B. Franklin, Philadelphia, 1744",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Printed_Copy_of_the_Indian_Treaty_Between_the_Provinces_of_Maryland_and_Virginia_and_the_Six_Nations_Held_at_Lancaster,_Pennsylvania_-_DPLA_-_b321ef860b5852c3933346bca3e31042_%28page_1%29.jpg",
         "source_label": "Wikimedia Commons",
-        "attribution": "GRChistory · Wikimedia Commons · CC BY-SA 4.0",
-        "year": null,
-        "credit": "GRChistory",
-        "license": "CC BY-SA 4.0"
+        "attribution": "B. Franklin, printer · U.S. National Archives via DPLA · public domain",
+        "year": 1744,
+        "credit": "B. Franklin, printer",
+        "license": "Public domain",
+        "fit": "contain"
       }
     },
-    "greensburg-takes-shape-on-the-green-river": {
-      "slug": "greensburg-takes-shape-on-the-green-river",
-      "historyId": "greensburg-green-river-green-1794",
+    "the-westo-erie-refugees-who-carried-the-beaver-wars-south": {
+      "slug": "the-westo-erie-refugees-who-carried-the-beaver-wars-south",
+      "historyId": null,
       "photo": {
-        "image_url": "/content/photos/stories/greensburg-takes-shape-on-the-green-river.jpg",
-        "title": "Old Courthouse, Greensburg, photographed for the Historic American Buildings Survey in 1934",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Theodore_Webb,_Photographer,_Jan._31,_1934_GENERAL_VIEW_(SOUTHWEST)_-_Old_Courthouse,_Main_Street,_Greensburg,_Green_County,_KY_HABS_KY,44-GREBU,1-3.tif",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Theodore Webb, HABS · Wikimedia Commons · public domain",
-        "year": 1934,
-        "credit": "Theodore Webb, Historic American Buildings Survey",
-        "license": "Public domain"
-      }
-    },
-    "guilfoil-village-15fa176-fayette-county": {
-      "slug": "guilfoil-village-15fa176-fayette-county",
-      "historyId": "guilfoil-village-15fa176-fayette-county",
-      "photo": {
-        "image_url": "/content/photos/stories/figures/culture-fort-ancient__ai-v2.6-1280.jpg",
-        "title": "AI illustration: Fort Ancient people in a village of houses around an open plaza; reconstructed from archaeological evidence",
+        "image_url": "/content/photos/stories/figures/culture-westo__ai-v1-1280.jpg",
+        "title": "AI illustration: Westo people at a palisaded town on the Savannah River in the 1670s; reconstructed from historical accounts",
         "source_url": null,
         "source_label": null,
         "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
@@ -2615,17 +3107,59 @@
         "license": "Original AI illustration"
       }
     },
-    "lexington-blind-hero-of-woodburn": {
-      "slug": "lexington-blind-hero-of-woodburn",
-      "historyId": "lexington-horse-woodburn-woodford-1850-1875",
+    "the-woman-from-short-cave": {
+      "slug": "the-woman-from-short-cave",
+      "historyId": null,
       "photo": {
-        "image_url": "/content/photos/stories/lexington-blind-hero-of-woodburn--topic.jpg",
-        "title": "Lexington, photographed by James Mullen before 1875",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lexington_horse_Mullen.jpg",
+        "image_url": "/people/portraits/woman-from-short-cave__ai-portrait-v1-512.jpg",
+        "webp": "/people/portraits/woman-from-short-cave__ai-portrait-v1-512.webp",
+        "title": "AI illustration: imagined portrait of the Woman from Short Cave, an older Native woman of the prehistoric Eastern Woodlands, in deerskin and woven cloth, with a feather in her hair and bead and pendant necklaces; no known likeness exists.",
+        "alt": "AI illustration: imagined portrait of the Woman from Short Cave, an older Native woman of the prehistoric Eastern Woodlands, in deerskin and woven cloth, with a feather in her hair and bead and pendant necklaces; no known likeness exists.",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration",
+        "fit": "contain"
+      }
+    },
+    "thomas-metcalfe-old-stone-hammer-and-forest-retreat": {
+      "slug": "thomas-metcalfe-old-stone-hammer-and-forest-retreat",
+      "historyId": "forest-retreat-thomas-metcalfe-nicholas-1820-1849",
+      "photo": {
+        "image_url": "/content/photos/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat.jpg",
+        "title": "Forest Retreat, the Nicholas County home Thomas Metcalfe built in 1820, photographed in 2012",
+        "source_url": "https://commons.wikimedia.org/wiki/File:FOREST_RETREAT_FARM_AND_TAVERN.jpg",
         "source_label": "Wikimedia Commons",
-        "attribution": "James Mullen · Wikimedia Commons · public domain",
-        "year": null,
-        "credit": "James Mullen",
+        "attribution": "Jerrye & Roy Klotz MD · Wikimedia Commons · CC BY-SA 3.0",
+        "year": 2012,
+        "credit": "Jerrye & Roy Klotz MD",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    },
+    "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed": {
+      "slug": "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed",
+      "historyId": "fort-finney-hamilton-ohio-1785-1786",
+      "photo": {
+        "image_url": "/content/photos/stories/treaty-of-fort-finney-1786-the-shawnee-peace-that-failed.jpg",
+        "title": "Flannery Island at the mouth of the Great Miami River on the Ohio, seen in 2013 from the Carroll Cropper Bridge. Fort Finney stood near this confluence in 1785 and 1786.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flannery_Island_at_Ohio-Miami_confluence.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2013,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      }
+    },
+    "vanceburg-salt-lick-creek-and-the-ohio-river-seat": {
+      "slug": "vanceburg-salt-lick-creek-and-the-ohio-river-seat",
+      "historyId": "vanceburg-lewis-county-seat-1797-1937",
+      "photo": {
+        "image_url": "/content/photos/stories/vanceburg-salt-lick-creek-and-the-ohio-river-seat.jpg",
+        "title": "Second Street looking from Market Street in downtown Vanceburg, Lewis County, in 2016",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Second_from_Market_in_Vanceburg.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2016,
+        "credit": "Nyttend",
         "license": "Public domain"
       }
     },
@@ -2657,278 +3191,24 @@
         "license": "Original AI illustration"
       }
     },
-    "col-james-smith-captive-scout-and-cane-ridge-elder": {
-      "slug": "col-james-smith-captive-scout-and-cane-ridge-elder",
-      "historyId": "col-james-smith-cane-ridge-bourbon-1788-1812",
-      "photo": {
-        "image_url": "/content/photos/stories/col-james-smith-captive-scout-and-cane-ridge-elder.jpg",
-        "title": "Title page of Smith’s 1799 Lexington narrative, from the University of Pittsburgh copy catalogued as the first edition",
-        "source_url": "https://archive.org/details/accountofremarka00smit",
-        "source_label": "Internet Archive",
-        "attribution": "University of Pittsburgh Library System · Internet Archive · public domain",
-        "year": 1799,
-        "credit": "University of Pittsburgh Library System",
-        "license": "Public domain"
-      }
-    },
-    "middlesboro-a-town-built-inside-a-meteor-crater": {
-      "slug": "middlesboro-a-town-built-inside-a-meteor-crater",
-      "historyId": "middlesboro-crater-basin-bell-1889",
-      "photo": {
-        "image_url": "/content/photos/stories/middlesboro-a-town-built-inside-a-meteor-crater.jpg",
-        "title": "Middlesboro in its crater basin, seen from the Pinnacle Overlook in Cumberland Gap National Historical Park (photographed 2025)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Cumberland_Gap_Pinnacles_Overlook_2025b.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Antony-22 · Wikimedia Commons · CC BY-SA 4.0",
-        "year": 2025,
-        "credit": "Antony-22",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
-    },
-    "princeton-grows-from-the-big-spring-at-eddy-grove": {
-      "slug": "princeton-grows-from-the-big-spring-at-eddy-grove",
-      "historyId": "princeton-big-spring-caldwell-1797-1820",
-      "photo": {
-        "image_url": "/content/photos/stories/princeton-grows-from-the-big-spring-at-eddy-grove.jpg",
-        "title": "Big Spring in Princeton, where William Prince settled at Eddy Grove (photographed 2010)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Big_Spring_%28Princeton,_Kentucky%29_on_the_Trail_of_Tears_National_Historic_Trail_%282010%29_%28d4f42eea-3fe6-43b1-9b9e-c64510d0253f%29.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "National Park Service · Wikimedia Commons · public domain",
-        "year": 2010,
-        "credit": "National Park Service",
-        "license": "Public domain"
-      }
-    },
-    "the-westo-erie-refugees-who-carried-the-beaver-wars-south": {
-      "slug": "the-westo-erie-refugees-who-carried-the-beaver-wars-south",
+    "william-wells-the-beargrass-boy-who-became-blacksnake": {
+      "slug": "william-wells-the-beargrass-boy-who-became-blacksnake",
       "historyId": null,
       "photo": {
-        "image_url": "/content/photos/stories/figures/culture-westo__ai-v1-1280.jpg",
-        "title": "AI illustration: Westo people at a palisaded town on the Savannah River in the 1670s; reconstructed from historical accounts",
-        "source_url": null,
-        "source_label": null,
-        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "year": null,
-        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "license": "Original AI illustration"
-      }
-    },
-    "gen-green-clay-the-surveyor-who-built-clermont": {
-      "slug": "gen-green-clay-the-surveyor-who-built-clermont",
-      "historyId": "green-clay-clermont-white-hall-madison-1780-1813",
-      "photo": {
-        "image_url": "/content/photos/stories/gen-green-clay-the-surveyor-who-built-clermont.jpg",
-        "title": "White Hall before its restoration, photographed for the Historic American Buildings Survey in 1968; Green Clay’s Clermont of 1799 was remodeled into this house in the 1860s",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Whitehall_near_Richmond.jpg",
+        "image_url": "/content/photos/stories/william-wells-the-beargrass-boy-who-became-blacksnake.jpg",
+        "title": "Attack of Indians at Fort Dearborn, 1812, an engraving of about 1874 showing the fight in which William Wells was killed",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Attack_of_Indians_at_Fort_Dearborn,_1812.jpg",
         "source_label": "Wikimedia Commons",
-        "attribution": "Charles N. Bayless, Historic American Buildings Survey · Library of Congress · public domain",
-        "year": 1968,
-        "credit": "Charles N. Bayless, Historic American Buildings Survey",
-        "license": "Public domain"
-      }
-    },
-    "barbourville-the-knox-county-seat-on-the-cumberland": {
-      "slug": "barbourville-the-knox-county-seat-on-the-cumberland",
-      "historyId": "barbourville-court-square-knox-1799-1800",
-      "photo": {
-        "image_url": "/content/photos/stories/barbourville-the-knox-county-seat-on-the-cumberland.jpg",
-        "title": "The Knox County Courthouse on Barbourville’s court square, the public square James Barbour gave the county (photographed 2007)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Knox_County_Kentucky_Courthouse.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "W.marsh · Wikimedia Commons · CC BY-SA 3.0",
-        "year": 2007,
-        "credit": "W.marsh",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
-      }
-    },
-    "aristides-winner-of-the-first-kentucky-derby": {
-      "slug": "aristides-winner-of-the-first-kentucky-derby",
-      "historyId": "aristides-first-kentucky-derby-churchill-downs-1875",
-      "photo": {
-        "image_url": "/content/photos/stories/aristides-winner-of-the-first-kentucky-derby.jpg",
-        "title": "Churchill Downs in 1901, the Louisville track where Aristides won the first Kentucky Derby in 1875; the twin-spired grandstand dates from 1895",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Churchill_Downs_1901.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Unknown photographer · Wikimedia Commons · public domain",
-        "year": 1901,
-        "credit": "Unknown photographer",
-        "license": "Public domain"
-      }
-    },
-    "cold-oak-shelter-lee-county": {
-      "slug": "cold-oak-shelter-lee-county",
-      "historyId": "cold-oak-shelter-lee-county",
-      "photo": {
-        "image_url": "/content/photos/stories/figures/culture-cold-oak-late-archaic__ai-v1-1280.jpg",
-        "title": "AI illustration: Late Archaic people storing garden seed under a rock overhang in eastern Kentucky; reconstructed from archaeological evidence, not a view of Cold Oak. No known likeness exists.",
-        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "license": "Original AI illustration"
-      }
-    },
-    "the-catawba-and-the-northern-war-parties": {
-      "slug": "the-catawba-and-the-northern-war-parties",
-      "historyId": null,
-      "photo": {
-        "image_url": "/content/photos/stories/figures/culture-catawba__ai-v1-1280.jpg",
-        "title": "AI illustration: Catawba people on a path in the Carolina Piedmont, mid-1700s; imagined scene, no known likeness exists",
-        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "license": "Original AI illustration"
-      }
-    },
-    "fort-jefferson-clarks-fort-on-chickasaw-ground": {
-      "slug": "fort-jefferson-clarks-fort-on-chickasaw-ground",
-      "historyId": null,
-      "photo": {
-        "image_url": "/content/photos/stories/fort-jefferson-clarks-fort-on-chickasaw-ground.jpg",
-        "title": "Looking south over the river bottoms of Ballard County (photographed 2018)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Wickliffe-Ft-Jefferson-Mississippi-River-south-ky.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Brian Stansberry · Wikimedia Commons · CC BY 4.0",
-        "year": 2018,
-        "credit": "Brian Stansberry",
-        "license": "CC BY 4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0/"
-      }
-    },
-    "i-w-bernheim-from-peddler-to-i-w-harper": {
-      "slug": "i-w-bernheim-from-peddler-to-i-w-harper",
-      "historyId": "bernheim-bros-main-street-louisville-1888-1897",
-      "photo": {
-        "image_url": "/content/photos/stories/i-w-bernheim-from-peddler-to-i-w-harper.jpg",
-        "title": "Isaac W. Bernheim as a peddler in Pennsylvania, 1867, a plate in his The Story of the Bernheim Family (1910)",
-        "source_url": "https://archive.org/details/TheStoryOfTheBernheimFamily/page/n45/mode/1up",
-        "source_label": "Internet Archive",
-        "attribution": "Unknown photographer · The Story of the Bernheim Family (1910) · Internet Archive (University of Louisville) · public domain",
-        "year": 1867,
-        "credit": "Unknown photographer",
+        "attribution": "Unknown engraver, c. 1874 · Wikimedia Commons · public domain",
+        "year": 1874,
+        "credit": "Unknown engraver",
         "license": "Public domain",
-        "fit": "contain"
+        "artwork": "engraving"
       }
     },
-    "madisonville-a-courthouse-town-on-mcgary-and-silkwood-land": {
-      "slug": "madisonville-a-courthouse-town-on-mcgary-and-silkwood-land",
-      "historyId": "madisonville-courthouse-hopkins-1807",
-      "photo": {
-        "image_url": "/content/photos/stories/madisonville-a-courthouse-town-on-mcgary-and-silkwood-land.jpg",
-        "title": "The Hopkins County Courthouse in Madisonville, with the Confederate monument on the courthouse lawn (photographed 2017)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Hopkins_County_Courthouse_statue_jeh.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Jim.henderson · Wikimedia Commons · CC0",
-        "year": 2017,
-        "credit": "Jim.henderson",
-        "license": "CC0 1.0",
-        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
-    },
-    "peter-cartwright-the-backwoods-preacher-from-logan-county": {
-      "slug": "peter-cartwright-the-backwoods-preacher-from-logan-county",
-      "historyId": "peter-cartwright-boyhood-home-logan-1793-1802",
-      "photo": {
-        "image_url": "/content/photos/stories/peter-cartwright-the-backwoods-preacher-from-logan-county.jpg",
-        "title": "Title page of the Autobiography of Peter Cartwright, the Backwoods Preacher (New York: Carlton & Porter, 1857 printing; first published 1856)",
-        "source_url": "https://archive.org/details/autobiographyofp00incart/page/n6/mode/1up",
-        "source_label": "Internet Archive",
-        "attribution": "Carlton & Porter, 1857 · Internet Archive (Lincoln Financial Foundation Collection) · public domain",
-        "year": 1857,
-        "credit": "Carlton & Porter, 1857",
-        "license": "Public domain",
-        "fit": "contain"
-      }
-    },
-    "the-treaty-of-lancaster-1744-how-virginia-claimed-kentucky": {
-      "slug": "the-treaty-of-lancaster-1744-how-virginia-claimed-kentucky",
-      "historyId": null,
-      "photo": {
-        "image_url": "/content/photos/stories/the-treaty-of-lancaster-1744-how-virginia-claimed-kentucky.jpg",
-        "title": "Title page of A Treaty, Held at the Town of Lancaster, in Pennsylvania … in June, 1744, printed and sold by B. Franklin, Philadelphia, 1744",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Printed_Copy_of_the_Indian_Treaty_Between_the_Provinces_of_Maryland_and_Virginia_and_the_Six_Nations_Held_at_Lancaster,_Pennsylvania_-_DPLA_-_b321ef860b5852c3933346bca3e31042_%28page_1%29.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "B. Franklin, printer · U.S. National Archives via DPLA · public domain",
-        "year": 1744,
-        "credit": "B. Franklin, printer",
-        "license": "Public domain",
-        "fit": "contain"
-      }
-    },
-    "black-hoof-the-shawnee-warrior-who-chose-peace": {
-      "slug": "black-hoof-the-shawnee-warrior-who-chose-peace",
-      "historyId": null,
-      "photo": {
-        "image_url": "/content/photos/stories/black-hoof-the-shawnee-warrior-who-chose-peace.jpg",
-        "title": "Memorial to Black Hoof (Catahecassa) at Chief Blackhoof Memorial Park in Saint Johns, Ohio, where he died in 1831 (photographed 2021)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Black_Hoof_headstone.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Kevin1776 · Wikimedia Commons · CC BY-SA 4.0",
-        "year": 2021,
-        "credit": "Kevin1776",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "fit": "contain"
-      }
-    },
-    "denmark-and-gaines-denmark-the-saddlebreds-foundation": {
-      "slug": "denmark-and-gaines-denmark-the-saddlebreds-foundation",
-      "historyId": "gaines-denmark-lexington-fayette-1851",
-      "photo": {
-        "image_url": "/people/portraits/gaines-denmark__ai-portrait-v1-512.jpg",
-        "webp": "/people/portraits/gaines-denmark__ai-portrait-v1-512.webp",
-        "title": "AI illustration: imagined portrait of Gaines' Denmark, a black saddle-type stallion with two white hind socks, standing in profile in the manner of 1850s American horse painting; no known likeness exists.",
-        "alt": "AI illustration: imagined portrait of Gaines' Denmark, a black saddle-type stallion with two white hind socks, standing in profile in the manner of 1850s American horse painting; no known likeness exists.",
-        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "license": "Original AI illustration",
-        "fit": "contain"
-      }
-    },
-    "greenville-a-hilltop-seat-on-william-campbells-land": {
-      "slug": "greenville-a-hilltop-seat-on-william-campbells-land",
-      "historyId": "greenville-courthouse-square-muhlenberg-1799",
-      "photo": {
-        "image_url": "/content/photos/stories/greenville-a-hilltop-seat-on-william-campbells-land.jpg",
-        "title": "The Muhlenberg County Courthouse (1907) on the square in Greenville (photographed 2013)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Muhlenberg_County_Courthouse.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Acdixon · Wikimedia Commons · CC0",
-        "year": 2013,
-        "credit": "Acdixon",
-        "license": "CC0 1.0",
-        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
-      }
-    },
-    "john-breckinridge-of-cabells-dale": {
-      "slug": "john-breckinridge-of-cabells-dale",
-      "historyId": "cabells-dale-breckinridge-fayette-1793-1806",
-      "photo": {
-        "image_url": "/content/photos/stories/john-breckinridge-of-cabells-dale.jpg",
-        "title": "The Sedition Act of July 14, 1798, signed by John Adams, which the Kentucky Resolutions answered",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Sedition_Act_(1798).png",
-        "source_label": "Wikimedia Commons",
-        "attribution": "United States Congress · U.S. National Archives via Wikimedia Commons · public domain",
-        "year": 1798,
-        "license": "Public domain",
-        "artwork": "document",
-        "fit": "contain"
-      }
-    },
-    "the-woman-from-short-cave": {
-      "slug": "the-woman-from-short-cave",
-      "historyId": null,
-      "photo": {
-        "image_url": "/people/portraits/woman-from-short-cave__ai-portrait-v1-512.jpg",
-        "webp": "/people/portraits/woman-from-short-cave__ai-portrait-v1-512.webp",
-        "title": "AI illustration: imagined portrait of the Woman from Short Cave, an older Native woman of the prehistoric Eastern Woodlands, in deerskin and woven cloth, with a feather in her hair and bead and pendant necklaces; no known likeness exists.",
-        "alt": "AI illustration: imagined portrait of the Woman from Short Cave, an older Native woman of the prehistoric Eastern Woodlands, in deerskin and woven cloth, with a feather in her hair and bead and pendant necklaces; no known likeness exists.",
-        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "license": "Original AI illustration",
-        "fit": "contain"
-      }
-    },
-    "crigler-mounds-adena-burial-mounds-in-boone-county": {
-      "slug": "crigler-mounds-adena-burial-mounds-in-boone-county",
-      "historyId": null,
+    "wright-mounds-montgomery-county": {
+      "slug": "wright-mounds-montgomery-county",
+      "historyId": "wright-mounds-15mm6-8-montgomery-county-adena",
       "photo": {
         "image_url": "/content/photos/stories/figures/culture-adena__ai-v1-1280.jpg",
         "title": "AI illustration: Adena people near a conical burial mound; reconstructed from archaeological evidence",
@@ -2936,199 +3216,19 @@
         "license": "Original AI illustration"
       }
     },
-    "grey-eagle-and-wagner-at-the-oakland-course": {
-      "slug": "grey-eagle-and-wagner-at-the-oakland-course",
-      "historyId": "grey-eagle-wagner-oakland-course-louisville-1839",
+    "zanes-trace-ends-at-maysville": {
+      "slug": "zanes-trace-ends-at-maysville",
+      "historyId": "zanes-trace-maysville-mason-1796-1797",
       "photo": {
-        "image_url": "/content/photos/stories/grey-eagle-and-wagner-at-the-oakland-course.jpg",
-        "title": "Oakland House and Race Course, Louisville, oil painting by Robert Brammer and Augustus A. Von Smith, c. 1840 (Speed Art Museum)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Oakland_House_and_Race_Course_by_Robert_Brammer_and_Augustus_Von_Smith.jpg",
+        "image_url": "/content/photos/stories/zanes-trace-ends-at-maysville.jpg",
+        "title": "Map of Zane’s Trace from Wheeling to the Ohio River opposite Maysville",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zane%27s_Trace.png",
         "source_label": "Wikimedia Commons",
-        "attribution": "Robert Brammer and Augustus A. Von Smith, c. 1840 · Speed Art Museum via Wikimedia Commons · public domain",
-        "year": 1840,
-        "credit": "Robert Brammer and Augustus A. Von Smith · Speed Art Museum",
+        "attribution": "Clement Martzloff · Wikimedia Commons · public domain",
+        "year": null,
+        "credit": "Clement Martzloff",
         "license": "Public domain",
-        "artwork": "painting"
-      }
-    },
-    "isaac-hite-of-cave-spring": {
-      "slug": "isaac-hite-of-cave-spring",
-      "historyId": "isaac-hite-cave-spring-jefferson-1773-1794",
-      "photo": {
-        "image_url": "/content/photos/stories/isaac-hite-of-cave-spring.jpg",
-        "title": "The Hite-Foree Log House on Lucas Lane in Anchorage, a log house tied to the Hite family (photographed 2014)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Hite-Foree_Log_House.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Nyttend · Wikimedia Commons · public domain",
-        "year": 2014,
-        "credit": "Nyttend",
-        "license": "Public domain"
-      }
-    },
-    "smithland-zachariah-coxs-town-on-the-cumberland": {
-      "slug": "smithland-zachariah-coxs-town-on-the-cumberland",
-      "historyId": "smithland-founding-livingston-1797-1805",
-      "photo": {
-        "image_url": "/content/photos/stories/smithland-zachariah-coxs-town-on-the-cumberland.jpg",
-        "title": "The Gower House, an early inn on the Smithland riverfront (photographed 2013)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Gower_House_in_Smithland.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Nyttend · Wikimedia Commons · public domain",
-        "year": 2013,
-        "credit": "Nyttend",
-        "license": "Public domain"
-      }
-    },
-    "the-new-madrid-earthquakes-in-kentucky-1811-12": {
-      "slug": "the-new-madrid-earthquakes-in-kentucky-1811-12",
-      "historyId": "new-madrid-earthquake-fulton-1811-1812",
-      "photo": {
-        "image_url": "/content/photos/stories/the-new-madrid-earthquakes-in-kentucky-1811-12.jpg",
-        "title": "\"The Great Earthquake at New Madrid,\" engraving from Henry Howe's Historical Collections of the Great West (1851)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:The_Great_Earthquake_at_New_Madrid_(15_September_1811)_-_DPLA_-_c35a9703865889133609929fa82173dd.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Henry Howe, 1851 · Missouri Historical Society via Wikimedia Commons · public domain (no known copyright)",
-        "year": 1851,
-        "credit": "Henry Howe · Missouri Historical Society",
-        "license": "Public domain",
-        "fit": "contain",
-        "artwork": "engraving"
-      }
-    },
-    "major-david-leitch-and-leitchs-station-on-the-licking": {
-      "slug": "major-david-leitch-and-leitchs-station-on-the-licking",
-      "historyId": "leitchs-station-campbell-1789-1794",
-      "photo": {
-        "image_url": "/content/photos/stories/major-david-leitch-and-leitchs-station-on-the-licking.jpg",
-        "title": "View of the Mouth of Licking River, between Newport and Covington, an 1865 engraving by John Barber and Henry Howe. Leitch's Station stood about six miles up the Licking from this mouth.",
-        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_the_Mouth_of_Licking_River,_between_Newport_and_Covington.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "John Barber and Henry Howe, 1865 · Wikimedia Commons · public domain",
-        "year": 1865,
-        "credit": "John Barber and Henry Howe",
-        "license": "Public domain",
-        "artwork": "engraving"
-      }
-    },
-    "franklin-a-simpson-county-seat-and-a-well-primed-overnight": {
-      "slug": "franklin-a-simpson-county-seat-and-a-well-primed-overnight",
-      "historyId": "franklin-simpson-county-seat-1819-1820",
-      "photo": {
-        "image_url": "/content/photos/stories/franklin-a-simpson-county-seat-and-a-well-primed-overnight.jpg",
-        "title": "The Simpson County courthouse in Franklin, Kentucky",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Simpson_County_Kentucky_courthouse_closeup.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Bedford at English Wikipedia · Wikimedia Commons · public domain",
-        "year": 2008,
-        "credit": "Bedford",
-        "license": "Public domain"
-      }
-    },
-    "horse-series-mambrino-chief-the-trotter-who-came-to-ashland": {
-      "slug": "horse-series-mambrino-chief-the-trotter-who-came-to-ashland",
-      "historyId": "ashland-mambrino-chief-lexington-1854-1862",
-      "photo": {
-        "image_url": "/content/photos/stories/horse-series-mambrino-chief-the-trotter-who-came-to-ashland.jpg",
-        "title": "Ashland, the Henry Clay estate in Lexington, photographed in 2007",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Ashland_HC.JPG",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Analogue Kid at English Wikipedia · Wikimedia Commons · CC BY 2.5",
-        "year": 2007,
-        "credit": "Analogue Kid",
-        "license": "CC BY 2.5",
-        "license_url": "https://creativecommons.org/licenses/by/2.5/"
-      }
-    },
-    "kentucky-stone-serpent-mound-15bd6-in-boyd-county": {
-      "slug": "kentucky-stone-serpent-mound-15bd6-in-boyd-county",
-      "historyId": null,
-      "photo": {
-        "image_url": "/content/photos/stories/figures/culture-middle-woodland-effigy-ridge__ai-v1-1280.jpg",
-        "title": "AI illustration of Middle Woodland people building an effigy mound, reconstructed from archaeological evidence for the Ohio Valley; not a view of the Stone Serpent Mound; no known likeness exists",
-        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "license": "Original AI illustration"
-      }
-    },
-    "the-choctaw-academy-at-blue-spring-scott-county": {
-      "slug": "the-choctaw-academy-at-blue-spring-scott-county",
-      "historyId": "choctaw-academy-blue-spring-scott-1825-1848",
-      "photo": {
-        "image_url": "/content/photos/stories/figures/choctaw-academy-schoolroom__ai-v1-1280.jpg",
-        "title": "AI illustration of an 1830s Choctaw Academy schoolroom, reconstructed from written descriptions; not a view of the school itself; no known likeness exists",
-        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "license": "Original AI illustration"
-      }
-    },
-    "benjamin-sebastian-the-judge-on-spains-payroll": {
-      "slug": "benjamin-sebastian-the-judge-on-spains-payroll",
-      "historyId": "falls-of-rough-benjamin-sebastian-grayson-1792-1832",
-      "photo": {
-        "image_url": "/content/photos/stories/benjamin-sebastian-the-judge-on-spains-payroll.jpg",
-        "title": "The abandoned grist mill at Falls of Rough on the Rough River, photographed in 2015. Sebastian had built a grist mill and a sawmill at Falls of Rough by about 1813.",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Falls_of_Rough.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Bbadgett · Wikimedia Commons · CC BY-SA 4.0",
-        "year": 2015,
-        "credit": "Bbadgett",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
-      }
-    },
-    "bourbon-series-jack-beam-and-early-times": {
-      "slug": "bourbon-series-jack-beam-and-early-times",
-      "historyId": "early-times-station-nelson-1860-1936",
-      "photo": {
-        "image_url": "/content/photos/stories/bourbon-series-jack-beam-and-early-times.jpg",
-        "title": "An 1894 advertisement for the Early Times Distillery Co., with J. H. Beam listed as vice president, from the Pacific Wine and Spirit Review",
-        "source_url": "https://commons.wikimedia.org/wiki/File:EARLY_TIMES_DISTILLERY_CO,_-_Pacific_wine_and_spirit_review_(1894)_(14781695394)_(cropped).jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Internet Archive Book Images · Wikimedia Commons · public domain",
-        "year": 1894,
-        "credit": "Pacific Wine and Spirit Review",
-        "license": "Public domain",
-        "artwork": "print"
-      }
-    },
-    "burkesville-cumberland-crossing-on-the-river": {
-      "slug": "burkesville-cumberland-crossing-on-the-river",
-      "historyId": "burkesville-cumberland-county-seat-1798-1865",
-      "photo": {
-        "image_url": "/content/photos/stories/burkesville-cumberland-crossing-on-the-river.jpg",
-        "title": "The American Oil Well near Burkesville, \"said to be the oldest well in America,\" photographed by Caufield & Shook of Louisville",
-        "source_url": "https://commons.wikimedia.org/wiki/File:American_oil_well_said_to_be_the_oldest_well_in_America_LCCN2012647899.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Caufield & Shook · Library of Congress · Wikimedia Commons · public domain",
-        "year": 1900,
-        "credit": "Caufield & Shook",
-        "license": "Public domain"
-      }
-    },
-    "crumps-sink-4-000-years-of-fire-on-the-big-barrens": {
-      "slug": "crumps-sink-4-000-years-of-fire-on-the-big-barrens",
-      "historyId": null,
-      "photo": {
-        "image_url": "/content/photos/stories/figures/culture-crumps-sink-archaic-fire__ai-v1-1280.jpg",
-        "title": "AI illustration of Late Archaic people managing open woodland with fire in south-central Kentucky, reconstructed from archaeological evidence; not a view of Crumps Sink; no known likeness exists",
-        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "license": "Original AI illustration"
-      }
-    },
-    "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town": {
-      "slug": "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
-      "historyId": "kenapacomaqua-wilkinson-raid-cass-indiana-1791",
-      "photo": {
-        "image_url": "/content/photos/stories/kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town.jpg",
-        "title": "The Eel River at Logansport, Indiana, in 2006. Kenapacomaqua stood near Logansport, about six miles upstream, which is why its History pin sits outside Kentucky.",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Eel_River.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Chris Light · Wikimedia Commons · CC BY-SA 4.0",
-        "year": 2006,
-        "credit": "Chris Light",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        "artwork": "map"
       }
     }
   },
@@ -3141,63 +3241,6 @@
         "title": "AI illustration: Mississippian people in a farming village with a platform mound and plaza; reconstructed from archaeological evidence",
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
-      }
-    },
-    "fort-finney-hamilton-ohio-1785-1786": {
-      "slug": "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed",
-      "historyId": "fort-finney-hamilton-ohio-1785-1786",
-      "photo": {
-        "image_url": "/content/photos/stories/treaty-of-fort-finney-1786-the-shawnee-peace-that-failed.jpg",
-        "title": "Flannery Island at the mouth of the Great Miami River on the Ohio, seen in 2013 from the Carroll Cropper Bridge. Fort Finney stood near this confluence in 1785 and 1786.",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Flannery_Island_at_Ohio-Miami_confluence.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Nyttend · Wikimedia Commons · public domain",
-        "year": 2013,
-        "credit": "Nyttend",
-        "license": "Public domain"
-      }
-    },
-    "irvine-estill-1812-1849": {
-      "slug": "irvine-a-river-seat-named-for-an-estills-defeat-survivor",
-      "historyId": "irvine-estill-1812-1849",
-      "photo": {
-        "image_url": "/content/photos/stories/irvine-a-river-seat-named-for-an-estills-defeat-survivor.jpg",
-        "title": "Downtown Irvine, the Estill County seat, in 2023",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Irvine,_Kentucky.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Quintin Soloviev · Wikimedia Commons · CC BY 4.0",
-        "year": 2023,
-        "credit": "Quintin Soloviev",
-        "license": "CC BY 4.0"
-      }
-    },
-    "matthew-lyon-old-eddyville-lyon-1799-1833": {
-      "slug": "matthew-lyon-the-jailed-congressman-who-built-eddyville",
-      "historyId": "matthew-lyon-old-eddyville-lyon-1799-1833",
-      "photo": {
-        "image_url": "/content/photos/stories/matthew-lyon-the-jailed-congressman-who-built-eddyville.jpg",
-        "title": "\"Congressional Pugilists,\" a 1798 cartoon of Roger Griswold's cane attack on Matthew Lyon, who fights back with fire tongs, in Congress Hall, Philadelphia",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Congressional_pugilists_LCCN2008661719.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Unknown artist, 1798 · Library of Congress via Wikimedia Commons · public domain",
-        "year": 1798,
-        "credit": "Unknown artist",
-        "license": "Public domain",
-        "artwork": "engraving"
-      }
-    },
-    "oxmoor-jefferson-1787-1816": {
-      "slug": "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
-      "historyId": "oxmoor-jefferson-1787-1816",
-      "photo": {
-        "image_url": "/content/photos/stories/alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor.jpg",
-        "title": "Oxmoor, the Bullitt family home on Shelbyville Road, Louisville, photographed for the Historic American Buildings Survey in May 1940",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Oxmoor.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Lester Jones · Historic American Buildings Survey, Library of Congress · public domain",
-        "year": 1940,
-        "credit": "Lester Jones",
-        "license": "Public domain"
       }
     },
     "andalex-village-15hk22-hopkins-county": {
@@ -3285,20 +3328,6 @@
         "title": "Green River Archaic people (reconstruction)",
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
-      }
-    },
-    "tyrone-ripy-distilleries-anderson-1868-1920": {
-      "slug": "bourbon-series-the-ripys-of-tyrone",
-      "historyId": "tyrone-ripy-distilleries-anderson-1868-1920",
-      "photo": {
-        "image_url": "/content/photos/stories/bourbon-series-the-ripys-of-tyrone.jpg",
-        "title": "The T. B. Ripy House on Main Street in Lawrenceburg, completed in 1888",
-        "source_url": "https://commons.wikimedia.org/wiki/File:T.B._Ripy_House.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Nyttend · Wikimedia Commons · public domain",
-        "year": 2014,
-        "credit": "Nyttend",
-        "license": "Public domain"
       }
     },
     "ward-site-15mcl11-mclean-county-late-archaic": {
@@ -3443,20 +3472,6 @@
         "source_label": "Wikimedia Commons",
         "attribution": "OPMaster · Wikimedia Commons · CC BY-SA 3.0",
         "year": 2008
-      }
-    },
-    "brandenburg-riverfront-meade-1804-1863": {
-      "slug": "brandenburg-from-falling-springs-tavern-to-county-seat",
-      "historyId": "brandenburg-riverfront-meade-1804-1863",
-      "photo": {
-        "image_url": "/content/photos/stories/brandenburg-from-falling-springs-tavern-to-county-seat.jpg",
-        "title": "The Ohio River and the Indiana shore near Mauckport, seen from Brandenburg, where Morgan's raiders crossed in July 1863 (photographed 2011)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Heth_Township_from_Brandenburg.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Nyttend · Wikimedia Commons · public domain",
-        "year": 2011,
-        "credit": "Nyttend",
-        "license": "Public domain"
       }
     },
     "bryans-station-siege-1782": {
@@ -4002,19 +4017,6 @@
         "license": "Original AI illustration"
       }
     },
-    "hardins-fort-hardinsburg-breckinridge-1780-1800": {
-      "slug": "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat",
-      "historyId": "hardins-fort-hardinsburg-breckinridge-1780-1800",
-      "photo": {
-        "image_url": "/content/photos/stories/hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat.jpg",
-        "title": "The Breckinridge County courthouse in Hardinsburg, the county seat chosen in 1800; the present building replaced the log courthouse of 1801",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Breckinridge_County,_Kentucky_courthouse.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "W.marsh · Wikimedia Commons · CC BY-SA 3.0",
-        "credit": "W.marsh",
-        "license": "CC BY-SA 3.0"
-      }
-    },
     "harry-innes-frankfort-1783-1816": {
       "slug": "harry-innes",
       "historyId": "harry-innes-frankfort-1783-1816",
@@ -4087,21 +4089,6 @@
         "year": 2010
       }
     },
-    "nantura-farm-woodford-1867-1893": {
-      "slug": "horse-series-longfellow-king-of-the-turf-at-nantura",
-      "historyId": "nantura-farm-woodford-1867-1893",
-      "photo": {
-        "image_url": "/content/photos/stories/horse-series-longfellow-king-of-the-turf-at-nantura.jpg",
-        "title": "Longfellow, \"the property of John Harper of Kentucky,\" in a Currier & Ives lithograph by J. Cameron, 1871",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Longfellow_-_J._Cameron._LCCN92501101.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "J. Cameron · Currier & Ives, 1871 · Library of Congress via Wikimedia Commons · public domain",
-        "year": 1871,
-        "credit": "J. Cameron, Currier & Ives",
-        "license": "Public domain",
-        "artwork": "engraving"
-      }
-    },
     "howard-site-15ma427-late-fort-ancient-madison-county": {
       "slug": "howard-site-late-fort-ancient",
       "historyId": "howard-site-15ma427-late-fort-ancient-madison-county",
@@ -4135,21 +4122,6 @@
         "source_label": "Wikimedia Commons",
         "attribution": "Cynthianakentucky · Wikimedia Commons · CC BY-SA 4.0",
         "year": 2012
-      }
-    },
-    "dant-station-marion-1836-1902": {
-      "slug": "j-w-dant-runs-it-on-a-log-1836",
-      "historyId": "dant-station-marion-1836-1902",
-      "photo": {
-        "image_url": "/content/photos/stories/j-w-dant-runs-it-on-a-log-1836.jpg",
-        "title": "R. Monarch's Distillery at Owensboro, from an 1876 Daviess County atlas: a Kentucky distillery of the years when Dant built his own; stand-in, not the Dant Station plant",
-        "source_url": "https://commons.wikimedia.org/wiki/File:(View)_R._Monarch%27s_Distillery,_Owensboro,_Ky._Buckingham,_Artist._(IA_dr_view-r-monarchs-distillery-owensboro-ky-buckingham-artist-3389030).jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Leo McDonough & Co., 1876 · David Rumsey Map Collection via Wikimedia Commons · public domain",
-        "year": 1876,
-        "credit": "Leo McDonough & Co.",
-        "license": "Public domain",
-        "artwork": "engraving"
       }
     },
     "capt-jack-jouett-midnight-ride-1781": {
@@ -4323,20 +4295,6 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
       }
     },
-    "kincheloes-station-nelson-1782": {
-      "slug": "kincheloes-station-the-burnt-station-of-1782",
-      "historyId": "kincheloes-station-nelson-1782",
-      "photo": {
-        "image_url": "/content/photos/stories/kincheloes-station-the-burnt-station-of-1782.jpg",
-        "title": "Reconstructed Fort Boonesborough, Madison County—a stand-in for a Kentucky pioneer station of the 1780s; not Kincheloe's Station",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Fort_Boonesborough_reproduction,_KY,_US_(03).jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Bubba73 · Wikimedia Commons · CC BY-SA 3.0",
-        "year": 2017,
-        "credit": "Bubba73",
-        "license": "CC BY-SA 3.0"
-      }
-    },
     "la-grange-oldham-1827-1840": {
       "slug": "la-grange-the-oldham-county-seat-with-trains-on-main-street",
       "historyId": "la-grange-oldham-1827-1840",
@@ -4471,19 +4429,6 @@
         "attribution": "Jack Boucher / HABS · Wikimedia Commons · public domain",
         "year": 1979,
         "fit": "contain"
-      }
-    },
-    "low-dutch-station-jefferson-1780-1783": {
-      "slug": "low-dutch-station-and-the-low-dutch-tract",
-      "historyId": "low-dutch-station-jefferson-1780-1783",
-      "photo": {
-        "image_url": "/content/photos/stories/low-dutch-station-and-the-low-dutch-tract.jpg",
-        "title": "The state historical marker for Low Dutch Station in St. Matthews, Jefferson County",
-        "source_url": "https://commons.wikimedia.org/wiki/File:LOWDUTCHSTATIONMARKER.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "STONE8HENGE · Wikimedia Commons · public domain",
-        "credit": "STONE8HENGE",
-        "license": "Public domain"
       }
     },
     "maj-joseph-bowman-harrodsburg": {
@@ -5165,174 +5110,31 @@
         "fit": "contain"
       }
     },
-    "bullitt-survey-falls-of-the-ohio-jefferson-1773": {
-      "slug": "capt-thomas-bullitts-1773-survey-party",
-      "historyId": "bullitt-survey-falls-of-the-ohio-jefferson-1773",
+    "oxmoor-jefferson-1787-1816": {
+      "slug": "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
+      "historyId": "oxmoor-jefferson-1787-1816",
       "photo": {
-        "image_url": "/content/photos/stories/capt-thomas-bullitts-1773-survey-party.jpg",
-        "title": "The Rapids of the Ohio at Louisville, drawn by Thomas Hutchins and published in 1778",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Rapids_of_Ohio_River_by_Hutchins.png",
+        "image_url": "/content/photos/stories/alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor.jpg",
+        "title": "Oxmoor, the Bullitt family home on Shelbyville Road, Louisville, photographed for the Historic American Buildings Survey in May 1940",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Oxmoor.jpg",
         "source_label": "Wikimedia Commons",
-        "attribution": "Thomas Hutchins · Wikimedia Commons · public domain",
-        "year": 1778,
-        "credit": "Thomas Hutchins",
-        "license": "Public domain",
-        "artwork": "map"
-      }
-    },
-    "lost-john-mammoth-cave-edmonson-woodland": {
-      "slug": "lost-john-the-miner-under-the-boulder-in-mammoth-cave",
-      "historyId": "lost-john-mammoth-cave-edmonson-woodland",
-      "photo": {
-        "image_url": "/content/photos/stories/lost-john-the-miner-under-the-boulder-in-mammoth-cave.jpg",
-        "title": "The Historic Entrance of Mammoth Cave (not the Lost John find site)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Mammoth_Cave_Historic_Entrance.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "National Park Service · Wikimedia Commons · public domain",
-        "year": null,
-        "credit": "National Park Service",
+        "attribution": "Lester Jones · Historic American Buildings Survey, Library of Congress · public domain",
+        "year": 1940,
+        "credit": "Lester Jones",
         "license": "Public domain"
       }
     },
-    "mount-washington-crossroads-bullitt-1833": {
-      "slug": "mount-washington-grows-from-the-crossroads",
-      "historyId": "mount-washington-crossroads-bullitt-1833",
+    "aristides-first-kentucky-derby-churchill-downs-1875": {
+      "slug": "aristides-winner-of-the-first-kentucky-derby",
+      "historyId": "aristides-first-kentucky-derby-churchill-downs-1875",
       "photo": {
-        "image_url": "/content/photos/stories/mount-washington-grows-from-the-crossroads.jpg",
-        "title": "Zack Stansbury House (1867) on Old Bardstown Road southeast of Mount Washington",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Zack_Stansbury_House.jpg",
+        "image_url": "/content/photos/stories/aristides-winner-of-the-first-kentucky-derby.jpg",
+        "title": "Churchill Downs in 1901, the Louisville track where Aristides won the first Kentucky Derby in 1875; the twin-spired grandstand dates from 1895",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Churchill_Downs_1901.jpg",
         "source_label": "Wikimedia Commons",
-        "attribution": "Nyttend · Wikimedia Commons · public domain",
-        "year": null,
-        "credit": "Nyttend",
-        "license": "Public domain"
-      }
-    },
-    "zanes-trace-maysville-mason-1796-1797": {
-      "slug": "zanes-trace-ends-at-maysville",
-      "historyId": "zanes-trace-maysville-mason-1796-1797",
-      "photo": {
-        "image_url": "/content/photos/stories/zanes-trace-ends-at-maysville.jpg",
-        "title": "Map of Zane’s Trace from Wheeling to the Ohio River opposite Maysville",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Zane%27s_Trace.png",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Clement Martzloff · Wikimedia Commons · public domain",
-        "year": null,
-        "credit": "Clement Martzloff",
-        "license": "Public domain",
-        "artwork": "map"
-      }
-    },
-    "bush-settlement-lower-howards-creek-clark-1783": {
-      "slug": "capt-billy-bush-and-the-bush-settlement",
-      "historyId": "bush-settlement-lower-howards-creek-clark-1783",
-      "photo": {
-        "image_url": "/content/photos/stories/capt-billy-bush-and-the-bush-settlement.jpg",
-        "title": "Old Providence Church, Clark County",
-        "source_url": "https://commons.wikimedia.org/wiki/File:OldKyChurch.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "GRChistory · Wikimedia Commons · CC BY-SA 4.0",
-        "year": null,
-        "credit": "GRChistory",
-        "license": "CC BY-SA 4.0"
-      }
-    },
-    "greensburg-green-river-green-1794": {
-      "slug": "greensburg-takes-shape-on-the-green-river",
-      "historyId": "greensburg-green-river-green-1794",
-      "photo": {
-        "image_url": "/content/photos/stories/greensburg-takes-shape-on-the-green-river.jpg",
-        "title": "Old Courthouse, Greensburg, photographed for the Historic American Buildings Survey in 1934",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Theodore_Webb,_Photographer,_Jan._31,_1934_GENERAL_VIEW_(SOUTHWEST)_-_Old_Courthouse,_Main_Street,_Greensburg,_Green_County,_KY_HABS_KY,44-GREBU,1-3.tif",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Theodore Webb, HABS · Wikimedia Commons · public domain",
-        "year": 1934,
-        "credit": "Theodore Webb, Historic American Buildings Survey",
-        "license": "Public domain"
-      }
-    },
-    "guilfoil-village-15fa176-fayette-county": {
-      "slug": "guilfoil-village-15fa176-fayette-county",
-      "historyId": "guilfoil-village-15fa176-fayette-county",
-      "photo": {
-        "image_url": "/content/photos/stories/figures/culture-fort-ancient__ai-v2.6-1280.jpg",
-        "title": "AI illustration: Fort Ancient people in a village of houses around an open plaza; reconstructed from archaeological evidence",
-        "source_url": null,
-        "source_label": null,
-        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "year": null,
-        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "license": "Original AI illustration"
-      }
-    },
-    "lexington-horse-woodburn-woodford-1850-1875": {
-      "slug": "lexington-blind-hero-of-woodburn",
-      "historyId": "lexington-horse-woodburn-woodford-1850-1875",
-      "photo": {
-        "image_url": "/content/photos/stories/lexington-blind-hero-of-woodburn--topic.jpg",
-        "title": "Lexington, photographed by James Mullen before 1875",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Lexington_horse_Mullen.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "James Mullen · Wikimedia Commons · public domain",
-        "year": null,
-        "credit": "James Mullen",
-        "license": "Public domain"
-      }
-    },
-    "col-james-smith-cane-ridge-bourbon-1788-1812": {
-      "slug": "col-james-smith-captive-scout-and-cane-ridge-elder",
-      "historyId": "col-james-smith-cane-ridge-bourbon-1788-1812",
-      "photo": {
-        "image_url": "/content/photos/stories/col-james-smith-captive-scout-and-cane-ridge-elder.jpg",
-        "title": "Title page of Smith’s 1799 Lexington narrative, from the University of Pittsburgh copy catalogued as the first edition",
-        "source_url": "https://archive.org/details/accountofremarka00smit",
-        "source_label": "Internet Archive",
-        "attribution": "University of Pittsburgh Library System · Internet Archive · public domain",
-        "year": 1799,
-        "credit": "University of Pittsburgh Library System",
-        "license": "Public domain"
-      }
-    },
-    "middlesboro-crater-basin-bell-1889": {
-      "slug": "middlesboro-a-town-built-inside-a-meteor-crater",
-      "historyId": "middlesboro-crater-basin-bell-1889",
-      "photo": {
-        "image_url": "/content/photos/stories/middlesboro-a-town-built-inside-a-meteor-crater.jpg",
-        "title": "Middlesboro in its crater basin, seen from the Pinnacle Overlook in Cumberland Gap National Historical Park (photographed 2025)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Cumberland_Gap_Pinnacles_Overlook_2025b.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Antony-22 · Wikimedia Commons · CC BY-SA 4.0",
-        "year": 2025,
-        "credit": "Antony-22",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
-      }
-    },
-    "princeton-big-spring-caldwell-1797-1820": {
-      "slug": "princeton-grows-from-the-big-spring-at-eddy-grove",
-      "historyId": "princeton-big-spring-caldwell-1797-1820",
-      "photo": {
-        "image_url": "/content/photos/stories/princeton-grows-from-the-big-spring-at-eddy-grove.jpg",
-        "title": "Big Spring in Princeton, where William Prince settled at Eddy Grove (photographed 2010)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Big_Spring_%28Princeton,_Kentucky%29_on_the_Trail_of_Tears_National_Historic_Trail_%282010%29_%28d4f42eea-3fe6-43b1-9b9e-c64510d0253f%29.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "National Park Service · Wikimedia Commons · public domain",
-        "year": 2010,
-        "credit": "National Park Service",
-        "license": "Public domain"
-      }
-    },
-    "green-clay-clermont-white-hall-madison-1780-1813": {
-      "slug": "gen-green-clay-the-surveyor-who-built-clermont",
-      "historyId": "green-clay-clermont-white-hall-madison-1780-1813",
-      "photo": {
-        "image_url": "/content/photos/stories/gen-green-clay-the-surveyor-who-built-clermont.jpg",
-        "title": "White Hall before its restoration, photographed for the Historic American Buildings Survey in 1968; Green Clay’s Clermont of 1799 was remodeled into this house in the 1860s",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Whitehall_near_Richmond.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Charles N. Bayless, Historic American Buildings Survey · Library of Congress · public domain",
-        "year": 1968,
-        "credit": "Charles N. Bayless, Historic American Buildings Survey",
+        "attribution": "Unknown photographer · Wikimedia Commons · public domain",
+        "year": 1901,
+        "credit": "Unknown photographer",
         "license": "Public domain"
       }
     },
@@ -5351,18 +5153,134 @@
         "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
       }
     },
-    "aristides-first-kentucky-derby-churchill-downs-1875": {
-      "slug": "aristides-winner-of-the-first-kentucky-derby",
-      "historyId": "aristides-first-kentucky-derby-churchill-downs-1875",
+    "falls-of-rough-benjamin-sebastian-grayson-1792-1832": {
+      "slug": "benjamin-sebastian-the-judge-on-spains-payroll",
+      "historyId": "falls-of-rough-benjamin-sebastian-grayson-1792-1832",
       "photo": {
-        "image_url": "/content/photos/stories/aristides-winner-of-the-first-kentucky-derby.jpg",
-        "title": "Churchill Downs in 1901, the Louisville track where Aristides won the first Kentucky Derby in 1875; the twin-spired grandstand dates from 1895",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Churchill_Downs_1901.jpg",
+        "image_url": "/content/photos/stories/benjamin-sebastian-the-judge-on-spains-payroll.jpg",
+        "title": "The abandoned grist mill at Falls of Rough on the Rough River, photographed in 2015. Sebastian had built a grist mill and a sawmill at Falls of Rough by about 1813.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Falls_of_Rough.jpg",
         "source_label": "Wikimedia Commons",
-        "attribution": "Unknown photographer · Wikimedia Commons · public domain",
-        "year": 1901,
-        "credit": "Unknown photographer",
+        "attribution": "Bbadgett · Wikimedia Commons · CC BY-SA 4.0",
+        "year": 2015,
+        "credit": "Bbadgett",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    "bourbon-iron-works-slate-creek-bath-1791-1838": {
+      "slug": "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies",
+      "historyId": "bourbon-iron-works-slate-creek-bath-1791-1838",
+      "photo": {
+        "image_url": "/content/photos/stories/bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies.jpg",
+        "title": "The surviving stone blast furnace stack of the Bourbon Iron Works on Slate Creek in Bath County, photographed in 1987",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Bourbon_Iron_Works_front.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Jeff Bates · Wikimedia Commons · public domain",
+        "year": 1987,
+        "credit": "Jeff Bates",
         "license": "Public domain"
+      }
+    },
+    "early-times-station-nelson-1860-1936": {
+      "slug": "bourbon-series-jack-beam-and-early-times",
+      "historyId": "early-times-station-nelson-1860-1936",
+      "photo": {
+        "image_url": "/content/photos/stories/bourbon-series-jack-beam-and-early-times.jpg",
+        "title": "An 1894 advertisement for the Early Times Distillery Co., with J. H. Beam listed as vice president, from the Pacific Wine and Spirit Review",
+        "source_url": "https://commons.wikimedia.org/wiki/File:EARLY_TIMES_DISTILLERY_CO,_-_Pacific_wine_and_spirit_review_(1894)_(14781695394)_(cropped).jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Internet Archive Book Images · Wikimedia Commons · public domain",
+        "year": 1894,
+        "credit": "Pacific Wine and Spirit Review",
+        "license": "Public domain",
+        "artwork": "print"
+      }
+    },
+    "tyrone-ripy-distilleries-anderson-1868-1920": {
+      "slug": "bourbon-series-the-ripys-of-tyrone",
+      "historyId": "tyrone-ripy-distilleries-anderson-1868-1920",
+      "photo": {
+        "image_url": "/content/photos/stories/bourbon-series-the-ripys-of-tyrone.jpg",
+        "title": "The T. B. Ripy House on Main Street in Lawrenceburg, completed in 1888",
+        "source_url": "https://commons.wikimedia.org/wiki/File:T.B._Ripy_House.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2014,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      }
+    },
+    "brandenburg-riverfront-meade-1804-1863": {
+      "slug": "brandenburg-from-falling-springs-tavern-to-county-seat",
+      "historyId": "brandenburg-riverfront-meade-1804-1863",
+      "photo": {
+        "image_url": "/content/photos/stories/brandenburg-from-falling-springs-tavern-to-county-seat.jpg",
+        "title": "The Ohio River and the Indiana shore near Mauckport, seen from Brandenburg, where Morgan's raiders crossed in July 1863 (photographed 2011)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Heth_Township_from_Brandenburg.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2011,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      }
+    },
+    "burkesville-cumberland-county-seat-1798-1865": {
+      "slug": "burkesville-cumberland-crossing-on-the-river",
+      "historyId": "burkesville-cumberland-county-seat-1798-1865",
+      "photo": {
+        "image_url": "/content/photos/stories/burkesville-cumberland-crossing-on-the-river.jpg",
+        "title": "The American Oil Well near Burkesville, \"said to be the oldest well in America,\" photographed by Caufield & Shook of Louisville",
+        "source_url": "https://commons.wikimedia.org/wiki/File:American_oil_well_said_to_be_the_oldest_well_in_America_LCCN2012647899.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Caufield & Shook · Library of Congress · Wikimedia Commons · public domain",
+        "year": 1900,
+        "credit": "Caufield & Shook",
+        "license": "Public domain"
+      }
+    },
+    "bush-settlement-lower-howards-creek-clark-1783": {
+      "slug": "capt-billy-bush-and-the-bush-settlement",
+      "historyId": "bush-settlement-lower-howards-creek-clark-1783",
+      "photo": {
+        "image_url": "/content/photos/stories/capt-billy-bush-and-the-bush-settlement.jpg",
+        "title": "Old Providence Church, Clark County",
+        "source_url": "https://commons.wikimedia.org/wiki/File:OldKyChurch.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "GRChistory · Wikimedia Commons · CC BY-SA 4.0",
+        "year": null,
+        "credit": "GRChistory",
+        "license": "CC BY-SA 4.0"
+      }
+    },
+    "bullitt-survey-falls-of-the-ohio-jefferson-1773": {
+      "slug": "capt-thomas-bullitts-1773-survey-party",
+      "historyId": "bullitt-survey-falls-of-the-ohio-jefferson-1773",
+      "photo": {
+        "image_url": "/content/photos/stories/capt-thomas-bullitts-1773-survey-party.jpg",
+        "title": "The Rapids of the Ohio at Louisville, drawn by Thomas Hutchins and published in 1778",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Rapids_of_Ohio_River_by_Hutchins.png",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Thomas Hutchins · Wikimedia Commons · public domain",
+        "year": 1778,
+        "credit": "Thomas Hutchins",
+        "license": "Public domain",
+        "artwork": "map"
+      }
+    },
+    "col-james-smith-cane-ridge-bourbon-1788-1812": {
+      "slug": "col-james-smith-captive-scout-and-cane-ridge-elder",
+      "historyId": "col-james-smith-cane-ridge-bourbon-1788-1812",
+      "photo": {
+        "image_url": "/content/photos/stories/col-james-smith-captive-scout-and-cane-ridge-elder.jpg",
+        "title": "Title page of Smith’s 1799 Lexington narrative, from the University of Pittsburgh copy catalogued as the first edition",
+        "source_url": "https://archive.org/details/accountofremarka00smit",
+        "source_label": "Internet Archive",
+        "attribution": "University of Pittsburgh Library System · Internet Archive · public domain",
+        "year": 1799,
+        "credit": "University of Pittsburgh Library System",
+        "license": "Public domain",
+        "fit": "contain"
       }
     },
     "cold-oak-shelter-lee-county": {
@@ -5376,49 +5294,59 @@
         "license": "Original AI illustration"
       }
     },
-    "bernheim-bros-main-street-louisville-1888-1897": {
-      "slug": "i-w-bernheim-from-peddler-to-i-w-harper",
-      "historyId": "bernheim-bros-main-street-louisville-1888-1897",
+    "gaines-denmark-lexington-fayette-1851": {
+      "slug": "denmark-and-gaines-denmark-the-saddlebreds-foundation",
+      "historyId": "gaines-denmark-lexington-fayette-1851",
       "photo": {
-        "image_url": "/content/photos/stories/i-w-bernheim-from-peddler-to-i-w-harper.jpg",
-        "title": "Isaac W. Bernheim as a peddler in Pennsylvania, 1867, a plate in his The Story of the Bernheim Family (1910)",
-        "source_url": "https://archive.org/details/TheStoryOfTheBernheimFamily/page/n45/mode/1up",
-        "source_label": "Internet Archive",
-        "attribution": "Unknown photographer · The Story of the Bernheim Family (1910) · Internet Archive (University of Louisville) · public domain",
-        "year": 1867,
-        "credit": "Unknown photographer",
-        "license": "Public domain",
+        "image_url": "/people/portraits/gaines-denmark__ai-portrait-v1-512.jpg",
+        "webp": "/people/portraits/gaines-denmark__ai-portrait-v1-512.webp",
+        "title": "AI illustration: imagined portrait of Gaines' Denmark, a black saddle-type stallion with two white hind socks, standing in profile in the manner of 1850s American horse painting; no known likeness exists.",
+        "alt": "AI illustration: imagined portrait of Gaines' Denmark, a black saddle-type stallion with two white hind socks, standing in profile in the manner of 1850s American horse painting; no known likeness exists.",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration",
         "fit": "contain"
       }
     },
-    "madisonville-courthouse-hopkins-1807": {
-      "slug": "madisonville-a-courthouse-town-on-mcgary-and-silkwood-land",
-      "historyId": "madisonville-courthouse-hopkins-1807",
+    "franklin-simpson-county-seat-1819-1820": {
+      "slug": "franklin-a-simpson-county-seat-and-a-well-primed-overnight",
+      "historyId": "franklin-simpson-county-seat-1819-1820",
       "photo": {
-        "image_url": "/content/photos/stories/madisonville-a-courthouse-town-on-mcgary-and-silkwood-land.jpg",
-        "title": "The Hopkins County Courthouse in Madisonville, with the Confederate monument on the courthouse lawn (photographed 2017)",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Hopkins_County_Courthouse_statue_jeh.jpg",
+        "image_url": "/content/photos/stories/franklin-a-simpson-county-seat-and-a-well-primed-overnight.jpg",
+        "title": "The Simpson County courthouse in Franklin, Kentucky",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Simpson_County_Kentucky_courthouse_closeup.jpg",
         "source_label": "Wikimedia Commons",
-        "attribution": "Jim.henderson · Wikimedia Commons · CC0",
-        "year": 2017,
-        "credit": "Jim.henderson",
-        "license": "CC0 1.0",
-        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+        "attribution": "Bedford at English Wikipedia · Wikimedia Commons · public domain",
+        "year": 2008,
+        "credit": "Bedford",
+        "license": "Public domain"
       }
     },
-    "peter-cartwright-boyhood-home-logan-1793-1802": {
-      "slug": "peter-cartwright-the-backwoods-preacher-from-logan-county",
-      "historyId": "peter-cartwright-boyhood-home-logan-1793-1802",
+    "green-clay-clermont-white-hall-madison-1780-1813": {
+      "slug": "gen-green-clay-the-surveyor-who-built-clermont",
+      "historyId": "green-clay-clermont-white-hall-madison-1780-1813",
       "photo": {
-        "image_url": "/content/photos/stories/peter-cartwright-the-backwoods-preacher-from-logan-county.jpg",
-        "title": "Title page of the Autobiography of Peter Cartwright, the Backwoods Preacher (New York: Carlton & Porter, 1857 printing; first published 1856)",
-        "source_url": "https://archive.org/details/autobiographyofp00incart/page/n6/mode/1up",
-        "source_label": "Internet Archive",
-        "attribution": "Carlton & Porter, 1857 · Internet Archive (Lincoln Financial Foundation Collection) · public domain",
-        "year": 1857,
-        "credit": "Carlton & Porter, 1857",
-        "license": "Public domain",
-        "fit": "contain"
+        "image_url": "/content/photos/stories/gen-green-clay-the-surveyor-who-built-clermont.jpg",
+        "title": "White Hall before its restoration, photographed for the Historic American Buildings Survey in 1968; Green Clay’s Clermont of 1799 was remodeled into this house in the 1860s",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Whitehall_near_Richmond.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Charles N. Bayless, Historic American Buildings Survey · Library of Congress · public domain",
+        "year": 1968,
+        "credit": "Charles N. Bayless, Historic American Buildings Survey",
+        "license": "Public domain"
+      }
+    },
+    "greensburg-green-river-green-1794": {
+      "slug": "greensburg-takes-shape-on-the-green-river",
+      "historyId": "greensburg-green-river-green-1794",
+      "photo": {
+        "image_url": "/content/photos/stories/greensburg-takes-shape-on-the-green-river.jpg",
+        "title": "Old Courthouse, Greensburg, photographed for the Historic American Buildings Survey in 1934",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Historic_American_Buildings_Survey_Theodore_Webb,_Photographer,_Jan._31,_1934_GENERAL_VIEW_(SOUTHWEST)_-_Old_Courthouse,_Main_Street,_Greensburg,_Green_County,_KY_HABS_KY,44-GREBU,1-3.tif",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Theodore Webb, HABS · Wikimedia Commons · public domain",
+        "year": 1934,
+        "credit": "Theodore Webb, Historic American Buildings Survey",
+        "license": "Public domain"
       }
     },
     "greenville-courthouse-square-muhlenberg-1799": {
@@ -5436,34 +5364,6 @@
         "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
       }
     },
-    "cabells-dale-breckinridge-fayette-1793-1806": {
-      "slug": "john-breckinridge-of-cabells-dale",
-      "historyId": "cabells-dale-breckinridge-fayette-1793-1806",
-      "photo": {
-        "image_url": "/content/photos/stories/john-breckinridge-of-cabells-dale.jpg",
-        "title": "The Sedition Act of July 14, 1798, signed by John Adams, which the Kentucky Resolutions answered",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Sedition_Act_(1798).png",
-        "source_label": "Wikimedia Commons",
-        "attribution": "United States Congress · U.S. National Archives via Wikimedia Commons · public domain",
-        "year": 1798,
-        "license": "Public domain",
-        "artwork": "document",
-        "fit": "contain"
-      }
-    },
-    "gaines-denmark-lexington-fayette-1851": {
-      "slug": "denmark-and-gaines-denmark-the-saddlebreds-foundation",
-      "historyId": "gaines-denmark-lexington-fayette-1851",
-      "photo": {
-        "image_url": "/people/portraits/gaines-denmark__ai-portrait-v1-512.jpg",
-        "webp": "/people/portraits/gaines-denmark__ai-portrait-v1-512.webp",
-        "title": "AI illustration: imagined portrait of Gaines' Denmark, a black saddle-type stallion with two white hind socks, standing in profile in the manner of 1850s American horse painting; no known likeness exists.",
-        "alt": "AI illustration: imagined portrait of Gaines' Denmark, a black saddle-type stallion with two white hind socks, standing in profile in the manner of 1850s American horse painting; no known likeness exists.",
-        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "license": "Original AI illustration",
-        "fit": "contain"
-      }
-    },
     "grey-eagle-wagner-oakland-course-louisville-1839": {
       "slug": "grey-eagle-and-wagner-at-the-oakland-course",
       "historyId": "grey-eagle-wagner-oakland-course-louisville-1839",
@@ -5477,6 +5377,107 @@
         "credit": "Robert Brammer and Augustus A. Von Smith · Speed Art Museum",
         "license": "Public domain",
         "artwork": "painting"
+      }
+    },
+    "guilfoil-village-15fa176-fayette-county": {
+      "slug": "guilfoil-village-15fa176-fayette-county",
+      "historyId": "guilfoil-village-15fa176-fayette-county",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-fort-ancient__ai-v2.6-1280.jpg",
+        "title": "AI illustration: Fort Ancient people in a village of houses around an open plaza; reconstructed from archaeological evidence",
+        "source_url": null,
+        "source_label": null,
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "year": null,
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "hardins-fort-hardinsburg-breckinridge-1780-1800": {
+      "slug": "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat",
+      "historyId": "hardins-fort-hardinsburg-breckinridge-1780-1800",
+      "photo": {
+        "image_url": "/content/photos/stories/hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat.jpg",
+        "title": "The Breckinridge County courthouse in Hardinsburg, the county seat chosen in 1800; the present building replaced the log courthouse of 1801",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Breckinridge_County,_Kentucky_courthouse.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "W.marsh · Wikimedia Commons · CC BY-SA 3.0",
+        "credit": "W.marsh",
+        "license": "CC BY-SA 3.0"
+      }
+    },
+    "nantura-farm-woodford-1867-1893": {
+      "slug": "horse-series-longfellow-king-of-the-turf-at-nantura",
+      "historyId": "nantura-farm-woodford-1867-1893",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-longfellow-king-of-the-turf-at-nantura.jpg",
+        "title": "Longfellow, \"the property of John Harper of Kentucky,\" in a Currier & Ives lithograph by J. Cameron, 1871",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Longfellow_-_J._Cameron._LCCN92501101.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "J. Cameron · Currier & Ives, 1871 · Library of Congress via Wikimedia Commons · public domain",
+        "year": 1871,
+        "credit": "J. Cameron, Currier & Ives",
+        "license": "Public domain",
+        "artwork": "engraving"
+      }
+    },
+    "ashland-mambrino-chief-lexington-1854-1862": {
+      "slug": "horse-series-mambrino-chief-the-trotter-who-came-to-ashland",
+      "historyId": "ashland-mambrino-chief-lexington-1854-1862",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-mambrino-chief-the-trotter-who-came-to-ashland.jpg",
+        "title": "Ashland, the Henry Clay estate in Lexington, photographed in 2007",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Ashland_HC.JPG",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Analogue Kid at English Wikipedia · Wikimedia Commons · CC BY 2.5",
+        "year": 2007,
+        "credit": "Analogue Kid",
+        "license": "CC BY 2.5",
+        "license_url": "https://creativecommons.org/licenses/by/2.5/"
+      }
+    },
+    "runnymede-farm-paris-bourbon-1867-1920": {
+      "slug": "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery",
+      "historyId": "runnymede-farm-paris-bourbon-1867-1920",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery.jpg",
+        "title": "Thoroughbred horses grazing on Bluegrass pasture in Kentucky, photographed in 2005",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Kentucky_horse_farm.JPEG",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Peterfitzgerald · Wikimedia Commons · CC BY-SA 2.5",
+        "year": 2005,
+        "credit": "Peterfitzgerald",
+        "license": "CC BY-SA 2.5",
+        "license_url": "https://creativecommons.org/licenses/by-sa/2.5/"
+      }
+    },
+    "bernheim-bros-main-street-louisville-1888-1897": {
+      "slug": "i-w-bernheim-from-peddler-to-i-w-harper",
+      "historyId": "bernheim-bros-main-street-louisville-1888-1897",
+      "photo": {
+        "image_url": "/content/photos/stories/i-w-bernheim-from-peddler-to-i-w-harper.jpg",
+        "title": "Isaac W. Bernheim as a peddler in Pennsylvania, 1867, a plate in his The Story of the Bernheim Family (1910)",
+        "source_url": "https://archive.org/details/TheStoryOfTheBernheimFamily/page/n45/mode/1up",
+        "source_label": "Internet Archive",
+        "attribution": "Unknown photographer · The Story of the Bernheim Family (1910) · Internet Archive (University of Louisville) · public domain",
+        "year": 1867,
+        "credit": "Unknown photographer",
+        "license": "Public domain",
+        "fit": "contain"
+      }
+    },
+    "irvine-estill-1812-1849": {
+      "slug": "irvine-a-river-seat-named-for-an-estills-defeat-survivor",
+      "historyId": "irvine-estill-1812-1849",
+      "photo": {
+        "image_url": "/content/photos/stories/irvine-a-river-seat-named-for-an-estills-defeat-survivor.jpg",
+        "title": "Downtown Irvine, the Estill County seat, in 2023",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Irvine,_Kentucky.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Quintin Soloviev · Wikimedia Commons · CC BY 4.0",
+        "year": 2023,
+        "credit": "Quintin Soloviev",
+        "license": "CC BY 4.0"
       }
     },
     "isaac-hite-cave-spring-jefferson-1773-1794": {
@@ -5493,6 +5494,230 @@
         "license": "Public domain"
       }
     },
+    "dant-station-marion-1836-1902": {
+      "slug": "j-w-dant-runs-it-on-a-log-1836",
+      "historyId": "dant-station-marion-1836-1902",
+      "photo": {
+        "image_url": "/content/photos/stories/j-w-dant-runs-it-on-a-log-1836.jpg",
+        "title": "R. Monarch's Distillery at Owensboro, from an 1876 Daviess County atlas: a Kentucky distillery of the years when Dant built his own; stand-in, not the Dant Station plant",
+        "source_url": "https://commons.wikimedia.org/wiki/File:(View)_R._Monarch%27s_Distillery,_Owensboro,_Ky._Buckingham,_Artist._(IA_dr_view-r-monarchs-distillery-owensboro-ky-buckingham-artist-3389030).jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Leo McDonough & Co., 1876 · David Rumsey Map Collection via Wikimedia Commons · public domain",
+        "year": 1876,
+        "credit": "Leo McDonough & Co.",
+        "license": "Public domain",
+        "artwork": "engraving"
+      }
+    },
+    "cabells-dale-breckinridge-fayette-1793-1806": {
+      "slug": "john-breckinridge-of-cabells-dale",
+      "historyId": "cabells-dale-breckinridge-fayette-1793-1806",
+      "photo": {
+        "image_url": "/content/photos/stories/john-breckinridge-of-cabells-dale.jpg",
+        "title": "The Sedition Act of July 14, 1798, signed by John Adams, which the Kentucky Resolutions answered",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sedition_Act_(1798).png",
+        "source_label": "Wikimedia Commons",
+        "attribution": "United States Congress · U.S. National Archives via Wikimedia Commons · public domain",
+        "year": 1798,
+        "license": "Public domain",
+        "artwork": "document",
+        "fit": "contain"
+      }
+    },
+    "kenapacomaqua-wilkinson-raid-cass-indiana-1791": {
+      "slug": "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
+      "historyId": "kenapacomaqua-wilkinson-raid-cass-indiana-1791",
+      "photo": {
+        "image_url": "/content/photos/stories/kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town.jpg",
+        "title": "The Eel River at Logansport, Indiana, in 2006. Kenapacomaqua stood near Logansport, about six miles upstream, which is why its History pin sits outside Kentucky.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eel_River.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Chris Light · Wikimedia Commons · CC BY-SA 4.0",
+        "year": 2006,
+        "credit": "Chris Light",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+      }
+    },
+    "kincheloes-station-nelson-1782": {
+      "slug": "kincheloes-station-the-burnt-station-of-1782",
+      "historyId": "kincheloes-station-nelson-1782",
+      "photo": {
+        "image_url": "/content/photos/stories/kincheloes-station-the-burnt-station-of-1782.jpg",
+        "title": "Reconstructed Fort Boonesborough, Madison County—a stand-in for a Kentucky pioneer station of the 1780s; not Kincheloe's Station",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fort_Boonesborough_reproduction,_KY,_US_(03).jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Bubba73 · Wikimedia Commons · CC BY-SA 3.0",
+        "year": 2017,
+        "credit": "Bubba73",
+        "license": "CC BY-SA 3.0"
+      }
+    },
+    "lexington-horse-woodburn-woodford-1850-1875": {
+      "slug": "lexington-blind-hero-of-woodburn",
+      "historyId": "lexington-horse-woodburn-woodford-1850-1875",
+      "photo": {
+        "image_url": "/content/photos/stories/lexington-blind-hero-of-woodburn--topic.jpg",
+        "title": "Lexington, photographed by James Mullen before 1875",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lexington_horse_Mullen.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "James Mullen · Wikimedia Commons · public domain",
+        "year": null,
+        "credit": "James Mullen",
+        "license": "Public domain"
+      }
+    },
+    "lost-john-mammoth-cave-edmonson-woodland": {
+      "slug": "lost-john-the-miner-under-the-boulder-in-mammoth-cave",
+      "historyId": "lost-john-mammoth-cave-edmonson-woodland",
+      "photo": {
+        "image_url": "/content/photos/stories/lost-john-the-miner-under-the-boulder-in-mammoth-cave.jpg",
+        "title": "The Historic Entrance of Mammoth Cave (not the Lost John find site)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mammoth_Cave_Historic_Entrance.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "National Park Service · Wikimedia Commons · public domain",
+        "year": null,
+        "credit": "National Park Service",
+        "license": "Public domain"
+      }
+    },
+    "low-dutch-station-jefferson-1780-1783": {
+      "slug": "low-dutch-station-and-the-low-dutch-tract",
+      "historyId": "low-dutch-station-jefferson-1780-1783",
+      "photo": {
+        "image_url": "/content/photos/stories/low-dutch-station-and-the-low-dutch-tract.jpg",
+        "title": "The state historical marker for Low Dutch Station in St. Matthews, Jefferson County",
+        "source_url": "https://commons.wikimedia.org/wiki/File:LOWDUTCHSTATIONMARKER.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "STONE8HENGE · Wikimedia Commons · public domain",
+        "credit": "STONE8HENGE",
+        "license": "Public domain"
+      }
+    },
+    "madisonville-courthouse-hopkins-1807": {
+      "slug": "madisonville-a-courthouse-town-on-mcgary-and-silkwood-land",
+      "historyId": "madisonville-courthouse-hopkins-1807",
+      "photo": {
+        "image_url": "/content/photos/stories/madisonville-a-courthouse-town-on-mcgary-and-silkwood-land.jpg",
+        "title": "The Hopkins County Courthouse in Madisonville, with the Confederate monument on the courthouse lawn (photographed 2017)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Hopkins_County_Courthouse_statue_jeh.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Jim.henderson · Wikimedia Commons · CC0",
+        "year": 2017,
+        "credit": "Jim.henderson",
+        "license": "CC0 1.0",
+        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/"
+      }
+    },
+    "leitchs-station-campbell-1789-1794": {
+      "slug": "major-david-leitch-and-leitchs-station-on-the-licking",
+      "historyId": "leitchs-station-campbell-1789-1794",
+      "photo": {
+        "image_url": "/content/photos/stories/major-david-leitch-and-leitchs-station-on-the-licking.jpg",
+        "title": "View of the Mouth of Licking River, between Newport and Covington, an 1865 engraving by John Barber and Henry Howe. Leitch's Station stood about six miles up the Licking from this mouth.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_the_Mouth_of_Licking_River,_between_Newport_and_Covington.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "John Barber and Henry Howe, 1865 · Wikimedia Commons · public domain",
+        "year": 1865,
+        "credit": "John Barber and Henry Howe",
+        "license": "Public domain",
+        "artwork": "engraving"
+      }
+    },
+    "matthew-lyon-old-eddyville-lyon-1799-1833": {
+      "slug": "matthew-lyon-the-jailed-congressman-who-built-eddyville",
+      "historyId": "matthew-lyon-old-eddyville-lyon-1799-1833",
+      "photo": {
+        "image_url": "/content/photos/stories/matthew-lyon-the-jailed-congressman-who-built-eddyville.jpg",
+        "title": "\"Congressional Pugilists,\" a 1798 cartoon of Roger Griswold's cane attack on Matthew Lyon, who fights back with fire tongs, in Congress Hall, Philadelphia",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Congressional_pugilists_LCCN2008661719.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Unknown artist, 1798 · Library of Congress via Wikimedia Commons · public domain",
+        "year": 1798,
+        "credit": "Unknown artist",
+        "license": "Public domain",
+        "artwork": "engraving"
+      }
+    },
+    "middlesboro-crater-basin-bell-1889": {
+      "slug": "middlesboro-a-town-built-inside-a-meteor-crater",
+      "historyId": "middlesboro-crater-basin-bell-1889",
+      "photo": {
+        "image_url": "/content/photos/stories/middlesboro-a-town-built-inside-a-meteor-crater.jpg",
+        "title": "Middlesboro in its crater basin, seen from the Pinnacle Overlook in Cumberland Gap National Historical Park (photographed 2025)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Cumberland_Gap_Pinnacles_Overlook_2025b.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Antony-22 · Wikimedia Commons · CC BY-SA 4.0",
+        "year": 2025,
+        "credit": "Antony-22",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    "mount-washington-crossroads-bullitt-1833": {
+      "slug": "mount-washington-grows-from-the-crossroads",
+      "historyId": "mount-washington-crossroads-bullitt-1833",
+      "photo": {
+        "image_url": "/content/photos/stories/mount-washington-grows-from-the-crossroads.jpg",
+        "title": "Zack Stansbury House (1867) on Old Bardstown Road southeast of Mount Washington",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zack_Stansbury_House.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": null,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      }
+    },
+    "peter-cartwright-boyhood-home-logan-1793-1802": {
+      "slug": "peter-cartwright-the-backwoods-preacher-from-logan-county",
+      "historyId": "peter-cartwright-boyhood-home-logan-1793-1802",
+      "photo": {
+        "image_url": "/content/photos/stories/peter-cartwright-the-backwoods-preacher-from-logan-county.jpg",
+        "title": "Title page of the Autobiography of Peter Cartwright, the Backwoods Preacher (New York: Carlton & Porter, 1857 printing; first published 1856)",
+        "source_url": "https://archive.org/details/autobiographyofp00incart/page/n6/mode/1up",
+        "source_label": "Internet Archive",
+        "attribution": "Carlton & Porter, 1857 · Internet Archive (Lincoln Financial Foundation Collection) · public domain",
+        "year": 1857,
+        "credit": "Carlton & Porter, 1857",
+        "license": "Public domain",
+        "fit": "contain"
+      }
+    },
+    "peter-village-enclosure-15fa166-fayette-county": {
+      "slug": "peter-village-enclosure-15fa166",
+      "historyId": "peter-village-enclosure-15fa166-fayette-county",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-adena__ai-v1-1280.jpg",
+        "title": "AI illustration: Early Woodland (Adena) people near a conical burial mound; reconstructed from archaeological evidence",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "pickawillany-raid-piqua-miami-ohio-1752": {
+      "slug": "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley",
+      "historyId": "pickawillany-raid-piqua-miami-ohio-1752",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/pickawillany-trading-town__ai-v1-1280.jpg",
+        "title": "AI illustration of Pickawillany and its palisaded English trading post on the Great Miami River near Piqua, Ohio, around 1751; not a view of the town itself, and its History pin sits outside Kentucky; no known likeness exists",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "princeton-big-spring-caldwell-1797-1820": {
+      "slug": "princeton-grows-from-the-big-spring-at-eddy-grove",
+      "historyId": "princeton-big-spring-caldwell-1797-1820",
+      "photo": {
+        "image_url": "/content/photos/stories/princeton-grows-from-the-big-spring-at-eddy-grove.jpg",
+        "title": "Big Spring in Princeton, where William Prince settled at Eddy Grove (photographed 2010)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Big_Spring_%28Princeton,_Kentucky%29_on_the_Trail_of_Tears_National_Historic_Trail_%282010%29_%28d4f42eea-3fe6-43b1-9b9e-c64510d0253f%29.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "National Park Service · Wikimedia Commons · public domain",
+        "year": 2010,
+        "credit": "National Park Service",
+        "license": "Public domain"
+      }
+    },
     "smithland-founding-livingston-1797-1805": {
       "slug": "smithland-zachariah-coxs-town-on-the-cumberland",
       "historyId": "smithland-founding-livingston-1797-1805",
@@ -5505,6 +5730,17 @@
         "year": 2013,
         "credit": "Nyttend",
         "license": "Public domain"
+      }
+    },
+    "choctaw-academy-blue-spring-scott-1825-1848": {
+      "slug": "the-choctaw-academy-at-blue-spring-scott-county",
+      "historyId": "choctaw-academy-blue-spring-scott-1825-1848",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/choctaw-academy-schoolroom__ai-v1-1280.jpg",
+        "title": "AI illustration of an 1830s Choctaw Academy schoolroom, reconstructed from written descriptions; not a view of the school itself; no known likeness exists",
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
       }
     },
     "new-madrid-earthquake-fulton-1811-1812": {
@@ -5523,118 +5759,72 @@
         "artwork": "engraving"
       }
     },
-    "leitchs-station-campbell-1789-1794": {
-      "slug": "major-david-leitch-and-leitchs-station-on-the-licking",
-      "historyId": "leitchs-station-campbell-1789-1794",
+    "forest-retreat-thomas-metcalfe-nicholas-1820-1849": {
+      "slug": "thomas-metcalfe-old-stone-hammer-and-forest-retreat",
+      "historyId": "forest-retreat-thomas-metcalfe-nicholas-1820-1849",
       "photo": {
-        "image_url": "/content/photos/stories/major-david-leitch-and-leitchs-station-on-the-licking.jpg",
-        "title": "View of the Mouth of Licking River, between Newport and Covington, an 1865 engraving by John Barber and Henry Howe. Leitch's Station stood about six miles up the Licking from this mouth.",
-        "source_url": "https://commons.wikimedia.org/wiki/File:View_of_the_Mouth_of_Licking_River,_between_Newport_and_Covington.jpg",
+        "image_url": "/content/photos/stories/thomas-metcalfe-old-stone-hammer-and-forest-retreat.jpg",
+        "title": "Forest Retreat, the Nicholas County home Thomas Metcalfe built in 1820, photographed in 2012",
+        "source_url": "https://commons.wikimedia.org/wiki/File:FOREST_RETREAT_FARM_AND_TAVERN.jpg",
         "source_label": "Wikimedia Commons",
-        "attribution": "John Barber and Henry Howe, 1865 · Wikimedia Commons · public domain",
-        "year": 1865,
-        "credit": "John Barber and Henry Howe",
-        "license": "Public domain",
-        "artwork": "engraving"
+        "attribution": "Jerrye & Roy Klotz MD · Wikimedia Commons · CC BY-SA 3.0",
+        "year": 2012,
+        "credit": "Jerrye & Roy Klotz MD",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0/"
       }
     },
-    "franklin-simpson-county-seat-1819-1820": {
-      "slug": "franklin-a-simpson-county-seat-and-a-well-primed-overnight",
-      "historyId": "franklin-simpson-county-seat-1819-1820",
+    "fort-finney-hamilton-ohio-1785-1786": {
+      "slug": "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed",
+      "historyId": "fort-finney-hamilton-ohio-1785-1786",
       "photo": {
-        "image_url": "/content/photos/stories/franklin-a-simpson-county-seat-and-a-well-primed-overnight.jpg",
-        "title": "The Simpson County courthouse in Franklin, Kentucky",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Simpson_County_Kentucky_courthouse_closeup.jpg",
+        "image_url": "/content/photos/stories/treaty-of-fort-finney-1786-the-shawnee-peace-that-failed.jpg",
+        "title": "Flannery Island at the mouth of the Great Miami River on the Ohio, seen in 2013 from the Carroll Cropper Bridge. Fort Finney stood near this confluence in 1785 and 1786.",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flannery_Island_at_Ohio-Miami_confluence.jpg",
         "source_label": "Wikimedia Commons",
-        "attribution": "Bedford at English Wikipedia · Wikimedia Commons · public domain",
-        "year": 2008,
-        "credit": "Bedford",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2013,
+        "credit": "Nyttend",
         "license": "Public domain"
       }
     },
-    "ashland-mambrino-chief-lexington-1854-1862": {
-      "slug": "horse-series-mambrino-chief-the-trotter-who-came-to-ashland",
-      "historyId": "ashland-mambrino-chief-lexington-1854-1862",
+    "vanceburg-lewis-county-seat-1797-1937": {
+      "slug": "vanceburg-salt-lick-creek-and-the-ohio-river-seat",
+      "historyId": "vanceburg-lewis-county-seat-1797-1937",
       "photo": {
-        "image_url": "/content/photos/stories/horse-series-mambrino-chief-the-trotter-who-came-to-ashland.jpg",
-        "title": "Ashland, the Henry Clay estate in Lexington, photographed in 2007",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Ashland_HC.JPG",
+        "image_url": "/content/photos/stories/vanceburg-salt-lick-creek-and-the-ohio-river-seat.jpg",
+        "title": "Second Street looking from Market Street in downtown Vanceburg, Lewis County, in 2016",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Second_from_Market_in_Vanceburg.jpg",
         "source_label": "Wikimedia Commons",
-        "attribution": "Analogue Kid at English Wikipedia · Wikimedia Commons · CC BY 2.5",
-        "year": 2007,
-        "credit": "Analogue Kid",
-        "license": "CC BY 2.5",
-        "license_url": "https://creativecommons.org/licenses/by/2.5/"
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2016,
+        "credit": "Nyttend",
+        "license": "Public domain"
       }
     },
-    "choctaw-academy-blue-spring-scott-1825-1848": {
-      "slug": "the-choctaw-academy-at-blue-spring-scott-county",
-      "historyId": "choctaw-academy-blue-spring-scott-1825-1848",
+    "wright-mounds-15mm6-8-montgomery-county-adena": {
+      "slug": "wright-mounds-montgomery-county",
+      "historyId": "wright-mounds-15mm6-8-montgomery-county-adena",
       "photo": {
-        "image_url": "/content/photos/stories/figures/choctaw-academy-schoolroom__ai-v1-1280.jpg",
-        "title": "AI illustration of an 1830s Choctaw Academy schoolroom, reconstructed from written descriptions; not a view of the school itself; no known likeness exists",
-        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "image_url": "/content/photos/stories/figures/culture-adena__ai-v1-1280.jpg",
+        "title": "AI illustration: Adena people near a conical burial mound; reconstructed from archaeological evidence",
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
       }
     },
-    "falls-of-rough-benjamin-sebastian-grayson-1792-1832": {
-      "slug": "benjamin-sebastian-the-judge-on-spains-payroll",
-      "historyId": "falls-of-rough-benjamin-sebastian-grayson-1792-1832",
+    "zanes-trace-maysville-mason-1796-1797": {
+      "slug": "zanes-trace-ends-at-maysville",
+      "historyId": "zanes-trace-maysville-mason-1796-1797",
       "photo": {
-        "image_url": "/content/photos/stories/benjamin-sebastian-the-judge-on-spains-payroll.jpg",
-        "title": "The abandoned grist mill at Falls of Rough on the Rough River, photographed in 2015. Sebastian had built a grist mill and a sawmill at Falls of Rough by about 1813.",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Falls_of_Rough.jpg",
+        "image_url": "/content/photos/stories/zanes-trace-ends-at-maysville.jpg",
+        "title": "Map of Zane’s Trace from Wheeling to the Ohio River opposite Maysville",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Zane%27s_Trace.png",
         "source_label": "Wikimedia Commons",
-        "attribution": "Bbadgett · Wikimedia Commons · CC BY-SA 4.0",
-        "year": 2015,
-        "credit": "Bbadgett",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
-      }
-    },
-    "early-times-station-nelson-1860-1936": {
-      "slug": "bourbon-series-jack-beam-and-early-times",
-      "historyId": "early-times-station-nelson-1860-1936",
-      "photo": {
-        "image_url": "/content/photos/stories/bourbon-series-jack-beam-and-early-times.jpg",
-        "title": "An 1894 advertisement for the Early Times Distillery Co., with J. H. Beam listed as vice president, from the Pacific Wine and Spirit Review",
-        "source_url": "https://commons.wikimedia.org/wiki/File:EARLY_TIMES_DISTILLERY_CO,_-_Pacific_wine_and_spirit_review_(1894)_(14781695394)_(cropped).jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Internet Archive Book Images · Wikimedia Commons · public domain",
-        "year": 1894,
-        "credit": "Pacific Wine and Spirit Review",
+        "attribution": "Clement Martzloff · Wikimedia Commons · public domain",
+        "year": null,
+        "credit": "Clement Martzloff",
         "license": "Public domain",
-        "artwork": "print"
-      }
-    },
-    "burkesville-cumberland-county-seat-1798-1865": {
-      "slug": "burkesville-cumberland-crossing-on-the-river",
-      "historyId": "burkesville-cumberland-county-seat-1798-1865",
-      "photo": {
-        "image_url": "/content/photos/stories/burkesville-cumberland-crossing-on-the-river.jpg",
-        "title": "The American Oil Well near Burkesville, \"said to be the oldest well in America,\" photographed by Caufield & Shook of Louisville",
-        "source_url": "https://commons.wikimedia.org/wiki/File:American_oil_well_said_to_be_the_oldest_well_in_America_LCCN2012647899.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Caufield & Shook · Library of Congress · Wikimedia Commons · public domain",
-        "year": 1900,
-        "credit": "Caufield & Shook",
-        "license": "Public domain"
-      }
-    },
-    "kenapacomaqua-wilkinson-raid-cass-indiana-1791": {
-      "slug": "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
-      "historyId": "kenapacomaqua-wilkinson-raid-cass-indiana-1791",
-      "photo": {
-        "image_url": "/content/photos/stories/kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town.jpg",
-        "title": "The Eel River at Logansport, Indiana, in 2006. Kenapacomaqua stood near Logansport, about six miles upstream, which is why its History pin sits outside Kentucky.",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Eel_River.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "Chris Light · Wikimedia Commons · CC BY-SA 4.0",
-        "year": 2006,
-        "credit": "Chris Light",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+        "artwork": "map"
       }
     }
   }

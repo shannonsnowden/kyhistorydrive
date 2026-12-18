@@ -1732,7 +1732,8 @@
         "christopher-gist-1750-51",
         "pine-mountain-and-pound-gap",
         "treaty-of-logstown-1752",
-        "lower-shawneetown-greenup-county"
+        "lower-shawneetown-greenup-county",
+        "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley"
       ],
       "role": "Ohio Company explorer",
       "native": false,
@@ -3055,7 +3056,8 @@
       "stories": [
         "jacob-spears-early-bourbon-whiskey",
         "jacob-beam-on-hardin-creek",
-        "evan-williams-on-the-louisville-wharf"
+        "evan-williams-on-the-louisville-wharf",
+        "thomas-metcalfe-old-stone-hammer-and-forest-retreat"
       ],
       "role": "Early bourbon distiller",
       "native": false,
@@ -3127,7 +3129,9 @@
         "kentucky-association-1826-lexington-race-course",
         "the-maysville-road-and-jacksons-veto-1830",
         "grey-eagle-and-wagner-at-the-oakland-course",
-        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
+        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland",
+        "thomas-metcalfe-old-stone-hammer-and-forest-retreat",
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
       ],
       "role": "Statesman, Kentucky Association founder",
       "native": false,
@@ -4332,7 +4336,8 @@
       "aliases": [],
       "lifeDates": null,
       "stories": [
-        "bardstown"
+        "bardstown",
+        "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies"
       ],
       "role": "Bardstown grantee",
       "native": false,
@@ -4340,12 +4345,13 @@
       "timing": null,
       "image": null,
       "sourcePage": null,
-      "license": null,
+      "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "freeToUse": false,
       "verified": false,
-      "notes": "No Wikipedia article or Commons likeness found."
+      "notes": "No Wikipedia article or Commons likeness found.",
+      "ai": true
     },
     {
       "id": "thomas-dye-owings",
@@ -4353,7 +4359,8 @@
       "aliases": [],
       "lifeDates": null,
       "stories": [
-        "owingsville-a-town-named-on-a-wager"
+        "owingsville-a-town-named-on-a-wager",
+        "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies"
       ],
       "role": "Owingsville founder",
       "native": false,
@@ -4361,12 +4368,13 @@
       "timing": null,
       "image": null,
       "sourcePage": null,
-      "license": null,
+      "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "freeToUse": false,
       "verified": false,
-      "notes": "No Wikipedia article or Commons likeness found."
+      "notes": "No Wikipedia article or Commons likeness found.",
+      "ai": true
     },
     {
       "id": "richard-h-menefee",
@@ -6823,7 +6831,9 @@
         "russellville-from-big-boiling-spring-to-county-seat",
         "the-maysville-road-and-jacksons-veto-1830",
         "zanes-trace-ends-at-maysville",
-        "the-choctaw-academy-at-blue-spring-scott-county"
+        "the-choctaw-academy-at-blue-spring-scott-county",
+        "thomas-metcalfe-old-stone-hammer-and-forest-retreat",
+        "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies"
       ],
       "role": "President, Jackson Purchase",
       "native": false,
@@ -7171,7 +7181,8 @@
       "lifeDates": null,
       "stories": [
         "jacob-spears-early-bourbon-whiskey",
-        "greensburg-takes-shape-on-the-green-river"
+        "greensburg-takes-shape-on-the-green-river",
+        "thomas-metcalfe-old-stone-hammer-and-forest-retreat"
       ],
       "role": "Stonemason, tenth governor (\"Old Stone Hammer\")",
       "native": false,
@@ -7803,7 +7814,8 @@
       "aliases": [],
       "lifeDates": "1810–1903",
       "stories": [
-        "gen-green-clay-the-surveyor-who-built-clermont"
+        "gen-green-clay-the-surveyor-who-built-clermont",
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
       ],
       "role": "Emancipationist, son of Green Clay; owner of Clermont, remodeled as White Hall",
       "county": "Madison",
@@ -7828,7 +7840,8 @@
       ],
       "lifeDates": "1808–1878",
       "stories": [
-        "gen-green-clay-the-surveyor-who-built-clermont"
+        "gen-green-clay-the-surveyor-who-built-clermont",
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
       ],
       "role": "Son of Green Clay; Bourbon County stock breeder and U.S. representative from Kentucky, 1863–65",
       "county": "Bourbon",
@@ -10866,6 +10879,335 @@
       "freeToUse": false,
       "verified": false,
       "notes": "Full given names not established in the sources used. No known likeness. Imagined portrait v1 (Dec 15 2026 pack).",
+      "ai": true
+    },
+    {
+      "id": "joseph-desha",
+      "name": "Joseph Desha",
+      "aliases": [
+        "Gov. Joseph Desha"
+      ],
+      "lifeDates": "1768–1842",
+      "stories": [
+        "thomas-metcalfe-old-stone-hammer-and-forest-retreat"
+      ],
+      "role": "Ninth governor of Kentucky (1824–1828), succeeded by Thomas Metcalfe",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "posthumous",
+      "image": "/people/portraits/joseph-desha__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Joseph_Desha_by_Katherine_Helm.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Katherine Helm, 1908 · public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Portrait by Katherine Helm, 1908, cropped square. Local files joseph-desha__photo-{512,96}.{jpg,webp}. Dec 18 2026 pack."
+    },
+    {
+      "id": "john-j-crittenden",
+      "name": "John J. Crittenden",
+      "aliases": [
+        "John Jordan Crittenden"
+      ],
+      "lifeDates": "1787–1863",
+      "stories": [
+        "thomas-metcalfe-old-stone-hammer-and-forest-retreat"
+      ],
+      "role": "Kentucky governor, U.S. senator and U.S. attorney general; Thomas Metcalfe completed his Senate term in 1848–1849",
+      "native": false,
+      "likeness": "photo",
+      "timing": "life",
+      "image": "/people/portraits/john-j-crittenden__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:John_J._Crittenden_-_Brady-Handy_(cropped).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Mathew Brady / Levin C. Handy, c. 1860–1865 · Library of Congress via Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Brady-Handy photograph, c. 1860–1865. Local files john-j-crittenden__photo-{512,96}.{jpg,webp}. Dec 18 2026 pack."
+    },
+    {
+      "id": "meriwether-lewis",
+      "name": "Meriwether Lewis",
+      "aliases": [
+        "Capt. Meriwether Lewis"
+      ],
+      "lifeDates": "1774–1809",
+      "stories": [
+        "vanceburg-salt-lick-creek-and-the-ohio-river-seat",
+        "aristides-winner-of-the-first-kentucky-derby",
+        "big-bone-lick-older-cycle",
+        "falls-of-the-ohio"
+      ],
+      "role": "Explorer and co-leader of the Lewis and Clark Expedition; namesake of Lewis County, Kentucky (1806)",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "/people/portraits/meriwether-lewis__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Meriwether_Lewis-Charles_Willson_Peale.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Charles Willson Peale, c. 1807 · Independence National Historical Park via Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Life portrait by Charles Willson Peale, c. 1807. Local files meriwether-lewis__photo-{512,96}.{jpg,webp}. Dec 18 2026 pack."
+    },
+    {
+      "id": "ezekiel-field-clay",
+      "name": "Ezekiel Field Clay",
+      "aliases": [
+        "Col. Ezekiel Field Clay",
+        "Ezekiel F. Clay",
+        "Ezekiel Clay"
+      ],
+      "lifeDates": "1840–1920",
+      "stories": [
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
+      ],
+      "role": "Civil War colonel and Thoroughbred breeder who founded Runnymede Farm in Bourbon County in 1867",
+      "native": false,
+      "likeness": "photo",
+      "timing": "life",
+      "image": "/people/portraits/ezekiel-field-clay__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ezekiel_F._Clay.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Unknown photographer, before 1920 · public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Pre-1920 photograph from Commons (189x266, upscaled to 512 with border cropped). Local files ezekiel-field-clay__photo-{512,96}.{jpg,webp}. Dec 18 2026 pack."
+    },
+    {
+      "id": "hanover-horse",
+      "name": "Hanover",
+      "aliases": [
+        "Hanover (horse)"
+      ],
+      "lifeDates": "1884–1899",
+      "stories": [
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
+      ],
+      "role": "Hall of Fame Thoroughbred bred at Runnymede Farm; won the 1887 Belmont Stakes by roughly thirty lengths and led the U.S. sire list four times",
+      "native": false,
+      "likeness": "photo",
+      "timing": "life",
+      "image": "/people/portraits/hanover-horse__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Hanover_stallion.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Charles Plumb, before 1906 · public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Photograph of the stallion Hanover (1884–1899), published before 1906. Local files hanover-horse__photo-{512,96}.{jpg,webp}. Dec 18 2026 pack."
+    },
+    {
+      "id": "ben-brush-horse",
+      "name": "Ben Brush",
+      "aliases": [
+        "Ben Brush (horse)"
+      ],
+      "lifeDates": "1893–1918",
+      "stories": [
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
+      ],
+      "role": "Hall of Fame Thoroughbred bred at Runnymede Farm; won the 1896 Kentucky Derby and founded a major American sire line",
+      "native": false,
+      "likeness": "photo",
+      "timing": "life",
+      "image": "/people/portraits/ben-brush-horse__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Ben_BrushOne.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Unknown photographer, c. 1896 · public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Pre-1923 photograph of Ben Brush (1893–1918), caption strip cropped. Local files ben-brush-horse__photo-{512,96}.{jpg,webp}. Dec 18 2026 pack."
+    },
+    {
+      "id": "agile-horse",
+      "name": "Agile",
+      "aliases": [
+        "Agile (horse)"
+      ],
+      "lifeDates": "1902–1925",
+      "stories": [
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
+      ],
+      "role": "Thoroughbred bred at Runnymede Farm; winner of the 1905 Kentucky Derby",
+      "native": false,
+      "likeness": "photo",
+      "timing": "life",
+      "image": "/people/portraits/agile-horse__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Agile_1905.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Unknown photographer, 1905 · public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "1905 photograph of Agile. Local files agile-horse__photo-{512,96}.{jpg,webp}. Dec 18 2026 pack."
+    },
+    {
+      "id": "roamer-horse",
+      "name": "Roamer",
+      "aliases": [
+        "Roamer (horse)"
+      ],
+      "lifeDates": "1911–1920",
+      "stories": [
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
+      ],
+      "role": "Hall of Fame Thoroughbred gelding bred at Runnymede Farm",
+      "native": false,
+      "likeness": "photo",
+      "timing": "life",
+      "image": "/people/portraits/roamer-horse__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Roamer_4100326791_bd33c9cefc_o.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Unknown photographer, c. 1915 · public domain · via Wikimedia Commons",
+      "freeToUse": true,
+      "verified": true,
+      "notes": "Pre-1923 photograph of Roamer. Local files roamer-horse__photo-{512,96}.{jpg,webp}. Dec 18 2026 pack."
+    },
+    {
+      "id": "william-vance",
+      "name": "William Vance",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "vanceburg-salt-lick-creek-and-the-ohio-river-seat"
+      ],
+      "role": "Co-founder and namesake of Vanceburg, Lewis County, laid out at the mouth of Salt Lick Creek in 1797",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": "https://grokipedia.com/page/vanceburg_kentucky",
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Co-founder of Vanceburg (1797). No known likeness. Imagined portrait v1 (Dec 18 2026 pack).",
+      "ai": true
+    },
+    {
+      "id": "joseph-baird",
+      "name": "Joseph Baird",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "vanceburg-salt-lick-creek-and-the-ohio-river-seat"
+      ],
+      "role": "Co-founder of Vanceburg (originally Bairdstown) on the Ohio River in 1797",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": "https://grokipedia.com/page/vanceburg_kentucky",
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Co-founder of Vanceburg (1797). No known likeness. Imagined portrait v1 (Dec 18 2026 pack).",
+      "ai": true
+    },
+    {
+      "id": "jacob-myers",
+      "name": "Jacob Myers",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies",
+        "evan-williams-on-the-louisville-wharf"
+      ],
+      "role": "German-born settler and ironmaster who built the Bourbon Iron Works blast furnace on Slate Creek in 1791",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": "https://grokipedia.com/page/bourbon_iron_works",
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Builder of Bourbon Furnace (1791). No known likeness. Imagined portrait v1 (Dec 18 2026 pack).",
+      "ai": true
+    },
+    {
+      "id": "memeskia",
+      "name": "Memeskia",
+      "aliases": [
+        "Old Briton",
+        "La Demoiselle"
+      ],
+      "lifeDates": "d. 1752",
+      "stories": [
+        "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley"
+      ],
+      "role": "Miami (Myaamia) chief who founded Pickawillany in 1747 and was killed in the June 21, 1752 raid",
+      "native": true,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": "https://grokipedia.com/page/pickawillany",
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Miami chief at Pickawillany (d. June 21, 1752). No known likeness. Imagined portrait v1 (Dec 18 2026 pack).",
+      "ai": true
+    },
+    {
+      "id": "charles-michel-de-langlade",
+      "name": "Charles Michel de Langlade",
+      "aliases": [
+        "Charles Langlade"
+      ],
+      "lifeDates": "1729–1801",
+      "stories": [
+        "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley"
+      ],
+      "role": "Odawa-French frontier trader and militia officer who led the June 21, 1752 raid on Pickawillany",
+      "native": true,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": "https://grokipedia.com/page/pickawillany",
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Leader of the 1752 Pickawillany raid. No known likeness. Imagined portrait v1 (Dec 18 2026 pack).",
+      "ai": true
+    },
+    {
+      "id": "george-croghan",
+      "name": "George Croghan",
+      "aliases": [],
+      "lifeDates": "c. 1718–1782",
+      "stories": [
+        "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley",
+        "christopher-gist-1750-51",
+        "lower-shawneetown-greenup-county"
+      ],
+      "role": "Irish-born Pennsylvania trader and Indian agent who established the English trading post at Pickawillany",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": "https://grokipedia.com/page/pickawillany",
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": false,
+      "verified": false,
+      "notes": "Ohio Country trader at Pickawillany. No known likeness. Imagined portrait v1 (Dec 18 2026 pack).",
       "ai": true
     }
   ]

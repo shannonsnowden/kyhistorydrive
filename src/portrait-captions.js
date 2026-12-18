@@ -240,6 +240,15 @@ export const PORTRAIT_ALTS = {
   'samuel-burks': "Samuel Burks, the landowner on whose land Burkesville was laid out in 1798, imagined in a homespun shirt, waistcoat and plain coat; no known likeness exists",
   'jack-beam': "Jack Beam, the Nelson County distiller who founded Early Times, imagined around 1870 in shirtsleeves and a dark vest; no known likeness exists",
   'a-g-nall': "A. G. Nall, Jack Beam's partner in the Early Times whiskey business, imagined around 1863 in a dark frock coat and cravat; no known likeness exists",
+  // Dec 18 2026 pack. AI portraits v1. None-known.
+  'william-vance': "William Vance, co-founder and namesake of Vanceburg on the Ohio River in 1797, imagined in a linen shirt, homespun waistcoat and dark wool coat; no known likeness exists",
+  'joseph-baird': "Joseph Baird, co-founder of Vanceburg in 1797, imagined in a linen neckcloth and dark brown frontier wool coat; no known likeness exists",
+  'jacob-myers': "Jacob Myers, the German-born ironmaster who built the Bourbon Iron Works in 1791, imagined in a plain linen shirt and dark work waistcoat; no known likeness exists",
+  'john-cockey-owings': "John Cockey Owings, Maryland-born merchant and partner in the Bourbon Iron Works, imagined around 1791 in a white cravat and dark frock coat; no known likeness exists",
+  'thomas-dye-owings': "Thomas Dye Owings, Kentucky ironmaster and War of 1812 militia colonel, imagined around 1812 in a high white collar, dark cravat and wool coat; no known likeness exists",
+  'memeskia': "Memeskia, the Miami chief known as Old Briton who led Pickawillany until 1752, imagined in a dark trade coat, linen shirt and silver gorget; no known likeness exists",
+  'charles-michel-de-langlade': "Charles Michel de Langlade, the Odawa-French trader and militia officer who led the 1752 raid on Pickawillany, imagined in a dark frontier wool coat and linen shirt; no known likeness exists",
+  'george-croghan': "George Croghan, the Irish-born frontier trader who established the English post at Pickawillany, imagined in a dark wool coat and linen neckcloth; no known likeness exists",
   'william-augustus-duke-of-cumberland': 'Prince William Augustus, Duke of Cumberland, in Garter robes, painted by Joshua Reynolds in 1764',
 }
 

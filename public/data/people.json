@@ -1357,7 +1357,8 @@
         "christopher-gist-1750-51",
         "pine-mountain-and-pound-gap",
         "treaty-of-logstown-1752",
-        "lower-shawneetown-greenup-county"
+        "lower-shawneetown-greenup-county",
+        "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley"
       ],
       "sourceFile": "Christopher Gist.jpg"
     },
@@ -2321,7 +2322,8 @@
       "stories": [
         "jacob-spears-early-bourbon-whiskey",
         "jacob-beam-on-hardin-creek",
-        "evan-williams-on-the-louisville-wharf"
+        "evan-williams-on-the-louisville-wharf",
+        "thomas-metcalfe-old-stone-hammer-and-forest-retreat"
       ],
       "sourceFile": null
     },
@@ -2376,7 +2378,9 @@
         "kentucky-association-1826-lexington-race-course",
         "the-maysville-road-and-jacksons-veto-1830",
         "grey-eagle-and-wagner-at-the-oakland-course",
-        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland"
+        "horse-series-mambrino-chief-the-trotter-who-came-to-ashland",
+        "thomas-metcalfe-old-stone-hammer-and-forest-retreat",
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
       ],
       "sourceFile": "Clay 1848.jpg"
     },
@@ -3182,27 +3186,37 @@
       "id": "john-cockey-owings",
       "name": "John Cockey Owings",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/john-cockey-owings__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/john-cockey-owings__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
-        "bardstown"
-      ]
+        "bardstown",
+        "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies"
+      ],
+      "sourceFile": null
     },
     {
       "id": "thomas-dye-owings",
       "name": "Thomas Dye Owings",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/thomas-dye-owings__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/thomas-dye-owings__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
-        "owingsville-a-town-named-on-a-wager"
-      ]
+        "owingsville-a-town-named-on-a-wager",
+        "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies"
+      ],
+      "sourceFile": null
     },
     {
       "id": "richard-h-menefee",
@@ -4946,7 +4960,9 @@
         "russellville-from-big-boiling-spring-to-county-seat",
         "the-maysville-road-and-jacksons-veto-1830",
         "zanes-trace-ends-at-maysville",
-        "the-choctaw-academy-at-blue-spring-scott-county"
+        "the-choctaw-academy-at-blue-spring-scott-county",
+        "thomas-metcalfe-old-stone-hammer-and-forest-retreat",
+        "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies"
       ],
       "sourceFile": "Andrew jackson head (cropped).jpg"
     },
@@ -5216,7 +5232,8 @@
       "licenseUrl": null,
       "stories": [
         "jacob-spears-early-bourbon-whiskey",
-        "greensburg-takes-shape-on-the-green-river"
+        "greensburg-takes-shape-on-the-green-river",
+        "thomas-metcalfe-old-stone-hammer-and-forest-retreat"
       ],
       "sourceFile": "TMetcalfe.jpg"
     },
@@ -5674,7 +5691,8 @@
       "license": "Public domain",
       "licenseUrl": null,
       "stories": [
-        "gen-green-clay-the-surveyor-who-built-clermont"
+        "gen-green-clay-the-surveyor-who-built-clermont",
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
       ],
       "sourceFile": "Cassius Marcellus Clay abolitionist - Brady-Handy.jpg"
     },
@@ -5691,7 +5709,8 @@
       "license": "Public domain",
       "licenseUrl": null,
       "stories": [
-        "gen-green-clay-the-surveyor-who-built-clermont"
+        "gen-green-clay-the-surveyor-who-built-clermont",
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
       ],
       "sourceFile": "Hon. Brutus J. Clay, Ky - NARA - 526311.jpg"
     },
@@ -7972,6 +7991,250 @@
         "bourbon-series-jack-beam-and-early-times"
       ],
       "sourceFile": null
+    },
+    {
+      "id": "joseph-desha",
+      "name": "Joseph Desha",
+      "dates": "1768–1842",
+      "image": {
+        "webp": "/people/portraits/joseph-desha__photo-512.webp",
+        "jpg": "/people/portraits/joseph-desha__photo-512.jpg"
+      },
+      "credit": "Katherine Helm, 1908 · public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "thomas-metcalfe-old-stone-hammer-and-forest-retreat"
+      ],
+      "sourceFile": "Joseph Desha by Katherine Helm.jpg"
+    },
+    {
+      "id": "john-j-crittenden",
+      "name": "John J. Crittenden",
+      "dates": "1787–1863",
+      "image": {
+        "webp": "/people/portraits/john-j-crittenden__photo-512.webp",
+        "jpg": "/people/portraits/john-j-crittenden__photo-512.jpg"
+      },
+      "credit": "Mathew Brady / Levin C. Handy, c. 1860–1865 · Library of Congress via Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "thomas-metcalfe-old-stone-hammer-and-forest-retreat"
+      ],
+      "sourceFile": "John J. Crittenden - Brady-Handy (cropped).jpg"
+    },
+    {
+      "id": "meriwether-lewis",
+      "name": "Meriwether Lewis",
+      "dates": "1774–1809",
+      "image": {
+        "webp": "/people/portraits/meriwether-lewis__photo-512.webp",
+        "jpg": "/people/portraits/meriwether-lewis__photo-512.jpg"
+      },
+      "credit": "Charles Willson Peale, c. 1807 · Independence National Historical Park via Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "vanceburg-salt-lick-creek-and-the-ohio-river-seat",
+        "aristides-winner-of-the-first-kentucky-derby",
+        "big-bone-lick-older-cycle",
+        "falls-of-the-ohio"
+      ],
+      "sourceFile": "Meriwether Lewis-Charles Willson Peale.jpg"
+    },
+    {
+      "id": "ezekiel-field-clay",
+      "name": "Ezekiel Field Clay",
+      "dates": "1840–1920",
+      "image": {
+        "webp": "/people/portraits/ezekiel-field-clay__photo-512.webp",
+        "jpg": "/people/portraits/ezekiel-field-clay__photo-512.jpg"
+      },
+      "credit": "Unknown photographer, before 1920 · public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
+      ],
+      "sourceFile": "Ezekiel F. Clay.jpg"
+    },
+    {
+      "id": "hanover-horse",
+      "name": "Hanover",
+      "dates": "1884–1899",
+      "image": {
+        "webp": "/people/portraits/hanover-horse__photo-512.webp",
+        "jpg": "/people/portraits/hanover-horse__photo-512.jpg"
+      },
+      "credit": "Charles Plumb, before 1906 · public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
+      ],
+      "sourceFile": "Hanover stallion.jpg"
+    },
+    {
+      "id": "ben-brush-horse",
+      "name": "Ben Brush",
+      "dates": "1893–1918",
+      "image": {
+        "webp": "/people/portraits/ben-brush-horse__photo-512.webp",
+        "jpg": "/people/portraits/ben-brush-horse__photo-512.jpg"
+      },
+      "credit": "Unknown photographer, c. 1896 · public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
+      ],
+      "sourceFile": "Ben BrushOne.jpg"
+    },
+    {
+      "id": "agile-horse",
+      "name": "Agile",
+      "dates": "1902–1925",
+      "image": {
+        "webp": "/people/portraits/agile-horse__photo-512.webp",
+        "jpg": "/people/portraits/agile-horse__photo-512.jpg"
+      },
+      "credit": "Unknown photographer, 1905 · public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
+      ],
+      "sourceFile": "Agile 1905.jpg"
+    },
+    {
+      "id": "roamer-horse",
+      "name": "Roamer",
+      "dates": "1911–1920",
+      "image": {
+        "webp": "/people/portraits/roamer-horse__photo-512.webp",
+        "jpg": "/people/portraits/roamer-horse__photo-512.jpg"
+      },
+      "credit": "Unknown photographer, c. 1915 · public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
+      ],
+      "sourceFile": "Roamer 4100326791 bd33c9cefc o.jpg"
+    },
+    {
+      "id": "william-vance",
+      "name": "William Vance",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/william-vance__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/william-vance__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "vanceburg-salt-lick-creek-and-the-ohio-river-seat"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "joseph-baird",
+      "name": "Joseph Baird",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/joseph-baird__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/joseph-baird__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "vanceburg-salt-lick-creek-and-the-ohio-river-seat"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "jacob-myers",
+      "name": "Jacob Myers",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/jacob-myers__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/jacob-myers__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies",
+        "evan-williams-on-the-louisville-wharf"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "memeskia",
+      "name": "Memeskia",
+      "dates": "d. 1752",
+      "image": {
+        "webp": "/people/portraits/memeskia__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/memeskia__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "charles-michel-de-langlade",
+      "name": "Charles Michel de Langlade",
+      "dates": "1729–1801",
+      "image": {
+        "webp": "/people/portraits/charles-michel-de-langlade__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/charles-michel-de-langlade__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "george-croghan",
+      "name": "George Croghan",
+      "dates": "c. 1718–1782",
+      "image": {
+        "webp": "/people/portraits/george-croghan__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/george-croghan__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley",
+        "christopher-gist-1750-51",
+        "lower-shawneetown-greenup-county"
+      ],
+      "sourceFile": null
     }
   ],
   "storySubjects": {
@@ -8023,6 +8286,7 @@
     "gen-green-clay-the-surveyor-who-built-clermont": "green-clay",
     "isaac-shelby-old-kings-mountain": "isaac-shelby",
     "squire-boones-painted-stone": "squire-boone",
+    "thomas-metcalfe-old-stone-hammer-and-forest-retreat": "thomas-metcalfe",
     "jack-jouett-kentuckys-midnight-rider": "jack-jouett",
     "walker-daniel-danvilles-namesake": "walker-daniel",
     "william-hoy-and-hoys-station": "william-hoy",
@@ -8048,6 +8312,7 @@
     "jacob-spears-early-bourbon-whiskey": "jacob-spears",
     "little-turtle-and-hardins-defeat-1790": "little-turtle",
     "capt-william-hubbells-ohio-flatboat-stand-1791": "william-hubbell",
+    "benjamin-sebastian-the-judge-on-spains-payroll": "benjamin-sebastian",
     "john-breckinridge-of-cabells-dale": "john-breckinridge",
     "peter-cartwright-the-backwoods-preacher-from-logan-county": "peter-cartwright",
     "jacob-beam-on-hardin-creek": "jacob-beam",
@@ -8062,14 +8327,13 @@
     "lexington-blind-hero-of-woodburn": "lexington-stallion",
     "horse-series-mambrino-chief-the-trotter-who-came-to-ashland": "mambrino-chief",
     "henry-mckennas-fairfield-sour-mash": "henry-mckenna",
+    "bourbon-series-jack-beam-and-early-times": "jack-beam",
     "i-w-bernheim-from-peddler-to-i-w-harper": "isaac-w-bernheim",
     "george-garvin-brown-and-old-forester": "george-garvin-brown",
     "aristides-winner-of-the-first-kentucky-derby": "aristides-horse",
     "frederick-stitzels-barrel-racks-1879": "frederick-stitzel",
     "e-h-taylor-jr-and-the-bottled-in-bond-act-1897": "e-h-taylor-jr",
     "the-woman-from-short-cave": "woman-from-short-cave",
-    "benjamin-sebastian-the-judge-on-spains-payroll": "benjamin-sebastian",
-    "bourbon-series-jack-beam-and-early-times": "jack-beam",
     "zanes-trace-ends-at-maysville": "ebenezer-zane",
     "greenville-a-hilltop-seat-on-william-campbells-land": "william-campbell-muhlenberg"
   }
