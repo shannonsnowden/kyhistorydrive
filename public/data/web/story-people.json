@@ -175,12 +175,12 @@
         }
       ],
       "portraits": [
-        "gabriel-arthur",
         "thomas-walker",
         "christopher-gist",
         "john-finley",
         "daniel-boone",
-        "john-filson"
+        "john-filson",
+        "gabriel-arthur"
       ]
     },
     "mount-sterling-little-mountain-town": {
@@ -1496,6 +1496,7 @@
       ],
       "portraits": [
         "richard-henderson",
+        "kasper-mansker",
         "daniel-trabue"
       ]
     },
@@ -2266,10 +2267,10 @@
         }
       ],
       "portraits": [
-        "humphrey-marshall",
         "esteban-miro",
         "andrew-holmes",
-        "theodore-roosevelt"
+        "theodore-roosevelt",
+        "humphrey-marshall"
       ]
     },
     "george-garvin-brown-and-old-forester": {
