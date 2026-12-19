@@ -12,9 +12,13 @@
     "moneton": {
       "links": [
         "gabriel-arthur",
-        "thomas-batts"
+        "thomas-batts",
+        "abraham-wood"
       ],
-      "portraits": []
+      "portraits": [
+        "abraham-wood",
+        "gabriel-arthur"
+      ]
     },
     "capt-nathaniel-hart": {
       "links": [
@@ -59,10 +63,12 @@
     },
     "john-finley-the-trader-who-put-kentucky-on-boones-map": {
       "links": [
-        "john-finley"
+        "john-finley",
+        "john-stewart"
       ],
       "portraits": [
-        "john-finley"
+        "john-finley",
+        "john-stewart"
       ]
     },
     "treaty-of-logstown-1752": {
@@ -100,11 +106,13 @@
     "capt-will-the-hunting-ground": {
       "links": [
         "will-emery",
-        "daniel-boone"
+        "daniel-boone",
+        "john-stewart"
       ],
       "portraits": [
         "daniel-boone",
-        "will-emery"
+        "will-emery",
+        "john-stewart"
       ]
     },
     "hancock-taylor-fincastle-surveyor": {
@@ -379,9 +387,12 @@
     },
     "russellville-from-big-boiling-spring-to-county-seat": {
       "links": [
-        "william-cook"
+        "william-cook",
+        "james-mcgready"
       ],
-      "portraits": []
+      "portraits": [
+        "james-mcgready"
+      ]
     },
     "cane-ridge-meeting-house-and-the-1801-camp-meeting": {
       "links": [
@@ -637,10 +648,12 @@
     },
     "james-knox": {
       "links": [
-        "captain-dick"
+        "captain-dick",
+        "kasper-mansker"
       ],
       "portraits": [
-        "captain-dick"
+        "captain-dick",
+        "kasper-mansker"
       ]
     },
     "tellico-cession-1805-south-of-the-cumberland": {

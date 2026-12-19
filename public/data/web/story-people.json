@@ -198,6 +198,11 @@
     "moneton": {
       "links": [
         {
+          "id": "abraham-wood",
+          "name": "Abraham Wood",
+          "href": "/people/#abraham-wood"
+        },
+        {
           "id": "thomas-batts",
           "name": "Thomas Batts",
           "href": "/people/#thomas-batts"
@@ -208,7 +213,10 @@
           "href": "/people/#gabriel-arthur"
         }
       ],
-      "portraits": []
+      "portraits": [
+        "abraham-wood",
+        "gabriel-arthur"
+      ]
     },
     "capt-nathaniel-hart": {
       "links": [
@@ -282,10 +290,16 @@
           "id": "john-finley",
           "name": "John Finley",
           "href": "/people/#john-finley"
+        },
+        {
+          "id": "john-stewart",
+          "name": "John Stewart",
+          "href": "/people/#john-stewart"
         }
       ],
       "portraits": [
-        "john-finley"
+        "john-finley",
+        "john-stewart"
       ]
     },
     "treaty-of-logstown-1752": {
@@ -368,10 +382,16 @@
           "id": "daniel-boone",
           "name": "Daniel Boone",
           "href": "/people/#daniel-boone"
+        },
+        {
+          "id": "john-stewart",
+          "name": "John Stewart",
+          "href": "/people/#john-stewart"
         }
       ],
       "portraits": [
-        "daniel-boone"
+        "daniel-boone",
+        "john-stewart"
       ]
     },
     "hancock-taylor-fincastle-surveyor": {
@@ -856,9 +876,16 @@
           "id": "william-cook",
           "name": "William Cook",
           "href": "/people/#william-cook"
+        },
+        {
+          "id": "james-mcgready",
+          "name": "James McGready",
+          "href": "/people/#james-mcgready"
         }
       ],
-      "portraits": []
+      "portraits": [
+        "james-mcgready"
+      ]
     },
     "cane-ridge-meeting-house-and-the-1801-camp-meeting": {
       "links": [
@@ -1300,10 +1327,16 @@
           "id": "captain-dick",
           "name": "Captain Dick",
           "href": "/people/#captain-dick"
+        },
+        {
+          "id": "kasper-mansker",
+          "name": "Kasper Mansker",
+          "href": "/people/#kasper-mansker"
         }
       ],
       "portraits": [
-        "captain-dick"
+        "captain-dick",
+        "kasper-mansker"
       ]
     },
     "tellico-cession-1805-south-of-the-cumberland": {
