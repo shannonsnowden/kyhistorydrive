@@ -194,7 +194,13 @@ function main() {
     // Dec 18 pack: Pickawillany lists George Croghan for the People strip but keeps the
     // Editor-approved inline portraits (Memeskia, Gist, Langlade). Inline portraits follow
     // this list order, so the curated sweep order puts Croghan after the three inline faces.
-    if (slug === 'pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley' && keepCurated) {
+    // Dec 19 2026 backlog: Wilkinson lists Humphrey Marshall, and Athiamiowee lists Gabriel
+    // Arthur, for the People strip, but the portraits those stories had on main keep their
+    // inline places. Curated order puts the new portrait last.
+    const curatedOrder = slug === 'pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley'
+      || slug === 'gen-james-wilkinson-kentuckys-agent-13'
+      || slug === 'athiamiowee-the-warriors-path-through-kentucky'
+    if (curatedOrder && keepCurated) {
       portraits.sort((a, b) => curatedPortraits.indexOf(a) - curatedPortraits.indexOf(b))
     }
     out.stories[slug] = { links, portraits }

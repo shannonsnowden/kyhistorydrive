@@ -1,6 +1,24 @@
 {
   "_note": "Portrait sweep (Shannon, Oct 2026): first-mention links and inline portraits from the gap audit, added in batches. build-story-people.mjs only links/portraits the listed ids for these stories. Batch 1: Thomas Marshall, Hugh Forbes, Boone/Logan/Clark/Bradford canonical faces, unlinked first mentions.",
   "stories": {
+    "athiamiowee-the-warriors-path-through-kentucky": {
+      "links": [
+        "gabriel-arthur",
+        "thomas-walker",
+        "christopher-gist",
+        "john-finley",
+        "daniel-boone",
+        "john-filson"
+      ],
+      "portraits": [
+        "thomas-walker",
+        "christopher-gist",
+        "john-finley",
+        "daniel-boone",
+        "john-filson",
+        "gabriel-arthur"
+      ]
+    },
     "mount-sterling-little-mountain-town": {
       "links": [
         "hugh-forbes"
@@ -12,9 +30,13 @@
     "moneton": {
       "links": [
         "gabriel-arthur",
-        "thomas-batts"
+        "thomas-batts",
+        "abraham-wood"
       ],
-      "portraits": []
+      "portraits": [
+        "abraham-wood",
+        "gabriel-arthur"
+      ]
     },
     "capt-nathaniel-hart": {
       "links": [
@@ -59,10 +81,12 @@
     },
     "john-finley-the-trader-who-put-kentucky-on-boones-map": {
       "links": [
-        "john-finley"
+        "john-finley",
+        "john-stewart"
       ],
       "portraits": [
-        "john-finley"
+        "john-finley",
+        "john-stewart"
       ]
     },
     "treaty-of-logstown-1752": {
@@ -100,11 +124,13 @@
     "capt-will-the-hunting-ground": {
       "links": [
         "will-emery",
-        "daniel-boone"
+        "daniel-boone",
+        "john-stewart"
       ],
       "portraits": [
         "daniel-boone",
-        "will-emery"
+        "will-emery",
+        "john-stewart"
       ]
     },
     "hancock-taylor-fincastle-surveyor": {
@@ -379,9 +405,12 @@
     },
     "russellville-from-big-boiling-spring-to-county-seat": {
       "links": [
-        "william-cook"
+        "william-cook",
+        "james-mcgready"
       ],
-      "portraits": []
+      "portraits": [
+        "james-mcgready"
+      ]
     },
     "cane-ridge-meeting-house-and-the-1801-camp-meeting": {
       "links": [
@@ -637,10 +666,12 @@
     },
     "james-knox": {
       "links": [
-        "captain-dick"
+        "captain-dick",
+        "kasper-mansker"
       ],
       "portraits": [
-        "captain-dick"
+        "captain-dick",
+        "kasper-mansker"
       ]
     },
     "tellico-cession-1805-south-of-the-cumberland": {
@@ -972,11 +1003,28 @@
     "henry-skaggs-green-river-long-hunter": {
       "links": [
         "richard-henderson",
-        "daniel-trabue"
+        "daniel-trabue",
+        "kasper-mansker"
       ],
       "portraits": [
         "richard-henderson",
-        "daniel-trabue"
+        "daniel-trabue",
+        "kasper-mansker"
+      ]
+    },
+    "gen-james-wilkinson-kentuckys-agent-13": {
+      "links": [
+        "james-wilkinson",
+        "humphrey-marshall",
+        "esteban-miro",
+        "andrew-holmes",
+        "theodore-roosevelt"
+      ],
+      "portraits": [
+        "esteban-miro",
+        "andrew-holmes",
+        "theodore-roosevelt",
+        "humphrey-marshall"
       ]
     },
     "kincheloes-station-the-burnt-station-of-1782": {

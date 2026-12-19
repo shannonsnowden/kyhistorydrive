@@ -14,12 +14,12 @@ export const PUBLIC_PEOPLE = 'public/data/people.json'
 /**
  * Never ship a headshot for these ids.
  * Lomax: the Commons file is Confederate general Lunsford L. Lomax, a different man.
- * Marshall: HMarshall.jpg is Confederate general Humphrey Marshall, the grandson.
+ * Marshall was on this list while HMarshall.jpg (Confederate general Humphrey Marshall, the grandson)
+ * was the wired file; the senator's own Commons engraving is wired since Dec 19 2026.
  * Briscoe was an infant landowner. Harrison is unidentified.
  */
 export const NO_PORTRAIT_IDS = [
   'lunsford-lomax',
-  'humphrey-marshall',
   'hezekiah-briscoe',
   'benjamin-harrison-col',
 ]

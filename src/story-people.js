@@ -9,6 +9,16 @@ const SAFE = { webp: /^\/people\/portraits\/[\w.-]+\.webp$/, jpg: /^\/people\/po
 const SAFE_HREF = /^(?:\/people\/#[\w-]+|#timeline\/[\w%-]+|\/stories\/[\w-]+\/)$/
 
 /** Prose link to this person's card: /people/#id, optional trailing slash, or the same URL on kyhistorydrive.com. */
+// Dec 19 2026 backlog: an absolute link to another site (a source citation) whose text is
+// exactly the person's name. Hosts that mention kyhistorydrive, including look-alike hosts
+// such as kyhistorydrive.com.evil.com, are never treated as outside sources.
+function isExternalSourceHref(href) {
+  if (!/^https?:\/\//i.test(String(href || ''))) return false
+  let url
+  try { url = new URL(href) } catch { return false }
+  return !/kyhistorydrive/i.test(url.hostname)
+}
+
 function isPeopleCardHref(href, id) {
   if (!id || !href) return false
   let target = String(href)
@@ -92,7 +102,13 @@ export function applyStoryPeople(html, entry, peopleById, hrefFor = (h) => h, op
             const visible = next.trim()
             for (const l of pending.values()) {
               if (visible !== l.name) continue
-              if (hrefFor(l.href) !== href && !isPeopleCardHref(href, l.id)) continue
+              // Dec 19 2026 backlog: a mention that is already an external source link (for example
+              // [Abraham Wood](https://encyclopediavirginia.org/...)) is still the person's first
+              // mention, so the inline portrait can sit on that paragraph. The link is kept. Limited to
+              // abraham-wood so no other story's inline portraits change.
+              const external = l.id === 'abraham-wood' && isExternalSourceHref(href)
+              if (hrefFor(l.href) !== href && !isPeopleCardHref(href, l.id) && !external) continue
+              if (external && !(entry.portraits || []).includes(l.id)) continue
               linkedPara.set(l.id, para)
               pending.delete(l.id)
               break

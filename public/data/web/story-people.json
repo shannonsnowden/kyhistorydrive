@@ -179,7 +179,8 @@
         "christopher-gist",
         "john-finley",
         "daniel-boone",
-        "john-filson"
+        "john-filson",
+        "gabriel-arthur"
       ]
     },
     "mount-sterling-little-mountain-town": {
@@ -197,6 +198,11 @@
     "moneton": {
       "links": [
         {
+          "id": "abraham-wood",
+          "name": "Abraham Wood",
+          "href": "/people/#abraham-wood"
+        },
+        {
           "id": "thomas-batts",
           "name": "Thomas Batts",
           "href": "/people/#thomas-batts"
@@ -207,7 +213,10 @@
           "href": "/people/#gabriel-arthur"
         }
       ],
-      "portraits": []
+      "portraits": [
+        "abraham-wood",
+        "gabriel-arthur"
+      ]
     },
     "capt-nathaniel-hart": {
       "links": [
@@ -281,10 +290,16 @@
           "id": "john-finley",
           "name": "John Finley",
           "href": "/people/#john-finley"
+        },
+        {
+          "id": "john-stewart",
+          "name": "John Stewart",
+          "href": "/people/#john-stewart"
         }
       ],
       "portraits": [
-        "john-finley"
+        "john-finley",
+        "john-stewart"
       ]
     },
     "treaty-of-logstown-1752": {
@@ -367,10 +382,16 @@
           "id": "daniel-boone",
           "name": "Daniel Boone",
           "href": "/people/#daniel-boone"
+        },
+        {
+          "id": "john-stewart",
+          "name": "John Stewart",
+          "href": "/people/#john-stewart"
         }
       ],
       "portraits": [
-        "daniel-boone"
+        "daniel-boone",
+        "john-stewart"
       ]
     },
     "hancock-taylor-fincastle-surveyor": {
@@ -855,9 +876,16 @@
           "id": "william-cook",
           "name": "William Cook",
           "href": "/people/#william-cook"
+        },
+        {
+          "id": "james-mcgready",
+          "name": "James McGready",
+          "href": "/people/#james-mcgready"
         }
       ],
-      "portraits": []
+      "portraits": [
+        "james-mcgready"
+      ]
     },
     "cane-ridge-meeting-house-and-the-1801-camp-meeting": {
       "links": [
@@ -1299,10 +1327,16 @@
           "id": "captain-dick",
           "name": "Captain Dick",
           "href": "/people/#captain-dick"
+        },
+        {
+          "id": "kasper-mansker",
+          "name": "Kasper Mansker",
+          "href": "/people/#kasper-mansker"
         }
       ],
       "portraits": [
-        "captain-dick"
+        "captain-dick",
+        "kasper-mansker"
       ]
     },
     "tellico-cession-1805-south-of-the-cumberland": {
@@ -1462,6 +1496,7 @@
       ],
       "portraits": [
         "richard-henderson",
+        "kasper-mansker",
         "daniel-trabue"
       ]
     },
@@ -2234,7 +2269,8 @@
       "portraits": [
         "esteban-miro",
         "andrew-holmes",
-        "theodore-roosevelt"
+        "theodore-roosevelt",
+        "humphrey-marshall"
       ]
     },
     "george-garvin-brown-and-old-forester": {
@@ -2334,7 +2370,8 @@
       ],
       "portraits": [
         "george-washington",
-        "aaron-burr"
+        "aaron-burr",
+        "humphrey-marshall"
       ]
     },
     "hartford-fort-hartford-on-the-rough-river": {
@@ -3645,7 +3682,9 @@
           "href": "/people/#abraham-wood"
         }
       ],
-      "portraits": []
+      "portraits": [
+        "abraham-wood"
+      ]
     },
     "aristides-winner-of-the-first-kentucky-derby": {
       "links": [],
@@ -3764,7 +3803,9 @@
           "href": "/people/#james-mcgready"
         }
       ],
-      "portraits": []
+      "portraits": [
+        "james-mcgready"
+      ]
     },
     "madisonville-a-courthouse-town-on-mcgary-and-silkwood-land": {
       "links": [
