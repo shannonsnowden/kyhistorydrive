@@ -175,6 +175,7 @@
         }
       ],
       "portraits": [
+        "gabriel-arthur",
         "thomas-walker",
         "christopher-gist",
         "john-finley",
@@ -2232,6 +2233,7 @@
         }
       ],
       "portraits": [
+        "humphrey-marshall",
         "esteban-miro",
         "andrew-holmes",
         "theodore-roosevelt"
@@ -2334,7 +2336,8 @@
       ],
       "portraits": [
         "george-washington",
-        "aaron-burr"
+        "aaron-burr",
+        "humphrey-marshall"
       ]
     },
     "hartford-fort-hartford-on-the-rough-river": {
@@ -3645,7 +3648,9 @@
           "href": "/people/#abraham-wood"
         }
       ],
-      "portraits": []
+      "portraits": [
+        "abraham-wood"
+      ]
     },
     "aristides-winner-of-the-first-kentucky-derby": {
       "links": [],
@@ -3764,7 +3769,9 @@
           "href": "/people/#james-mcgready"
         }
       ],
-      "portraits": []
+      "portraits": [
+        "james-mcgready"
+      ]
     },
     "madisonville-a-courthouse-town-on-mcgary-and-silkwood-land": {
       "links": [

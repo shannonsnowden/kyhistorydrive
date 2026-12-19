@@ -1383,29 +1383,37 @@
       "id": "gabriel-arthur",
       "name": "Gabriel Arthur",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/gabriel-arthur__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/gabriel-arthur__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "athiamiowee-the-warriors-path-through-kentucky",
         "moneton"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "abraham-wood",
       "name": "Abraham Wood",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/abraham-wood__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/abraham-wood__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "moneton",
         "the-westo-erie-refugees-who-carried-the-beaver-wars-south"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "thomas-batts",
@@ -1935,15 +1943,19 @@
       "id": "kasper-mansker",
       "name": "Kasper Mansker",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/kasper-mansker__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/kasper-mansker__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "henry-skaggs-green-river-long-hunter",
         "james-knox"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "joseph-drake",
@@ -2010,15 +2022,19 @@
       "id": "john-stewart",
       "name": "John Stewart",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/john-stewart__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/john-stewart__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "capt-will-the-hunting-ground",
         "john-finley-the-trader-who-put-kentucky-on-boones-map"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "william-calk",
@@ -2078,15 +2094,19 @@
       "id": "humphrey-marshall",
       "name": "Humphrey Marshall",
       "dates": null,
-      "image": null,
-      "credit": null,
+      "image": {
+        "webp": "/people/portraits/humphrey-marshall__photo-512.webp",
+        "jpg": "/people/portraits/humphrey-marshall__photo-512.jpg"
+      },
+      "credit": "Unknown artist · Public domain · via Wikimedia Commons",
       "ai": false,
-      "license": null,
+      "license": "Public domain",
       "licenseUrl": null,
       "stories": [
         "gen-james-wilkinson-kentuckys-agent-13",
         "harry-innes"
-      ]
+      ],
+      "sourceFile": "Senator-Humphrey-Marshall.jpg"
     },
     {
       "id": "george-washington",
@@ -2552,15 +2572,19 @@
       "id": "james-mcgready",
       "name": "James McGready",
       "dates": null,
-      "image": null,
-      "credit": null,
-      "ai": false,
-      "license": null,
+      "image": {
+        "webp": "/people/portraits/james-mcgready__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/james-mcgready__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
       "licenseUrl": null,
       "stories": [
         "russellville-from-big-boiling-spring-to-county-seat",
         "peter-cartwright-the-backwoods-preacher-from-logan-county"
-      ]
+      ],
+      "sourceFile": null
     },
     {
       "id": "gideon-shryock",
