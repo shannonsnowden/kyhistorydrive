@@ -79,7 +79,7 @@
     "website": "https://www.cem.va.gov/cems/nchp/danvilleky.asp",
     "sources": [
       "https://www.cem.va.gov/cems/nchp/danvilleky.asp",
-      "https://en.wikipedia.org/wiki/Danville_National_Cemetery_(Kentucky)"
+      "https://grokipedia.com/page/danville_national_cemetery_kentucky"
     ],
     "geocode_source": "nrhp",
     "marker_number": null,
@@ -361,7 +361,7 @@
     "website": "https://www.cem.va.gov/cems/nchp/lexington.asp",
     "sources": [
       "https://www.cem.va.gov/cems/nchp/lexington.asp",
-      "https://en.wikipedia.org/wiki/Lexington_National_Cemetery"
+      "https://grokipedia.com/page/lexington_national_cemetery"
     ],
     "geocode_source": "nrhp",
     "marker_number": null,
@@ -702,7 +702,7 @@
     "why_historic_url": "https://history.ky.gov/markers/history-of-eastern-cemetery",
     "sources": [
       "https://history.ky.gov/markers/history-of-eastern-cemetery",
-      "https://en.wikipedia.org/wiki/Eastern_Cemetery"
+      "https://grokipedia.com/page/eastern_cemetery_louisville"
     ],
     "geocode_source": "khs-marker",
     "marker_number": "2532",
@@ -855,7 +855,7 @@
     "website": "https://www.cem.va.gov/cems/nchp/campnelson.asp",
     "sources": [
       "https://www.cem.va.gov/cems/nchp/campnelson.asp",
-      "https://en.wikipedia.org/wiki/Camp_Nelson_National_Cemetery",
+      "https://grokipedia.com/page/camp_nelson_national_cemetery",
       "https://history.ky.gov/markers/camp-nelson-national-cemetery",
       "https://www.nps.gov/cane/"
     ],
@@ -1287,7 +1287,7 @@
     "website": "https://www.cem.va.gov/cems/nchp/millsprings.asp",
     "sources": [
       "https://www.cem.va.gov/cems/nchp/millsprings.asp",
-      "https://en.wikipedia.org/wiki/Mill_Springs_National_Cemetery",
+      "https://grokipedia.com/page/mill_springs_national_cemetery",
       "https://www.nps.gov/misp/"
     ],
     "geocode_source": "nrhp",

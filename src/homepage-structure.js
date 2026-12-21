@@ -27,7 +27,7 @@ export class HomepageStructure {
   static PICK_HREFS = [
     'https://history.ky.gov/markers',
     'https://explorekyhistory.ky.gov/items/show/596',
-    'https://filsonhistorical.org/',
+    'https://filsonhistorical.org/about-us/history/',
     'https://www.nps.gov/abli/',
     'https://archaeology.ky.gov/Find-a-Site/Pages/default.aspx',
     'https://history.ky.gov/stories-and-blogs',
