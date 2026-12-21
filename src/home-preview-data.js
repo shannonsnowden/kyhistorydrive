@@ -301,7 +301,7 @@ export const RELATED_GROUPS = [
         name: 'The Filson Historical Society',
         kind: 'Museum',
         blurb: 'Kentucky’s oldest privately supported historical society — already a Museums-layer stop in Louisville.',
-        href: 'https://filsonhistorical.org/about-us/',
+        href: 'https://filsonhistorical.org/about-us/history/',
       },
       {
         name: 'Filson Club History Quarterly',
@@ -366,7 +366,7 @@ export const RELATED_GROUPS = [
         name: '30 Days of Kentucky Archaeology',
         kind: 'Blog',
         blurb: 'Kentucky Archaeology Month blog — one public archaeology post a day from KHC, KyOPA, and colleagues.',
-        href: 'https://30daysofkentuckyarchaeology.wordpress.com/about/',
+        href: 'https://30daysofkentuckyarchaeology.wordpress.com/2023/09/07/governor-proclaims-september-as-kentucky-archaeology-month/',
       },
       {
         name: 'Kentucky Heritage Council — Archaeology overview',

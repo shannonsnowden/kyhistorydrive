@@ -4423,7 +4423,7 @@
     "geocode_source": "khs-marker-801-courthouse-lawn",
     "geocode_note": "KHS marker #801 (County Named, 1798) on the Smithland courthouse lawn, US 60 (37.13915, -88.404; repo markers.geojson); town-level point. Years 1797 (settlement announced)–1805 (plat).",
     "category": "town",
-    "website": "https://history.ky.gov/markers/county-named-1798-2",
+    "website": "https://grokipedia.com/page/Smithland,_Kentucky",
     "year_start": 1797,
     "year_end": 1805,
     "photo": {
@@ -4435,11 +4435,7 @@
       "year": 2013,
       "credit": "Nyttend",
       "license": "Public domain"
-    },
-    "sources": [
-      "https://history.ky.gov/markers/county-named-1798-2",
-      "https://grokipedia.com/page/Smithland,_Kentucky"
-    ]
+    }
   },
   {
     "id": "grey-eagle-wagner-oakland-course-louisville-1839",

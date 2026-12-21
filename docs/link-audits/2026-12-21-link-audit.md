@@ -8,18 +8,18 @@ Place and story descriptions were read from the OTA pack and the built layers. H
 
 - Checked, before edits: **4,443 unique outbound URLs (11,258 occurrences)** across the OTA pack (`public/data/app/*`, minus the derived search index), story JSON, built layers, `markers.geojson`, drive pages, home preview, homepage resource links, People cards, territory files, and the Fort McIntosh research list. Same-site `kyhistorydrive.com` links, `schema.org`, the GPX namespace, and JavaScript map-template fragments (`${...}`, 49 occurrences) are not outbound.
   - The last-week extractor scope on this tree is **4,312 unique / 10,536 occurrences**. Wikipedia in that scope started at **203 unique / 457 occurrences**. Last Monday ended at 200 unique / 452 occurrences. The Dec 15 and Dec 18 packs added the difference.
-  - **2,135** `history.ky.gov` URLs are in today's live KHS sitemap (3,109 URLs across the seven child sitemaps). None of the pack URLs on that host were missing. A 25-URL live sample, including `/about/history`, `/markers`, the long-hunters essay, and the nine marker pages restored this week, all returned HTTP 200. Marker HTML is client-rendered, so those titles were empty.
+  - **2,135** `history.ky.gov` URLs are in today's live KHS sitemap (3,109 URLs across the seven child sitemaps). None of the pack URLs on that host were missing. A 25-URL live sample, including `/about/history`, `/markers`, the long-hunters essay, and the eight marker pages restored this week, all returned HTTP 200. Marker HTML is client-rendered, so those titles were empty.
   - Wikipedia HTML 429'd on the first pass for 155 URLs. All 253 Wikipedia articles in the expanded scope were then read from the REST summary API (HTTP 200). No summary said "may refer to". No `type: disambiguation`.
   - A parked/spam scan of the 200 responses found no slot, gacor, togel, GoDaddy `/lander`, or searchvity frameset.
-- After edits: **4,438 unique outbound (11,275 occurrences)**.
-- Fixed: **16**. Nine History pins whose website was Grokipedia now use the live history.ky.gov marker page. Three homepage resource hrefs now land on topic-specific pages. Four web-only territory source rows now cite the Grokipedia articles swapped last week.
+- After edits: **4,438 unique outbound (11,273 occurrences)**.
+- Fixed: **15**. Eight History pins whose website was Grokipedia now use the live history.ky.gov marker page. Three homepage resource hrefs now land on topic-specific pages. Four web-only territory source rows now cite the Grokipedia articles swapped last week. Smithland stays on `https://grokipedia.com/page/Smithland,_Kentucky`: marker 801 is a Robert R. Livingston biography and does not mention Smithland.
 - Removed: **1**. The homepage "Abandoned Online" card pointed at `https://abandonedonline.net/`. The live host returned a SiteGround captcha (HTTP 202). The two topic-specific Abandoned Online cards stay.
 - Wikipedia → Grokipedia swaps: **25 articles**. Territory rows, the Fort McIntosh research list, two History pin websites (Falmouth, Lancaster), twelve park `sources` rows, four national-cemetery `sources` rows, the Bowling Green L&N depot source, and the Ephraim McDowell House source.
 - Wikipedia remaining, last-week scope: **184 unique (435 occurrences)**.
 - Held for judgment (new): **0**. Prior holds were re-checked and stay held.
 - Unverified (not dead): **478**. Bot walls and transport failures: 123 `loc.gov` 403s, 121 `chroniclingamerica.loc.gov` 403s, 24 `hmdb.org` 403s, 17 historypin 403s, 16 Yelp 403s, 14 NPS timeouts or 500s, 8 TripAdvisor 403s, 8 tDAR 403s, 3 Abandoned Online captcha pages, plus the same restaurant, archive, and TLS failures as prior weeks.
 
-## Marker pages restored (9)
+## Marker pages restored (8)
 
 Each history.ky.gov marker page returned HTTP 200 today. The Grokipedia article stays as the second `sources` entry. These are not Wikipedia → Grokipedia swaps.
 
@@ -30,14 +30,15 @@ Each history.ky.gov marker page returned HTTP 200 today. The Grokipedia article 
 - `martins-station-egushawa-odawa-1780` (marker 150): `https://grokipedia.com/page/egushawa` → `https://history.ky.gov/markers/martins-station`
 - `levi-todd-ellerslie-lexington` (marker 1001): `https://grokipedia.com/page/levi_todd` → `https://history.ky.gov/markers/ellerslie`
 - `somerset-founding-pulaski-seat-1801` (marker 1607): `https://grokipedia.com/page/Somerset,_Kentucky` → `https://history.ky.gov/markers/town-spring`
-- `smithland-founding-livingston-1797-1805` (marker 801): `https://grokipedia.com/page/Smithland,_Kentucky` → `https://history.ky.gov/markers/county-named-1798-2`
 - `ashland-mambrino-chief-lexington-1854-1862` (marker 1): `https://grokipedia.com/page/Ashland_%28Henry_Clay_estate%29` → `https://history.ky.gov/markers/ashland`
+
+Smithland (`smithland-founding-livingston-1797-1805`) keeps `https://grokipedia.com/page/Smithland,_Kentucky`. Marker 801, `https://history.ky.gov/markers/county-named-1798-2`, is the Livingston County naming marker and a Robert R. Livingston biography. The inscription does not mention Smithland, so that marker is not the pin website and is not a `sources` entry.
 
 ## Homepage resource links
 
 - KYGenWeb: `https://kygenweb.net/` → `https://kygenweb.net/allky/counties/` (HTTP 200, "County Selection").
-- Filson Historical Society: `https://filsonhistorical.org/` → `https://filsonhistorical.org/about-us/` (HTTP 200, "About Us"). The Museums-layer pin website stays the society's own site.
-- 30 Days of Kentucky Archaeology: `https://30daysofkentuckyarchaeology.wordpress.com/` → `https://30daysofkentuckyarchaeology.wordpress.com/about/` (HTTP 200, "About – 30 Days of Kentucky Archaeology").
+- Filson Historical Society: `https://filsonhistorical.org/` → `https://filsonhistorical.org/about-us/history/` (HTTP 200, "History – The Filson Historical Society"; the page says the institution evolved into Kentucky's privately supported historical society). The Museums-layer pin website stays the society's own site.
+- 30 Days of Kentucky Archaeology: `https://30daysofkentuckyarchaeology.wordpress.com/` → `https://30daysofkentuckyarchaeology.wordpress.com/2023/09/07/governor-proclaims-september-as-kentucky-archaeology-month/` (HTTP 200, "Governor Proclaims September as Kentucky Archaeology Month").
 - Abandoned Online homepage card removed. `https://abandonedonline.net/location/david-snowden-house/` and `https://abandonedonline.net/location/abandoned-houses-in-kentucky/` stay.
 
 ## Territory and research backlog
@@ -118,8 +119,9 @@ OTA-only. These History pin `website` values are in `public/data/app/ky-history.
 - `martins-station-egushawa-odawa-1780`: website `https://history.ky.gov/markers/martins-station`; secondary `https://grokipedia.com/page/egushawa`
 - `levi-todd-ellerslie-lexington`: website `https://history.ky.gov/markers/ellerslie`; secondary `https://grokipedia.com/page/levi_todd`
 - `somerset-founding-pulaski-seat-1801`: website `https://history.ky.gov/markers/town-spring`; secondary `https://grokipedia.com/page/Somerset,_Kentucky`
-- `smithland-founding-livingston-1797-1805`: website `https://history.ky.gov/markers/county-named-1798-2`; secondary `https://grokipedia.com/page/Smithland,_Kentucky`
 - `ashland-mambrino-chief-lexington-1854-1862`: website `https://history.ky.gov/markers/ashland`; secondary `https://grokipedia.com/page/Ashland_%28Henry_Clay_estate%29`
+
+Smithland stays `https://grokipedia.com/page/Smithland,_Kentucky` and is not in this ingest list.
 - `falmouth-licking-forks-pendleton`: `https://en.wikipedia.org/wiki/Falmouth,_Kentucky` → `https://grokipedia.com/page/falmouth_kentucky`
 - `lancaster-founding-wallace-s-crossroads`: `https://en.wikipedia.org/wiki/Lancaster,_Kentucky` → `https://grokipedia.com/page/lancaster_kentucky`
 
@@ -141,6 +143,6 @@ No business pin looked closed on this pass. Sites that only failed TLS or a bot 
 
 ## Notes
 
-- Layers were rebuilt from `public/data/app` (history 248, museums 94, national 36, war 50, locals 275, bridges 11, industry 103, newspapers 121, parks 46, cemeteries 56, distilleries 55, stories 252). Unrelated rebuild drift was reverted: history county drops, three industry cross-list text normalizations, and a Frankfort summary rewrite. The committed layer diff is the eleven History `website` values. `ky-markers-drive` was not touched.
+- `public/data/layers/history.geojson` was restored from main `14a16480`, then only the ten intended `website` values were re-applied. A JSON diff against main shows those ten website fields and no other property, geometry, county, era, photo, geocode, or marker-field change. Smithland is not among them. `ky-markers-drive` was not touched.
 - Research JSON other than the Fort McIntosh list, raw briefs, and `docs/tribal-review-packet.md` still contain some of the Wikipedia URLs that moved. They are outside the edit scope and were not changed.
 - `npm run build` passed every step through the Vite production build and the protected-marker checks. `check-protected-coords` then exited because `PROTECTED_COORDS_KEY` is not set in this VM. Amplify injects that secret. The build's unrelated rewrites were reverted. check-ota-types ok, test-ota-types ok, test-grokipedia-links ok, check-grokipedia-links ok, test-drive-links ok, test-pin-cards ok at 130, portrait checks ok, check-generated-diff ok.
