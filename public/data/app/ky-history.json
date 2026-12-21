@@ -909,7 +909,7 @@
     "geocode_source": "nominatim-osm-relation-130781-lancaster-garrard-ky",
     "geocode_note": "Nominatim/OpenStreetMap relation 130781 (Lancaster, Garrard County, Kentucky) center; ~100 m from the Garrard County Courthouse on the public square. Replaces misplaced photon geocode 37.3238322, -84.9223154 (~44 km SW).",
     "category": "town",
-    "website": "https://en.wikipedia.org/wiki/Lancaster,_Kentucky",
+    "website": "https://grokipedia.com/page/lancaster_kentucky",
     "year_start": 1797,
     "year_end": 1797
   },
@@ -1301,7 +1301,7 @@
     "marker_title": "Capt. Jack Jouett House",
     "geocode_source": "khs-marker",
     "category": "person",
-    "website": "https://grokipedia.com/page/Jack_Jouett",
+    "website": "https://history.ky.gov/markers/capt-jack-jouett-house",
     "year_start": 1781,
     "year_end": 1822,
     "photo": {
@@ -1311,7 +1311,11 @@
       "source_label": "Wikimedia Commons",
       "attribution": "Day tripper · Wikimedia Commons · Public domain",
       "local_image_path": "/content/photos/stories/jack-jouett-kentuckys-midnight-rider.jpg"
-    }
+    },
+    "sources": [
+      "https://history.ky.gov/markers/capt-jack-jouett-house",
+      "https://grokipedia.com/page/Jack_Jouett"
+    ]
   },
   {
     "id": "shepherdsville-founding-adam-shepherd",
@@ -1325,9 +1329,13 @@
     "marker_title": "Adam Shepherd",
     "geocode_source": "khs-marker",
     "category": "town",
-    "website": "https://grokipedia.com/page/Shepherdsville,_Kentucky",
+    "website": "https://history.ky.gov/markers/adam-shepherd",
     "year_start": 1793,
-    "year_end": 1797
+    "year_end": 1797,
+    "sources": [
+      "https://history.ky.gov/markers/adam-shepherd",
+      "https://grokipedia.com/page/Shepherdsville,_Kentucky"
+    ]
   },
   {
     "id": "capt-nathaniel-hart-white-oak-springs",
@@ -1533,9 +1541,13 @@
     "marker_title": "Indian Old Fields",
     "geocode_source": "khs-marker-1274-indian-old-fields",
     "category": "person",
-    "website": "https://grokipedia.com/page/john_finley_frontiersman",
+    "website": "https://history.ky.gov/markers/indian-old-fields",
     "year_start": 1752,
-    "year_end": 1769
+    "year_end": 1769,
+    "sources": [
+      "https://history.ky.gov/markers/indian-old-fields",
+      "https://grokipedia.com/page/john_finley_frontiersman"
+    ]
   },
   {
     "id": "springfield-washington-county-seat",
@@ -1808,7 +1820,7 @@
     "marker_title": null,
     "geocode_source": "nominatim-falmouth-pendleton-ky",
     "category": "town",
-    "website": "https://en.wikipedia.org/wiki/Falmouth,_Kentucky",
+    "website": "https://grokipedia.com/page/falmouth_kentucky",
     "year_start": 1793,
     "year_end": 1799,
     "photo": {
@@ -1873,7 +1885,7 @@
     "geocode_source": "khs-marker-1111",
     "geocode_note": "KHS marker 1111 (Paducah's Indian Name) in the original 1827 plat near the riverfront. Marker text repeats the Chief Paduke legend that the brief corrects. Distinct from jackson-purchase pin.",
     "category": "town",
-    "website": "https://grokipedia.com/page/Paducah,_Kentucky",
+    "website": "https://history.ky.gov/markers/paducahs-indian-name",
     "year_start": 1827,
     "year_end": 1832,
     "photo": {
@@ -1883,7 +1895,11 @@
       "source_label": "Wikimedia Commons",
       "attribution": "Farragutful · Wikimedia Commons · CC BY-SA 4.0",
       "year": 2018
-    }
+    },
+    "sources": [
+      "https://history.ky.gov/markers/paducahs-indian-name",
+      "https://grokipedia.com/page/Paducah,_Kentucky"
+    ]
   },
   {
     "id": "slack-farm-15un28-union-county",
@@ -1993,7 +2009,7 @@
     "geocode_source": "explorekyhistory-item-443-martins-station",
     "geocode_note": "ExploreKYHistory location for KHS marker #150 (Martin's Station), ~3 mi NW of Paris on Stoner Creek — the second station Bird's force (including Egushawa's Ottawa band) took in June 1780. Distinct from the existing Ruddell's Station pin.",
     "category": "person",
-    "website": "https://grokipedia.com/page/egushawa",
+    "website": "https://history.ky.gov/markers/martins-station",
     "year_start": 1780,
     "year_end": 1795,
     "photo": {
@@ -2004,7 +2020,11 @@
       "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "license": "Original AI illustration",
       "fit": "contain"
-    }
+    },
+    "sources": [
+      "https://history.ky.gov/markers/martins-station",
+      "https://grokipedia.com/page/egushawa"
+    ]
   },
   {
     "id": "cloudsplitter-rockshelter-15mf36-menifee-county",
@@ -2162,7 +2182,7 @@
     "geocode_source": "khs-marker",
     "geocode_note": "KHS marker #1001 'Ellerslie', 2440 Richmond Rd., Lexington — site of the brick house Levi Todd built in 1787. Distinct from the existing Col. John Todd (his brother) pin in downtown Lexington. Years are Levi Todd's Kentucky career (arrived 1775, died 1807), not the house's later history.",
     "category": "person",
-    "website": "https://grokipedia.com/page/levi_todd",
+    "website": "https://history.ky.gov/markers/ellerslie",
     "year_start": 1775,
     "year_end": 1807,
     "photo": {
@@ -2172,7 +2192,11 @@
       "source_label": "Wikimedia Commons",
       "attribution": "Levi Todd (signer) · Missouri Historical Society via DPLA / Wikimedia Commons · Public domain",
       "year": 1778
-    }
+    },
+    "sources": [
+      "https://history.ky.gov/markers/ellerslie",
+      "https://grokipedia.com/page/levi_todd"
+    ]
   },
   {
     "id": "new-castle-henry-county-seat-1798",
@@ -2288,7 +2312,7 @@
     "geocode_source": "khs-marker-1607-town-spring",
     "geocode_note": "Town center, Somerset (Wikipedia 37.0844, -84.6081). Year is the 1801 court layout / county seat, not the 1799 county creation. KHS Marker 1607 (Old Town Spring) is in the markers layer.",
     "category": "town",
-    "website": "https://grokipedia.com/page/Somerset,_Kentucky",
+    "website": "https://history.ky.gov/markers/town-spring",
     "year_start": 1801,
     "year_end": 1801,
     "photo": {
@@ -2298,7 +2322,11 @@
       "source_label": "Wikimedia Commons",
       "attribution": "W.marsh · Wikimedia Commons · CC BY-SA 3.0",
       "year": null
-    }
+    },
+    "sources": [
+      "https://history.ky.gov/markers/town-spring",
+      "https://grokipedia.com/page/Somerset,_Kentucky"
+    ]
   },
   {
     "id": "mammoth-cave-saltpeter-war-of-1812",
@@ -4395,7 +4423,7 @@
     "geocode_source": "khs-marker-801-courthouse-lawn",
     "geocode_note": "KHS marker #801 (County Named, 1798) on the Smithland courthouse lawn, US 60 (37.13915, -88.404; repo markers.geojson); town-level point. Years 1797 (settlement announced)–1805 (plat).",
     "category": "town",
-    "website": "https://grokipedia.com/page/Smithland,_Kentucky",
+    "website": "https://history.ky.gov/markers/county-named-1798-2",
     "year_start": 1797,
     "year_end": 1805,
     "photo": {
@@ -4407,7 +4435,11 @@
       "year": 2013,
       "credit": "Nyttend",
       "license": "Public domain"
-    }
+    },
+    "sources": [
+      "https://history.ky.gov/markers/county-named-1798-2",
+      "https://grokipedia.com/page/Smithland,_Kentucky"
+    ]
   },
   {
     "id": "grey-eagle-wagner-oakland-course-louisville-1839",
@@ -4861,7 +4893,7 @@
     "geocode_source": "khs-marker-1",
     "geocode_note": "KHS marker #1 (Ashland), 120 Sycamore Rd., Lexington (38.0294918, -84.4799414; repo markers.geojson). Years 1854 (Mambrino Chief arrives at Ashland)–1862 (his death in Woodford County).",
     "category": "horses",
-    "website": "https://grokipedia.com/page/Ashland_%28Henry_Clay_estate%29",
+    "website": "https://history.ky.gov/markers/ashland",
     "year_start": 1854,
     "year_end": 1862,
     "photo": {
@@ -4874,7 +4906,11 @@
       "credit": "Analogue Kid",
       "license": "CC BY 2.5",
       "license_url": "https://creativecommons.org/licenses/by/2.5/"
-    }
+    },
+    "sources": [
+      "https://history.ky.gov/markers/ashland",
+      "https://grokipedia.com/page/Ashland_%28Henry_Clay_estate%29"
+    ]
   },
   {
     "id": "choctaw-academy-blue-spring-scott-1825-1848",

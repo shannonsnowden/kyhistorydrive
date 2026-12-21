@@ -253,7 +253,7 @@ export const RELATED_GROUPS = [
         name: 'KYGenWeb — Kentucky genealogy',
         kind: 'Genealogy',
         blurb: 'Free, volunteer-run Kentucky genealogy since the 1990s: county pages, cemetery records, biographies, old newspapers and county histories.',
-        href: 'https://kygenweb.net/',
+        href: 'https://kygenweb.net/allky/counties/',
       },
       {
         name: 'KHS — Kentucky’s long hunters',
@@ -301,7 +301,7 @@ export const RELATED_GROUPS = [
         name: 'The Filson Historical Society',
         kind: 'Museum',
         blurb: 'Kentucky’s oldest privately supported historical society — already a Museums-layer stop in Louisville.',
-        href: 'https://filsonhistorical.org/',
+        href: 'https://filsonhistorical.org/about-us/',
       },
       {
         name: 'Filson Club History Quarterly',
@@ -366,7 +366,7 @@ export const RELATED_GROUPS = [
         name: '30 Days of Kentucky Archaeology',
         kind: 'Blog',
         blurb: 'Kentucky Archaeology Month blog — one public archaeology post a day from KHC, KyOPA, and colleagues.',
-        href: 'https://30daysofkentuckyarchaeology.wordpress.com/',
+        href: 'https://30daysofkentuckyarchaeology.wordpress.com/about/',
       },
       {
         name: 'Kentucky Heritage Council — Archaeology overview',
@@ -409,12 +409,6 @@ export const RELATED_GROUPS = [
   {
     title: 'Photography & documented places',
     sites: [
-      {
-        name: 'Abandoned Online',
-        kind: 'Photography',
-        blurb: 'Sherman Cahal’s archive of abandoned architecture, with a deep Kentucky bench of houses, bridges, railroads, and industry.',
-        href: 'https://abandonedonline.net/',
-      },
       {
         name: 'Abandoned Online — David Snowden House',
         kind: 'Place',
