@@ -12,10 +12,10 @@ Place and story descriptions were read from the OTA pack and the built layers. H
   - Wikipedia HTML 429'd on the first pass for 155 URLs. All 253 Wikipedia articles in the expanded scope were then read from the REST summary API (HTTP 200). No summary said "may refer to". No `type: disambiguation`.
   - A parked/spam scan of the 200 responses found no slot, gacor, togel, GoDaddy `/lander`, or searchvity frameset.
 - After edits: **4,438 unique outbound (11,273 occurrences)**.
-- Fixed: **15**. Eight History pins whose website was Grokipedia now use the live history.ky.gov marker page. Three homepage resource hrefs now land on topic-specific pages. Four web-only territory source rows now cite the Grokipedia articles swapped last week. Smithland stays on `https://grokipedia.com/page/Smithland,_Kentucky`: marker 801 is a Robert R. Livingston biography and does not mention Smithland.
+- Fixed: **16**. Eight History pins whose website was Grokipedia now use the live history.ky.gov marker page. Three homepage resource hrefs now land on topic-specific pages. Four web-only territory source rows now cite the Grokipedia articles swapped last week. One wrong-subject cemetery source: `eastern-cemetery-louisville` cited Wikipedia `Eastern_Cemetery`, which is the Portland, Maine cemetery. Smithland stays on `https://grokipedia.com/page/Smithland,_Kentucky`: marker 801 is a Robert R. Livingston biography and does not mention Smithland.
 - Removed: **1**. The homepage "Abandoned Online" card pointed at `https://abandonedonline.net/`. The live host returned a SiteGround captcha (HTTP 202). The two topic-specific Abandoned Online cards stay.
 - Wikipedia → Grokipedia swaps: **25 articles**. Territory rows, the Fort McIntosh research list, two History pin websites (Falmouth, Lancaster), twelve park `sources` rows, four national-cemetery `sources` rows, the Bowling Green L&N depot source, and the Ephraim McDowell House source.
-- Wikipedia remaining, last-week scope: **184 unique (435 occurrences)**.
+- Wikipedia remaining, last-week scope: **183 unique (434 occurrences)**.
 - Held for judgment (new): **0**. Prior holds were re-checked and stay held.
 - Unverified (not dead): **478**. Bot walls and transport failures: 123 `loc.gov` 403s, 121 `chroniclingamerica.loc.gov` 403s, 24 `hmdb.org` 403s, 17 historypin 403s, 16 Yelp 403s, 14 NPS timeouts or 500s, 8 TripAdvisor 403s, 8 tDAR 403s, 3 Abandoned Online captcha pages, plus the same restaurant, archive, and TLS failures as prior weeks.
 
@@ -80,6 +80,22 @@ Each target was fetched today (HTTP 200). The title matches the Wikipedia articl
 
 Not swapped: Grokipedia `turk_site` is "Amazon Mechanical Turk", not the Carlisle County site. Grokipedia `eastern_cemetery` is the Portland, Maine cemetery. Twin Mounds, Pilot Knob, Mann's Lick, Kentucky Association, Zane's Trace, and Charles Scott had no matching lower-case Grokipedia slug. Known-missing slugs and History-ruled holds were not retried.
 
+## Wrong-subject fix
+
+This is not one of the 25 weekly Wikipedia → Grokipedia swaps.
+
+- `eastern-cemetery-louisville` sources: `https://en.wikipedia.org/wiki/Eastern_Cemetery` → `https://grokipedia.com/page/eastern_cemetery_louisville`. Wikipedia `Eastern_Cemetery` is the cemetery in Portland, Maine. The Grokipedia page returned HTTP 200, title "Eastern Cemetery (Louisville)", and the lead names 641 Baxter Avenue in Louisville, Kentucky, the 1854 Methodist incorporation, and the 1935 crematorium. The cemetery pin website stays `https://history.ky.gov/markers/history-of-eastern-cemetery`.
+
+## Queued for next week's audit
+
+This week already uses the 25-swap cap. These five Wikipedia sources were left in place:
+
+- General Burnside Island: `https://en.wikipedia.org/wiki/General_Burnside_State_Park` (`general-burnside-island-state-park`)
+- Old Fort Harrod: `https://en.wikipedia.org/wiki/Old_Fort_Harrod_State_Park` (`old-fort-harrod-state-park`)
+- Fitchburg Furnace: `https://en.wikipedia.org/wiki/Fitchburg_Furnace` (`fitchburg-red-river-furnace`)
+- Lexington automobile: `https://en.wikipedia.org/wiki/Lexington_(automobile)` (`lexington-motor-car-company`)
+- Lincoln Hall, Berea: `https://en.wikipedia.org/wiki/Lincoln_Hall,_Berea_College` (`lincoln-hall-berea`)
+
 ## Held (re-check next Monday)
 
 Still the same three, confirmed again via the summary API:
@@ -125,7 +141,7 @@ Smithland stays `https://grokipedia.com/page/Smithland,_Kentucky` and is not in 
 - `falmouth-licking-forks-pendleton`: `https://en.wikipedia.org/wiki/Falmouth,_Kentucky` → `https://grokipedia.com/page/falmouth_kentucky`
 - `lancaster-founding-wallace-s-crossroads`: `https://en.wikipedia.org/wiki/Lancaster,_Kentucky` → `https://grokipedia.com/page/lancaster_kentucky`
 
-Park, cemetery, depot, and McDowell House `sources` rows also moved to Grokipedia in the OTA pack.
+Park, cemetery, depot, and McDowell House `sources` rows also moved to Grokipedia in the OTA pack. The Eastern Cemetery Louisville source is a wrong-subject fix, not a weekly swap: `https://grokipedia.com/page/eastern_cemetery_louisville`.
 
 ## Needs Editor/owner decision
 
@@ -145,4 +161,5 @@ No business pin looked closed on this pass. Sites that only failed TLS or a bot 
 
 - `public/data/layers/history.geojson` was restored from main `14a16480`, then only the ten intended `website` values were re-applied. A JSON diff against main shows those ten website fields and no other property, geometry, county, era, photo, geocode, or marker-field change. Smithland is not among them. `ky-markers-drive` was not touched.
 - Research JSON other than the Fort McIntosh list, raw briefs, and `docs/tribal-review-packet.md` still contain some of the Wikipedia URLs that moved. They are outside the edit scope and were not changed.
+- SEO-gate follow-up: OTA manifest `updated_at` is `2026-12-21T11:00:00Z` at `data_version` 130. The allowlist note now says 8 History pins moved to marker pages. The David Snowden House card is unchanged.
 - `npm run build` passed every step through the Vite production build and the protected-marker checks. `check-protected-coords` then exited because `PROTECTED_COORDS_KEY` is not set in this VM. Amplify injects that secret. The build's unrelated rewrites were reverted. check-ota-types ok, test-ota-types ok, test-grokipedia-links ok, check-grokipedia-links ok, test-drive-links ok, test-pin-cards ok at 130, portrait checks ok, check-generated-diff ok.
