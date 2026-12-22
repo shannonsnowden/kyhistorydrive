@@ -20,9 +20,13 @@ export function fullNames(person) {
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 /** "Meriwether Lewis" inside "Meriwether Lewis Clark Jr." is a different, longer name. */
 const LONGER_SUFFIXED_NAME = /^\s+\p{Lu}[\p{L}.'’-]*(?:\s+\p{Lu}[\p{L}.'’-]*)?\s+(?:Jr|Sr|II|III|IV)\b\.?/u
+// Alias "St. Clair" inside a place name ("Fort St. Clair", Ohio, 1792) is not a mention of Arthur St. Clair.
+const PLACE_BEFORE_ALIAS = { 'St. Clair': /\b(?:Fort|Camp|Mount|Mt\.)\s+$/i }
 function mentionsName(text, n) {
   const re = new RegExp(`(^|[^\\p{L}])${esc(n).replace(/\\?\s+/g, '\\s+')}(?![\\p{L}])`, 'gu')
   for (let m = re.exec(text); m; m = re.exec(text)) {
+    const place = PLACE_BEFORE_ALIAS[n]
+    if (place && place.test(text.slice(0, m.index + m[1].length))) { re.lastIndex = m.index + m[1].length + 1; continue }
     if (!LONGER_SUFFIXED_NAME.test(text.slice(m.index + m[0].length))) return true
     re.lastIndex = m.index + m[1].length + 1
   }

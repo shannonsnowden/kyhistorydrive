@@ -1552,6 +1552,24 @@ class PrerenderPages {
     return `Photo: ${name}${viaCommons ? ' / Wikimedia Commons' : ''}, `
   }
 
+  /**
+   * Full /people/ credit line. The license (often a link) follows the lead, unless the credit
+   * already names that license in a segment that is not the trailing one: the trailing case is
+   * dropped by peopleCreditLead and re-added as the license, but a license named mid-credit
+   * (e.g. '... · Courtesy of Eric Goodman · published by ...') would otherwise print twice.
+   */
+  static peopleCreditHtml(person, licenseHtml) {
+    const lead = PrerenderPages.escapeHtml(PrerenderPages.peopleCreditLead(person))
+    if (person.ai) return lead
+    const lic = String(person.license || '').trim()
+    const segs = String(PrerenderPages.peopleCreditName(person)).split(/\s+·\s+/).map((x) => x.trim())
+    // Exact, case-sensitive match: the prerender check requires the license text as written
+    // ('Public domain'), and a lowercase 'public domain' inside a credit is not that text.
+    const midDup = lic && segs.slice(0, -1).includes(lic)
+    if (midDup) return lead.replace(/,\s*$/, '')
+    return lead + licenseHtml
+  }
+
   static storyCreditHtml(photo, title, { priority = false } = {}) {
     if (!photo?.image_url) return ''
     const caption = PrerenderPages.escapeHtml(PrerenderPages.photoAlt(photo, title))
@@ -4034,7 +4052,7 @@ class PrerenderPages {
       ? `<a href="${PrerenderPages.escapeHtml(person.licenseUrl)}" rel="license">${PrerenderPages.escapeHtml(person.license)}</a>`
       : PrerenderPages.escapeHtml(person.license)
     const credit = person.image
-      ? `<p class="people-credit">${PrerenderPages.escapeHtml(PrerenderPages.peopleCreditLead(person))}${person.ai ? '' : license}</p>`
+      ? `<p class="people-credit">${PrerenderPages.peopleCreditHtml(person, license)}</p>`
       : ''
     return `<li class="people-card" id="${PrerenderPages.escapeHtml(person.id)}">${media}<h3>${name}</h3>${line}${badge}${credit}${storyList}</li>`
   }
@@ -4240,7 +4258,7 @@ class PrerenderPages {
       if (!html.includes(`alt="${PrerenderPages.escapeHtml(alt)}"`)) {
         throw new Error(`prerender: /people/ is missing alt text for ${person.id}`)
       }
-      if (!html.includes(PrerenderPages.escapeHtml(PrerenderPages.peopleCreditLead(person))) || (!person.ai && !html.includes(PrerenderPages.escapeHtml(person.license)))) {
+      if (!html.includes(PrerenderPages.peopleCreditHtml(person, '')) || (!person.ai && !html.includes(PrerenderPages.escapeHtml(person.license)))) {
         throw new Error(`prerender: /people/ is missing the credit or license for ${person.id}`)
       }
       if (!html.includes(`src="${person.image.jpg}"`) || !html.includes(`srcset="${person.image.webp}"`)) {

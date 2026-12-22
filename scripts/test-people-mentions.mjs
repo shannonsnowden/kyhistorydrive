@@ -167,3 +167,14 @@ assert.deepEqual(read('public/data/web/story-people.json').stories[GLASGOW].port
 }
 
 console.log('test-people-mentions: OK')
+
+// Dec 22 2026 (PR #461): the alias "St. Clair" inside a place name ("Fort St. Clair", Ohio) is not a mention of Arthur St. Clair.
+{
+  const stclair = { id: 'arthur-st-clair', name: 'Arthur St. Clair', aliases: ['St. Clair'], stories: [] }
+  assert.ok(!mentions('he camped outside Fort St. Clair and was struck', stclair), 'Fort St. Clair is a place')
+  assert.ok(!mentions('Camp St. Clair and Mount St. Clair and Mt. St. Clair', stclair), 'Camp/Mount/Mt. St. Clair are places')
+  assert.ok(mentions("destroyed St. Clair's army", stclair), 'bare alias still counts')
+  assert.ok(mentions('Arthur St. Clair in 1791', stclair))
+  assert.ok(mentions('outside Fort St. Clair; later St. Clair resigned', stclair), 'a later bare alias still counts')
+  assert.deepEqual(findUnlinked([stclair], [{ slug: 'john-adair-x', title: '', bodyMarkdown: 'outside Fort St. Clair' }]), [])
+}
