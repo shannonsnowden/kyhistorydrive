@@ -4,8 +4,8 @@
     "exact": 12,
     "fuzzy": 48,
     "county": 4,
-    "override": 188,
-    "none": 49
+    "override": 192,
+    "none": 50
   },
   "locations": {
     "carlston-annis-shell-mound": {
@@ -2428,6 +2428,46 @@
       "mapConfidence": "override",
       "matchedPlace": "Runnymede Farm",
       "historyId": "runnymede-farm-paris-bourbon-1867-1920"
+    },
+    "the-kaskaskia-and-the-1680-beaver-wars-raids": {
+      "slug": "the-kaskaskia-and-the-1680-beaver-wars-raids",
+      "lat": null,
+      "lon": null,
+      "mapConfidence": null,
+      "matchedPlace": null,
+      "historyId": null
+    },
+    "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor": {
+      "slug": "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor",
+      "lat": 37.79963,
+      "lon": -84.7861,
+      "mapConfidence": "override",
+      "matchedPlace": "John Adair (White Hall / Neighbors-Governors)",
+      "historyId": "john-adair-white-hall-mercer-1787-1840"
+    },
+    "old-mud-meeting-house-kentuckys-first-dutch-reformed-church": {
+      "slug": "old-mud-meeting-house-kentuckys-first-dutch-reformed-church",
+      "lat": 37.72417,
+      "lon": -84.86333,
+      "mapConfidence": "override",
+      "matchedPlace": "Old Mud Meeting House",
+      "historyId": "old-mud-meeting-house-harrodsburg-mercer-1800"
+    },
+    "munfordville-and-the-big-buffalo-crossing-on-the-green-river": {
+      "slug": "munfordville-and-the-big-buffalo-crossing-on-the-green-river",
+      "lat": 37.26715,
+      "lon": -85.88803,
+      "mapConfidence": "override",
+      "matchedPlace": "Munfordville & Big Buffalo Crossing",
+      "historyId": "munfordville-big-buffalo-crossing-hart-1801-1862"
+    },
+    "bourbon-series-mary-dowling-and-waterfill-and-frazier": {
+      "slug": "bourbon-series-mary-dowling-and-waterfill-and-frazier",
+      "lat": 38.03306,
+      "lon": -84.89444,
+      "mapConfidence": "override",
+      "matchedPlace": "Dowling House (Mary Dowling / Waterfill & Frazier)",
+      "historyId": "dowling-house-lawrenceburg-anderson-1886-1930"
     }
   }
 }

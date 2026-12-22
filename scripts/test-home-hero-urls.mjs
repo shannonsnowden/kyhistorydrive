@@ -45,3 +45,21 @@ const empty = heroSlidesFromPack({ stories: [{ slug: 'no-photo', title: 'Blank l
 assert.equal(empty[0].slug, 'big-bone-lick-older-cycle')
 assert.ok(empty[0].photo?.image_url)
 console.log('test-home-hero-urls: ok')
+
+// Card credits: artwork leads with its medium, as story pages do, never 'Photo:'.
+const painting = { slug: 'john-adair', title: 'Adair', photo: { image_url: '/content/photos/stories/john-adair.jpg', title: 'p', credit: 'Jean Hyacinthe de Laclotte', artwork: 'painting' } }
+const printCard = { slug: 'old-mud', title: 'Old Mud', photo: { image_url: '/content/photos/stories/old-mud.jpg', title: 'p', credit: 'Standard Printing Co., Louisville', artwork: 'print' } }
+const photoCard = { slug: 'm', title: 'M', photo: { image_url: '/content/photos/stories/m.jpg', title: 'p', credit: 'Bedford' } }
+const aiCard = { slug: 'k', title: 'K', photo: { image_url: '/content/photos/stories/k.jpg', title: 'p', credit: 'AI illustration · Kentucky History Drive; no known likeness exists' } }
+for (const render of [renderRailCard, renderSwipeCard]) {
+  const a = render(painting)
+  if (a.includes('hp-photo-credit')) {
+    assert.ok(a.includes('>Painting: Jean Hyacinthe de Laclotte<'), a)
+    assert.ok(!a.includes('Photo: Jean'), a)
+    assert.ok(render(printCard).includes('>Print: Standard Printing Co., Louisville<'))
+    assert.ok(render(photoCard).includes('>Photo: Bedford<'))
+    assert.ok(!render(aiCard).includes('Photo: AI'))
+  }
+}
+assert.ok(renderRailCard(painting).includes('Painting: Jean Hyacinthe de Laclotte'), 'rail card labels a painting as a painting')
+console.log('test-home-hero-urls: artwork card labels ok')

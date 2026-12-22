@@ -220,6 +220,29 @@ export function isVerifiedFree(person) {
   return Boolean(person?.freeToUse && person?.verified && person?.image && isClearFreeLicense(person.license))
 }
 
+/**
+ * Published-source real photo exception (owner decision, Dec 22 2026): a hand-supplied real
+ * photograph whose provenance is the page where it was published, not a Commons file page and
+ * not public domain. Narrow: the record must say provenance "published source", be verified,
+ * carry the publisher's courtesy credit, and cite an https article page outside Commons.
+ */
+export function isPublishedSourcePhoto(person) {
+  const source = String(person?.sourcePage || '')
+  return Boolean(
+    person?.provenance === 'published source' &&
+    person?.verified &&
+    person?.image &&
+    /^https:\/\//i.test(source) &&
+    !/commons\.wikimedia\.org/i.test(source) &&
+    /courtesy of/i.test(String(person?.credit || '') + ' ' + String(person?.license || '')),
+  )
+}
+
+/** A hand-supplied local photo ships under the usual free-license rule or the published-source exception. */
+export function shipsLocalPhoto(person) {
+  return isVerifiedFree(person) || isPublishedSourcePhoto(person)
+}
+
 /** Doubtful likenesses that still ship, with a caption caveat. The license must be clear. */
 export function isCaptionedFree(person) {
   return Boolean(PORTRAIT_CAPTIONS[person?.id] && person?.image && isClearFreeLicense(person.license))

@@ -5356,6 +5356,148 @@
         "joseph-baird",
         "meriwether-lewis"
       ]
+    },
+    "bourbon-series-mary-dowling-and-waterfill-and-frazier": {
+      "links": [
+        {
+          "id": "mary-dowling",
+          "name": "Mary Dowling",
+          "href": "/people/#mary-dowling"
+        },
+        {
+          "id": "john-dowling",
+          "name": "John Dowling",
+          "href": "/people/#john-dowling"
+        }
+      ],
+      "portraits": [
+        "john-dowling"
+      ]
+    },
+    "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor": {
+      "links": [
+        {
+          "id": "john-adair",
+          "name": "John Adair",
+          "href": "/people/#john-adair"
+        },
+        {
+          "id": "little-turtle",
+          "name": "Little Turtle",
+          "href": "/stories/little-turtle-and-hardins-defeat-1790/"
+        },
+        {
+          "id": "aaron-burr",
+          "name": "Aaron Burr",
+          "href": "/people/#aaron-burr"
+        },
+        {
+          "id": "henry-clay",
+          "name": "Henry Clay",
+          "href": "/people/#henry-clay"
+        },
+        {
+          "id": "isaac-shelby",
+          "name": "Isaac Shelby",
+          "href": "/stories/isaac-shelby-old-kings-mountain/"
+        },
+        {
+          "id": "andrew-jackson",
+          "name": "Andrew Jackson",
+          "href": "/people/#andrew-jackson"
+        },
+        {
+          "id": "gabriel-slaughter",
+          "name": "Gabriel Slaughter",
+          "href": "/people/#gabriel-slaughter"
+        }
+      ],
+      "portraits": [
+        "little-turtle",
+        "aaron-burr",
+        "henry-clay",
+        "isaac-shelby",
+        "andrew-jackson",
+        "gabriel-slaughter"
+      ]
+    },
+    "munfordville-and-the-big-buffalo-crossing-on-the-green-river": {
+      "links": [
+        {
+          "id": "thomas-b-munford",
+          "name": "Thomas B. Munford",
+          "href": "/people/#thomas-b-munford"
+        },
+        {
+          "id": "richard-j-munford",
+          "name": "Richard J. Munford",
+          "href": "/people/#richard-j-munford"
+        },
+        {
+          "id": "andrew-jackson",
+          "name": "Andrew Jackson",
+          "href": "/people/#andrew-jackson"
+        },
+        {
+          "id": "braxton-bragg",
+          "name": "Braxton Bragg",
+          "href": "/people/#braxton-bragg"
+        },
+        {
+          "id": "john-t-wilder",
+          "name": "John T. Wilder",
+          "href": "/people/#john-t-wilder"
+        },
+        {
+          "id": "simon-bolivar-buckner",
+          "name": "Simon Bolivar Buckner",
+          "href": "/people/#simon-bolivar-buckner"
+        }
+      ],
+      "portraits": [
+        "thomas-b-munford",
+        "richard-j-munford",
+        "andrew-jackson",
+        "braxton-bragg",
+        "john-t-wilder",
+        "simon-bolivar-buckner"
+      ]
+    },
+    "old-mud-meeting-house-kentuckys-first-dutch-reformed-church": {
+      "links": [
+        {
+          "id": "thomas-kyle",
+          "name": "Thomas Kyle",
+          "href": "/people/#thomas-kyle"
+        }
+      ],
+      "portraits": [
+        "thomas-kyle"
+      ]
+    },
+    "the-kaskaskia-and-the-1680-beaver-wars-raids": {
+      "links": [
+        {
+          "id": "jacques-marquette",
+          "name": "Jacques Marquette",
+          "href": "/people/#jacques-marquette"
+        },
+        {
+          "id": "la-salle",
+          "name": "René-Robert Cavelier, Sieur de La Salle",
+          "href": "/people/#la-salle"
+        },
+        {
+          "id": "henri-de-tonti",
+          "name": "Henri de Tonti",
+          "href": "/people/#henri-de-tonti"
+        }
+      ],
+      "portraits": [
+        "jacques-marquette",
+        "la-salle",
+        "henri-de-tonti"
+      ]
     }
   }
 }

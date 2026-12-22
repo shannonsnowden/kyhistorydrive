@@ -255,6 +255,13 @@ export const PORTRAIT_ALTS = {
   'kasper-mansker': "Kasper Mansker, long hunter of the Kentucky and Cumberland country, imagined as a young man with short fair hair, in a blue-gray jacket with brass buttons over an open linen shirt, a leather pouch strap across his chest, turned to the right and looking to the right, with autumn woods behind him; no known likeness exists",
   'gabriel-arthur': "Gabriel Arthur, the young English servant of Abraham Wood who traveled beyond the mountains in 1673-74, imagined as a youth with shoulder-length wavy auburn hair, in a plain brown wool doublet with small buttons and a white linen collar, turned to the left and looking to the left; no known likeness exists",
   'abraham-wood': "Abraham Wood, Virginia trader and militia officer at Fort Henry, imagined as an older man with shoulder-length gray hair and a gray mustache, in a dark buttoned coat and a white linen collar with two hanging bands, turned slightly left and looking toward the viewer; no known likeness exists",
+  // Dec 22 2026 pack. AI portraits v1. None-known.
+  'richard-j-munford': "Richard J. Munford, Virginian landowner who laid out Munfordville in 1816, imagined as a clean-shaven man in his forties with dark wavy hair, in a dark navy coat, buff waistcoat and white cravat, turned to the left and looking to the left; no known likeness exists",
+  'thomas-b-munford': "Thomas B. Munford, Kentucky frontier innkeeper who built the Old Munford Inn in 1810, imagined with short sandy-brown hair and sideburns, in a brown wool coat over a dark waistcoat and white linen neckcloth, turned to the right and looking to the right; no known likeness exists",
+  'john-dowling': "John Dowling, Irish-born cooper and Anderson County bourbon distiller, imagined as a man in his fifties with silver-streaked dark hair and a full mustache, in a dark charcoal suit, vest, white collar and dark tie, facing the viewer; no known likeness exists",
+  'thomas-kyle': "Dominie Thomas Kyle, first pastor of Old Mud Meeting House in Mercer County, imagined as a solemn man in his fifties with graying hair combed back, in a plain black clerical coat and waistcoat with a white linen neckcloth, turned slightly right and looking toward the viewer; no known likeness exists",
+  // Dec 22 2026 pack. Real ca. 1902 photograph, published-source exception (not Commons).
+  'mary-dowling': "Photograph of Mary Dowling, ca. 1902: a sepia portrait of the Lawrenceburg bourbon distiller with light hair swept up, in a dark dress with a wide V neckline, looking slightly to the left",
   'william-augustus-duke-of-cumberland': 'Prince William Augustus, Duke of Cumberland, in Garter robes, painted by Joshua Reynolds in 1764',
 }
 

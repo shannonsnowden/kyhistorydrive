@@ -6,6 +6,7 @@
 import { HomepageStructure } from './homepage-structure.js'
 import { responsivePicture, responsiveSources } from './responsive-img.js'
 import { MD_LINK_RE } from './markdown-links.js'
+import { artworkLead } from './photo-credit.js'
 import { HERO_DEFAULT } from '../scripts/hero-default.mjs'
 
 export function escapeHtml(s) {
@@ -252,7 +253,9 @@ export function renderLeadStory(story) {
 function cardCreditHtml(story, className) {
   const credit = photoCredit(localPhoto(story))
   if (!credit) return ''
-  const prefix = /^AI illustration\b/i.test(credit) ? '' : 'Photo: '
+  // Artwork (paintings, prints, maps...) leads with its medium, as story pages do, never 'Photo:'.
+  const artwork = artworkLead(localPhoto(story))
+  const prefix = artwork || (/^AI illustration\b/i.test(credit) ? '' : 'Photo: ')
   return `<small class="hp-photo-credit ${className}">${prefix}${escapeHtml(credit)}</small>`
 }
 

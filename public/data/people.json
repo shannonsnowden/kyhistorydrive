@@ -309,7 +309,8 @@
         "winchester-clark-county-seat",
         "tecumseh-falls-at-the-thames-oct-5-1813",
         "john-breckinridge-of-cabells-dale",
-        "frankfort-franks-ford-becomes-the-capital"
+        "frankfort-franks-ford-becomes-the-capital",
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor"
       ],
       "sourceFile": "Isaac shelby.jpg"
     },
@@ -1048,7 +1049,8 @@
         "miami-hunters-return-north-of-the-ohio",
         "black-hoof-the-shawnee-warrior-who-chose-peace",
         "william-wells-the-beargrass-boy-who-became-blacksnake",
-        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor"
       ],
       "sourceFile": "Little Turtle.jpg"
     },
@@ -2086,7 +2088,8 @@
       "licenseUrl": null,
       "stories": [
         "harry-innes",
-        "brandenburg-from-falling-springs-tavern-to-county-seat"
+        "brandenburg-from-falling-springs-tavern-to-county-seat",
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor"
       ],
       "sourceFile": "Aaron Burr Portrait (cropped).jpg"
     },
@@ -2400,7 +2403,8 @@
         "grey-eagle-and-wagner-at-the-oakland-course",
         "horse-series-mambrino-chief-the-trotter-who-came-to-ashland",
         "thomas-metcalfe-old-stone-hammer-and-forest-retreat",
-        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery",
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor"
       ],
       "sourceFile": "Clay 1848.jpg"
     },
@@ -4986,7 +4990,9 @@
         "zanes-trace-ends-at-maysville",
         "the-choctaw-academy-at-blue-spring-scott-county",
         "thomas-metcalfe-old-stone-hammer-and-forest-retreat",
-        "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies"
+        "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies",
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor",
+        "munfordville-and-the-big-buffalo-crossing-on-the-green-river"
       ],
       "sourceFile": "Andrew jackson head (cropped).jpg"
     },
@@ -5020,7 +5026,8 @@
       "license": "Public domain",
       "licenseUrl": null,
       "stories": [
-        "mosopelea-ofo-the-ohio-valley"
+        "mosopelea-ofo-the-ohio-valley",
+        "the-kaskaskia-and-the-1680-beaver-wars-raids"
       ],
       "sourceFile": "Cavelier de la salle.jpg"
     },
@@ -5611,7 +5618,8 @@
       "licenseUrl": null,
       "stories": [
         "mount-washington-grows-from-the-crossroads",
-        "glasgow-the-barrens"
+        "glasgow-the-barrens",
+        "munfordville-and-the-big-buffalo-crossing-on-the-green-river"
       ],
       "sourceFile": "Braxton Bragg.jpg"
     },
@@ -7306,7 +7314,8 @@
       "license": "Public domain",
       "licenseUrl": null,
       "stories": [
-        "when-the-cumberland-was-the-river-of-the-shawnees"
+        "when-the-cumberland-was-the-river-of-the-shawnees",
+        "the-kaskaskia-and-the-1680-beaver-wars-raids"
       ],
       "sourceFile": "Pere Jacques Marquette (HS85-10-16936) original.tif",
       "grokipedia": "https://grokipedia.com/page/Jacques_Marquette"
@@ -8257,6 +8266,177 @@
         "lower-shawneetown-greenup-county"
       ],
       "sourceFile": null
+    },
+    {
+      "id": "john-adair",
+      "name": "John Adair",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/john-adair__photo-512.webp",
+        "jpg": "/people/portraits/john-adair__photo-512.jpg"
+      },
+      "credit": "Nicola Marschall, 1908 · Kentucky Historical Society via Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor"
+      ],
+      "sourceFile": "JOHN ADAIR colour corrected.jpg"
+    },
+    {
+      "id": "gabriel-slaughter",
+      "name": "Gabriel Slaughter",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/gabriel-slaughter__photo-512.webp",
+        "jpg": "/people/portraits/gabriel-slaughter__photo-512.jpg"
+      },
+      "credit": "Ferdinand Graham Walker, 1908 · Kentucky Historical Society via Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor"
+      ],
+      "sourceFile": "Gabriel Slaughter.jpg"
+    },
+    {
+      "id": "richard-j-munford",
+      "name": "Richard J. Munford",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/richard-j-munford__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/richard-j-munford__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "munfordville-and-the-big-buffalo-crossing-on-the-green-river"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "thomas-b-munford",
+      "name": "Thomas B. Munford",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/thomas-b-munford__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/thomas-b-munford__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "munfordville-and-the-big-buffalo-crossing-on-the-green-river"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "john-t-wilder",
+      "name": "John T. Wilder",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/john-t-wilder__photo-512.webp",
+        "jpg": "/people/portraits/john-t-wilder__photo-512.jpg"
+      },
+      "credit": "Unknown photographer, c. 1861–1865 · Library of Congress via Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "munfordville-and-the-big-buffalo-crossing-on-the-green-river"
+      ],
+      "sourceFile": "John T Wilder.jpg"
+    },
+    {
+      "id": "simon-bolivar-buckner",
+      "name": "Simon Bolivar Buckner",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/simon-bolivar-buckner__photo-512.webp",
+        "jpg": "/people/portraits/simon-bolivar-buckner__photo-512.jpg"
+      },
+      "credit": "Unknown photographer, c. 1860–1870 · Library of Congress via Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "munfordville-and-the-big-buffalo-crossing-on-the-green-river"
+      ],
+      "sourceFile": "Simon Bolivar Buckner Sr.jpg"
+    },
+    {
+      "id": "mary-dowling",
+      "name": "Mary Dowling",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/mary-dowling__photo-512.webp",
+        "jpg": "/people/portraits/mary-dowling__photo-512.jpg"
+      },
+      "credit": "Photograph of Mary Dowling, ca. 1902 · Courtesy of Eric Goodman · published by The Saturday Evening Post, Dec 3, 2025",
+      "ai": false,
+      "license": "Courtesy of Eric Goodman",
+      "licenseUrl": null,
+      "stories": [
+        "bourbon-series-mary-dowling-and-waterfill-and-frazier"
+      ],
+      "sourceFile": null,
+      "creditUrl": "https://www.saturdayeveningpost.com/2025/12/the-woman-who-built-a-bourbon-empire/"
+    },
+    {
+      "id": "john-dowling",
+      "name": "John Dowling",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/john-dowling__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/john-dowling__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "bourbon-series-mary-dowling-and-waterfill-and-frazier"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "thomas-kyle",
+      "name": "Thomas Kyle",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/thomas-kyle__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/thomas-kyle__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "old-mud-meeting-house-kentuckys-first-dutch-reformed-church"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "henri-de-tonti",
+      "name": "Henri de Tonti",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/henri-de-tonti__photo-512.webp",
+        "jpg": "/people/portraits/henri-de-tonti__photo-512.jpg"
+      },
+      "credit": "Attributed to Nicolaes Maes · Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "the-kaskaskia-and-the-1680-beaver-wars-raids"
+      ],
+      "sourceFile": "Henri de Tonti.jpg"
     }
   ],
   "storySubjects": {
@@ -8275,6 +8455,7 @@
     "black-hoof-the-shawnee-warrior-who-chose-peace": "black-hoof",
     "evan-williams-on-the-louisville-wharf": "evan-williams",
     "mary-draper-ingles-escapes-through-kentucky-1755": "mary-draper-ingles",
+    "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor": "john-adair",
     "col-william-russell-iii": "william-russell-iii",
     "bland-w-ballard-of-tick-creek": "bland-ballard",
     "pontiacs-war-and-the-proclamation-line-of-1763": "pontiac",
@@ -8352,6 +8533,7 @@
     "bourbon-series-jack-beam-and-early-times": "jack-beam",
     "i-w-bernheim-from-peddler-to-i-w-harper": "isaac-w-bernheim",
     "george-garvin-brown-and-old-forester": "george-garvin-brown",
+    "bourbon-series-mary-dowling-and-waterfill-and-frazier": "mary-dowling",
     "aristides-winner-of-the-first-kentucky-derby": "aristides-horse",
     "frederick-stitzels-barrel-racks-1879": "frederick-stitzel",
     "e-h-taylor-jr-and-the-bottled-in-bond-act-1897": "e-h-taylor-jr",
