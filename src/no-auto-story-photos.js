@@ -96,6 +96,11 @@ export const NO_AUTO_STORY_PHOTOS = [
   'horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery',
   'bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies',
   'pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley',
+  'john-adair-mercer-county-soldier-and-kentuckys-eighth-governor',
+  'munfordville-and-the-big-buffalo-crossing-on-the-green-river',
+  'bourbon-series-mary-dowling-and-waterfill-and-frazier',
+  'old-mud-meeting-house-kentuckys-first-dutch-reformed-church',
+  'the-kaskaskia-and-the-1680-beaver-wars-raids',
 ]
 
 const blocked = new Set(NO_AUTO_STORY_PHOTOS)

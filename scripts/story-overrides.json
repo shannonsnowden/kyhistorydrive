@@ -1585,6 +1585,46 @@
     "yearStart": 1747,
     "yearEnd": 1752,
     "county": "Miami County, Ohio"
+  },
+  "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor": {
+    "reason": "Dec 22 2026: pin KHS Neighbors-Governors marker (HMDB 68245), US 68 north of Harrodsburg, Mercer County (37.79963, -84.78610).",
+    "date": "2026-12-22",
+    "historyId": "john-adair-white-hall-mercer-1787-1840",
+    "lat": 37.79963,
+    "lon": -84.7861,
+    "yearStart": 1757,
+    "yearEnd": 1840,
+    "county": "Mercer"
+  },
+  "munfordville-and-the-big-buffalo-crossing-on-the-green-river": {
+    "reason": "Dec 22 2026: pin The Great Buffalo Crossing marker (HMDB 40018), River Rd / Thelma Stovall Park, Munfordville, Hart County (37.26715, -85.88803).",
+    "date": "2026-12-22",
+    "historyId": "munfordville-big-buffalo-crossing-hart-1801-1862",
+    "lat": 37.26715,
+    "lon": -85.88803,
+    "yearStart": 1801,
+    "yearEnd": 1862,
+    "county": "Hart"
+  },
+  "bourbon-series-mary-dowling-and-waterfill-and-frazier": {
+    "reason": "Dec 22 2026: pin Dowling House (NRHP 79000957), 321 S. Main St., Lawrenceburg, Anderson County (38.03306, -84.89444).",
+    "date": "2026-12-22",
+    "historyId": "dowling-house-lawrenceburg-anderson-1886-1930",
+    "lat": 38.03306,
+    "lon": -84.89444,
+    "yearStart": 1874,
+    "yearEnd": 1930,
+    "county": "Anderson"
+  },
+  "old-mud-meeting-house-kentuckys-first-dutch-reformed-church": {
+    "reason": "Dec 22 2026: pin Old Mud Meeting House / KHS Marker 141, 730 Dry Branch Rd., Harrodsburg, Mercer County (37.72417, -84.86333).",
+    "date": "2026-12-22",
+    "historyId": "old-mud-meeting-house-harrodsburg-mercer-1800",
+    "lat": 37.72417,
+    "lon": -84.86333,
+    "yearStart": 1781,
+    "yearEnd": 1800,
+    "county": "Mercer"
   }
   }
 }

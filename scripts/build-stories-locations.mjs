@@ -1220,6 +1220,13 @@ Object.assign(NOV6_PIN_NAMES, {
   'bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies': 'Bourbon Iron Works',
   'pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley': 'Pickawillany (1752 raid)',
 })
+// Dec 22 2026 pins live in story-overrides.json too.
+Object.assign(NOV6_PIN_NAMES, {
+  'john-adair-mercer-county-soldier-and-kentuckys-eighth-governor': 'John Adair (White Hall / Neighbors-Governors)',
+  'munfordville-and-the-big-buffalo-crossing-on-the-green-river': 'Munfordville & Big Buffalo Crossing',
+  'bourbon-series-mary-dowling-and-waterfill-and-frazier': 'Dowling House (Mary Dowling / Waterfill & Frazier)',
+  'old-mud-meeting-house-kentuckys-first-dutch-reformed-church': 'Old Mud Meeting House',
+})
 for (const [slug, matchName] of Object.entries(NOV6_PIN_NAMES)) {
   const pin = STORY_PIN_OVERRIDES[slug]
   if (pin && pin.lat != null && pin.lon != null) {

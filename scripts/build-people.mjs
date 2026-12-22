@@ -22,6 +22,7 @@ import {
   isCaptionedFree,
   isClearFreeLicense,
   isVerifiedFree,
+  shipsLocalPhoto,
   portraitFilesReady,
   publicRecord,
   realPortraitPaths,
@@ -249,7 +250,7 @@ async function main() {
       return publicRecord(credited, aiImage, true)
     }
     const local = findLocalPhoto(person.id, portraitDir)
-    if (local && isVerifiedFree(person)) return publicRecord(person, local, false)
+    if (local && shipsLocalPhoto(person)) return publicRecord(person, local, false)
     const real = realById.get(person.id)
     if (real) return publicRecord(person, real, false)
     return publicRecord(person, null, false)

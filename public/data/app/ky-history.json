@@ -5193,5 +5193,128 @@
       "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "license": "Original AI illustration"
     }
+  },
+  {
+    "id": "john-adair-white-hall-mercer-1787-1840",
+    "name": "John Adair (White Hall / Neighbors-Governors)",
+    "subtitle": "Mercer County · KHS Marker, US 68 north of Harrodsburg · 1787–1840",
+    "latitude": 37.79963,
+    "longitude": -84.7861,
+    "history": "Revolutionary War veteran John Adair settled at White Hall in Mercer County in 1787. He fought at Fort St. Clair (1792), the Thames (1813), and New Orleans (1815), where he publicly defended Kentucky's militia against Andrew Jackson's criticism.\n\nElected Kentucky's eighth governor in 1820, Adair backed debtor relief, abolished imprisonment for debt, and supported public education and Transylvania University. He died at White Hall in 1840.\n\nThe pin marks the Neighbors-Governors marker on U.S. 68 north of Harrodsburg.",
+    "source_date": "2026-12-22",
+    "marker_title": "Neighbors-Governors",
+    "geocode_source": "hmdb-68245",
+    "geocode_note": "HMDB 68245 / KHS Neighbors-Governors marker, 2127 Lexington Rd (US 68), Mercer County (37.79963, -84.78610).",
+    "category": "politics",
+    "website": "https://history.ky.gov/markers/neighbors-governors",
+    "sources": [
+      "https://history.ky.gov/markers/neighbors-governors",
+      "https://explorekyhistory.ky.gov/items/show/43",
+      "https://en.wikipedia.org/wiki/John_Adair"
+    ],
+    "year_start": 1757,
+    "year_end": 1840,
+    "photo": {
+      "image_url": "/content/photos/stories/john-adair-mercer-county-soldier-and-kentuckys-eighth-governor.jpg",
+      "title": "Battle of New Orleans, painted in 1815 by Louisiana militiaman Jean Hyacinthe de Laclotte from sketches made at the scene",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Battle_of_New_Orleans,_Jean_Hyacinthe_de_Laclotte.jpg",
+      "source_label": "Wikimedia Commons",
+      "attribution": "Jean Hyacinthe de Laclotte, 1815 · Wikimedia Commons · public domain",
+      "year": 1815,
+      "credit": "Jean Hyacinthe de Laclotte",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "munfordville-big-buffalo-crossing-hart-1801-1862",
+    "name": "Munfordville & Big Buffalo Crossing",
+    "subtitle": "Hart County · Green River / Thelma Stovall Park · 1801–1862",
+    "latitude": 37.26715,
+    "longitude": -85.88803,
+    "history": "A natural limestone ford across the Green River drew massive herds of bison, Native hunters, and pioneer travelers along the north–south trace between Louisville and Nashville. Thomas B. Munford built the Old Munford Inn nearby in 1810, and his brother Richard J. Munford laid out Munfordville in 1816.\n\nMade the Hart County seat in 1819, the town later guarded the Louisville and Nashville Railroad bridge. In September 1862 Braxton Bragg's Confederate army besieged and forced the surrender of Colonel John T. Wilder's Union garrison here.\n\nThe pin marks The Great Buffalo Crossing marker near the Green River in Munfordville.",
+    "source_date": "2026-12-22",
+    "marker_title": "The Great Buffalo Crossing",
+    "geocode_source": "hmdb-40018",
+    "geocode_note": "HMDB 40018 (The Great Buffalo Crossing), River Rd / Thelma Stovall Park, Munfordville, Hart County (37.26715, -85.88803).",
+    "category": "towns",
+    "website": "https://history.ky.gov/markers/old-munford-inn",
+    "sources": [
+      "https://history.ky.gov/markers/old-munford-inn",
+      "https://www.hmdb.org/m.asp?m=40018",
+      "https://grokipedia.com/page/Munfordville,_Kentucky"
+    ],
+    "year_start": 1801,
+    "year_end": 1862,
+    "photo": {
+      "image_url": "/content/photos/stories/munfordville-and-the-big-buffalo-crossing-on-the-green-river.jpg",
+      "title": "The Hart County Courthouse on the public square in Munfordville, photographed in 2008",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hart_County_Courthouse_Kentucky.jpg",
+      "source_label": "Wikimedia Commons",
+      "attribution": "Bedford · Wikimedia Commons · public domain",
+      "year": 2008,
+      "credit": "Bedford",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "dowling-house-lawrenceburg-anderson-1886-1930",
+    "name": "Dowling House (Mary Dowling / Waterfill & Frazier)",
+    "subtitle": "Anderson County · 321 S. Main St., Lawrenceburg · 1886–1930",
+    "latitude": 38.03306,
+    "longitude": -84.89444,
+    "history": "Built in 1886 by Irish-born distiller John Dowling and his wife Mary Dowling, this brick residence on South Main Street anchored one of Anderson County's leading whiskey families. After John Dowling died in 1903, Mary Dowling took command of the Waterfill and Frazier distillery on Bailey's Run and rebuilt it after a 1904 fire.\n\nWhen National Prohibition shut Kentucky distilleries, she dismantled her Lawrenceburg plant and shipped its stills to Ciudad Juárez, Mexico, around 1925 to keep making Waterfill and Frazier bourbon legally.\n\nThe pin marks the standing 1886 Dowling House at 321 S. Main St., Lawrenceburg.",
+    "source_date": "2026-12-22",
+    "marker_title": "Dowling House",
+    "geocode_source": "nrhp-79000957",
+    "geocode_note": "Dowling House, 321 S. Main St., Lawrenceburg, Anderson County (38.03306, -84.89444).",
+    "category": "industry",
+    "website": "https://en.wikipedia.org/wiki/Dowling_House",
+    "sources": [
+      "https://en.wikipedia.org/wiki/Dowling_House",
+      "https://thewhiskeywash.com/whiskey-articles/the-woman-who-moved-her-kentucky-bourbon-distillery-to-mexico/"
+    ],
+    "year_start": 1874,
+    "year_end": 1930,
+    "photo": {
+      "image_url": "/content/photos/stories/bourbon-series-mary-dowling-and-waterfill-and-frazier.jpg",
+      "title": "The Dowling House at 321 South Main Street in Lawrenceburg, built by John and Mary Dowling in 1886",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Dowling_House_in_Lawrenceburg.jpg",
+      "source_label": "Wikimedia Commons",
+      "attribution": "Nyttend · Wikimedia Commons · public domain",
+      "year": 2014,
+      "credit": "Nyttend",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "old-mud-meeting-house-harrodsburg-mercer-1800",
+    "name": "Old Mud Meeting House",
+    "subtitle": "Mercer County · KHS Marker 141, 730 Dry Branch Rd., Harrodsburg · 1800",
+    "latitude": 37.72417,
+    "longitude": -84.86333,
+    "history": "Built in 1800 by Low Dutch settlers who had migrated from Pennsylvania and New Jersey to Mercer County in 1781, Old Mud Meeting House was the first Dutch Reformed church west of the Allegheny Mountains.\n\nIts congregation framed the hall in heavy oak timber and packed the wall panels with mud and straw (wattle-and-daub), later covered by clapboard siding around 1850. Its first pastor, Dominie Thomas Kyle, is buried in the churchyard.\n\nThe pin marks Old Mud Meeting House and KHS Marker 141 on Dry Branch Road south of Harrodsburg.",
+    "source_date": "2026-12-22",
+    "marker_title": "Old Mud Meeting House",
+    "geocode_source": "khs-141",
+    "geocode_note": "KHS Marker 141 / Old Mud Meeting House, 730 Dry Branch Rd, Harrodsburg, Mercer County (37.72417, -84.86333).",
+    "category": "religion",
+    "website": "https://history.ky.gov/markers/old-mud-meeting-house",
+    "sources": [
+      "https://history.ky.gov/markers/old-mud-meeting-house",
+      "https://explorekyhistory.ky.gov/items/show/988",
+      "https://en.wikipedia.org/wiki/Dutch_Reformed_Church_%28Harrodsburg,_Kentucky%29"
+    ],
+    "year_start": 1781,
+    "year_end": 1800,
+    "photo": {
+      "image_url": "/content/photos/stories/old-mud-meeting-house-kentuckys-first-dutch-reformed-church.jpg",
+      "title": "Old Mud Meeting House in Mercer County near Harrodsburg, on a 1928 postcard published by the Standard Printing Co. of Louisville",
+      "source_url": "https://explorekyhistory.ky.gov/files/show/4220",
+      "source_label": "ExploreKYHistory (Kentucky Historical Society)",
+      "attribution": "Standard Printing Co., 1928 · Kentucky Historical Society collections via ExploreKYHistory · public domain",
+      "year": 1928,
+      "credit": "Standard Printing Co., Louisville",
+      "license": "Public domain"
+    }
   }
 ]

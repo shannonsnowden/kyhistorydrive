@@ -369,7 +369,8 @@
         "winchester-clark-county-seat",
         "tecumseh-falls-at-the-thames-oct-5-1813",
         "john-breckinridge-of-cabells-dale",
-        "frankfort-franks-ford-becomes-the-capital"
+        "frankfort-franks-ford-becomes-the-capital",
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor"
       ],
       "role": "First and fifth governor of Kentucky",
       "native": false,
@@ -1340,7 +1341,8 @@
         "miami-hunters-return-north-of-the-ohio",
         "black-hoof-the-shawnee-warrior-who-chose-peace",
         "william-wells-the-beargrass-boy-who-became-blacksnake",
-        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor"
       ],
       "role": "Miami war leader",
       "native": true,
@@ -2735,7 +2737,8 @@
       "lifeDates": null,
       "stories": [
         "harry-innes",
-        "brandenburg-from-falling-springs-tavern-to-county-seat"
+        "brandenburg-from-falling-springs-tavern-to-county-seat",
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor"
       ],
       "role": "Vice president tried for treason",
       "native": false,
@@ -3135,7 +3138,8 @@
         "grey-eagle-and-wagner-at-the-oakland-course",
         "horse-series-mambrino-chief-the-trotter-who-came-to-ashland",
         "thomas-metcalfe-old-stone-hammer-and-forest-retreat",
-        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery"
+        "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery",
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor"
       ],
       "role": "Statesman, Kentucky Association founder",
       "native": false,
@@ -6838,7 +6842,9 @@
         "zanes-trace-ends-at-maysville",
         "the-choctaw-academy-at-blue-spring-scott-county",
         "thomas-metcalfe-old-stone-hammer-and-forest-retreat",
-        "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies"
+        "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies",
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor",
+        "munfordville-and-the-big-buffalo-crossing-on-the-green-river"
       ],
       "role": "President, Jackson Purchase",
       "native": false,
@@ -6882,7 +6888,8 @@
       ],
       "lifeDates": null,
       "stories": [
-        "mosopelea-ofo-the-ohio-valley"
+        "mosopelea-ofo-the-ohio-valley",
+        "the-kaskaskia-and-the-1680-beaver-wars-raids"
       ],
       "role": "French explorer",
       "native": false,
@@ -7679,7 +7686,8 @@
       "lifeDates": null,
       "stories": [
         "mount-washington-grows-from-the-crossroads",
-        "glasgow-the-barrens"
+        "glasgow-the-barrens",
+        "munfordville-and-the-big-buffalo-crossing-on-the-green-river"
       ],
       "role": "Confederate commander, 1862 Kentucky Campaign",
       "native": false,
@@ -9944,7 +9952,8 @@
       ],
       "lifeDates": "1637–1675",
       "stories": [
-        "when-the-cumberland-was-the-river-of-the-shawnees"
+        "when-the-cumberland-was-the-river-of-the-shawnees",
+        "the-kaskaskia-and-the-1680-beaver-wars-raids"
       ],
       "role": "Jesuit missionary and explorer; the 1681 map published with his journal shows the river of the Shawnees",
       "native": false,
@@ -11212,6 +11221,186 @@
       "verified": false,
       "notes": "Ohio Country trader at Pickawillany. No known likeness. Imagined portrait v1 (Dec 18 2026 pack).",
       "ai": true
+    },
+    {
+      "id": "john-adair",
+      "name": "John Adair",
+      "role": "Soldier and eighth Governor of Kentucky (1757–1840)",
+      "likeness": "portrait",
+      "timing": "posthumous",
+      "image": "/people/portraits/john-adair__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:JOHN_ADAIR_colour_corrected.jpg",
+      "license": "Public domain",
+      "credit": "Nicola Marschall, 1908 · Kentucky Historical Society via Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor"
+      ],
+      "notes": "Revolutionary War and War of 1812 officer, U.S. Senator, U.S. Representative, and 8th Governor of Kentucky (1820–1824). Lived at White Hall in Mercer County."
+    },
+    {
+      "id": "gabriel-slaughter",
+      "name": "Gabriel Slaughter",
+      "role": "Seventh Governor of Kentucky (1767–1830)",
+      "likeness": "portrait",
+      "timing": "posthumous",
+      "image": "/people/portraits/gabriel-slaughter__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Gabriel_Slaughter.jpg",
+      "license": "Public domain",
+      "credit": "Ferdinand Graham Walker, 1908 · Kentucky Historical Society via Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor"
+      ],
+      "notes": "Mercer County planter, War of 1812 officer, and 7th Governor of Kentucky (1816–1820), neighbor of John Adair on U.S. 68."
+    },
+    {
+      "id": "richard-j-munford",
+      "name": "Richard J. Munford",
+      "role": "Founder of Munfordville (1816)",
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "stories": [
+        "munfordville-and-the-big-buffalo-crossing-on-the-green-river"
+      ],
+      "notes": "Laid out Munfordville on the Green River in 1816. No known likeness. Imagined portrait v1 (Dec 22 2026 pack)."
+    },
+    {
+      "id": "thomas-b-munford",
+      "name": "Thomas B. Munford",
+      "role": "Builder of the Old Munford Inn (1810)",
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "stories": [
+        "munfordville-and-the-big-buffalo-crossing-on-the-green-river"
+      ],
+      "notes": "Brother of Munfordville's founder; built the Old Munford Inn in 1810. No known likeness. Imagined portrait v1 (Dec 22 2026 pack)."
+    },
+    {
+      "id": "john-t-wilder",
+      "name": "John T. Wilder",
+      "role": "Union colonel at the Battle of Munfordville (1830–1917)",
+      "likeness": "photo",
+      "timing": "contemporary",
+      "image": "/people/portraits/john-t-wilder__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:John_T_Wilder.jpg",
+      "license": "Public domain",
+      "credit": "Unknown photographer, c. 1861–1865 · Library of Congress via Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "munfordville-and-the-big-buffalo-crossing-on-the-green-river"
+      ],
+      "notes": "Commanded the Union garrison at Munfordville in September 1862 and later led the Lightning Brigade."
+    },
+    {
+      "id": "simon-bolivar-buckner",
+      "name": "Simon Bolivar Buckner",
+      "role": "Hart County native, Confederate general, and Governor of Kentucky (1823–1914)",
+      "likeness": "photo",
+      "timing": "contemporary",
+      "image": "/people/portraits/simon-bolivar-buckner__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Simon_Bolivar_Buckner_Sr.jpg",
+      "license": "Public domain",
+      "credit": "Unknown photographer, c. 1860–1870 · Library of Congress via Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "munfordville-and-the-big-buffalo-crossing-on-the-green-river"
+      ],
+      "notes": "Born near Munfordville in Hart County in 1823; conferred with Colonel John T. Wilder before the 1862 surrender of Munfordville; 30th Governor of Kentucky (1887–1891)."
+    },
+    {
+      "id": "mary-dowling",
+      "name": "Mary Dowling",
+      "role": "Lawrenceburg bourbon distiller, Waterfill and Frazier (1858–1930)",
+      "likeness": "photo",
+      "timing": "contemporary",
+      "image": "/people/portraits/mary-dowling__photo-512.jpg",
+      "sourcePage": "https://www.saturdayeveningpost.com/2025/12/the-woman-who-built-a-bourbon-empire/",
+      "provenance": "published source",
+      "license": "Courtesy of Eric Goodman",
+      "credit": "Photograph of Mary Dowling, ca. 1902 · Courtesy of Eric Goodman · published by The Saturday Evening Post, Dec 3, 2025",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "bourbon-series-mary-dowling-and-waterfill-and-frazier"
+      ],
+      "notes": "Owner-approved exception (Dec 22 2026): real ca. 1902 photograph of Mary Dowling, credited to its published source (The Saturday Evening Post, Dec 3, 2025, caption 'Mary Dowling, ca. 1902 (Courtesy of Eric Goodman)'), not to a Commons file page. Provenance is a published source, not Commons, and not public domain. No AI for her. Local files mary-dowling__photo-{512,96}.{jpg,webp}, square crop of the 860x573 published image.",
+      "creditUrl": "https://www.saturdayeveningpost.com/2025/12/the-woman-who-built-a-bourbon-empire/"
+    },
+    {
+      "id": "john-dowling",
+      "name": "John Dowling",
+      "role": "Irish-born cooper and Anderson County distiller (1841–1903)",
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "stories": [
+        "bourbon-series-mary-dowling-and-waterfill-and-frazier"
+      ],
+      "notes": "Cooper and owner of Waterfill and Frazier distillery in Anderson County; built Dowling House in 1886. No known likeness. Imagined portrait v1 (Dec 22 2026 pack)."
+    },
+    {
+      "id": "thomas-kyle",
+      "name": "Thomas Kyle",
+      "role": "First pastor of Old Mud Meeting House (d. 1816)",
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "stories": [
+        "old-mud-meeting-house-kentuckys-first-dutch-reformed-church"
+      ],
+      "notes": "Dominie Thomas Kyle, first settled Dutch Reformed pastor of Old Mud Meeting House in Mercer County. No known likeness. Imagined portrait v1 (Dec 22 2026 pack)."
+    },
+    {
+      "id": "henri-de-tonti",
+      "name": "Henri de Tonti",
+      "role": "French explorer and lieutenant to La Salle (c. 1649–1704)",
+      "likeness": "portrait",
+      "timing": "contemporary",
+      "image": "/people/portraits/henri-de-tonti__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Henri_de_Tonti.jpg",
+      "license": "Public domain",
+      "credit": "Attributed to Nicolaes Maes · Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "the-kaskaskia-and-the-1680-beaver-wars-raids"
+      ],
+      "notes": "Lieutenant to René-Robert Cavelier, Sieur de La Salle; attempted to mediate between Haudenosaunee raiders and the Kaskaskia in September 1680."
     }
-  ]
+  ],
+  "storySubjects": {
+    "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor": "john-adair",
+    "bourbon-series-mary-dowling-and-waterfill-and-frazier": "mary-dowling"
+  }
 }
