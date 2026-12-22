@@ -51,9 +51,11 @@ if (fs.existsSync(built)) {
   assert.ok(card, 'mary-dowling card in dist/people')
   const credit = card[0].match(/<p class="people-credit">([\s\S]*?)<\/p>/)
   assert.ok(credit, 'mary-dowling credit line')
-  const text = credit[1].replace(/<[^>]+>/g, '')
-  assert.equal(text.split('Courtesy of Eric Goodman').length - 1, 1, 'dist mary-dowling courtesy line prints once: ' + text)
-  console.log('dist mary-dowling credit:', text)
+  const raw = credit[1]
+  assert.ok(!raw.includes('<') && !raw.includes('>'), 'mary-dowling credit has no embedded HTML tags: ' + raw)
+  assert.equal(raw, maryHtml, 'dist mary-dowling credit matches renderer output')
+  assert.equal(raw.split('Courtesy of Eric Goodman').length - 1, 1, 'dist mary-dowling courtesy line prints once: ' + raw)
+  console.log('dist mary-dowling credit:', raw)
 }
 
 console.log('test-people-credit-license: ok')
