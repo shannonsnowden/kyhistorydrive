@@ -1227,6 +1227,12 @@ Object.assign(NOV6_PIN_NAMES, {
   'bourbon-series-mary-dowling-and-waterfill-and-frazier': 'Dowling House (Mary Dowling / Waterfill & Frazier)',
   'old-mud-meeting-house-kentuckys-first-dutch-reformed-church': 'Old Mud Meeting House',
 })
+// Dec 25 2026 pins live in story-overrides.json too.
+Object.assign(NOV6_PIN_NAMES, {
+  'james-garrard-bourbon-county-minister-and-kentuckys-second-governor': 'Mount Lebanon (Gov. James Garrard)',
+  'monticello-wayne-countys-seat-on-elk-creek': 'Monticello & Wayne County Courthouse Square',
+  'horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner': 'Isaac Burns Murphy Memorial (Lexington)',
+})
 for (const [slug, matchName] of Object.entries(NOV6_PIN_NAMES)) {
   const pin = STORY_PIN_OVERRIDES[slug]
   if (pin && pin.lat != null && pin.lon != null) {

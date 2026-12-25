@@ -57,7 +57,7 @@
         {
           "id": "james-garrard",
           "name": "James Garrard",
-          "href": "/people/#james-garrard"
+          "href": "/stories/james-garrard-bourbon-county-minister-and-kentuckys-second-governor/"
         }
       ],
       "portraits": [
@@ -3653,7 +3653,7 @@
         {
           "id": "james-garrard",
           "name": "James Garrard",
-          "href": "/people/#james-garrard"
+          "href": "/stories/james-garrard-bourbon-county-minister-and-kentuckys-second-governor/"
         },
         {
           "id": "john-bradford",
@@ -3723,7 +3723,7 @@
         {
           "id": "james-garrard",
           "name": "James Garrard",
-          "href": "/people/#james-garrard"
+          "href": "/stories/james-garrard-bourbon-county-minister-and-kentuckys-second-governor/"
         },
         {
           "id": "valentine-stone",
@@ -4289,7 +4289,7 @@
         {
           "id": "james-garrard",
           "name": "James Garrard",
-          "href": "/people/#james-garrard"
+          "href": "/stories/james-garrard-bourbon-county-minister-and-kentuckys-second-governor/"
         },
         {
           "id": "james-wilkinson",
@@ -4549,7 +4549,7 @@
         {
           "id": "james-garrard",
           "name": "James Garrard",
-          "href": "/people/#james-garrard"
+          "href": "/stories/james-garrard-bourbon-county-minister-and-kentuckys-second-governor/"
         }
       ],
       "portraits": [
@@ -5497,6 +5497,141 @@
         "jacques-marquette",
         "la-salle",
         "henri-de-tonti"
+      ]
+    },
+    "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner": {
+      "links": [
+        {
+          "id": "eli-jordan",
+          "name": "Eli Jordan",
+          "href": "/people/#eli-jordan"
+        },
+        {
+          "id": "buchanan-horse",
+          "name": "Buchanan",
+          "href": "/people/#buchanan-horse"
+        },
+        {
+          "id": "riley-horse",
+          "name": "Riley",
+          "href": "/people/#riley-horse"
+        },
+        {
+          "id": "kingman-horse",
+          "name": "Kingman",
+          "href": "/people/#kingman-horse"
+        }
+      ],
+      "portraits": [
+        "eli-jordan",
+        "buchanan-horse",
+        "riley-horse",
+        "kingman-horse"
+      ]
+    },
+    "james-garrard-bourbon-county-minister-and-kentuckys-second-governor": {
+      "links": [
+        {
+          "id": "james-garrard",
+          "name": "James Garrard",
+          "href": "/people/#james-garrard"
+        },
+        {
+          "id": "isaac-shelby",
+          "name": "Isaac Shelby",
+          "href": "/stories/isaac-shelby-old-kings-mountain/"
+        },
+        {
+          "id": "john-breckinridge",
+          "name": "John Breckinridge",
+          "href": "/stories/john-breckinridge-of-cabells-dale/"
+        },
+        {
+          "id": "alexander-scott-bullitt",
+          "name": "Alexander Scott Bullitt",
+          "href": "/stories/alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor/"
+        },
+        {
+          "id": "christopher-greenup",
+          "name": "Christopher Greenup",
+          "href": "/people/#christopher-greenup"
+        }
+      ],
+      "portraits": [
+        "isaac-shelby",
+        "john-breckinridge",
+        "alexander-scott-bullitt",
+        "christopher-greenup"
+      ]
+    },
+    "monticello-wayne-countys-seat-on-elk-creek": {
+      "links": [
+        {
+          "id": "joshua-jones",
+          "name": "Joshua Jones",
+          "href": "/people/#joshua-jones"
+        },
+        {
+          "id": "isaac-shelby",
+          "name": "Isaac Shelby",
+          "href": "/stories/isaac-shelby-old-kings-mountain/"
+        },
+        {
+          "id": "micah-taul",
+          "name": "Micah Taul",
+          "href": "/people/#micah-taul"
+        },
+        {
+          "id": "thomas-jefferson",
+          "name": "Thomas Jefferson",
+          "href": "/people/#thomas-jefferson"
+        }
+      ],
+      "portraits": [
+        "joshua-jones",
+        "isaac-shelby",
+        "micah-taul",
+        "thomas-jefferson"
+      ]
+    },
+    "ramey-mound-15bh1-early-woodland-adena-earthworks-in-bath-county": {
+      "links": [],
+      "portraits": []
+    },
+    "treaty-of-hopewell-1785-the-first-us-cherokee-boundary-line": {
+      "links": [
+        {
+          "id": "benjamin-hawkins",
+          "name": "Benjamin Hawkins",
+          "href": "/people/#benjamin-hawkins"
+        },
+        {
+          "id": "andrew-pickens",
+          "name": "Andrew Pickens",
+          "href": "/people/#andrew-pickens"
+        },
+        {
+          "id": "joseph-martin",
+          "name": "Joseph Martin",
+          "href": "/people/#joseph-martin"
+        },
+        {
+          "id": "lachlan-mcintosh",
+          "name": "Lachlan McIntosh",
+          "href": "/people/#lachlan-mcintosh"
+        },
+        {
+          "id": "old-tassel",
+          "name": "Old Tassel",
+          "href": "/people/#old-tassel"
+        }
+      ],
+      "portraits": [
+        "benjamin-hawkins",
+        "andrew-pickens",
+        "joseph-martin",
+        "lachlan-mcintosh",
+        "old-tassel"
       ]
     }
   }

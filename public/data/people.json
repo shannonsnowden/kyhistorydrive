@@ -310,7 +310,9 @@
         "tecumseh-falls-at-the-thames-oct-5-1813",
         "john-breckinridge-of-cabells-dale",
         "frankfort-franks-ford-becomes-the-capital",
-        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor"
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor",
+        "james-garrard-bourbon-county-minister-and-kentuckys-second-governor",
+        "monticello-wayne-countys-seat-on-elk-creek"
       ],
       "sourceFile": "Isaac shelby.jpg"
     },
@@ -1806,7 +1808,8 @@
         "fort-jefferson-clarks-fort-on-chickasaw-ground",
         "john-breckinridge-of-cabells-dale",
         "black-hoof-the-shawnee-warrior-who-chose-peace",
-        "matthew-lyon-the-jailed-congressman-who-built-eddyville"
+        "matthew-lyon-the-jailed-congressman-who-built-eddyville",
+        "monticello-wayne-countys-seat-on-elk-creek"
       ],
       "sourceFile": "Official Presidential portrait of Thomas Jefferson (by Rembrandt Peale, 1800).jpg"
     },
@@ -2473,7 +2476,8 @@
       "license": "Public domain",
       "licenseUrl": null,
       "stories": [
-        "kentucky-association-1826-lexington-race-course"
+        "kentucky-association-1826-lexington-race-course",
+        "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner"
       ],
       "sourceFile": "IsaacMurphy.jpg"
     },
@@ -3861,7 +3865,8 @@
         "col-james-smith-captive-scout-and-cane-ridge-elder",
         "gen-green-clay-the-surveyor-who-built-clermont",
         "smithland-zachariah-coxs-town-on-the-cumberland",
-        "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor"
+        "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
+        "james-garrard-bourbon-county-minister-and-kentuckys-second-governor"
       ],
       "sourceFile": "JGarrard.jpg"
     },
@@ -5879,7 +5884,8 @@
       "license": "Public domain",
       "licenseUrl": null,
       "stories": [
-        "john-breckinridge-of-cabells-dale"
+        "john-breckinridge-of-cabells-dale",
+        "james-garrard-bourbon-county-minister-and-kentuckys-second-governor"
       ],
       "sourceFile": "John Breckinridge as Attorney General.jpg"
     },
@@ -7057,7 +7063,8 @@
       "stories": [
         "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
         "capt-thomas-bullitts-1773-survey-party",
-        "william-christian-of-beargrass"
+        "william-christian-of-beargrass",
+        "james-garrard-bourbon-county-minister-and-kentuckys-second-governor"
       ],
       "sourceFile": null
     },
@@ -7916,7 +7923,8 @@
       "license": "Public domain",
       "licenseUrl": null,
       "stories": [
-        "benjamin-sebastian-the-judge-on-spains-payroll"
+        "benjamin-sebastian-the-judge-on-spains-payroll",
+        "james-garrard-bourbon-county-minister-and-kentuckys-second-governor"
       ],
       "sourceFile": "Christopher Greenup.jpg"
     },
@@ -8437,6 +8445,194 @@
         "the-kaskaskia-and-the-1680-beaver-wars-raids"
       ],
       "sourceFile": "Henri de Tonti.jpg"
+    },
+    {
+      "id": "joshua-jones",
+      "name": "Joshua Jones",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/joshua-jones__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/joshua-jones__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "monticello-wayne-countys-seat-on-elk-creek"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "micah-taul",
+      "name": "Micah Taul",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/micah-taul__photo-512.webp",
+        "jpg": "/people/portraits/micah-taul__photo-512.jpg"
+      },
+      "credit": "Unknown artist · Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "monticello-wayne-countys-seat-on-elk-creek"
+      ],
+      "sourceFile": "Micah-Taul.jpg"
+    },
+    {
+      "id": "eli-jordan",
+      "name": "Eli Jordan",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/eli-jordan__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/eli-jordan__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "buchanan-horse",
+      "name": "Buchanan",
+      "dates": "1881–1894",
+      "image": {
+        "webp": "/people/portraits/buchanan-horse__photo-512.webp",
+        "jpg": "/people/portraits/buchanan-horse__photo-512.jpg"
+      },
+      "credit": "Unknown artist, 1884 · Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner"
+      ],
+      "sourceFile": "Buchanan, winner of the 1884 Kentucky Derby.png"
+    },
+    {
+      "id": "riley-horse",
+      "name": "Riley",
+      "dates": "1887–1910",
+      "image": {
+        "webp": "/people/portraits/riley-horse__photo-512.webp",
+        "jpg": "/people/portraits/riley-horse__photo-512.jpg"
+      },
+      "credit": "Unknown artist, 1890 · Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner"
+      ],
+      "sourceFile": "Riley, winner of the 1889 Kentucky Derby.png"
+    },
+    {
+      "id": "kingman-horse",
+      "name": "Kingman",
+      "dates": "1888–1893",
+      "image": {
+        "webp": "/people/portraits/kingman-horse__photo-512.webp",
+        "jpg": "/people/portraits/kingman-horse__photo-512.jpg"
+      },
+      "credit": "Unknown artist, 1891 · Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner"
+      ],
+      "sourceFile": "Kingman, winner of the 1891 Kentucky Derby.png"
+    },
+    {
+      "id": "old-tassel",
+      "name": "Old Tassel",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/old-tassel__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/old-tassel__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "treaty-of-hopewell-1785-the-first-us-cherokee-boundary-line"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "benjamin-hawkins",
+      "name": "Benjamin Hawkins",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/benjamin-hawkins__photo-512.webp",
+        "jpg": "/people/portraits/benjamin-hawkins__photo-512.jpg"
+      },
+      "credit": "Unknown artist · Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "treaty-of-hopewell-1785-the-first-us-cherokee-boundary-line"
+      ],
+      "sourceFile": "NC-Congress-BenjaminHawkins.jpg"
+    },
+    {
+      "id": "andrew-pickens",
+      "name": "Andrew Pickens",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/andrew-pickens__photo-512.webp",
+        "jpg": "/people/portraits/andrew-pickens__photo-512.jpg"
+      },
+      "credit": "New York Public Library via Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "treaty-of-hopewell-1785-the-first-us-cherokee-boundary-line"
+      ],
+      "sourceFile": "General Andrew Pickens.jpg"
+    },
+    {
+      "id": "joseph-martin",
+      "name": "Joseph Martin",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/joseph-martin__photo-512.webp",
+        "jpg": "/people/portraits/joseph-martin__photo-512.jpg"
+      },
+      "credit": "Rembrandt Peale · Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "treaty-of-hopewell-1785-the-first-us-cherokee-boundary-line",
+        "thomas-walker-and-cumberland-gap"
+      ],
+      "sourceFile": "JosephMartin.jpg"
+    },
+    {
+      "id": "lachlan-mcintosh",
+      "name": "Lachlan McIntosh",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/lachlan-mcintosh__photo-512.webp",
+        "jpg": "/people/portraits/lachlan-mcintosh__photo-512.jpg"
+      },
+      "credit": "Unknown artist, 1847 · Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "treaty-of-hopewell-1785-the-first-us-cherokee-boundary-line"
+      ],
+      "sourceFile": "Portrait of Lachlan McIntosh.jpg"
     }
   ],
   "storySubjects": {
@@ -8500,6 +8696,7 @@
     "col-thomas-marshall-at-buck-pond": "thomas-marshall-col",
     "father-david-rice-and-kentuckys-first-presbyterian-churches": "david-rice",
     "harry-innes": "harry-innes",
+    "james-garrard-bourbon-county-minister-and-kentuckys-second-governor": "james-garrard",
     "john-filson-kentucke-1784": "john-filson",
     "gen-james-wilkinson-kentuckys-agent-13": "james-wilkinson",
     "basil-haydens-high-rye-trail": "basil-hayden",
@@ -8531,6 +8728,7 @@
     "horse-series-mambrino-chief-the-trotter-who-came-to-ashland": "mambrino-chief",
     "henry-mckennas-fairfield-sour-mash": "henry-mckenna",
     "bourbon-series-jack-beam-and-early-times": "jack-beam",
+    "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner": "isaac-murphy",
     "i-w-bernheim-from-peddler-to-i-w-harper": "isaac-w-bernheim",
     "george-garvin-brown-and-old-forester": "george-garvin-brown",
     "bourbon-series-mary-dowling-and-waterfill-and-frazier": "mary-dowling",
