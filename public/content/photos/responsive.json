@@ -1611,6 +1611,123 @@
           "w": 1280
         }
       ]
+    },
+    "/content/photos/stories/figures/culture-ramey-mound__ai-v1-1280.jpg": {
+      "sha256": "f7ca612b64c3d0e47a6e255a5dc4879c1ddf1dbbe2b741f22278dad32894be1c",
+      "width": 1280,
+      "height": 720,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-ramey-mound__ai-v1-1280-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-ramey-mound__ai-v1-1280-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-ramey-mound__ai-v1-1280-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-ramey-mound__ai-v1-1280-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/figures/culture-treaty-of-hopewell__ai-v1-1280.jpg": {
+      "sha256": "b1a91633166b9902c7061d38bc4d26a0cf1b1b653ee3fd6bd174b50ec8d82649",
+      "width": 1280,
+      "height": 720,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-treaty-of-hopewell__ai-v1-1280-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-treaty-of-hopewell__ai-v1-1280-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-treaty-of-hopewell__ai-v1-1280-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-treaty-of-hopewell__ai-v1-1280-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner.jpg": {
+      "sha256": "d2ed00fc7b3fd74017cfa780ef868dcc2c55e8e28982f2a061dd5a1bcfe93adc",
+      "width": 1200,
+      "height": 797,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner-1200.avif",
+          "w": 1200
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner-1200.webp",
+          "w": 1200
+        }
+      ]
+    },
+    "/content/photos/stories/james-garrard-bourbon-county-minister-and-kentuckys-second-governor.jpg": {
+      "sha256": "4d8710ee18fd2084c49149d7335a54c22c3789e17c7efd557b144906ffc273b6",
+      "width": 640,
+      "height": 459,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/james-garrard-bourbon-county-minister-and-kentuckys-second-governor-640.avif",
+          "w": 640
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/james-garrard-bourbon-county-minister-and-kentuckys-second-governor-640.webp",
+          "w": 640
+        }
+      ]
+    },
+    "/content/photos/stories/monticello-wayne-countys-seat-on-elk-creek.jpg": {
+      "sha256": "bda96fc3109a7d006b872c83b4dbb9ef0dd978aa047586cb2e8b59f22ce7aa00",
+      "width": 1280,
+      "height": 960,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/monticello-wayne-countys-seat-on-elk-creek-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/monticello-wayne-countys-seat-on-elk-creek-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/monticello-wayne-countys-seat-on-elk-creek-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/monticello-wayne-countys-seat-on-elk-creek-1280.webp",
+          "w": 1280
+        }
+      ]
     }
   }
 }

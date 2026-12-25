@@ -2668,7 +2668,8 @@
         "attribution": "University of Pittsburgh Library System · Internet Archive · public domain",
         "year": 1799,
         "credit": "University of Pittsburgh Library System",
-        "license": "Public domain"
+        "license": "Public domain",
+        "fit": "contain"
       }
     },
     "middlesboro-a-town-built-inside-a-meteor-crater": {
@@ -3268,6 +3269,108 @@
         "source_label": null,
         "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
         "year": null,
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner": {
+      "slug": "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner",
+      "historyId": "isaac-burns-murphy-lexington-fayette-1861-1896",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner.jpg",
+        "title": "The twin spires and grandstand at Churchill Downs in Louisville, where Isaac Burns Murphy won three Kentucky Derbies",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Churchill_Downs_-_Louisville_Kentucky.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "TEDD LiGGETT · Wikimedia Commons · CC BY-SA 4.0",
+        "year": 2018,
+        "credit": "TEDD LiGGETT",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    "james-garrard-bourbon-county-minister-and-kentuckys-second-governor": {
+      "slug": "james-garrard-bourbon-county-minister-and-kentuckys-second-governor",
+      "historyId": "james-garrard-mount-lebanon-bourbon-1783-1822",
+      "photo": {
+        "image_url": "/content/photos/stories/james-garrard-bourbon-county-minister-and-kentuckys-second-governor.jpg",
+        "title": "Mount Lebanon, the stone house built in 1786 by Governor James Garrard on Peacock Pike in Bourbon County, photographed for the Historic American Buildings Survey",
+        "source_url": "https://www.loc.gov/pictures/item/ky0097/",
+        "source_label": "Library of Congress (HABS)",
+        "attribution": "Historic American Buildings Survey · Library of Congress · public domain",
+        "year": 1934,
+        "credit": "Historic American Buildings Survey",
+        "license": "Public domain"
+      }
+    },
+    "monticello-wayne-countys-seat-on-elk-creek": {
+      "slug": "monticello-wayne-countys-seat-on-elk-creek",
+      "historyId": "monticello-wayne-county-seat-1800-1801",
+      "photo": {
+        "image_url": "/content/photos/stories/monticello-wayne-countys-seat-on-elk-creek.jpg",
+        "title": "The Wayne County Courthouse on the public square in Monticello, Kentucky",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wayne_County_Kentucky_courthouse.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "W.marsh · Wikimedia Commons · CC BY-SA 3.0",
+        "year": null,
+        "credit": "W.marsh",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    "peter-village-enclosure-15fa166": {
+      "slug": "peter-village-enclosure-15fa166",
+      "historyId": "peter-village-enclosure-15fa166-fayette-county",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-adena__ai-v1-1280.jpg",
+        "title": "AI illustration: Early Woodland (Adena) people near a conical burial mound; reconstructed from archaeological evidence",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "ramey-mound-15bh1-early-woodland-adena-earthworks-in-bath-county": {
+      "slug": "ramey-mound-15bh1-early-woodland-adena-earthworks-in-bath-county",
+      "historyId": null,
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-ramey-mound__ai-v1-1280.jpg",
+        "title": "AI illustration of Early Woodland Adena builders raising an earthen enclosure and conical burial mounds beside a spring-fed brook in Bath County, Kentucky; no known likeness exists",
+        "source_url": null,
+        "source_label": null,
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "year": null,
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "robbins-mounds-boone-county": {
+      "slug": "robbins-mounds-boone-county",
+      "historyId": "robbins-mounds",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-adena__ai-v1-1280.jpg",
+        "title": "AI illustration: Adena people near a conical burial mound; reconstructed from archaeological evidence",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "treaty-of-hopewell-1785-the-first-us-cherokee-boundary-line": {
+      "slug": "treaty-of-hopewell-1785-the-first-us-cherokee-boundary-line",
+      "historyId": null,
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-treaty-of-hopewell__ai-v1-1280.jpg",
+        "title": "AI illustration of Cherokee diplomats and United States commissioners in council beneath autumn oaks at Hopewell on the Keowee River in November 1785; no known likeness exists",
+        "source_url": null,
+        "source_label": null,
+        "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "year": null,
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "wright-mounds-montgomery-county": {
+      "slug": "wright-mounds-montgomery-county",
+      "historyId": "wright-mounds-15mm6-8-montgomery-county-adena",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-adena__ai-v1-1280.jpg",
+        "title": "AI illustration: Adena people near a conical burial mound; reconstructed from archaeological evidence",
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
       }
@@ -5431,7 +5534,8 @@
         "attribution": "University of Pittsburgh Library System · Internet Archive · public domain",
         "year": 1799,
         "credit": "University of Pittsburgh Library System",
-        "license": "Public domain"
+        "license": "Public domain",
+        "fit": "contain"
       }
     },
     "middlesboro-crater-basin-bell-1889": {
@@ -5903,6 +6007,70 @@
         "credit": "Standard Printing Co., Louisville",
         "license": "Public domain",
         "artwork": "print"
+      }
+    },
+    "isaac-burns-murphy-lexington-fayette-1861-1896": {
+      "slug": "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner",
+      "historyId": "isaac-burns-murphy-lexington-fayette-1861-1896",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner.jpg",
+        "title": "The twin spires and grandstand at Churchill Downs in Louisville, where Isaac Burns Murphy won three Kentucky Derbies",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Churchill_Downs_-_Louisville_Kentucky.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "TEDD LiGGETT · Wikimedia Commons · CC BY-SA 4.0",
+        "year": 2018,
+        "credit": "TEDD LiGGETT",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+      }
+    },
+    "james-garrard-mount-lebanon-bourbon-1783-1822": {
+      "slug": "james-garrard-bourbon-county-minister-and-kentuckys-second-governor",
+      "historyId": "james-garrard-mount-lebanon-bourbon-1783-1822",
+      "photo": {
+        "image_url": "/content/photos/stories/james-garrard-bourbon-county-minister-and-kentuckys-second-governor.jpg",
+        "title": "Mount Lebanon, the stone house built in 1786 by Governor James Garrard on Peacock Pike in Bourbon County, photographed for the Historic American Buildings Survey",
+        "source_url": "https://www.loc.gov/pictures/item/ky0097/",
+        "source_label": "Library of Congress (HABS)",
+        "attribution": "Historic American Buildings Survey · Library of Congress · public domain",
+        "year": 1934,
+        "credit": "Historic American Buildings Survey",
+        "license": "Public domain"
+      }
+    },
+    "monticello-wayne-county-seat-1800-1801": {
+      "slug": "monticello-wayne-countys-seat-on-elk-creek",
+      "historyId": "monticello-wayne-county-seat-1800-1801",
+      "photo": {
+        "image_url": "/content/photos/stories/monticello-wayne-countys-seat-on-elk-creek.jpg",
+        "title": "The Wayne County Courthouse on the public square in Monticello, Kentucky",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Wayne_County_Kentucky_courthouse.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "W.marsh · Wikimedia Commons · CC BY-SA 3.0",
+        "year": null,
+        "credit": "W.marsh",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    "peter-village-enclosure-15fa166-fayette-county": {
+      "slug": "peter-village-enclosure-15fa166",
+      "historyId": "peter-village-enclosure-15fa166-fayette-county",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-adena__ai-v1-1280.jpg",
+        "title": "AI illustration: Early Woodland (Adena) people near a conical burial mound; reconstructed from archaeological evidence",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      }
+    },
+    "wright-mounds-15mm6-8-montgomery-county-adena": {
+      "slug": "wright-mounds-montgomery-county",
+      "historyId": "wright-mounds-15mm6-8-montgomery-county-adena",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-adena__ai-v1-1280.jpg",
+        "title": "AI illustration: Adena people near a conical burial mound; reconstructed from archaeological evidence",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
       }
     }
   }

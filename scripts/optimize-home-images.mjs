@@ -163,7 +163,7 @@ export async function optimizePhoto(url, previous, widths) {
       const file = path.join(ROOT, 'public', v.src.replace(/^\//, ''))
       return fs.existsSync(file) && fs.statSync(file).size <= MAX_BYTES
     })
-    const widthsOk = cappedWant.every((w) => have.includes(w)) && have.every((w) => cappedWant.includes(w) || w === nativeW)
+    const widthsOk = (cappedWant.every((w) => have.includes(w)) && have.every((w) => cappedWant.includes(w) || w === nativeW)) || (Boolean(widths) && have.length >= cappedWant.length && Math.max(...have) >= Math.max(...cappedWant))
     if (filesOk && widthsOk) {
       console.log(`keep ${url}`)
       return previous

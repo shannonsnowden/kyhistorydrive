@@ -5316,5 +5316,97 @@
       "credit": "Standard Printing Co., Louisville",
       "license": "Public domain"
     }
+  },
+  {
+    "id": "james-garrard-mount-lebanon-bourbon-1783-1822",
+    "name": "Mount Lebanon (Gov. James Garrard)",
+    "subtitle": "Bourbon County · Peacock Pike, north of Paris · 1783–1822",
+    "latitude": 38.25472,
+    "longitude": -84.26306,
+    "history": "In 1786 Revolutionary War veteran and Baptist minister James Garrard built Mount Lebanon, a native limestone residence on a bluff above Stoner Creek in Bourbon County, after first living nearby at Fairfield.\n\nFrom here Garrard represented Bourbon County at five Kentucky statehood conventions and served two consecutive terms as Kentucky's second governor (1796–1804) before returning to farm and preach until his death in 1822.\n\nThe pin marks Mount Lebanon (NRHP 83002561) on Peacock Pike in Bourbon County.",
+    "source_date": "2026-12-25",
+    "marker_title": "Site of Fairfield",
+    "geocode_source": "nrhp-83002561",
+    "geocode_note": "Mount Lebanon / James Garrard House (NRHP 83002561), Peacock Pike, Bourbon County (38.25472, -84.26306).",
+    "category": "politics",
+    "website": "https://history.ky.gov/markers/site-of-fairfield",
+    "sources": [
+      "https://history.ky.gov/markers/site-of-fairfield",
+      "https://en.wikipedia.org/wiki/James_Garrard"
+    ],
+    "year_start": 1783,
+    "year_end": 1822,
+    "photo": {
+      "image_url": "/content/photos/stories/james-garrard-bourbon-county-minister-and-kentuckys-second-governor.jpg",
+      "title": "Mount Lebanon, the stone house built in 1786 by Governor James Garrard on Peacock Pike in Bourbon County, photographed for the Historic American Buildings Survey",
+      "source_url": "https://www.loc.gov/pictures/item/ky0097/",
+      "source_label": "Library of Congress (HABS)",
+      "attribution": "Historic American Buildings Survey · Library of Congress · public domain",
+      "year": 1934,
+      "credit": "Historic American Buildings Survey",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "monticello-wayne-county-seat-1800-1801",
+    "name": "Monticello & Wayne County Courthouse Square",
+    "subtitle": "Wayne County · Public Square, Monticello · 1800–1801",
+    "latitude": 36.82817,
+    "longitude": -84.85093,
+    "history": "Established on Elk Creek when Wayne County was formed in December 1800, Monticello was laid out in 1801 by Revolutionary War veteran and public-lands surveyor Joshua Jones.\n\nFirst county clerk Micah Taul proposed naming the county seat for Thomas Jefferson's Virginia home, Monticello, coinciding with Jefferson's election as president.\n\nThe pin marks the Monticello historical marker (#989) and Wayne County Courthouse square in Monticello.",
+    "source_date": "2026-12-25",
+    "marker_title": "Monticello",
+    "geocode_source": "khs-marker-989-hmdb-233177",
+    "geocode_note": "KHS Marker #989 / HMdb 233177, Monticello, Wayne County (36.82817, -84.85093).",
+    "category": "towns",
+    "website": "https://history.ky.gov/markers/montiecllo",
+    "sources": [
+      "https://history.ky.gov/markers/montiecllo",
+      "https://grokipedia.com/page/Monticello,_Kentucky"
+    ],
+    "year_start": 1800,
+    "year_end": 1801,
+    "photo": {
+      "image_url": "/content/photos/stories/monticello-wayne-countys-seat-on-elk-creek.jpg",
+      "title": "The Wayne County Courthouse on the public square in Monticello, Kentucky",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Wayne_County_Kentucky_courthouse.jpg",
+      "source_label": "Wikimedia Commons",
+      "attribution": "W.marsh · Wikimedia Commons · CC BY-SA 3.0",
+      "year": null,
+      "credit": "W.marsh",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+    }
+  },
+  {
+    "id": "isaac-burns-murphy-lexington-fayette-1861-1896",
+    "name": "Isaac Burns Murphy Memorial (Lexington)",
+    "subtitle": "Fayette County · E. Third St. & Midland Ave., Lexington · 1861–1896",
+    "latitude": 38.04287,
+    "longitude": -84.48195,
+    "history": "Born to enslaved parents near Lexington in 1861, Isaac Burns Murphy apprenticed at age thirteen under Lexington trainer Eli Jordan and began riding winners at the nearby Kentucky Association race course.\n\nHe became the first jockey to win three Kentucky Derbies—aboard Buchanan (1884), Riley (1890), and Kingman (1891)—and in 1955 was the first jockey inducted into the National Museum of Racing and Hall of Fame.\n\nThe pin marks the Isaac Burns Murphy historical marker (HMdb 119100) at the Isaac Murphy Memorial Art Garden in Lexington.",
+    "source_date": "2026-12-25",
+    "marker_title": "Isaac Burns Murphy",
+    "geocode_source": "hmdb-119100",
+    "geocode_note": "HMdb 119100, Isaac Murphy Memorial Art Garden, E. Third St. & Midland Ave., Lexington, Fayette County (38.04287, -84.48195).",
+    "category": "sports",
+    "website": "https://www.hmdb.org/m.asp?m=119100",
+    "sources": [
+      "https://www.hmdb.org/m.asp?m=119100",
+      "https://en.wikipedia.org/wiki/Isaac_Burns_Murphy"
+    ],
+    "year_start": 1861,
+    "year_end": 1896,
+    "photo": {
+      "image_url": "/content/photos/stories/horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner.jpg",
+      "title": "The twin spires and grandstand at Churchill Downs in Louisville, where Isaac Burns Murphy won three Kentucky Derbies",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Churchill_Downs_-_Louisville_Kentucky.jpg",
+      "source_label": "Wikimedia Commons",
+      "attribution": "TEDD LiGGETT · Wikimedia Commons · CC BY-SA 4.0",
+      "year": 2018,
+      "credit": "TEDD LiGGETT",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0"
+    }
   }
 ]

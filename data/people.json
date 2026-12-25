@@ -370,7 +370,9 @@
         "tecumseh-falls-at-the-thames-oct-5-1813",
         "john-breckinridge-of-cabells-dale",
         "frankfort-franks-ford-becomes-the-capital",
-        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor"
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor",
+        "james-garrard-bourbon-county-minister-and-kentuckys-second-governor",
+        "monticello-wayne-countys-seat-on-elk-creek"
       ],
       "role": "First and fifth governor of Kentucky",
       "native": false,
@@ -2349,7 +2351,8 @@
         "fort-jefferson-clarks-fort-on-chickasaw-ground",
         "john-breckinridge-of-cabells-dale",
         "black-hoof-the-shawnee-warrior-who-chose-peace",
-        "matthew-lyon-the-jailed-congressman-who-built-eddyville"
+        "matthew-lyon-the-jailed-congressman-who-built-eddyville",
+        "monticello-wayne-countys-seat-on-elk-creek"
       ],
       "role": "Governor of Virginia, U.S. president",
       "native": false,
@@ -3221,10 +3224,13 @@
     {
       "id": "isaac-murphy",
       "name": "Isaac Murphy",
-      "aliases": [],
+      "aliases": [
+        "Isaac Burns Murphy"
+      ],
       "lifeDates": null,
       "stories": [
-        "kentucky-association-1826-lexington-race-course"
+        "kentucky-association-1826-lexington-race-course",
+        "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner"
       ],
       "role": "Hall of Fame jockey",
       "native": false,
@@ -5295,7 +5301,8 @@
         "col-james-smith-captive-scout-and-cane-ridge-elder",
         "gen-green-clay-the-surveyor-who-built-clermont",
         "smithland-zachariah-coxs-town-on-the-cumberland",
-        "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor"
+        "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
+        "james-garrard-bourbon-county-minister-and-kentuckys-second-governor"
       ],
       "role": "Second governor",
       "native": false,
@@ -8047,7 +8054,8 @@
       "aliases": [],
       "lifeDates": "1760–1806",
       "stories": [
-        "john-breckinridge-of-cabells-dale"
+        "john-breckinridge-of-cabells-dale",
+        "james-garrard-bourbon-county-minister-and-kentuckys-second-governor"
       ],
       "role": "Kentucky legislator, U.S. senator and U.S. attorney general, of Cabell's Dale",
       "native": false,
@@ -9610,7 +9618,8 @@
       "stories": [
         "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor",
         "capt-thomas-bullitts-1773-survey-party",
-        "william-christian-of-beargrass"
+        "william-christian-of-beargrass",
+        "james-garrard-bourbon-county-minister-and-kentuckys-second-governor"
       ],
       "role": "Bought Oxmoor in January 1787; helped draft Kentucky's first constitution (1792); first speaker of the Kentucky Senate; first lieutenant governor (1800–1804)",
       "native": false,
@@ -10737,7 +10746,8 @@
       ],
       "lifeDates": "c. 1750–1818",
       "stories": [
-        "benjamin-sebastian-the-judge-on-spains-payroll"
+        "benjamin-sebastian-the-judge-on-spains-payroll",
+        "james-garrard-bourbon-county-minister-and-kentuckys-second-governor"
       ],
       "role": "Third governor of Kentucky (1804–1808); named Felix Grundy to Sebastian's Court of Appeals seat in 1806",
       "native": false,
@@ -11397,6 +11407,263 @@
         "the-kaskaskia-and-the-1680-beaver-wars-raids"
       ],
       "notes": "Lieutenant to René-Robert Cavelier, Sieur de La Salle; attempted to mediate between Haudenosaunee raiders and the Kaskaskia in September 1680."
+    },
+    {
+      "id": "joshua-jones",
+      "name": "Joshua Jones",
+      "role": "Revolutionary War veteran and surveyor who laid out Monticello (1801)",
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "stories": [
+        "monticello-wayne-countys-seat-on-elk-creek"
+      ],
+      "notes": "Pennsylvania-born Revolutionary War veteran appointed surveyor of public lands by Gov. Isaac Shelby; built an iron bloomery on Elk and Beaver creeks (1800) and surveyed Monticello (1801). No known likeness. Imagined portrait v1 (3/4 left gaze, Dec 25 2026 pack)."
+    },
+    {
+      "id": "micah-taul",
+      "name": "Micah Taul",
+      "role": "First Wayne County clerk who named Monticello; War of 1812 colonel and U.S. representative (1785–1850)",
+      "likeness": "portrait",
+      "timing": "contemporary",
+      "image": "/people/portraits/micah-taul__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Micah-Taul.jpg",
+      "license": "Public domain",
+      "credit": "Unknown artist · Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "monticello-wayne-countys-seat-on-elk-creek"
+      ],
+      "notes": "First county clerk of Wayne County (1800), suggested naming Monticello for Thomas Jefferson's estate; U.S. Representative (1815–1817). Local files micah-taul__photo-{512,96}.{jpg,webp}."
+    },
+    {
+      "id": "eli-jordan",
+      "name": "Eli Jordan",
+      "role": "Lexington Thoroughbred trainer who apprenticed Isaac Burns Murphy",
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "stories": [
+        "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner"
+      ],
+      "notes": "Leading Lexington Thoroughbred trainer who took 13-year-old Isaac Burns Murphy as an apprentice stable boy and jockey. No known likeness. Imagined portrait v1 (frontal gaze, Dec 25 2026 pack)."
+    },
+    {
+      "id": "buchanan-horse",
+      "name": "Buchanan",
+      "aliases": [
+        "Buchanan (horse)"
+      ],
+      "lifeDates": "1881–1894",
+      "role": "Chestnut Thoroughbred colt; winner of the 1884 Kentucky Derby under Isaac Burns Murphy",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "/people/portraits/buchanan-horse__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Buchanan,_winner_of_the_1884_Kentucky_Derby.png",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Unknown artist, 1884 · Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner"
+      ],
+      "notes": "1884 Kentucky Derby winner ridden by Isaac Burns Murphy. Local files buchanan-horse__photo-{512,96}.{jpg,webp}."
+    },
+    {
+      "id": "riley-horse",
+      "name": "Riley",
+      "aliases": [
+        "Riley (horse)"
+      ],
+      "lifeDates": "1887–1910",
+      "role": "Bay Thoroughbred colt sired by Longfellow; winner of the 1890 Kentucky Derby under Isaac Burns Murphy",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "/people/portraits/riley-horse__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Riley,_winner_of_the_1889_Kentucky_Derby.png",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Unknown artist, 1890 · Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner"
+      ],
+      "notes": "1890 Kentucky Derby winner ridden by Isaac Burns Murphy (Commons filename has typo '1889'). Local files riley-horse__photo-{512,96}.{jpg,webp}."
+    },
+    {
+      "id": "kingman-horse",
+      "name": "Kingman",
+      "aliases": [
+        "Kingman (horse)"
+      ],
+      "lifeDates": "1888–1893",
+      "role": "Bay Thoroughbred colt; winner of the 1891 Kentucky Derby under Isaac Burns Murphy",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "/people/portraits/kingman-horse__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Kingman,_winner_of_the_1891_Kentucky_Derby.png",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Unknown artist, 1891 · Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner"
+      ],
+      "notes": "1891 Kentucky Derby winner ridden by Isaac Burns Murphy. Local files kingman-horse__photo-{512,96}.{jpg,webp}."
+    },
+    {
+      "id": "old-tassel",
+      "name": "Old Tassel",
+      "aliases": [
+        "Corn Tassel",
+        "Utsi'dsata"
+      ],
+      "role": "First Beloved Man of the Cherokee Nation and lead negotiator at Hopewell (d. 1788)",
+      "native": true,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "stories": [
+        "treaty-of-hopewell-1785-the-first-us-cherokee-boundary-line"
+      ],
+      "notes": "Old Tassel (Utsi'dsata), First Beloved Man of Chota and principal Cherokee negotiator of the 1785 Treaty of Hopewell. No known likeness. Imagined portrait v1 (3/4 right gaze, Dec 25 2026 pack)."
+    },
+    {
+      "id": "benjamin-hawkins",
+      "name": "Benjamin Hawkins",
+      "role": "North Carolina statesman and U.S. commissioner at the Treaty of Hopewell (1754–1816)",
+      "likeness": "portrait",
+      "timing": "contemporary",
+      "image": "/people/portraits/benjamin-hawkins__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:NC-Congress-BenjaminHawkins.jpg",
+      "license": "Public domain",
+      "credit": "Unknown artist · Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "treaty-of-hopewell-1785-the-first-us-cherokee-boundary-line"
+      ],
+      "notes": "Continental Congress delegate, U.S. Senator from North Carolina, and lead commissioner of the 1785 Treaty of Hopewell. Local files benjamin-hawkins__photo-{512,96}.{jpg,webp}."
+    },
+    {
+      "id": "andrew-pickens",
+      "name": "Andrew Pickens",
+      "role": "Revolutionary War general, owner of Hopewell Plantation, and U.S. commissioner (1739–1817)",
+      "likeness": "portrait",
+      "timing": "contemporary",
+      "image": "/people/portraits/andrew-pickens__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:General_Andrew_Pickens.jpg",
+      "license": "Public domain",
+      "credit": "New York Public Library · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "treaty-of-hopewell-1785-the-first-us-cherokee-boundary-line"
+      ],
+      "notes": "South Carolina militia general and U.S. commissioner who hosted the 1785–1786 Treaties of Hopewell. Local files andrew-pickens__photo-{512,96}.{jpg,webp}."
+    },
+    {
+      "id": "joseph-martin",
+      "name": "Joseph Martin",
+      "role": "Virginia frontier diplomat, militia general, and U.S. commissioner at Hopewell (1740–1808)",
+      "likeness": "portrait",
+      "timing": "contemporary",
+      "image": "/people/portraits/joseph-martin__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:JosephMartin.jpg",
+      "license": "Public domain",
+      "credit": "Rembrandt Peale · Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "treaty-of-hopewell-1785-the-first-us-cherokee-boundary-line",
+        "thomas-walker-and-cumberland-gap"
+      ],
+      "notes": "Virginia Indian agent and U.S. commissioner at the 1785 Treaty of Hopewell. Local files joseph-martin__photo-{512,96}.{jpg,webp}."
+    },
+    {
+      "id": "lachlan-mcintosh",
+      "name": "Lachlan McIntosh",
+      "role": "Georgia Revolutionary War general and U.S. commissioner at Hopewell (1725–1806)",
+      "likeness": "portrait",
+      "timing": "contemporary",
+      "image": "/people/portraits/lachlan-mcintosh__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Portrait_of_Lachlan_McIntosh.jpg",
+      "license": "Public domain",
+      "credit": "Unknown artist, 1847 · Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "treaty-of-hopewell-1785-the-first-us-cherokee-boundary-line"
+      ],
+      "notes": "Continental Army brigadier general from Georgia and U.S. commissioner at the 1785 Treaty of Hopewell. Local files lachlan-mcintosh__photo-{512,96}.{jpg,webp}."
+    },
+    {
+      "id": "longfellow-horse",
+      "name": "Longfellow",
+      "lifeDates": "1867–1893",
+      "role": "Hall of Fame Thoroughbred bred at Nantura Farm in Woodford County; leading U.S. sire of 1891 and sire of 1890 Derby winner Riley",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "/people/portraits/longfellow-horse__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Longfellow_-_J._Cameron._LCCN92501101.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "J. Cameron, Currier & Ives, 1871 · Library of Congress · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner"
+      ],
+      "notes": "Currier & Ives 1871 lithograph of Longfellow (1867–1893). Local files longfellow-horse__photo-{512,96}.{jpg,webp}."
+    },
+    {
+      "id": "man-o-war-horse",
+      "name": "Man o' War",
+      "aliases": [
+        "Man o' War (horse)"
+      ],
+      "lifeDates": "1917–1947",
+      "role": "Hall of Fame Thoroughbred foaled in Kentucky; winner of 20 of 21 races and buried at the Kentucky Horse Park beside Isaac Burns Murphy",
+      "native": false,
+      "likeness": "photo",
+      "timing": "life",
+      "image": "/people/portraits/man-o-war-horse__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Manowar1920.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Unknown photographer, 1920 · Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner"
+      ],
+      "notes": "1920 photograph of Man o' War (1917–1947), File:Manowar1920.jpg. Local files man-o-war-horse__photo-{512,96}.{jpg,webp}."
     }
   ],
   "storySubjects": {

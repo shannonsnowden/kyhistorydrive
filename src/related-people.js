@@ -264,7 +264,7 @@ export function hasSafePortrait(person) {
  * about a carved rock; the "legendary Cherokee chief Red Bird" is only the marker's attribution.
  */
 // Greenville's founder is Col. William Campbell of Muhlenberg County (Caney Station), not william-campbell (Kings Mountain, d. 1781).
-const NOT_SUBJECT = { 'red-bird-petroglyphs-clay-county': ['red-bird'], 'greenville-a-hilltop-seat-on-william-campbells-land': ['william-campbell'] }
+const NOT_SUBJECT = { 'red-bird-petroglyphs-clay-county': ['red-bird'], 'greenville-a-hilltop-seat-on-william-campbells-land': ['william-campbell'], 'horse-series-longfellow-king-of-the-turf-at-nantura': ['longfellow-horse'] }
 export const PLACE_WORD = /^\s*(?:'s\s+|’s\s+)?(?:river|creek|county|forest|national|state|park|lake|road|trace|trail|bridge|school|college|university|hall|church|springs?|fork|branch|bend|mountain|gap|ferry|street|avenue|memorial|monument|dam|cave|island|mill|house|home|farm|estate|station)\b/i
 const escRe = (v) => String(v).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
 

@@ -987,11 +987,11 @@
       "replace": [
         {
           "old": "Catherine Drake, widow of local landowner Joseph Hough,",
-          "new": "Catherine Drake, formerly Joseph Hough\u2019s widow,"
+          "new": "Catherine Drake, formerly Joseph Hough’s widow,"
         },
         {
-          "old": "George Washington\u2019s estate",
-          "new": "[George Washington](/people/#george-washington)\u2019s estate"
+          "old": "George Washington’s estate",
+          "new": "[George Washington](/people/#george-washington)’s estate"
         }
       ]
     },
@@ -1345,286 +1345,316 @@
       "yearEnd": 1768,
       "county": ""
     },
-  "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor": {
-    "reason": "Pin KHS marker #983 (Oxmoor-1790), S. side US 60, E. of Watterson Overpass, St. Matthews, Jefferson County, at Oxmoor Farm. Story years 1783 (Bullitt's arrival in Kentucky, per the marker; Wikipedia says 1784)–1816 (Bullitt's death at Oxmoor); the History pin keeps 1787–1816 (Bullitt's January 1787 purchase of the 1,000-acre Ware tract to his death) (yearsStoryOnly). County Jefferson.",
-    "date": "2026-12-04",
-    "historyId": "oxmoor-jefferson-1787-1816",
-    "lat": 38.2488549034687,
-    "lon": -85.60810497327512,
-    "yearStart": 1783,
-    "yearEnd": 1816,
-    "yearsStoryOnly": true,
-    "county": "Jefferson"
-  },
-  "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat": {
-    "reason": "Pin KHS marker #134 (William (Indian Bill) Hardin, 1747-1821), Hardinsburg, US 60, Breckinridge County; repo markers data has no coordinates for #134, so the point is the USGS GNIS historical marker coordinate (37.778970, -86.471150, via TopoQuest). Story years 1780 (Hardin's Fort)–1890 (incorporation); the History pin keeps 1780–1800 (fort to Breckinridge County seat) (yearsStoryOnly). County Breckinridge.",
-    "date": "2026-12-04",
-    "historyId": "hardins-fort-hardinsburg-breckinridge-1780-1800",
-    "lat": 37.77897,
-    "lon": -86.47115,
-    "yearStart": 1780,
-    "yearEnd": 1890,
-    "yearsStoryOnly": true,
-    "county": "Breckinridge"
-  },
-  "horse-series-longfellow-king-of-the-turf-at-nantura": {
-    "reason": "Horse series. Nantura farm near Midway, Woodford County: USGS GNIS \"Nantura Farm (historical)\" (38.134050, -84.719010, via TopoQuest). No marker. Years 1867 (foaled)–1893 (death at Nantura). County Woodford.",
-    "date": "2026-12-04",
-    "historyId": "nantura-farm-woodford-1867-1893",
-    "lat": 38.13405,
-    "lon": -84.71901,
-    "yearStart": 1867,
-    "yearEnd": 1893,
-    "county": "Woodford"
-  },
-  "kincheloes-station-the-burnt-station-of-1782": {
-    "reason": "Pin KHS marker #1586 (Kincheloe's Station), 7 mi. E. of Bardstown, US 62 at Brown's Lane, Nelson County; the marker says \"Near here is site of Kincheloe's Station,\" so the pin is the roadside marker, not the fort site. Years 1782 (the attack, Aug. 31–Sept. 1). County Nelson.",
-    "date": "2026-12-04",
-    "historyId": "kincheloes-station-nelson-1782",
-    "lat": 37.8570167,
-    "lon": -85.3399,
-    "yearStart": 1782,
-    "yearEnd": 1782,
-    "county": "Nelson"
-  },
-  "when-the-cumberland-was-the-river-of-the-shawnees": {
-    "reason": "Dec 4 2026: unpinned, regional. The story follows the Cumberland from its headwaters in Harlan County to its mouth at Smithland, and the Shawnee villages stood near present-day Nashville, Tennessee. No single honest point; explicit no-place. Do not fuzzy-match Smithland, Cumberland Falls, Pineville or Nashville.",
-    "date": "2026-12-04",
-    "yearStart": 1670,
-    "yearEnd": 1750,
-    "county": ""
-  },
-  "matthew-lyon-the-jailed-congressman-who-built-eddyville": {
-    "reason": "Pin KHS marker #130 (Matthew Lyon Grave), Eddyville Cemetery, Overlook Dr., .6 mi. off KY 730, Old Eddyville, Lyon County. Years 1799 (Lyon's Vermont settlers arrive)–1833 (reburial at Eddyville). County Lyon.",
-    "date": "2026-12-08",
-    "historyId": "matthew-lyon-old-eddyville-lyon-1799-1833",
-    "lat": 37.0463833,
-    "lon": -88.0692833,
-    "yearStart": 1799,
-    "yearEnd": 1833,
-    "county": "Lyon"
-  },
-  "irvine-a-river-seat-named-for-an-estills-defeat-survivor": {
-    "reason": "Pin KHS marker #199 (Irvine), courthouse lawn, Irvine, Estill County. Years 1812 (Green Clay sets aside the town)–1849 (incorporation). County Estill.",
-    "date": "2026-12-08",
-    "historyId": "irvine-estill-1812-1849",
-    "lat": 37.7005,
-    "lon": -83.97515,
-    "yearStart": 1812,
-    "yearEnd": 1849,
-    "county": "Estill"
-  },
-  "bourbon-series-the-ripys-of-tyrone": {
-    "reason": "Bourbon series. Tyrone, the Ripy distilling community on the Kentucky River east of Lawrenceburg: USGS GNIS 505753 (38.03278, -84.83639, via Wikipedia). No marker. Pin years 1868 (Walker, Martin and Co.)–1920 (Prohibition); story years run to 1972 (Austin Nichols buys the plant). County Anderson.",
-    "date": "2026-12-08",
-    "historyId": "tyrone-ripy-distilleries-anderson-1868-1920",
-    "lat": 38.03278,
-    "lon": -84.83639,
-    "yearStart": 1868,
-    "yearEnd": 1972,
-    "yearsStoryOnly": true,
-    "county": "Anderson"
-  },
-  "rosenberger-15jf18-late-archaic-camps-in-jefferson-county": {
-    "reason": "Dec 8 2026: protected archaeological site with burials; unpinned. No History pin and no county-level point: the site is preserved on a public historic property, so pinning or naming that property would locate the site. Years: Late Archaic occupation (-3000 to -1000), not the 1970s excavation. County Jefferson.",
-    "date": "2026-12-08",
-    "yearStart": -3000,
-    "yearEnd": -1000,
-    "county": "Jefferson"
-  },
-  "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed": {
-    "reason": "Out-of-state pin, like Col. John Bowman at Old Chillicothe: the 1953 Fort Finney marker (HMDB 78630) at Gate #1 of the Miami Fort Generating Station, Brower Rd. near North Bend, Hamilton County, Ohio (39.11855, -84.80437). The fort site is the plant coal yard. Years 1785 (fort built)–1786 (treaty). County blank (Ohio).",
-    "date": "2026-12-08",
-    "historyId": "fort-finney-hamilton-ohio-1785-1786",
-    "lat": 39.11855,
-    "lon": -84.80437,
-    "yearStart": 1785,
-    "yearEnd": 1786,
-    "county": "Hamilton County, Ohio"
-  },
-  "major-david-leitch-and-leitchs-station-on-the-licking": {
-    "reason": "Dec 11 2026: pin the former roadside location of KHS marker #117 (Leitchs Station), permanently removed, near Wilder (HMDB m=279314). Years 1789 (station founded)\u20131794 (Leitch's death). County Campbell.",
-    "date": "2026-12-11",
-    "historyId": "leitchs-station-campbell-1789-1794",
-    "lat": 39.00981667,
-    "lon": -84.47021667,
-    "yearStart": 1789,
-    "yearEnd": 1794,
-    "county": "Campbell"
-  },
-  "franklin-a-simpson-county-seat-and-a-well-primed-overnight": {
-    "reason": "Dec 11 2026: pin KHS marker #912 (County Named, 1819), courthouse lawn, W. Cedar St., Franklin. Years 1819 (county created)\u20131820 (incorporation). County Simpson.",
-    "date": "2026-12-11",
-    "historyId": "franklin-simpson-county-seat-1819-1820",
-    "lat": 36.7223167,
-    "lon": -86.5788,
-    "yearStart": 1819,
-    "yearEnd": 1820,
-    "county": "Simpson"
-  },
-  "horse-series-mambrino-chief-the-trotter-who-came-to-ashland": {
-    "reason": "Dec 11 2026: Horse series. Pin KHS marker #1 (Ashland), 120 Sycamore Rd., Lexington. Years 1854 (arrival at Ashland)\u20131862 (death in Woodford County). County Fayette.",
-    "date": "2026-12-11",
-    "historyId": "ashland-mambrino-chief-lexington-1854-1862",
-    "lat": 38.0294918,
-    "lon": -84.4799414,
-    "yearStart": 1854,
-    "yearEnd": 1862,
-    "county": "Fayette"
-  },
-  "kentucky-stone-serpent-mound-15bd6-in-boyd-county": {
-    "reason": "Dec 11 2026: protected archaeological site; unpinned. No History pin and no county-level point. County-level wording only (Boyd County). Years -200 to 500 are the Middle Woodland comparison suggested by resemblance to the Ohio Serpent Mound, not a dated result.",
-    "date": "2026-12-11",
-    "yearStart": -200,
-    "yearEnd": 500,
-    "county": "Boyd"
-  },
-  "the-choctaw-academy-at-blue-spring-scott-county": {
-    "reason": "Dec 11 2026 (Editor ruling 10): pin the public roadside KHS Marker 135 on U.S. 460 near its U.S. 227 junction at Georgetown (38.2107851, -84.6046981; repo markers.geojson), a directional marker reading 'Choctaw Indian Academy 1825-1843, 2 Miles'. The private-land dormitory location is deliberately not used. The marker's 1843 end date is reconciled in the story with the 1848 close. Years 1825 (opened)\u20131848 (closed). County Scott.",
-    "date": "2026-12-11",
-    "historyId": "choctaw-academy-blue-spring-scott-1825-1848",
-    "lat": 38.2107851,
-    "lon": -84.6046981,
-    "yearStart": 1825,
-    "yearEnd": 1848,
-    "county": "Scott"
-  },
-  "benjamin-sebastian-the-judge-on-spains-payroll": {
-    "reason": "Dec 15 2026: pin Falls of Rough (USGS GNIS 507976, 37.59, -86.54889), where Sebastian had built a grist mill and sawmill by about 1813. No state marker for Sebastian. Years 1792 (Court of Appeals)\u20131832 (death). County Grayson.",
-    "date": "2026-12-15",
-    "historyId": "falls-of-rough-benjamin-sebastian-grayson-1792-1832",
-    "lat": 37.59,
-    "lon": -86.54889,
-    "yearStart": 1792,
-    "yearEnd": 1832,
-    "county": "Grayson"
-  },
-  "burkesville-cumberland-crossing-on-the-river": {
-    "reason": "Dec 15 2026: pin KHS marker #959 (Cumberland County), courthouse lawn, Burkesville. Years 1798 (county formed, town laid out)\u20131865 (courthouse burned). County Cumberland.",
-    "date": "2026-12-15",
-    "historyId": "burkesville-cumberland-county-seat-1798-1865",
-    "lat": 36.7903,
-    "lon": -85.3704833,
-    "yearStart": 1798,
-    "yearEnd": 1865,
-    "county": "Cumberland"
-  },
-  "bourbon-series-jack-beam-and-early-times": {
-    "reason": "Dec 15 2026: Bourbon series. Pin Early Times, Nelson County (USGS GNIS locale 491422, 37.8242281, -85.4091243), the former L&N stop east of Bardstown where Jack Beam built the Early Times distillery in 1866. Years 1860 (brand)\u20131936 (Shively plant renamed Early Times Distillery). County Nelson.",
-    "date": "2026-12-15",
-    "historyId": "early-times-station-nelson-1860-1936",
-    "lat": 37.8242281,
-    "lon": -85.4091243,
-    "yearStart": 1860,
-    "yearEnd": 1936,
-    "county": "Nelson"
-  },
-  "crumps-sink-4-000-years-of-fire-on-the-big-barrens": {
-    "reason": "Dec 15 2026: protected archaeological site; unpinned. No History pin and no county-level point. County-level wording only (Warren County). Years -5000 to -1000 are the Middle to Late Archaic occupation span reported by the Kentucky Archaeological Survey.",
-    "date": "2026-12-15",
-    "yearStart": -5000,
-    "yearEnd": -1000,
-    "county": "Warren"
-  },
-  "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town": {
-    "reason": "Dec 15 2026: pin HMDB marker 224660 (Wilkinson's Expedition, 1966), County Road E 250 N near Adamsboro, Cass County, Indiana (40.80422, -86.246). Out-of-state pin. Year 1791.",
-    "date": "2026-12-15",
-    "historyId": "kenapacomaqua-wilkinson-raid-cass-indiana-1791",
-    "lat": 40.80422,
-    "lon": -86.246,
-    "yearStart": 1791,
-    "yearEnd": 1791,
-    "county": "Cass County, Indiana"
-  },
-  "thomas-metcalfe-old-stone-hammer-and-forest-retreat": {
-    "reason": "Dec 18 2026: pin KHS Marker 660 (Forest Retreat), U.S. 68 / KY 32, Nicholas County (38.335733, -84.060217).",
-    "date": "2026-12-18",
-    "historyId": "forest-retreat-thomas-metcalfe-nicholas-1820-1849",
-    "lat": 38.335733,
-    "lon": -84.060217,
-    "yearStart": 1780,
-    "yearEnd": 1849,
-    "county": "Nicholas"
-  },
-  "vanceburg-salt-lick-creek-and-the-ohio-river-seat": {
-    "reason": "Dec 18 2026: pin KHS Marker 803 (County Named, 1806), Vanceburg Courthouse Lawn, Lewis County (38.600817, -83.316333).",
-    "date": "2026-12-18",
-    "historyId": "vanceburg-lewis-county-seat-1797-1937",
-    "lat": 38.600817,
-    "lon": -83.316333,
-    "yearStart": 1797,
-    "yearEnd": 1937,
-    "county": "Lewis"
-  },
-  "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery": {
-    "reason": "Dec 18 2026: pin Runnymede Farm (Wikidata Q17026685), U.S. 27 north of Paris, Bourbon County (38.2477, -84.2871).",
-    "date": "2026-12-18",
-    "historyId": "runnymede-farm-paris-bourbon-1867-1920",
-    "lat": 38.2477,
-    "lon": -84.2871,
-    "yearStart": 1867,
-    "yearEnd": 1920,
-    "county": "Bourbon"
-  },
-  "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies": {
-    "reason": "Dec 18 2026: pin KHS Marker 993 (Bourbon Iron Works), KY 36 / KY 965, Bath County (38.1144, -83.7475).",
-    "date": "2026-12-18",
-    "historyId": "bourbon-iron-works-slate-creek-bath-1791-1838",
-    "lat": 38.1144,
-    "lon": -83.7475,
-    "yearStart": 1791,
-    "yearEnd": 1838,
-    "county": "Bath"
-  },
-  "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley": {
-    "reason": "Dec 18 2026: pin HMDB marker 19876 (Pickawillany, Piqua Chapter DAR), N. Hardin Rd near Piqua, Miami County, Ohio (40.17952, -84.26242). Out-of-state pin.",
-    "date": "2026-12-18",
-    "historyId": "pickawillany-raid-piqua-miami-ohio-1752",
-    "lat": 40.17952,
-    "lon": -84.26242,
-    "yearStart": 1747,
-    "yearEnd": 1752,
-    "county": "Miami County, Ohio"
-  },
-  "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor": {
-    "reason": "Dec 22 2026: pin KHS Neighbors-Governors marker (HMDB 68245), US 68 north of Harrodsburg, Mercer County (37.79963, -84.78610).",
-    "date": "2026-12-22",
-    "historyId": "john-adair-white-hall-mercer-1787-1840",
-    "lat": 37.79963,
-    "lon": -84.7861,
-    "yearStart": 1757,
-    "yearEnd": 1840,
-    "county": "Mercer"
-  },
-  "munfordville-and-the-big-buffalo-crossing-on-the-green-river": {
-    "reason": "Dec 22 2026: pin The Great Buffalo Crossing marker (HMDB 40018), River Rd / Thelma Stovall Park, Munfordville, Hart County (37.26715, -85.88803).",
-    "date": "2026-12-22",
-    "historyId": "munfordville-big-buffalo-crossing-hart-1801-1862",
-    "lat": 37.26715,
-    "lon": -85.88803,
-    "yearStart": 1801,
-    "yearEnd": 1862,
-    "county": "Hart"
-  },
-  "bourbon-series-mary-dowling-and-waterfill-and-frazier": {
-    "reason": "Dec 22 2026: pin Dowling House (NRHP 79000957), 321 S. Main St., Lawrenceburg, Anderson County (38.03306, -84.89444).",
-    "date": "2026-12-22",
-    "historyId": "dowling-house-lawrenceburg-anderson-1886-1930",
-    "lat": 38.03306,
-    "lon": -84.89444,
-    "yearStart": 1874,
-    "yearEnd": 1930,
-    "county": "Anderson"
-  },
-  "old-mud-meeting-house-kentuckys-first-dutch-reformed-church": {
-    "reason": "Dec 22 2026: pin Old Mud Meeting House / KHS Marker 141, 730 Dry Branch Rd., Harrodsburg, Mercer County (37.72417, -84.86333).",
-    "date": "2026-12-22",
-    "historyId": "old-mud-meeting-house-harrodsburg-mercer-1800",
-    "lat": 37.72417,
-    "lon": -84.86333,
-    "yearStart": 1781,
-    "yearEnd": 1800,
-    "county": "Mercer"
-  }
+    "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor": {
+      "reason": "Pin KHS marker #983 (Oxmoor-1790), S. side US 60, E. of Watterson Overpass, St. Matthews, Jefferson County, at Oxmoor Farm. Story years 1783 (Bullitt's arrival in Kentucky, per the marker; Wikipedia says 1784)–1816 (Bullitt's death at Oxmoor); the History pin keeps 1787–1816 (Bullitt's January 1787 purchase of the 1,000-acre Ware tract to his death) (yearsStoryOnly). County Jefferson.",
+      "date": "2026-12-04",
+      "historyId": "oxmoor-jefferson-1787-1816",
+      "lat": 38.2488549034687,
+      "lon": -85.60810497327512,
+      "yearStart": 1783,
+      "yearEnd": 1816,
+      "yearsStoryOnly": true,
+      "county": "Jefferson"
+    },
+    "hardinsburg-indian-bill-hardins-fort-becomes-a-county-seat": {
+      "reason": "Pin KHS marker #134 (William (Indian Bill) Hardin, 1747-1821), Hardinsburg, US 60, Breckinridge County; repo markers data has no coordinates for #134, so the point is the USGS GNIS historical marker coordinate (37.778970, -86.471150, via TopoQuest). Story years 1780 (Hardin's Fort)–1890 (incorporation); the History pin keeps 1780–1800 (fort to Breckinridge County seat) (yearsStoryOnly). County Breckinridge.",
+      "date": "2026-12-04",
+      "historyId": "hardins-fort-hardinsburg-breckinridge-1780-1800",
+      "lat": 37.77897,
+      "lon": -86.47115,
+      "yearStart": 1780,
+      "yearEnd": 1890,
+      "yearsStoryOnly": true,
+      "county": "Breckinridge"
+    },
+    "horse-series-longfellow-king-of-the-turf-at-nantura": {
+      "reason": "Horse series. Nantura farm near Midway, Woodford County: USGS GNIS \"Nantura Farm (historical)\" (38.134050, -84.719010, via TopoQuest). No marker. Years 1867 (foaled)–1893 (death at Nantura). County Woodford.",
+      "date": "2026-12-04",
+      "historyId": "nantura-farm-woodford-1867-1893",
+      "lat": 38.13405,
+      "lon": -84.71901,
+      "yearStart": 1867,
+      "yearEnd": 1893,
+      "county": "Woodford"
+    },
+    "kincheloes-station-the-burnt-station-of-1782": {
+      "reason": "Pin KHS marker #1586 (Kincheloe's Station), 7 mi. E. of Bardstown, US 62 at Brown's Lane, Nelson County; the marker says \"Near here is site of Kincheloe's Station,\" so the pin is the roadside marker, not the fort site. Years 1782 (the attack, Aug. 31–Sept. 1). County Nelson.",
+      "date": "2026-12-04",
+      "historyId": "kincheloes-station-nelson-1782",
+      "lat": 37.8570167,
+      "lon": -85.3399,
+      "yearStart": 1782,
+      "yearEnd": 1782,
+      "county": "Nelson"
+    },
+    "when-the-cumberland-was-the-river-of-the-shawnees": {
+      "reason": "Dec 4 2026: unpinned, regional. The story follows the Cumberland from its headwaters in Harlan County to its mouth at Smithland, and the Shawnee villages stood near present-day Nashville, Tennessee. No single honest point; explicit no-place. Do not fuzzy-match Smithland, Cumberland Falls, Pineville or Nashville.",
+      "date": "2026-12-04",
+      "yearStart": 1670,
+      "yearEnd": 1750,
+      "county": ""
+    },
+    "matthew-lyon-the-jailed-congressman-who-built-eddyville": {
+      "reason": "Pin KHS marker #130 (Matthew Lyon Grave), Eddyville Cemetery, Overlook Dr., .6 mi. off KY 730, Old Eddyville, Lyon County. Years 1799 (Lyon's Vermont settlers arrive)–1833 (reburial at Eddyville). County Lyon.",
+      "date": "2026-12-08",
+      "historyId": "matthew-lyon-old-eddyville-lyon-1799-1833",
+      "lat": 37.0463833,
+      "lon": -88.0692833,
+      "yearStart": 1799,
+      "yearEnd": 1833,
+      "county": "Lyon"
+    },
+    "irvine-a-river-seat-named-for-an-estills-defeat-survivor": {
+      "reason": "Pin KHS marker #199 (Irvine), courthouse lawn, Irvine, Estill County. Years 1812 (Green Clay sets aside the town)–1849 (incorporation). County Estill.",
+      "date": "2026-12-08",
+      "historyId": "irvine-estill-1812-1849",
+      "lat": 37.7005,
+      "lon": -83.97515,
+      "yearStart": 1812,
+      "yearEnd": 1849,
+      "county": "Estill"
+    },
+    "bourbon-series-the-ripys-of-tyrone": {
+      "reason": "Bourbon series. Tyrone, the Ripy distilling community on the Kentucky River east of Lawrenceburg: USGS GNIS 505753 (38.03278, -84.83639, via Wikipedia). No marker. Pin years 1868 (Walker, Martin and Co.)–1920 (Prohibition); story years run to 1972 (Austin Nichols buys the plant). County Anderson.",
+      "date": "2026-12-08",
+      "historyId": "tyrone-ripy-distilleries-anderson-1868-1920",
+      "lat": 38.03278,
+      "lon": -84.83639,
+      "yearStart": 1868,
+      "yearEnd": 1972,
+      "yearsStoryOnly": true,
+      "county": "Anderson"
+    },
+    "rosenberger-15jf18-late-archaic-camps-in-jefferson-county": {
+      "reason": "Dec 8 2026: protected archaeological site with burials; unpinned. No History pin and no county-level point: the site is preserved on a public historic property, so pinning or naming that property would locate the site. Years: Late Archaic occupation (-3000 to -1000), not the 1970s excavation. County Jefferson.",
+      "date": "2026-12-08",
+      "yearStart": -3000,
+      "yearEnd": -1000,
+      "county": "Jefferson"
+    },
+    "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed": {
+      "reason": "Out-of-state pin, like Col. John Bowman at Old Chillicothe: the 1953 Fort Finney marker (HMDB 78630) at Gate #1 of the Miami Fort Generating Station, Brower Rd. near North Bend, Hamilton County, Ohio (39.11855, -84.80437). The fort site is the plant coal yard. Years 1785 (fort built)–1786 (treaty). County blank (Ohio).",
+      "date": "2026-12-08",
+      "historyId": "fort-finney-hamilton-ohio-1785-1786",
+      "lat": 39.11855,
+      "lon": -84.80437,
+      "yearStart": 1785,
+      "yearEnd": 1786,
+      "county": "Hamilton County, Ohio"
+    },
+    "major-david-leitch-and-leitchs-station-on-the-licking": {
+      "reason": "Dec 11 2026: pin the former roadside location of KHS marker #117 (Leitchs Station), permanently removed, near Wilder (HMDB m=279314). Years 1789 (station founded)–1794 (Leitch's death). County Campbell.",
+      "date": "2026-12-11",
+      "historyId": "leitchs-station-campbell-1789-1794",
+      "lat": 39.00981667,
+      "lon": -84.47021667,
+      "yearStart": 1789,
+      "yearEnd": 1794,
+      "county": "Campbell"
+    },
+    "franklin-a-simpson-county-seat-and-a-well-primed-overnight": {
+      "reason": "Dec 11 2026: pin KHS marker #912 (County Named, 1819), courthouse lawn, W. Cedar St., Franklin. Years 1819 (county created)–1820 (incorporation). County Simpson.",
+      "date": "2026-12-11",
+      "historyId": "franklin-simpson-county-seat-1819-1820",
+      "lat": 36.7223167,
+      "lon": -86.5788,
+      "yearStart": 1819,
+      "yearEnd": 1820,
+      "county": "Simpson"
+    },
+    "horse-series-mambrino-chief-the-trotter-who-came-to-ashland": {
+      "reason": "Dec 11 2026: Horse series. Pin KHS marker #1 (Ashland), 120 Sycamore Rd., Lexington. Years 1854 (arrival at Ashland)–1862 (death in Woodford County). County Fayette.",
+      "date": "2026-12-11",
+      "historyId": "ashland-mambrino-chief-lexington-1854-1862",
+      "lat": 38.0294918,
+      "lon": -84.4799414,
+      "yearStart": 1854,
+      "yearEnd": 1862,
+      "county": "Fayette"
+    },
+    "kentucky-stone-serpent-mound-15bd6-in-boyd-county": {
+      "reason": "Dec 11 2026: protected archaeological site; unpinned. No History pin and no county-level point. County-level wording only (Boyd County). Years -200 to 500 are the Middle Woodland comparison suggested by resemblance to the Ohio Serpent Mound, not a dated result.",
+      "date": "2026-12-11",
+      "yearStart": -200,
+      "yearEnd": 500,
+      "county": "Boyd"
+    },
+    "the-choctaw-academy-at-blue-spring-scott-county": {
+      "reason": "Dec 11 2026 (Editor ruling 10): pin the public roadside KHS Marker 135 on U.S. 460 near its U.S. 227 junction at Georgetown (38.2107851, -84.6046981; repo markers.geojson), a directional marker reading 'Choctaw Indian Academy 1825-1843, 2 Miles'. The private-land dormitory location is deliberately not used. The marker's 1843 end date is reconciled in the story with the 1848 close. Years 1825 (opened)–1848 (closed). County Scott.",
+      "date": "2026-12-11",
+      "historyId": "choctaw-academy-blue-spring-scott-1825-1848",
+      "lat": 38.2107851,
+      "lon": -84.6046981,
+      "yearStart": 1825,
+      "yearEnd": 1848,
+      "county": "Scott"
+    },
+    "benjamin-sebastian-the-judge-on-spains-payroll": {
+      "reason": "Dec 15 2026: pin Falls of Rough (USGS GNIS 507976, 37.59, -86.54889), where Sebastian had built a grist mill and sawmill by about 1813. No state marker for Sebastian. Years 1792 (Court of Appeals)–1832 (death). County Grayson.",
+      "date": "2026-12-15",
+      "historyId": "falls-of-rough-benjamin-sebastian-grayson-1792-1832",
+      "lat": 37.59,
+      "lon": -86.54889,
+      "yearStart": 1792,
+      "yearEnd": 1832,
+      "county": "Grayson"
+    },
+    "burkesville-cumberland-crossing-on-the-river": {
+      "reason": "Dec 15 2026: pin KHS marker #959 (Cumberland County), courthouse lawn, Burkesville. Years 1798 (county formed, town laid out)–1865 (courthouse burned). County Cumberland.",
+      "date": "2026-12-15",
+      "historyId": "burkesville-cumberland-county-seat-1798-1865",
+      "lat": 36.7903,
+      "lon": -85.3704833,
+      "yearStart": 1798,
+      "yearEnd": 1865,
+      "county": "Cumberland"
+    },
+    "bourbon-series-jack-beam-and-early-times": {
+      "reason": "Dec 15 2026: Bourbon series. Pin Early Times, Nelson County (USGS GNIS locale 491422, 37.8242281, -85.4091243), the former L&N stop east of Bardstown where Jack Beam built the Early Times distillery in 1866. Years 1860 (brand)–1936 (Shively plant renamed Early Times Distillery). County Nelson.",
+      "date": "2026-12-15",
+      "historyId": "early-times-station-nelson-1860-1936",
+      "lat": 37.8242281,
+      "lon": -85.4091243,
+      "yearStart": 1860,
+      "yearEnd": 1936,
+      "county": "Nelson"
+    },
+    "crumps-sink-4-000-years-of-fire-on-the-big-barrens": {
+      "reason": "Dec 15 2026: protected archaeological site; unpinned. No History pin and no county-level point. County-level wording only (Warren County). Years -5000 to -1000 are the Middle to Late Archaic occupation span reported by the Kentucky Archaeological Survey.",
+      "date": "2026-12-15",
+      "yearStart": -5000,
+      "yearEnd": -1000,
+      "county": "Warren"
+    },
+    "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town": {
+      "reason": "Dec 15 2026: pin HMDB marker 224660 (Wilkinson's Expedition, 1966), County Road E 250 N near Adamsboro, Cass County, Indiana (40.80422, -86.246). Out-of-state pin. Year 1791.",
+      "date": "2026-12-15",
+      "historyId": "kenapacomaqua-wilkinson-raid-cass-indiana-1791",
+      "lat": 40.80422,
+      "lon": -86.246,
+      "yearStart": 1791,
+      "yearEnd": 1791,
+      "county": "Cass County, Indiana"
+    },
+    "thomas-metcalfe-old-stone-hammer-and-forest-retreat": {
+      "reason": "Dec 18 2026: pin KHS Marker 660 (Forest Retreat), U.S. 68 / KY 32, Nicholas County (38.335733, -84.060217).",
+      "date": "2026-12-18",
+      "historyId": "forest-retreat-thomas-metcalfe-nicholas-1820-1849",
+      "lat": 38.335733,
+      "lon": -84.060217,
+      "yearStart": 1780,
+      "yearEnd": 1849,
+      "county": "Nicholas"
+    },
+    "vanceburg-salt-lick-creek-and-the-ohio-river-seat": {
+      "reason": "Dec 18 2026: pin KHS Marker 803 (County Named, 1806), Vanceburg Courthouse Lawn, Lewis County (38.600817, -83.316333).",
+      "date": "2026-12-18",
+      "historyId": "vanceburg-lewis-county-seat-1797-1937",
+      "lat": 38.600817,
+      "lon": -83.316333,
+      "yearStart": 1797,
+      "yearEnd": 1937,
+      "county": "Lewis"
+    },
+    "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery": {
+      "reason": "Dec 18 2026: pin Runnymede Farm (Wikidata Q17026685), U.S. 27 north of Paris, Bourbon County (38.2477, -84.2871).",
+      "date": "2026-12-18",
+      "historyId": "runnymede-farm-paris-bourbon-1867-1920",
+      "lat": 38.2477,
+      "lon": -84.2871,
+      "yearStart": 1867,
+      "yearEnd": 1920,
+      "county": "Bourbon"
+    },
+    "bourbon-iron-works-the-first-blast-furnace-west-of-the-alleghenies": {
+      "reason": "Dec 18 2026: pin KHS Marker 993 (Bourbon Iron Works), KY 36 / KY 965, Bath County (38.1144, -83.7475).",
+      "date": "2026-12-18",
+      "historyId": "bourbon-iron-works-slate-creek-bath-1791-1838",
+      "lat": 38.1144,
+      "lon": -83.7475,
+      "yearStart": 1791,
+      "yearEnd": 1838,
+      "county": "Bath"
+    },
+    "pickawillany-1752-the-raid-that-drove-english-traders-from-the-ohio-valley": {
+      "reason": "Dec 18 2026: pin HMDB marker 19876 (Pickawillany, Piqua Chapter DAR), N. Hardin Rd near Piqua, Miami County, Ohio (40.17952, -84.26242). Out-of-state pin.",
+      "date": "2026-12-18",
+      "historyId": "pickawillany-raid-piqua-miami-ohio-1752",
+      "lat": 40.17952,
+      "lon": -84.26242,
+      "yearStart": 1747,
+      "yearEnd": 1752,
+      "county": "Miami County, Ohio"
+    },
+    "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor": {
+      "reason": "Dec 22 2026: pin KHS Neighbors-Governors marker (HMDB 68245), US 68 north of Harrodsburg, Mercer County (37.79963, -84.78610).",
+      "date": "2026-12-22",
+      "historyId": "john-adair-white-hall-mercer-1787-1840",
+      "lat": 37.79963,
+      "lon": -84.7861,
+      "yearStart": 1757,
+      "yearEnd": 1840,
+      "county": "Mercer"
+    },
+    "munfordville-and-the-big-buffalo-crossing-on-the-green-river": {
+      "reason": "Dec 22 2026: pin The Great Buffalo Crossing marker (HMDB 40018), River Rd / Thelma Stovall Park, Munfordville, Hart County (37.26715, -85.88803).",
+      "date": "2026-12-22",
+      "historyId": "munfordville-big-buffalo-crossing-hart-1801-1862",
+      "lat": 37.26715,
+      "lon": -85.88803,
+      "yearStart": 1801,
+      "yearEnd": 1862,
+      "county": "Hart"
+    },
+    "bourbon-series-mary-dowling-and-waterfill-and-frazier": {
+      "reason": "Dec 22 2026: pin Dowling House (NRHP 79000957), 321 S. Main St., Lawrenceburg, Anderson County (38.03306, -84.89444).",
+      "date": "2026-12-22",
+      "historyId": "dowling-house-lawrenceburg-anderson-1886-1930",
+      "lat": 38.03306,
+      "lon": -84.89444,
+      "yearStart": 1874,
+      "yearEnd": 1930,
+      "county": "Anderson"
+    },
+    "old-mud-meeting-house-kentuckys-first-dutch-reformed-church": {
+      "reason": "Dec 22 2026: pin Old Mud Meeting House / KHS Marker 141, 730 Dry Branch Rd., Harrodsburg, Mercer County (37.72417, -84.86333).",
+      "date": "2026-12-22",
+      "historyId": "old-mud-meeting-house-harrodsburg-mercer-1800",
+      "lat": 37.72417,
+      "lon": -84.86333,
+      "yearStart": 1781,
+      "yearEnd": 1800,
+      "county": "Mercer"
+    },
+    "james-garrard-bourbon-county-minister-and-kentuckys-second-governor": {
+      "reason": "Dec 25 2026: pin Mount Lebanon / James Garrard House (NRHP 83002561), Peacock Pike, Bourbon County (38.25472, -84.26306).",
+      "date": "2026-12-25",
+      "historyId": "james-garrard-mount-lebanon-bourbon-1783-1822",
+      "lat": 38.25472,
+      "lon": -84.26306,
+      "yearStart": 1783,
+      "yearEnd": 1822,
+      "county": "Bourbon"
+    },
+    "monticello-wayne-countys-seat-on-elk-creek": {
+      "reason": "Dec 25 2026: pin Monticello / KHS Marker #989 (HMdb 233177), Wayne County Courthouse square (36.82817, -84.85093).",
+      "date": "2026-12-25",
+      "historyId": "monticello-wayne-county-seat-1800-1801",
+      "lat": 36.82817,
+      "lon": -84.85093,
+      "yearStart": 1800,
+      "yearEnd": 1801,
+      "county": "Wayne"
+    },
+    "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner": {
+      "reason": "Dec 25 2026: pin Isaac Burns Murphy marker (HMdb 119100), Isaac Murphy Memorial Art Garden, Lexington, Fayette County (38.04287, -84.48195).",
+      "date": "2026-12-25",
+      "historyId": "isaac-burns-murphy-lexington-fayette-1861-1896",
+      "lat": 38.04287,
+      "lon": -84.48195,
+      "yearStart": 1861,
+      "yearEnd": 1896,
+      "county": "Fayette"
+    }
   }
 }
