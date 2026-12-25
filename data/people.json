@@ -8069,7 +8069,8 @@
       "freeToUse": true,
       "verified": true,
       "notes": "Oil portrait by Alban Jasper Conant (1863), painted for the Department of Justice attorneys general series after an earlier likeness; posthumous. Commons PD (796x1029). 512 square is a hand crop of the face and shoulders. Story sidebar is the 1798 Sedition Act (National Archives), not this portrait. Not John C. Breckinridge (grandson, vice president).",
-      "ai": false
+      "ai": false,
+      "county": "Fayette"
     },
     {
       "id": "black-hoof",
@@ -9633,7 +9634,8 @@
       "freeToUse": false,
       "verified": false,
       "notes": "No known likeness. Studio AI portrait v1 (Dec 4 2026 pack; approved via CoS 7:02 AM ET; History CLEAR).",
-      "ai": true
+      "ai": true,
+      "county": "Jefferson"
     },
     {
       "id": "priscilla-christian-bullitt",
@@ -10760,7 +10762,8 @@
       "credit": "William T. Hundleigh, 1907 · public domain · via Wikimedia Commons",
       "freeToUse": true,
       "verified": true,
-      "notes": "Posthumous oil portrait by William T. Hundleigh (1848–1916), 1907, 400 x 485, cropped square. Local files christopher-greenup__photo-{512,96}.{jpg,webp}. Dec 15 2026 pack."
+      "notes": "Posthumous oil portrait by William T. Hundleigh (1848–1916), 1907, 400 x 485, cropped square. Local files christopher-greenup__photo-{512,96}.{jpg,webp}. Dec 15 2026 pack.",
+      "county": "Franklin"
     },
     {
       "id": "felix-grundy",

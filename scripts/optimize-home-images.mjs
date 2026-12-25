@@ -144,6 +144,13 @@ function variantWidths(entry) {
   return [...(entry?.avif || []), ...(entry?.webp || [])].map((v) => v.w)
 }
 
+export function isWidthsOk(haveWidths, cappedWant, nativeW, hasExplicitWidths) {
+  const uniqueHave = [...new Set(haveWidths)].sort((a, b) => a - b)
+  const exact = cappedWant.every((w) => uniqueHave.includes(w)) && uniqueHave.every((w) => cappedWant.includes(w) || w === nativeW)
+  if (exact) return true
+  return Boolean(hasExplicitWidths) && uniqueHave.length >= cappedWant.length && Math.max(...uniqueHave) >= Math.max(...cappedWant)
+}
+
 export async function optimizePhoto(url, previous, widths) {
   const rel = url.replace(/^\//, '')
   const abs = path.join(ROOT, 'public', rel)
@@ -163,7 +170,7 @@ export async function optimizePhoto(url, previous, widths) {
       const file = path.join(ROOT, 'public', v.src.replace(/^\//, ''))
       return fs.existsSync(file) && fs.statSync(file).size <= MAX_BYTES
     })
-    const widthsOk = (cappedWant.every((w) => have.includes(w)) && have.every((w) => cappedWant.includes(w) || w === nativeW)) || (Boolean(widths) && have.length >= cappedWant.length && Math.max(...have) >= Math.max(...cappedWant))
+    const widthsOk = isWidthsOk(have, cappedWant, nativeW, Boolean(widths))
     if (filesOk && widthsOk) {
       console.log(`keep ${url}`)
       return previous
