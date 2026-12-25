@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:38:23.939Z",
+  "generatedAt": "2026-12-25T12:14:09.244Z",
   "briefDate": "2026-12-25",
   "displayDate": "Friday, December 25, 2026",
   "howToRefresh": "Ingest the KY History morning email to public/content/raw-briefs/YYYY-MM-DD.md, run npm run parse-briefs, then npm run build (includes build-home-preview). The homepage also re-reads stories.json in the browser.",

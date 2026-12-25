@@ -8642,7 +8642,7 @@
         "webp": "/people/portraits/longfellow-horse__photo-512.webp",
         "jpg": "/people/portraits/longfellow-horse__photo-512.jpg"
       },
-      "credit": "J. Cameron, Currier & Ives, 1871 · Library of Congress via Wikimedia Commons · public domain",
+      "credit": "J. Cameron, Currier & Ives, 1871 · Library of Congress · public domain",
       "ai": false,
       "license": "Public domain",
       "licenseUrl": null,
@@ -8763,7 +8763,6 @@
     "henry-mckennas-fairfield-sour-mash": "henry-mckenna",
     "bourbon-series-jack-beam-and-early-times": "jack-beam",
     "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner": "isaac-murphy",
-    "horse-series-longfellow-king-of-the-turf-at-nantura": "longfellow-horse",
     "i-w-bernheim-from-peddler-to-i-w-harper": "isaac-w-bernheim",
     "george-garvin-brown-and-old-forester": "george-garvin-brown",
     "bourbon-series-mary-dowling-and-waterfill-and-frazier": "mary-dowling",
