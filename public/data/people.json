@@ -8590,7 +8590,7 @@
         "webp": "/people/portraits/andrew-pickens__photo-512.webp",
         "jpg": "/people/portraits/andrew-pickens__photo-512.jpg"
       },
-      "credit": "New York Public Library via Wikimedia Commons · public domain",
+      "credit": "New York Public Library · public domain",
       "ai": false,
       "license": "Public domain",
       "licenseUrl": null,
@@ -8633,6 +8633,40 @@
         "treaty-of-hopewell-1785-the-first-us-cherokee-boundary-line"
       ],
       "sourceFile": "Portrait of Lachlan McIntosh.jpg"
+    },
+    {
+      "id": "longfellow-horse",
+      "name": "Longfellow",
+      "dates": "1867–1893",
+      "image": {
+        "webp": "/people/portraits/longfellow-horse__photo-512.webp",
+        "jpg": "/people/portraits/longfellow-horse__photo-512.jpg"
+      },
+      "credit": "J. Cameron, Currier & Ives, 1871 · Library of Congress via Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner"
+      ],
+      "sourceFile": "Longfellow - J. Cameron. LCCN92501101.jpg"
+    },
+    {
+      "id": "man-o-war-horse",
+      "name": "Man o' War",
+      "dates": "1917–1947",
+      "image": {
+        "webp": "/people/portraits/man-o-war-horse__photo-512.webp",
+        "jpg": "/people/portraits/man-o-war-horse__photo-512.jpg"
+      },
+      "credit": "Unknown photographer, 1920 · Wikimedia Commons · public domain",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner"
+      ],
+      "sourceFile": "Manowar1920.jpg"
     }
   ],
   "storySubjects": {
@@ -8729,6 +8763,7 @@
     "henry-mckennas-fairfield-sour-mash": "henry-mckenna",
     "bourbon-series-jack-beam-and-early-times": "jack-beam",
     "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner": "isaac-murphy",
+    "horse-series-longfellow-king-of-the-turf-at-nantura": "longfellow-horse",
     "i-w-bernheim-from-peddler-to-i-w-harper": "isaac-w-bernheim",
     "george-garvin-brown-and-old-forester": "george-garvin-brown",
     "bourbon-series-mary-dowling-and-waterfill-and-frazier": "mary-dowling",

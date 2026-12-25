@@ -993,21 +993,6 @@
         "year": 2010
       }
     },
-    "horse-series-longfellow-king-of-the-turf-at-nantura": {
-      "slug": "horse-series-longfellow-king-of-the-turf-at-nantura",
-      "historyId": "nantura-farm-woodford-1867-1893",
-      "photo": {
-        "image_url": "/content/photos/stories/horse-series-longfellow-king-of-the-turf-at-nantura.jpg",
-        "title": "Longfellow, \"the property of John Harper of Kentucky,\" in a Currier & Ives lithograph by J. Cameron, 1871",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Longfellow_-_J._Cameron._LCCN92501101.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "J. Cameron · Currier & Ives, 1871 · Library of Congress via Wikimedia Commons · public domain",
-        "year": 1871,
-        "credit": "J. Cameron, Currier & Ives",
-        "license": "Public domain",
-        "artwork": "engraving"
-      }
-    },
     "howard-site-late-fort-ancient": {
       "slug": "howard-site-late-fort-ancient",
       "historyId": "howard-site-15ma427-late-fort-ancient-madison-county",
@@ -3293,7 +3278,7 @@
       "historyId": "james-garrard-mount-lebanon-bourbon-1783-1822",
       "photo": {
         "image_url": "/content/photos/stories/james-garrard-bourbon-county-minister-and-kentuckys-second-governor.jpg",
-        "title": "Mount Lebanon, the stone house built in 1786 by Governor James Garrard on Peacock Road in Bourbon County, photographed for the Historic American Buildings Survey",
+        "title": "Mount Lebanon, the stone house built in 1786 by Governor James Garrard on Peacock Pike in Bourbon County, photographed for the Historic American Buildings Survey",
         "source_url": "https://www.loc.gov/pictures/item/ky0097/",
         "source_label": "Library of Congress (HABS)",
         "attribution": "Historic American Buildings Survey · Library of Congress · public domain",
@@ -4329,21 +4314,6 @@
         "source_label": "Wikimedia Commons",
         "attribution": "W.marsh · Wikimedia Commons · public domain",
         "year": 2010
-      }
-    },
-    "nantura-farm-woodford-1867-1893": {
-      "slug": "horse-series-longfellow-king-of-the-turf-at-nantura",
-      "historyId": "nantura-farm-woodford-1867-1893",
-      "photo": {
-        "image_url": "/content/photos/stories/horse-series-longfellow-king-of-the-turf-at-nantura.jpg",
-        "title": "Longfellow, \"the property of John Harper of Kentucky,\" in a Currier & Ives lithograph by J. Cameron, 1871",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Longfellow_-_J._Cameron._LCCN92501101.jpg",
-        "source_label": "Wikimedia Commons",
-        "attribution": "J. Cameron · Currier & Ives, 1871 · Library of Congress via Wikimedia Commons · public domain",
-        "year": 1871,
-        "credit": "J. Cameron, Currier & Ives",
-        "license": "Public domain",
-        "artwork": "engraving"
       }
     },
     "howard-site-15ma427-late-fort-ancient-madison-county": {
@@ -6029,7 +5999,7 @@
       "historyId": "james-garrard-mount-lebanon-bourbon-1783-1822",
       "photo": {
         "image_url": "/content/photos/stories/james-garrard-bourbon-county-minister-and-kentuckys-second-governor.jpg",
-        "title": "Mount Lebanon, the stone house built in 1786 by Governor James Garrard on Peacock Road in Bourbon County, photographed for the Historic American Buildings Survey",
+        "title": "Mount Lebanon, the stone house built in 1786 by Governor James Garrard on Peacock Pike in Bourbon County, photographed for the Historic American Buildings Survey",
         "source_url": "https://www.loc.gov/pictures/item/ky0097/",
         "source_label": "Library of Congress (HABS)",
         "attribution": "Historic American Buildings Survey · Library of Congress · public domain",

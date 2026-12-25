@@ -263,6 +263,10 @@ export const PORTRAIT_ALTS = {
   // Dec 22 2026 pack. Real ca. 1902 photograph, published-source exception (not Commons).
   'mary-dowling': "Photograph of Mary Dowling, ca. 1902: a sepia portrait of the Lawrenceburg bourbon distiller with light hair swept up, in a dark dress with a wide V neckline, looking slightly to the left",
   'william-augustus-duke-of-cumberland': 'Prince William Augustus, Duke of Cumberland, in Garter robes, painted by Joshua Reynolds in 1764',
+  // Dec 25 2026 pack. AI portraits v1. None-known.
+  'joshua-jones': "AI illustration of Joshua Jones, Revolutionary War veteran and surveyor who laid out Monticello in 1801, in an early 1800s wool coat and waistcoat; no known likeness exists",
+  'eli-jordan': "AI illustration of Eli Jordan, Lexington Thoroughbred trainer who apprenticed Isaac Burns Murphy, in an 1870s wool sack coat and waistcoat; no known likeness exists",
+  'old-tassel': "AI illustration of Old Tassel, First Beloved Man of the Cherokee Nation and lead negotiator of the 1785 Treaty of Hopewell, in a linen trade shirt and dark mantle; no known likeness exists",
 }
 
 export function portraitAlt(person) {

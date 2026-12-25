@@ -5520,13 +5520,25 @@
           "id": "kingman-horse",
           "name": "Kingman",
           "href": "/people/#kingman-horse"
+        },
+        {
+          "id": "longfellow-horse",
+          "name": "Longfellow",
+          "href": "/people/#longfellow-horse"
+        },
+        {
+          "id": "man-o-war-horse",
+          "name": "Man o' War",
+          "href": "/people/#man-o-war-horse"
         }
       ],
       "portraits": [
         "eli-jordan",
         "buchanan-horse",
         "riley-horse",
-        "kingman-horse"
+        "kingman-horse",
+        "longfellow-horse",
+        "man-o-war-horse"
       ]
     },
     "james-garrard-bourbon-county-minister-and-kentuckys-second-governor": {

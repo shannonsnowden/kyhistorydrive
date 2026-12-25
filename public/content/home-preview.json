@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T11:03:46.809Z",
+  "generatedAt": "2026-12-25T11:38:23.939Z",
   "briefDate": "2026-12-25",
   "displayDate": "Friday, December 25, 2026",
   "howToRefresh": "Ingest the KY History morning email to public/content/raw-briefs/YYYY-MM-DD.md, run npm run parse-briefs, then npm run build (includes build-home-preview). The homepage also re-reads stories.json in the browser.",
@@ -48,7 +48,7 @@
       "quote": "Born in Stafford County, Virginia, in January 1749, James Garrard settled on Stoner Creek in Bourbon County in 1783 and rose from frontier Baptist minister to Kentucky's second governor.",
       "photo": {
         "image_url": "/content/photos/stories/james-garrard-bourbon-county-minister-and-kentuckys-second-governor.jpg",
-        "title": "Mount Lebanon, the stone house built in 1786 by Governor James Garrard on Peacock Road in Bourbon County, photographed for the Historic American Buildings Survey",
+        "title": "Mount Lebanon, the stone house built in 1786 by Governor James Garrard on Peacock Pike in Bourbon County, photographed for the Historic American Buildings Survey",
         "source_url": "https://www.loc.gov/pictures/item/ky0097/",
         "source_label": "Library of Congress (HABS)",
         "attribution": "Historic American Buildings Survey · Library of Congress · public domain",
@@ -187,7 +187,7 @@
       "quote": "Born in Stafford County, Virginia, in January 1749, James Garrard settled on Stoner Creek in Bourbon County in 1783 and rose from frontier Baptist minister to Kentucky's second governor.",
       "photo": {
         "image_url": "/content/photos/stories/james-garrard-bourbon-county-minister-and-kentuckys-second-governor.jpg",
-        "title": "Mount Lebanon, the stone house built in 1786 by Governor James Garrard on Peacock Road in Bourbon County, photographed for the Historic American Buildings Survey",
+        "title": "Mount Lebanon, the stone house built in 1786 by Governor James Garrard on Peacock Pike in Bourbon County, photographed for the Historic American Buildings Survey",
         "source_url": "https://www.loc.gov/pictures/item/ky0097/",
         "source_label": "Library of Congress (HABS)",
         "attribution": "Historic American Buildings Survey · Library of Congress · public domain",

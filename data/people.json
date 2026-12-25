@@ -11579,7 +11579,7 @@
       "image": "/people/portraits/andrew-pickens__photo-512.jpg",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:General_Andrew_Pickens.jpg",
       "license": "Public domain",
-      "credit": "New York Public Library via Wikimedia Commons · public domain",
+      "credit": "New York Public Library · public domain",
       "freeToUse": true,
       "verified": true,
       "stories": [
@@ -11621,6 +11621,49 @@
         "treaty-of-hopewell-1785-the-first-us-cherokee-boundary-line"
       ],
       "notes": "Continental Army brigadier general from Georgia and U.S. commissioner at the 1785 Treaty of Hopewell. Local files lachlan-mcintosh__photo-{512,96}.{jpg,webp}."
+    },
+    {
+      "id": "longfellow-horse",
+      "name": "Longfellow",
+      "lifeDates": "1867–1893",
+      "role": "Hall of Fame Thoroughbred bred at Nantura Farm in Woodford County; leading U.S. sire of 1891 and sire of 1890 Derby winner Riley",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "life",
+      "image": "/people/portraits/longfellow-horse__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Longfellow_-_J._Cameron._LCCN92501101.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "J. Cameron, Currier & Ives, 1871 · Library of Congress via Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner"
+      ],
+      "notes": "Currier & Ives 1871 lithograph of Longfellow (1867–1893). Local files longfellow-horse__photo-{512,96}.{jpg,webp}."
+    },
+    {
+      "id": "man-o-war-horse",
+      "name": "Man o' War",
+      "aliases": [
+        "Man o' War (horse)"
+      ],
+      "lifeDates": "1917–1947",
+      "role": "Hall of Fame Thoroughbred foaled in Kentucky; winner of 20 of 21 races and buried at the Kentucky Horse Park beside Isaac Burns Murphy",
+      "native": false,
+      "likeness": "photo",
+      "timing": "life",
+      "image": "/people/portraits/man-o-war-horse__photo-512.jpg",
+      "sourcePage": "https://commons.wikimedia.org/wiki/File:Manowar1920.jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Unknown photographer, 1920 · Wikimedia Commons · public domain",
+      "freeToUse": true,
+      "verified": true,
+      "stories": [
+        "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner"
+      ],
+      "notes": "1920 photograph of Man o' War (1917–1947), File:Manowar1920.jpg. Local files man-o-war-horse__photo-{512,96}.{jpg,webp}."
     }
   ],
   "storySubjects": {
