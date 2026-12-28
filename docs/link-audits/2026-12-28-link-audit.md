@@ -13,11 +13,11 @@ Place and story descriptions were read from the OTA pack and the built layers. H
   - **2,135** exact-host `history.ky.gov` URLs are all in today's live KHS sitemap (3,114 URLs across the seven child sitemaps). A live sample, including `/markers`, `/about/history`, `montiecllo`, `old-mud-meeting-house`, and `neighbors-governors`, returned HTTP 200. `https://history.ky.gov/markers/monticello` is HTTP 404; the stored slug `montiecllo` is the live marker page.
   - Wikipedia HTML 429'd on the first pass. All 183 Wikipedia articles were then read from the REST summary API (HTTP 200). No summary said "may refer to". No `type: disambiguation`.
   - Apostrophe URLs that a first extractor truncated were rechecked at the stored address. `https://archaeology.ky.gov/Find-a-Site/Pages/Logan's-Fort.aspx` is HTTP 200, title "Logan's Fort". `https://www.kentuckytourism.com/explore/miguel's-pizza-5437` is HTTP 200, title "Explore | Miguel's Pizza". `https://grokipedia.com/page/Meriwether_Lewis_Clark_Jr.` is HTTP 200; the period-stripped slug 404s and is not the stored URL.
-- After edits: **4,342 unique outbound (9,741 occurrences)**. The Editor-gate follow-up restored Wikipedia `Ramey_Mound`, dropped the unused Grokipedia `ramey_mound` URL, and removed two duplicate stored source rows (Mary Draper Ingles and the unencoded William Wells URL).
+- After edits: **4,343 unique outbound (9,740 occurrences)**. The Editor-gate follow-up restored Wikipedia `Ramey_Mound`, dropped the unused Grokipedia `ramey_mound` URL, and removed duplicate stored source rows on Mary Draper Ingles, William Wells, and Matthew Lyon. The Glasgow follow-up restored Wikipedia `Glasgow,_Kentucky` on the "A history of Glasgow" anchor.
 - Fixed: **0** dead or generic-root corrections. No stored outbound URL in this week's scope was a confirmed 4xx or DNS failure.
 - Removed: **0**.
-- Wikipedia → Grokipedia swaps: **24 articles**.
-- Wikipedia remaining, this week's listed scope: **158 unique (353 occurrences)**. A recount of the same scope starts at **182 unique / 382 occurrences**. After 24 swaps, `Ramey_Mound` stays, so remaining unique is 158.
+- Wikipedia → Grokipedia swaps: **23 articles**.
+- Wikipedia remaining, this week's listed scope: **159 unique (354 occurrences)**. A recount of the same scope starts at **182 unique / 382 occurrences**. After 23 swaps, `Ramey_Mound` and `Glasgow,_Kentucky` stay, so remaining unique is 159.
 - Held for judgment (new): **0**. Prior holds were re-checked and stay held.
 - Unverified (not dead): **686** after the Wikipedia REST retry. Bot walls and transport failures: 212 Commons 429s on the first pass, 123 `loc.gov` 403s, 121 `chroniclingamerica.loc.gov` 403s, 24 `hmdb.org` 403s, 17 historypin 403s, 16 Yelp 403s, 12 Facebook, 8 TripAdvisor 403s, 8 NPS 500s, 7 tDAR 403s, plus the same restaurant, archive, and TLS failures as prior weeks. Abandoned Online returned HTTP 200, then 502, then a SiteGround captcha on recheck; those three cards stay as unverified, not dead.
 
@@ -28,7 +28,7 @@ Place and story descriptions were read from the OTA pack and the built layers. H
 - 30 Days of Kentucky Archaeology card still points at the 7 September 2023 post, HTTP 200, "Governor Proclaims September as Kentucky Archaeology Month". Judgment hold stays.
 - Homepage Find a Site card stays on `https://archaeology.ky.gov/Find-a-Site/Pages/default.aspx` because the card is that directory. `history.ky.gov/markers` stays as the marker index card.
 
-## Grokipedia swaps (24)
+## Grokipedia swaps (23)
 
 Each target was confirmed today by web search and a live fetch. The title matches the Wikipedia article, and the lead names the same place or person. Park `website` values stay on `parks.ky.gov`. The Old Mud pin website stays the history.ky.gov marker page. The Isaac Burns Murphy pin website stays the HMDB marker page.
 
@@ -48,7 +48,6 @@ Also swapped:
 - `Burkesville,_Kentucky` → `https://grokipedia.com/page/Burkesville,_Kentucky`
 - `Dutch_Reformed_Church_(Harrodsburg,_Kentucky)` → `https://grokipedia.com/page/dutch_reformed_church_harrodsburg_kentucky`
 - `Isaac_Burns_Murphy` → `https://grokipedia.com/page/isaac_burns` (the Grokipedia page is the jockey; `isaac_murphy` is the Arkansas governor and was not used)
-- `Glasgow,_Kentucky` → `https://grokipedia.com/page/Glasgow,_Kentucky`
 - `Flemingsburg,_Kentucky` → `https://grokipedia.com/page/flemingsburg_kentucky`
 - `Fleming_County,_Kentucky` → `https://grokipedia.com/page/fleming_county_kentucky`
 - `Munfordville,_Kentucky` → `https://grokipedia.com/page/Munfordville,_Kentucky`
@@ -70,6 +69,7 @@ Not swapped:
 - `Turk_Site` stays on Wikipedia. Grokipedia `turk_site` is Amazon Mechanical Turk.
 - `Paris_Cemetery` stays on Wikipedia. Grokipedia `paris_cemetery` is the Paris, Texas cemetery.
 - `Ramey_Mound` stays on Wikipedia. The story remains county-only and unpinned. Grokipedia `ramey_mound` opens as Mound 56 at Cahokia in Collinsville, Illinois. Later sections mention Bath County 15Bh1, but the lead a reader lands on is the Illinois mound. No replacement swap was added.
+- `Glasgow,_Kentucky` stays on Wikipedia for the "A history of Glasgow" anchor. That sentence cites a central location, a large spring, and John Gorin's donation of 50 acres. Wikipedia `Glasgow,_Kentucky` states those reasons. Grokipedia `Glasgow,_Kentucky` does not. Other Glasgow anchors that Grokipedia does support stay on Grokipedia. No replacement swap was added.
 
 ## Held (re-check next Monday)
 
@@ -126,6 +126,7 @@ No business pin looked closed on this pass. Sites that only failed TLS or a bot 
 
 - Layers were first rebuilt with `KY_LAYER_JSON_DIR=public/data/app` (history 255, museums 94, national 36, war 50, locals 275, bridges 11, industry 103, newspapers 121, parks 46, cemeteries 56, distilleries 55, stories 260, caves 79). The rebuild's unrelated diffs were reverted: 118 history county or marker-field drifts and 3 industry cross-list text normalizations. The committed History layer diff is the two swapped `sources` values. `caves.geojson` is not produced by that builder; only the Great Saltpetre Cave source row changed. `ky-markers-drive` was not touched.
 - Editor-gate follow-up rebuilt with `KY_LAYER_JSON_DIR` unset. `data_version` stays 133. Story JSON edits: Ramey Mound body link restored to Wikipedia; Mary Draper Ingles paragraph break removed and duplicate Grokipedia source dropped; Burkesville stored source label now says Grokipedia; William Wells uses only `William_Wells_%28soldier%29`.
+- Glasgow follow-up restored the "A history of Glasgow" anchor to `https://en.wikipedia.org/wiki/Glasgow,_Kentucky`. Duplicate stored source rows were dropped on Ingles, Wells, and Lyon. Some source labels changed from Wikipedia to Grokipedia, including the Burkesville namesake note. The Ramey story file was removed from `scripts/generated-diff-allowlist.json` because it matches main.
 - Research JSON, raw briefs, and territory files still contain some of the Wikipedia URLs that moved. They are outside this week's edit scope and were not changed.
 - OTA manifest `updated_at` is `2026-12-28T14:30:00Z` at `data_version` 133.
 - `npm run build` passed every step through the Vite production build and the protected-marker checks. `check-protected-coords` then exited because `PROTECTED_COORDS_KEY` is not set in this VM. Amplify injects that secret. The build's unrelated rewrites were reverted. check-ota-types ok, test-ota-types ok, test-grokipedia-links ok, check-grokipedia-links ok (171 links, 0 missing), test-drive-links ok, test-pin-cards ok at 133, portrait checks ok. Preview on `127.0.0.1` loaded the homepage, resources cards, Flemingsburg story, and Old Mud story at 1280 and 390.
