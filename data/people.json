@@ -451,7 +451,8 @@
         "wyandot-on-kentuckys-northern-frontier",
         "battle-of-blue-licks",
         "col-richard-callaway-of-boonesborough",
-        "col-stephen-trigg-of-viney-grove"
+        "col-stephen-trigg-of-viney-grove",
+        "elkton-major-john-grays-sun-angled-square"
       ],
       "role": "Colonel, Kentucky County lieutenant, killed at Blue Licks",
       "native": false,
@@ -1046,7 +1047,8 @@
         "mascouten-fire-nation-on-the-wabash",
         "potawatomi-fire-keepers-and-the-ohio-valley-wars",
         "wea-waayaahtanwa-on-the-wabash",
-        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
+        "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami"
       ],
       "role": "Revolutionary general, fourth governor",
       "native": false,
@@ -1344,7 +1346,8 @@
         "black-hoof-the-shawnee-warrior-who-chose-peace",
         "william-wells-the-beargrass-boy-who-became-blacksnake",
         "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
-        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor"
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor",
+        "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami"
       ],
       "role": "Miami war leader",
       "native": true,
@@ -1399,7 +1402,8 @@
         "simon-girty-interpreter-at-bryan-station-1782",
         "treaty-of-greenville-1795-the-line-to-the-kentucky-river",
         "danville-and-constitution-square",
-        "ojibwe-on-birds-war-road"
+        "ojibwe-on-birds-war-road",
+        "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami"
       ],
       "role": "Shawnee war chief",
       "native": true,
@@ -2760,10 +2764,11 @@
       "id": "humphrey-marshall",
       "name": "Humphrey Marshall",
       "aliases": [],
-      "lifeDates": null,
+      "lifeDates": "1760–1841",
       "stories": [
         "gen-james-wilkinson-kentuckys-agent-13",
-        "harry-innes"
+        "harry-innes",
+        "humphrey-marshall-surveyor-senator-and-kentucky-historian"
       ],
       "role": "Senator, land seller",
       "native": false,
@@ -2776,7 +2781,8 @@
       "credit": "Unknown artist · Public domain · via Wikimedia Commons",
       "freeToUse": true,
       "verified": true,
-      "notes": "Engraving of Senator Humphrey Marshall (1760–1841), from The life and times of Hon. Humphrey Marshall (1892). Commons category Humphrey Marshall (Senator). Local files humphrey-marshall__photo-{512,96}.{jpg,webp}. Dec 19 2026 backlog."
+      "notes": "Engraving of Senator Humphrey Marshall (1760–1841), from The life and times of Hon. Humphrey Marshall (1892). Commons category Humphrey Marshall (Senator). Local files humphrey-marshall__photo-{512,96}.{jpg,webp}. Dec 19 2026 backlog.",
+      "county": "Franklin"
     },
     {
       "id": "george-washington",
@@ -3142,7 +3148,8 @@
         "horse-series-mambrino-chief-the-trotter-who-came-to-ashland",
         "thomas-metcalfe-old-stone-hammer-and-forest-retreat",
         "horse-series-runnymede-farm-kentuckys-oldest-thoroughbred-nursery",
-        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor"
+        "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor",
+        "humphrey-marshall-surveyor-senator-and-kentucky-historian"
       ],
       "role": "Statesman, Kentucky Association founder",
       "native": false,
@@ -6704,7 +6711,8 @@
         "simpsonville-takes-shape-on-the-louisville-road",
         "bland-w-ballard-of-tick-creek",
         "black-hoof-the-shawnee-warrior-who-chose-peace",
-        "william-wells-the-beargrass-boy-who-became-blacksnake"
+        "william-wells-the-beargrass-boy-who-became-blacksnake",
+        "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami"
       ],
       "role": "General, Fallen Timbers",
       "native": false,
@@ -6728,7 +6736,8 @@
         "little-turtle-and-hardins-defeat-1790",
         "black-hoof-the-shawnee-warrior-who-chose-peace",
         "william-wells-the-beargrass-boy-who-became-blacksnake",
-        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
+        "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami"
       ],
       "role": "General, 1790 campaign",
       "native": false,
@@ -6757,7 +6766,8 @@
         "john-filson-kentucke-1784",
         "black-hoof-the-shawnee-warrior-who-chose-peace",
         "william-wells-the-beargrass-boy-who-became-blacksnake",
-        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
+        "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami"
       ],
       "role": "General, 1791 defeat",
       "native": false,
@@ -7222,7 +7232,8 @@
       "aliases": [],
       "lifeDates": "1730–1802",
       "stories": [
-        "col-thomas-marshall-at-buck-pond"
+        "col-thomas-marshall-at-buck-pond",
+        "humphrey-marshall-surveyor-senator-and-kentucky-historian"
       ],
       "role": "Virginia surveyor general of military lands, Buck Pond founder",
       "native": false,
@@ -9345,7 +9356,8 @@
       "lifeDates": "c. 1770–1812",
       "stories": [
         "william-wells-the-beargrass-boy-who-became-blacksnake",
-        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
+        "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami"
       ],
       "role": "Beargrass Creek captive raised Miami (Apekonit), scout for Anthony Wayne, Indian agent at Fort Wayne, killed at Fort Dearborn",
       "native": false,
@@ -11667,10 +11679,182 @@
         "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner"
       ],
       "notes": "1920 photograph of Man o' War (1917–1947), File:Manowar1920.jpg. Local files man-o-war-horse__photo-{512,96}.{jpg,webp}."
+    },
+    {
+      "id": "major-john-gray",
+      "name": "Major John Gray",
+      "aliases": [
+        "John Gray"
+      ],
+      "lifeDates": null,
+      "stories": [
+        "elkton-major-john-grays-sun-angled-square"
+      ],
+      "role": "Stagecoach operator and founder of Elkton (1820)",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "county": "Todd",
+      "notes": "Stagecoach operator at Graysville (Guthrie) who donated land and laid out Elkton's trapezoid Public Square in 1820. No known likeness. Studio AI portrait v1 (3/4 right gaze, Dec 29 2026 pack)."
+    },
+    {
+      "id": "robert-samuels",
+      "name": "Robert Samuels",
+      "aliases": [],
+      "lifeDates": "1755–1822",
+      "stories": [
+        "bourbon-series-t-w-samuels-and-the-deatsville-distillery"
+      ],
+      "role": "Continental Army veteran and Nelson County pioneer distiller (1755–1822)",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "county": "Nelson",
+      "notes": "Pennsylvania Revolutionary War veteran who brought a copper still to Nelson County after the war, starting the Samuels family distilling line. No known likeness. Studio AI portrait v1 (3/4 left gaze, Dec 29 2026 pack)."
+    },
+    {
+      "id": "t-w-samuels",
+      "name": "Taylor William Samuels",
+      "aliases": [
+        "T. W. Samuels"
+      ],
+      "lifeDates": "1822–1898",
+      "stories": [
+        "bourbon-series-t-w-samuels-and-the-deatsville-distillery"
+      ],
+      "role": "Nelson County high sheriff and founder of the Deatsville commercial distillery (1822–1898)",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "county": "Nelson",
+      "notes": "Turned his father's Deatsville farm still into T. W. Samuels & Son (RD #145, 5th District) in 1844; served as Nelson County high sheriff. No known likeness. Studio AI portrait v1 (frontal gaze, Dec 29 2026 pack)."
+    },
+    {
+      "id": "w-i-samuels",
+      "name": "W. I. Samuels",
+      "aliases": [
+        "William Isaac Samuels"
+      ],
+      "lifeDates": "d. 1898",
+      "stories": [
+        "bourbon-series-t-w-samuels-and-the-deatsville-distillery"
+      ],
+      "role": "Partner in T. W. Samuels & Son at Deatsville (d. 1898)",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "county": "Nelson",
+      "notes": "Son and partner of T. W. Samuels at the Deatsville distillery; died in 1898. No known likeness. Studio AI portrait v1 (slight 3/4 right gaze, Dec 29 2026 pack)."
+    },
+    {
+      "id": "leslie-b-samuels",
+      "name": "Leslie B. Samuels",
+      "aliases": [],
+      "lifeDates": "d. 1936",
+      "stories": [
+        "bourbon-series-t-w-samuels-and-the-deatsville-distillery"
+      ],
+      "role": "Manager of the Deatsville distillery through the 1909 fire and 1933 rebuild (d. 1936)",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "county": "Nelson",
+      "notes": "Grandson of T. W. Samuels who led the Deatsville plant from 1898 through the 1909 fire, Prohibition, and the 1933 reorganization until his death in 1936. No known likeness. Studio AI portrait v1 (3/4 left gaze, Dec 29 2026 pack)."
+    },
+    {
+      "id": "john-wade-jr",
+      "name": "John Wade Jr.",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "morgans-station-montgomery-county-raid-1793"
+      ],
+      "role": "Survivor of the April 1, 1793 Morgan's Station raid",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "county": "Montgomery",
+      "notes": "Survivor of the April 1, 1793 raid on Morgan's Station who recounted settlers crowding into one blockhouse with a single gun to collector John D. Shane. No known likeness. Studio AI portrait v1 (frontal gaze, Dec 29 2026 pack)."
+    },
+    {
+      "id": "john-d-shane",
+      "name": "John D. Shane",
+      "aliases": [
+        "John Dabney Shane",
+        "Rev. John D. Shane"
+      ],
+      "lifeDates": "1812–1864",
+      "stories": [
+        "morgans-station-montgomery-county-raid-1793"
+      ],
+      "role": "Presbyterian minister and collector of Kentucky frontier oral histories (1812–1864)",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "county": "Fayette",
+      "notes": "Lexington-based Presbyterian minister who interviewed Kentucky pioneers including Morgan's Station survivor John Wade Jr. No known likeness. Studio AI portrait v1 (3/4 right gaze, Dec 29 2026 pack)."
     }
   ],
   "storySubjects": {
     "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor": "john-adair",
-    "bourbon-series-mary-dowling-and-waterfill-and-frazier": "mary-dowling"
+    "bourbon-series-mary-dowling-and-waterfill-and-frazier": "mary-dowling",
+    "humphrey-marshall-surveyor-senator-and-kentucky-historian": "humphrey-marshall",
+    "bourbon-series-t-w-samuels-and-the-deatsville-distillery": "t-w-samuels"
   }
 }

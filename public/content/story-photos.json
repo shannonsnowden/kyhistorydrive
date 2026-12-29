@@ -3374,6 +3374,77 @@
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
       }
+    },
+    "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami": {
+      "slug": "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami",
+      "historyId": null,
+      "photo": {
+        "image_url": "/content/photos/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami.jpg",
+        "title": "Charge of General Anthony Wayne's troops at the Battle of Fallen Timbers, illustrated by R. F. Zogbaum (1895)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fallen_timbers.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "R. F. Zogbaum (1895) · Wikimedia Commons · public domain",
+        "year": 1895,
+        "credit": "R. F. Zogbaum (1895)",
+        "license": "Public domain"
+      }
+    },
+    "bourbon-series-t-w-samuels-and-the-deatsville-distillery": {
+      "slug": "bourbon-series-t-w-samuels-and-the-deatsville-distillery",
+      "historyId": "t-w-samuels-distillery-deatsville-nelson-1844-1943",
+      "photo": {
+        "image_url": "/content/photos/stories/bourbon-series-t-w-samuels-and-the-deatsville-distillery.jpg",
+        "title": "Stacking bourbon barrels in a Nelson County rickhouse along the Lincoln Heritage Scenic Highway — a Nelson County warehouse stand-in; not the historic Deatsville distillery",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lincoln_Heritage_Scenic_Highway_-_Stacking_Bourbon_Barrels_at_Heaven_Hill_Distillery_-_NARA_-_7720063.jpg",
+        "source_label": "Wikimedia Commons (NARA)",
+        "attribution": "National Archives and Records Administration · Wikimedia Commons · public domain",
+        "year": null,
+        "credit": "National Archives and Records Administration",
+        "license": "Public domain"
+      }
+    },
+    "elkton-major-john-grays-sun-angled-square": {
+      "slug": "elkton-major-john-grays-sun-angled-square",
+      "historyId": "elkton-public-square-todd-1820-1843",
+      "photo": {
+        "image_url": "/content/photos/stories/elkton-major-john-grays-sun-angled-square.jpg",
+        "title": "Commercial buildings along the northern side of Major John Gray's Public Square in Elkton, Todd County",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Northern_side_of_square_in_Elkton.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2014,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      }
+    },
+    "humphrey-marshall-surveyor-senator-and-kentucky-historian": {
+      "slug": "humphrey-marshall-surveyor-senator-and-kentucky-historian",
+      "historyId": "humphrey-marshall-glen-willis-frankfort-1782-1841",
+      "photo": {
+        "image_url": "/content/photos/stories/humphrey-marshall-surveyor-senator-and-kentucky-historian.jpg",
+        "title": "Glen Willis on Wilkinson Boulevard in Frankfort, the 1815 brick house Humphrey Marshall bought in 1832",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Glen_Willis.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Jwarf2 · Wikimedia Commons · CC BY-SA 3.0",
+        "year": 2014,
+        "credit": "Jwarf2",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    "morgans-station-montgomery-county-raid-1793": {
+      "slug": "morgans-station-montgomery-county-raid-1793",
+      "historyId": "morgans-station-montgomery-1789-1793",
+      "photo": {
+        "image_url": "/content/photos/stories/morgans-station-montgomery-county-raid-1793.jpg",
+        "title": "Mount Sterling, the Montgomery County seat two miles west of Morgan's Station (photographed 2005)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_Mount_Sterling,_Kentucky.JPG",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Publichall · Wikimedia Commons · public domain",
+        "year": 2005,
+        "credit": "Publichall",
+        "license": "Public domain"
+      }
     }
   },
   "byHistoryId": {
@@ -6071,6 +6142,63 @@
         "title": "AI illustration: Adena people near a conical burial mound; reconstructed from archaeological evidence",
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
+      }
+    },
+    "t-w-samuels-distillery-deatsville-nelson-1844-1943": {
+      "slug": "bourbon-series-t-w-samuels-and-the-deatsville-distillery",
+      "historyId": "t-w-samuels-distillery-deatsville-nelson-1844-1943",
+      "photo": {
+        "image_url": "/content/photos/stories/bourbon-series-t-w-samuels-and-the-deatsville-distillery.jpg",
+        "title": "Stacking bourbon barrels in a Nelson County rickhouse along the Lincoln Heritage Scenic Highway — a Nelson County warehouse stand-in; not the historic Deatsville distillery",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Lincoln_Heritage_Scenic_Highway_-_Stacking_Bourbon_Barrels_at_Heaven_Hill_Distillery_-_NARA_-_7720063.jpg",
+        "source_label": "Wikimedia Commons (NARA)",
+        "attribution": "National Archives and Records Administration · Wikimedia Commons · public domain",
+        "year": null,
+        "credit": "National Archives and Records Administration",
+        "license": "Public domain"
+      }
+    },
+    "elkton-public-square-todd-1820-1843": {
+      "slug": "elkton-major-john-grays-sun-angled-square",
+      "historyId": "elkton-public-square-todd-1820-1843",
+      "photo": {
+        "image_url": "/content/photos/stories/elkton-major-john-grays-sun-angled-square.jpg",
+        "title": "Commercial buildings along the northern side of Major John Gray's Public Square in Elkton, Todd County",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Northern_side_of_square_in_Elkton.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2014,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      }
+    },
+    "humphrey-marshall-glen-willis-frankfort-1782-1841": {
+      "slug": "humphrey-marshall-surveyor-senator-and-kentucky-historian",
+      "historyId": "humphrey-marshall-glen-willis-frankfort-1782-1841",
+      "photo": {
+        "image_url": "/content/photos/stories/humphrey-marshall-surveyor-senator-and-kentucky-historian.jpg",
+        "title": "Glen Willis on Wilkinson Boulevard in Frankfort, the 1815 brick house Humphrey Marshall bought in 1832",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Glen_Willis.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Jwarf2 · Wikimedia Commons · CC BY-SA 3.0",
+        "year": 2014,
+        "credit": "Jwarf2",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0"
+      }
+    },
+    "morgans-station-montgomery-1789-1793": {
+      "slug": "morgans-station-montgomery-county-raid-1793",
+      "historyId": "morgans-station-montgomery-1789-1793",
+      "photo": {
+        "image_url": "/content/photos/stories/morgans-station-montgomery-county-raid-1793.jpg",
+        "title": "Mount Sterling, the Montgomery County seat two miles west of Morgan's Station (photographed 2005)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_Mount_Sterling,_Kentucky.JPG",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Publichall · Wikimedia Commons · public domain",
+        "year": 2005,
+        "credit": "Publichall",
+        "license": "Public domain"
       }
     }
   }

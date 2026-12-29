@@ -29,7 +29,7 @@
   },
   "augusta-on-the-ohio-1797": {
     "published": "2026-09-28",
-    "modified": "2026-10-24"
+    "modified": "2026-12-28"
   },
   "bagdad-how-a-shelby-county-rail-stop-took-over-consolation": {
     "published": "2026-09-25",
@@ -37,7 +37,7 @@
   },
   "bardstown": {
     "published": "2026-09-12",
-    "modified": "2026-10-24"
+    "modified": "2026-12-28"
   },
   "basil-haydens-high-rye-trail": {
     "published": "2026-09-24",
@@ -233,7 +233,7 @@
   },
   "daniel-trabue-of-columbia": {
     "published": "2026-10-07",
-    "modified": "2026-10-07"
+    "modified": "2026-12-28"
   },
   "danville-and-constitution-square": {
     "published": "2026-09-12",
@@ -305,7 +305,7 @@
   },
   "flemingsburg-stocktons-town": {
     "published": "2026-10-06",
-    "modified": "2026-10-06"
+    "modified": "2026-12-28"
   },
   "fox-farm-mason-county": {
     "published": "2026-09-12",
@@ -333,7 +333,7 @@
   },
   "george-garvin-brown-and-old-forester": {
     "published": "2026-10-13",
-    "modified": "2026-10-28"
+    "modified": "2026-12-28"
   },
   "george-rogers-clark": {
     "published": "2026-09-12",
@@ -577,7 +577,7 @@
   },
   "mary-draper-ingles-escapes-through-kentucky-1755": {
     "published": "2026-09-29",
-    "modified": "2026-10-29"
+    "modified": "2026-12-28"
   },
   "mascouten-fire-nation-on-the-wabash": {
     "published": "2026-09-12",
@@ -617,7 +617,7 @@
   },
   "mount-horeb-earthworks": {
     "published": "2026-09-12",
-    "modified": "2026-10-24"
+    "modified": "2026-12-28"
   },
   "mount-sterling-little-mountain-town": {
     "published": "2026-09-12",
@@ -633,7 +633,7 @@
   },
   "new-castle-henry-county-seat": {
     "published": "2026-09-30",
-    "modified": "2026-10-29"
+    "modified": "2026-12-28"
   },
   "newport-at-the-licking-mouth": {
     "published": "2026-09-16",
@@ -677,7 +677,7 @@
   },
   "owingsville-a-town-named-on-a-wager": {
     "published": "2026-10-11",
-    "modified": "2026-12-07"
+    "modified": "2026-12-28"
   },
   "paducah-at-the-tennessee-mouth": {
     "published": "2026-09-27",
@@ -1085,11 +1085,11 @@
   },
   "william-wells-the-beargrass-boy-who-became-blacksnake": {
     "published": "2026-12-01",
-    "modified": "2026-12-07"
+    "modified": "2026-12-28"
   },
   "bourbon-series-the-ripys-of-tyrone": {
     "published": "2026-12-08",
-    "modified": "2026-12-08"
+    "modified": "2026-12-28"
   },
   "irvine-a-river-seat-named-for-an-estills-defeat-survivor": {
     "published": "2026-12-08",
@@ -1097,7 +1097,7 @@
   },
   "matthew-lyon-the-jailed-congressman-who-built-eddyville": {
     "published": "2026-12-08",
-    "modified": "2026-12-08"
+    "modified": "2026-12-28"
   },
   "rosenberger-15jf18-late-archaic-camps-in-jefferson-county": {
     "published": "2026-12-08",
@@ -1137,7 +1137,7 @@
   },
   "burkesville-cumberland-crossing-on-the-river": {
     "published": "2026-12-15",
-    "modified": "2026-12-15"
+    "modified": "2026-12-28"
   },
   "crumps-sink-4-000-years-of-fire-on-the-big-barrens": {
     "published": "2026-12-15",
@@ -1181,7 +1181,7 @@
   },
   "old-mud-meeting-house-kentuckys-first-dutch-reformed-church": {
     "published": "2026-12-22",
-    "modified": "2026-12-22"
+    "modified": "2026-12-28"
   },
   "the-kaskaskia-and-the-1680-beaver-wars-raids": {
     "published": "2026-12-22",
@@ -1205,7 +1205,7 @@
   },
   "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner": {
     "published": "2026-12-25",
-    "modified": "2026-12-25"
+    "modified": "2026-12-28"
   },
   "james-garrard-bourbon-county-minister-and-kentuckys-second-governor": {
     "published": "2026-12-25",
@@ -1242,5 +1242,25 @@
   "when-the-neutral-fell-the-hunting-ground-opened": {
     "published": "2026-11-06",
     "modified": "2026-11-06"
+  },
+  "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami": {
+    "published": "2026-12-29",
+    "modified": "2026-12-29"
+  },
+  "bourbon-series-t-w-samuels-and-the-deatsville-distillery": {
+    "published": "2026-12-29",
+    "modified": "2026-12-29"
+  },
+  "elkton-major-john-grays-sun-angled-square": {
+    "published": "2026-12-29",
+    "modified": "2026-12-29"
+  },
+  "humphrey-marshall-surveyor-senator-and-kentucky-historian": {
+    "published": "2026-12-29",
+    "modified": "2026-12-29"
+  },
+  "morgans-station-montgomery-county-raid-1793": {
+    "published": "2026-12-29",
+    "modified": "2026-12-29"
   }
 }

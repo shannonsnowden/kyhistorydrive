@@ -2248,7 +2248,7 @@
         {
           "id": "humphrey-marshall",
           "name": "Humphrey Marshall",
-          "href": "/people/#humphrey-marshall"
+          "href": "/stories/humphrey-marshall-surveyor-senator-and-kentucky-historian/"
         },
         {
           "id": "esteban-miro",
@@ -2365,7 +2365,7 @@
         {
           "id": "humphrey-marshall",
           "name": "Humphrey Marshall",
-          "href": "/people/#humphrey-marshall"
+          "href": "/stories/humphrey-marshall-surveyor-senator-and-kentucky-historian/"
         }
       ],
       "portraits": [
@@ -5644,6 +5644,141 @@
         "joseph-martin",
         "lachlan-mcintosh",
         "old-tassel"
+      ]
+    },
+    "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami": {
+      "links": [
+        {
+          "id": "little-turtle",
+          "name": "Little Turtle",
+          "href": "/stories/little-turtle-and-hardins-defeat-1790/"
+        },
+        {
+          "id": "blue-jacket",
+          "name": "Blue Jacket",
+          "href": "/stories/blue-jacket-weyapiersenwah/"
+        },
+        {
+          "id": "josiah-harmar",
+          "name": "Josiah Harmar",
+          "href": "/people/#josiah-harmar"
+        },
+        {
+          "id": "arthur-st-clair",
+          "name": "Arthur St. Clair",
+          "href": "/people/#arthur-st-clair"
+        },
+        {
+          "id": "anthony-wayne",
+          "name": "Anthony Wayne",
+          "href": "/people/#anthony-wayne"
+        },
+        {
+          "id": "charles-scott",
+          "name": "Charles Scott",
+          "href": "/stories/gen-charles-scott-and-petersburg/"
+        },
+        {
+          "id": "william-wells",
+          "name": "William Wells",
+          "href": "/stories/william-wells-the-beargrass-boy-who-became-blacksnake/"
+        }
+      ],
+      "portraits": [
+        "little-turtle",
+        "blue-jacket",
+        "josiah-harmar",
+        "arthur-st-clair",
+        "anthony-wayne",
+        "charles-scott",
+        "william-wells"
+      ]
+    },
+    "bourbon-series-t-w-samuels-and-the-deatsville-distillery": {
+      "links": [
+        {
+          "id": "robert-samuels",
+          "name": "Robert Samuels",
+          "href": "/people/#robert-samuels"
+        },
+        {
+          "id": "t-w-samuels",
+          "name": "Taylor William Samuels",
+          "href": "/people/#t-w-samuels"
+        },
+        {
+          "id": "w-i-samuels",
+          "name": "W. I. Samuels",
+          "href": "/people/#w-i-samuels"
+        },
+        {
+          "id": "leslie-b-samuels",
+          "name": "Leslie B. Samuels",
+          "href": "/people/#leslie-b-samuels"
+        }
+      ],
+      "portraits": [
+        "robert-samuels",
+        "w-i-samuels",
+        "leslie-b-samuels"
+      ]
+    },
+    "elkton-major-john-grays-sun-angled-square": {
+      "links": [
+        {
+          "id": "john-todd",
+          "name": "John Todd",
+          "href": "/stories/col-john-todd-of-lexington/"
+        },
+        {
+          "id": "major-john-gray",
+          "name": "Major John Gray",
+          "href": "/people/#major-john-gray"
+        }
+      ],
+      "portraits": [
+        "john-todd"
+      ]
+    },
+    "humphrey-marshall-surveyor-senator-and-kentucky-historian": {
+      "links": [
+        {
+          "id": "humphrey-marshall",
+          "name": "Humphrey Marshall",
+          "href": "/people/#humphrey-marshall"
+        },
+        {
+          "id": "thomas-marshall-col",
+          "name": "Col. Thomas Marshall",
+          "href": "/people/#thomas-marshall-col"
+        },
+        {
+          "id": "henry-clay",
+          "name": "Henry Clay",
+          "href": "/people/#henry-clay"
+        }
+      ],
+      "portraits": [
+        "thomas-marshall-col",
+        "henry-clay"
+      ]
+    },
+    "morgans-station-montgomery-county-raid-1793": {
+      "links": [
+        {
+          "id": "john-wade-jr",
+          "name": "John Wade Jr.",
+          "href": "/people/#john-wade-jr"
+        },
+        {
+          "id": "john-d-shane",
+          "name": "John D. Shane",
+          "href": "/people/#john-d-shane"
+        }
+      ],
+      "portraits": [
+        "john-wade-jr",
+        "john-d-shane"
       ]
     }
   }
