@@ -44,6 +44,27 @@ function snippetFrom(...parts) {
   return `${text.slice(0, SNIPPET_LEN - 1).trim()}…`
 }
 
+/** Dec 29 2026: these pin snippets end on a complete sentence within the usual limit. */
+const FULL_SENTENCE_PLACE_SNIPPETS = new Set([
+  'morgans-station-montgomery-1789-1793',
+  'elkton-public-square-todd-1820-1843',
+  'battle-of-fallen-timbers-maumee-lucas-ohio-1794',
+  'fort-miami-maumee-lucas-ohio-1794',
+  't-w-samuels-distillery-deatsville-nelson-1844-1943',
+  'humphrey-marshall-glen-willis-frankfort-1782-1841',
+])
+
+function fullSentenceSnippet(part) {
+  const text = clean(part)
+  if (text.length <= SNIPPET_LEN) return text
+  let end = 0
+  for (const m of text.matchAll(/[.!?](?=\s|$)/g)) {
+    if (m.index + 1 > SNIPPET_LEN) break
+    end = m.index + 1
+  }
+  return end ? text.slice(0, end) : snippetFrom(text)
+}
+
 /** Cap searchable blob so the static index stays downloadable. */
 const TEXT_MAX = 700
 function searchable(...parts) {
@@ -106,7 +127,9 @@ function placeDocs() {
         layerLabel: layer.label,
         title,
         text,
-        snippet: snippetFrom(desc || meta),
+        snippet: FULL_SENTENCE_PLACE_SNIPPETS.has(p.id) && layer.id === 'history'
+          ? fullSentenceSnippet(desc || meta)
+          : snippetFrom(desc || meta),
         lat,
         lon,
         shareId,

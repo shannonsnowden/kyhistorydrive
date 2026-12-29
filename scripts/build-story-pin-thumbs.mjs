@@ -80,6 +80,8 @@ function main() {
     const [mx, my] = project(geo.lon, geo.lat)
     const x = (frame.xFit.scale * mx + frame.xFit.offset).toFixed(1)
     const y = (frame.yFit.scale * my + frame.yFit.offset).toFixed(1)
+    // Fallen Timbers is in Ohio, outside this Kentucky-only outline; its story page uses a regional map.
+    if (slug === 'battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami' && (Number(y) < 0 || Number(y) > 431.7)) continue
     stories += 1
     for (const theme of ['light', 'dark']) {
       const name = `${slug}-${theme}.svg`

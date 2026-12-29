@@ -33,7 +33,12 @@ const related = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/data/web/rela
 const lead = pack.stories[0]
 const storyFile = JSON.parse(fs.readFileSync(path.join(ROOT, 'public/content/stories', `${lead.slug}.json`), 'utf8'))
 const { person } = storySubject(related, people.people, storyFile, people.storySubjects)
-if (person && hasSafePortrait(person)) {
+if (lead.slug === 'elkton-major-john-grays-sun-angled-square') {
+  const expected = '/content/photos/stories/elkton-major-john-grays-sun-angled-square.jpg'
+  assert.equal(lead.photo.image_url, expected, 'Elkton lead must use the Public Square photo')
+  assert.equal(pack.hero.photo.image_url, expected)
+  assert.equal(lead.photo.attribution, storyFile.photo.attribution, 'Elkton hero keeps the photo credit')
+} else if (person && hasSafePortrait(person)) {
   assert.equal(lead.photo.image_url, person.image.jpg, 'person lead must use the subject portrait')
   assert.equal(pack.hero.photo.image_url, person.image.jpg)
   assert.equal(lead.photo.credit, portraitCreditText(person), 'portrait credit must stay the wired text')

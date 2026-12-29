@@ -473,7 +473,27 @@
     "daniel-trabue-of-columbia",
     "flemingsburg-stocktons-town",
     "glasgow-the-barrens",
-    "mount-horeb-earthworks"
+    "mount-horeb-earthworks",
+    "humphrey-marshall-surveyor-senator-and-kentucky-historian",
+    "elkton-major-john-grays-sun-angled-square",
+    "bourbon-series-t-w-samuels-and-the-deatsville-distillery",
+    "morgans-station-montgomery-county-raid-1793",
+    "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami",
+    "humphrey-marshall-glen-willis-frankfort-1782-1841",
+    "elkton-public-square-todd-1820-1843",
+    "t-w-samuels-distillery-deatsville-nelson-1844-1943",
+    "morgans-station-montgomery-1789-1793",
+    "major-john-gray",
+    "robert-samuels",
+    "t-w-samuels",
+    "w-i-samuels",
+    "leslie-b-samuels",
+    "john-wade-jr",
+    "john-d-shane",
+    "battle-of-fallen-timbers-maumee-lucas-ohio-1794",
+    "fort-miami-maumee-lucas-ohio-1794",
+    "thomas-marshall-col",
+    "culture-crumps-sink-archaic-fire"
   ],
   "storyFiles": [
     "sweet-lick-knob-fort-ancient-gathering-place.json",
@@ -580,6 +600,11 @@
     "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner.json",
     "matthew-lyon-the-jailed-congressman-who-built-eddyville.json",
     "old-mud-meeting-house-kentuckys-first-dutch-reformed-church.json",
-    "william-wells-the-beargrass-boy-who-became-blacksnake.json"
+    "william-wells-the-beargrass-boy-who-became-blacksnake.json",
+    "humphrey-marshall-surveyor-senator-and-kentucky-historian.json",
+    "elkton-major-john-grays-sun-angled-square.json",
+    "bourbon-series-t-w-samuels-and-the-deatsville-distillery.json",
+    "morgans-station-montgomery-county-raid-1793.json",
+    "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami.json"
   ]
 }

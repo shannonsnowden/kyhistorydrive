@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-25T12:40:03.191Z",
+  "generatedAt": "2026-12-29T10:33:27.126Z",
   "stats": {
     "exact": 12,
     "fuzzy": 48,
     "county": 5,
-    "override": 195,
+    "override": 200,
     "none": 51
   },
   "locations": {
@@ -1307,6 +1307,14 @@
       "matchedPlace": "Hartford / Fort Hartford (Rough River)",
       "historyId": "hartford-fort-hartford-ohio-1782-1808"
     },
+    "humphrey-marshall-surveyor-senator-and-kentucky-historian": {
+      "slug": "humphrey-marshall-surveyor-senator-and-kentucky-historian",
+      "lat": 38.21005,
+      "lon": -84.87152,
+      "mapConfidence": "override",
+      "matchedPlace": "Glen Willis (Humphrey Marshall)",
+      "historyId": "humphrey-marshall-glen-willis-frankfort-1782-1841"
+    },
     "kincheloes-station-the-burnt-station-of-1782": {
       "slug": "kincheloes-station-the-burnt-station-of-1782",
       "lat": 37.8570167,
@@ -1534,6 +1542,14 @@
       "matchedPlace": "Leitch's Station",
       "historyId": "leitchs-station-campbell-1789-1794"
     },
+    "morgans-station-montgomery-county-raid-1793": {
+      "slug": "morgans-station-montgomery-county-raid-1793",
+      "lat": 38.02875,
+      "lon": -83.82905,
+      "mapConfidence": "override",
+      "matchedPlace": "Morgan's Station (KHS Marker #115)",
+      "historyId": "morgans-station-montgomery-1789-1793"
+    },
     "covington-at-the-point": {
       "slug": "covington-at-the-point",
       "lat": null,
@@ -1701,6 +1717,17 @@
       "mapConfidence": "override",
       "matchedPlace": "Peter Cartwright’s boyhood home (Rogues’ Harbor)",
       "historyId": "peter-cartwright-boyhood-home-logan-1793-1802"
+    },
+    "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami": {
+      "slug": "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami",
+      "lat": 41.54333,
+      "lon": -83.6966,
+      "mapConfidence": "override",
+      "matchedPlace": "Battle of Fallen Timbers (1794)",
+      "historyId": "battle-of-fallen-timbers-maumee-lucas-ohio-1794",
+      "alsoHistoryIds": [
+        "fort-miami-maumee-lucas-ohio-1794"
+      ]
     },
     "simpsonville-takes-shape-on-the-louisville-road": {
       "slug": "simpsonville-takes-shape-on-the-louisville-road",
@@ -2070,6 +2097,14 @@
       "matchedPlace": "Franklin, Simpson County seat",
       "historyId": "franklin-simpson-county-seat-1819-1820"
     },
+    "elkton-major-john-grays-sun-angled-square": {
+      "slug": "elkton-major-john-grays-sun-angled-square",
+      "lat": 36.80944,
+      "lon": -87.15417,
+      "mapConfidence": "override",
+      "matchedPlace": "Elkton Public Square (Todd County)",
+      "historyId": "elkton-public-square-todd-1820-1843"
+    },
     "mclean-drift-bank-kentuckys-first-commercial-coal-mine": {
       "slug": "mclean-drift-bank-kentuckys-first-commercial-coal-mine",
       "lat": 37.27,
@@ -2181,6 +2216,14 @@
       "mapConfidence": "override",
       "matchedPlace": "Gaines' Denmark, bred near Lexington",
       "historyId": "gaines-denmark-lexington-fayette-1851"
+    },
+    "bourbon-series-t-w-samuels-and-the-deatsville-distillery": {
+      "slug": "bourbon-series-t-w-samuels-and-the-deatsville-distillery",
+      "lat": 37.9,
+      "lon": -85.55861,
+      "mapConfidence": "override",
+      "matchedPlace": "T. W. Samuels Distillery (Deatsville)",
+      "historyId": "t-w-samuels-distillery-deatsville-nelson-1844-1943"
     },
     "bagdad-how-a-shelby-county-rail-stop-took-over-consolation": {
       "slug": "bagdad-how-a-shelby-county-rail-stop-took-over-consolation",

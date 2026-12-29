@@ -1233,6 +1233,14 @@ Object.assign(NOV6_PIN_NAMES, {
   'monticello-wayne-countys-seat-on-elk-creek': 'Monticello & Wayne County Courthouse Square',
   'horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner': 'Isaac Burns Murphy Memorial (Lexington)',
 })
+// Dec 29 2026 pins live in story-overrides.json too.
+Object.assign(NOV6_PIN_NAMES, {
+  'humphrey-marshall-surveyor-senator-and-kentucky-historian': 'Glen Willis (Humphrey Marshall)',
+  'elkton-major-john-grays-sun-angled-square': 'Elkton Public Square (Todd County)',
+  'bourbon-series-t-w-samuels-and-the-deatsville-distillery': 'T. W. Samuels Distillery (Deatsville)',
+  'morgans-station-montgomery-county-raid-1793': "Morgan's Station (KHS Marker #115)",
+  'battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami': 'Battle of Fallen Timbers (1794)',
+})
 for (const [slug, matchName] of Object.entries(NOV6_PIN_NAMES)) {
   const pin = STORY_PIN_OVERRIDES[slug]
   if (pin && pin.lat != null && pin.lon != null) {

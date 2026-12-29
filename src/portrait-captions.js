@@ -42,7 +42,7 @@ export const PORTRAIT_ALTS = {
   'david-rice': 'AI illustration of Father David Rice, Presbyterian minister and founder of Concord Church in Danville, about 1792',
   'walker-daniel': "AI illustration of Walker Daniel, Danville lawyer and Kentucky's first attorney general, about 1784",
   // Portrait sweep batch 1 (canonical faces).
-  'thomas-marshall-col': 'AI illustration of Col. Thomas Marshall, Virginia surveyor and Buck Pond founder, about 1795',
+  'thomas-marshall-col': 'Portrait of Col. Thomas Marshall, Virginia surveyor and Buck Pond founder, painted in the 1790s, with graying hair, a dark coat, and a white cravat',
   'hugh-mcgary': 'AI illustration of Hugh McGary, Harrodsburg frontiersman, about 1782',
   'hugh-forbes': 'AI illustration of Hugh Forbes, Scottish-born founder of Mount Sterling, about 1790',
   'daniel-boone': "AI illustration of Daniel Boone in old age, after Chester Harding's 1820 portrait",
@@ -51,11 +51,11 @@ export const PORTRAIT_ALTS = {
   'john-bradford': 'AI illustration of John Bradford, printer of the Kentucke Gazette',
   moluntha: 'AI illustration of Moluntha, elderly Mekoche Shawnee civil chief, about 1786',
   blackfish: 'AI illustration of Blackfish, Chillicothe Shawnee war chief, about 1778',
-  'blue-jacket': 'AI illustration of Blue Jacket (Weyapiersenwah), Shawnee war chief, about 1787',
+  'blue-jacket': 'AI illustration of Blue Jacket (Weyapiersenwah), Shawnee war chief, about 1787; no known likeness exists',
   egushawa: 'AI illustration of Egushawa, Odawa war leader, about 1780',
   'robert-johnson': "AI illustration of Robert Johnson, founder of Johnson's Station, about 1783",
   // Item 69: related-box people and Jack Jouett.
-  'john-todd': "AI illustration of John Todd, Kentucky militia colonel, about 1782",
+  'john-todd': "AI illustration of John Todd, Kentucky militia colonel, about 1782; no known likeness exists",
   'levi-todd': "AI illustration of Levi Todd, Lexington co-founder and militia officer: a young man with tied-back hair in a brown coat and ruffled shirt, about 1782",
   'john-finley': "AI illustration of John Finley, trader and long hunter who guided Daniel Boone, about 1769",
   'john-hardin': "AI illustration of Col. John Hardin, Kentucky militia officer, about 1790",
@@ -267,6 +267,14 @@ export const PORTRAIT_ALTS = {
   'joshua-jones': "AI illustration of Joshua Jones, Revolutionary War veteran and surveyor who laid out Monticello in 1801, in an early 1800s wool coat and waistcoat; no known likeness exists",
   'eli-jordan': "AI illustration of Eli Jordan, Lexington Thoroughbred trainer who apprenticed Isaac Burns Murphy, in an 1870s wool sack coat and waistcoat; no known likeness exists",
   'old-tassel': "AI illustration of Old Tassel, First Beloved Man of the Cherokee Nation and lead negotiator of the 1785 Treaty of Hopewell, in a linen trade shirt and dark mantle; no known likeness exists",
+  // Dec 29 2026 pack. AI portraits v1. None-known.
+  'major-john-gray': "AI illustration of Major John Gray, stagecoach operator who laid out Elkton's trapezoid public square in 1820, in an early 1820s wool tailcoat and buff waistcoat; no known likeness exists",
+  'robert-samuels': "AI illustration of Robert Samuels, Revolutionary War veteran and pioneer Nelson County distiller, in an early 1800s dark wool coat and linen shirt; no known likeness exists",
+  't-w-samuels': "Nineteenth-century photograph of Taylor William Samuels, Nelson County high sheriff and founder of the Deatsville commercial distillery, an older man with thinning light hair and a white beard, in a dark suit and white shirt",
+  'w-i-samuels': "AI illustration of W. I. Samuels, partner in T. W. Samuels & Son at Deatsville, in a late 1800s wool sack coat and waistcoat; no known likeness exists",
+  'leslie-b-samuels': "AI illustration of Leslie B. Samuels, manager of the Deatsville distillery through the 1909 fire and 1933 rebuild, in an early 1900s dark wool suit; no known likeness exists",
+  'john-wade-jr': "AI illustration of John Wade Jr., survivor of the April 1, 1793 Morgan's Station raid in Montgomery County, in an early 1800s homespun wool coat; no known likeness exists",
+  'john-d-shane': "AI illustration of Reverend John D. Shane, Presbyterian minister and collector of Kentucky frontier oral histories, in a mid-1800s clerical frock coat; no known likeness exists",
 }
 
 export function portraitAlt(person) {

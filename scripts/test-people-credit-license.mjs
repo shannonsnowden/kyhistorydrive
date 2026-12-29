@@ -58,4 +58,20 @@ if (fs.existsSync(built)) {
   console.log('dist mary-dowling credit:', raw)
 }
 
+// Col. Thomas Marshall uses the real public-domain Commons portrait (Dec 29, 2026).
+const thomas = people.find((p) => p.id === 'thomas-marshall-col')
+assert.ok(thomas, 'thomas-marshall-col exists')
+const thomasPage = 'https://commons.wikimedia.org/wiki/File:Portrait_of_Thomas_Marshall,_Father_of_CJ_John_Marshall.jpg'
+assert.equal(thomas.ai, false)
+assert.equal(thomas.license, 'Public domain')
+assert.equal(thomas.sourcePage, thomasPage)
+assert.equal(thomas.creditUrl, thomasPage)
+assert.doesNotMatch(thomas.credit, /no known likeness|AI illustration/i)
+const publicThomas = JSON.parse(fs.readFileSync(path.join(root, 'public/data/people.json'), 'utf8')).people.find((p) => p.id === 'thomas-marshall-col')
+assert.equal(publicThomas.ai, false)
+assert.equal(publicThomas.credit, thomas.credit)
+assert.equal(publicThomas.creditUrl, thomasPage)
+assert.ok(fs.existsSync(path.join(root, 'public', publicThomas.image.jpg)))
+assert.equal(fs.readdirSync(path.join(root, 'public/people/portraits')).some((name) => name.startsWith('thomas-marshall-col__ai-portrait')), false)
+
 console.log('test-people-credit-license: ok')

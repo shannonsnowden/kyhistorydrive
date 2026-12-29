@@ -1655,6 +1655,59 @@
       "yearStart": 1861,
       "yearEnd": 1896,
       "county": "Fayette"
+    },
+    "humphrey-marshall-surveyor-senator-and-kentucky-historian": {
+      "reason": "Dec 29 2026: Pin KHS marker #1444 (Glen Willis), Wilkinson Blvd., Frankfort, Franklin County (38.21005, -84.87152). Years 1782 (arrived in Kentucky)–1841 (death). County Franklin.",
+      "date": "2026-12-29",
+      "historyId": "humphrey-marshall-glen-willis-frankfort-1782-1841",
+      "lat": 38.21005,
+      "lon": -84.87152,
+      "yearStart": 1782,
+      "yearEnd": 1841,
+      "county": "Franklin"
+    },
+    "elkton-major-john-grays-sun-angled-square": {
+      "reason": "Dec 29 2026: Pin Old Todd County Courthouse & Elkton Commercial Historic District (NRHP 75000836), Public Square, Elkton, Todd County (36.80944, -87.15417). Years 1820 (established)–1843 (incorporated). County Todd.",
+      "date": "2026-12-29",
+      "historyId": "elkton-public-square-todd-1820-1843",
+      "lat": 36.80944,
+      "lon": -87.15417,
+      "yearStart": 1820,
+      "yearEnd": 1843,
+      "county": "Todd"
+    },
+    "bourbon-series-t-w-samuels-and-the-deatsville-distillery": {
+      "reason": "Dec 29 2026: Pin T. W. Samuels Distillery Historic District (NRHP 88002047), junction of KY 523 and railroad tracks, Deatsville, Nelson County (37.90000, -85.55861). Years 1844 (commercial distillery)–1943 (Samuels management ends). County Nelson.",
+      "date": "2026-12-29",
+      "historyId": "t-w-samuels-distillery-deatsville-nelson-1844-1943",
+      "lat": 37.9,
+      "lon": -85.55861,
+      "yearStart": 1844,
+      "yearEnd": 1943,
+      "county": "Nelson"
+    },
+    "morgans-station-montgomery-county-raid-1793": {
+      "reason": "Dec 29 2026: Pin the historic Morgan's Station locality on Slate Creek, nearly east of Mount Sterling, Montgomery County, using USGS GNIS Morgans Station Meeting House (historical) (38.02875, -83.82905). KHS directional marker #115 (\"Morgan's Station - 6 Miles\") stands 2 mi. E of Mt. Sterling; KHS JSON lacks lat/lon. Years 1789 (settled)–1793 (April 1 raid). County Montgomery.",
+      "date": "2026-12-29",
+      "historyId": "morgans-station-montgomery-1789-1793",
+      "lat": 38.02875,
+      "lon": -83.82905,
+      "yearStart": 1789,
+      "yearEnd": 1793,
+      "county": "Montgomery"
+    },
+    "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami": {
+      "reason": "Dec 29 2026: pin HMDB marker 8175 (Fallen Timbers Battle Monument), Fallen Timbers State Park, near Maumee, Lucas County, Ohio (41.54333, -83.6966); also HMDB marker 173282 (The Formidable Fort Miamis), River Road, near Maumee (41.57298, -83.62658). Out-of-state pins.",
+      "date": "2026-12-29",
+      "historyId": "battle-of-fallen-timbers-maumee-lucas-ohio-1794",
+      "lat": 41.54333,
+      "lon": -83.6966,
+      "yearStart": 1794,
+      "yearEnd": 1795,
+      "county": "Lucas County, Ohio",
+      "alsoHistoryIds": [
+        "fort-miami-maumee-lucas-ohio-1794"
+      ]
     }
   }
 }

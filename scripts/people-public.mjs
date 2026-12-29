@@ -41,7 +41,6 @@ export const AI_IDS = [
   'egushawa',
   'richard-callaway',
   // Portrait sweep batch 1: canonical faces (Oct 2026).
-  'thomas-marshall-col',
   'hugh-forbes',
   'daniel-boone',
   'benjamin-logan',
