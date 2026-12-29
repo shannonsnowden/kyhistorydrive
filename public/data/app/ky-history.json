@@ -5415,7 +5415,7 @@
     "subtitle": "Franklin County · Wilkinson Blvd., Frankfort · 1782–1841",
     "latitude": 38.21005,
     "longitude": -84.87152,
-    "history": "Revolutionary War veteran and surveyor Humphrey Marshall arrived in Kentucky in 1782, served as Fayette deputy surveyor and Woodford County surveyor, and represented Kentucky as a Federalist in the U.S. Senate (1795–1801).\n\nHe fought an 1809 duel with Henry Clay, published Kentucky's first full-length History of Kentucky in 1812, and in 1832 bought Glen Willis on Wilkinson Boulevard in Frankfort, where he lived until his death in 1841.\n\nThe pin marks Kentucky Historical Society marker #1444 for Glen Willis in Frankfort.",
+    "history": "Humphrey Marshall, a Revolutionary War veteran and surveyor, arrived in Kentucky in 1782.\n\nHe served as Fayette deputy surveyor and Woodford County surveyor, and represented Kentucky as a Federalist in the U.S. Senate (1795–1801).\n\nHe fought an 1809 duel with Henry Clay, published Kentucky's first full-length History of Kentucky in 1812, and in 1832 bought Glen Willis on Wilkinson Boulevard in Frankfort, where he lived until his death in 1841.\n\nThe pin marks Kentucky Historical Society marker #1444 for Glen Willis in Frankfort.",
     "source_date": "2026-12-29",
     "marker_title": "Glen Willis",
     "geocode_source": "khs-marker-1444",
@@ -5477,7 +5477,7 @@
     "subtitle": "Nelson County · KY 523 at the railroad, Deatsville · 1844–1943",
     "latitude": 37.9,
     "longitude": -85.55861,
-    "history": "In 1844 Nelson County high sheriff Taylor William Samuels turned his family's Deatsville farm still into T. W. Samuels & Son (later Registered Distillery #145, 5th District), growing by 1892 to include iron-clad bonded warehouses and its own railroad depot.\n\nAfter a 1909 fire destroyed the plant and roughly 9,000 barrels of whiskey, grandson Leslie B. Samuels managed the distillery until Prohibition closed it in 1920 and rebuilt it after Repeal in 1933. His son ran it until 1943 before founding Maker's Mark near Loretto a decade later.\n\nThe pin marks the T. W. Samuels Distillery Historic District (NRHP 88002047) at Deatsville in Nelson County.",
+    "history": "In 1844, Taylor William Samuels founded a commercial distillery at Deatsville in Nelson County.\n\nSamuels, the county's high sheriff, turned his family's farm still into T. W. Samuels & Son (later Registered Distillery #145, 5th District), which by 1892 included iron-clad bonded warehouses and its own railroad depot.\n\nAfter a 1909 fire destroyed the plant and roughly 9,000 barrels of whiskey, grandson Leslie B. Samuels managed the distillery until Prohibition closed it in 1920 and rebuilt it after Repeal in 1933. His son ran it until 1943 before founding Maker's Mark near Loretto a decade later.\n\nThe pin marks the T. W. Samuels Distillery Historic District (NRHP 88002047) at Deatsville in Nelson County.",
     "source_date": "2026-12-29",
     "marker_title": "T. W. Samuels Distillery Historic District",
     "geocode_source": "nrhp-88002047",
@@ -5504,10 +5504,10 @@
   {
     "id": "morgans-station-montgomery-1789-1793",
     "name": "Morgan's Station (KHS Marker #115)",
-    "subtitle": "Montgomery County · Slate Creek, nearly east of Mount Sterling · 1789–1793",
+    "subtitle": "Montgomery County · Slate Creek, east of Mount Sterling · 1789–1793",
     "latitude": 38.02875,
     "longitude": -83.82905,
-    "history": "Morgan's Station, on Slate Creek nearly east of Mount Sterling, was settled in 1789 and attacked on April 1, 1793.\n\nThe war party struck nearly a year after Kentucky statehood, while the men were working in the fields.\n\nKentucky Historical Society marker #115 records that 19 women and children were captured, one woman hid in the springhouse to raise the alarm, and 12 of the prisoners were killed. Survivor John Wade Jr. later told collector John D. Shane that settlers crowded into a single blockhouse with one gun.\n\nThe pin marks the historic Morgan's Station locality on Slate Creek, nearly east of Mount Sterling in Montgomery County.",
+    "history": "Morgan's Station, on Slate Creek, east of present-day Mount Sterling, was settled in 1789 and attacked on April 1, 1793.\n\nThe war party struck nearly a year after Kentucky statehood, while the men were working in the fields.\n\nKentucky Historical Society marker #115 records that 19 women and children were captured, one woman hid in the springhouse to raise the alarm, and 12 of the prisoners were killed. Survivor John Wade Jr. later told collector John D. Shane that settlers crowded into a single blockhouse with one gun.\n\nThe pin marks the historic Morgan's Station locality on Slate Creek, nearly east of Mount Sterling in Montgomery County.",
     "source_date": "2026-12-29",
     "marker_title": "Morgan's Station",
     "geocode_source": "usgs-gnis-2491623",
@@ -5537,7 +5537,7 @@
     "subtitle": "Lucas County, Ohio · near Maumee · 1794",
     "latitude": 41.54333,
     "longitude": -83.6966,
-    "history": "On August 20, 1794, Gen. Anthony Wayne's Legion of the United States and mounted Kentucky volunteers under Gen. Charles Scott defeated the Western confederacy among storm-felled trees near the Maumee River.\n\nThe site is near Maumee, Lucas County, Ohio, north of Kentucky. The pin marks the Fallen Timbers Battle Monument in Fallen Timbers State Park.",
+    "history": "Anthony Wayne's army defeated the Western confederacy at Fallen Timbers on August 20, 1794.\n\nWayne's Legion of the United States and mounted Kentucky volunteers under Gen. Charles Scott fought among storm-felled trees near the Maumee River.\n\nThe site is near Maumee, Lucas County, Ohio, north of Kentucky. The pin marks the Fallen Timbers Battle Monument in Fallen Timbers State Park.",
     "source_date": "2026-12-29",
     "marker_title": "Fallen Timbers Battle Monument",
     "geocode_source": "hmdb-8175",
@@ -5546,8 +5546,7 @@
     "website": "https://www.hmdb.org/m.asp?m=8175",
     "sources": [
       "https://www.hmdb.org/m.asp?m=8175",
-      "https://grokipedia.com/page/Battle_of_Fallen_Timbers",
-      "https://en.wikipedia.org/wiki/Battle_of_Fallen_Timbers"
+      "https://grokipedia.com/page/Battle_of_Fallen_Timbers"
     ],
     "year_start": 1794,
     "year_end": 1795,
@@ -5568,7 +5567,7 @@
     "subtitle": "Lucas County, Ohio · near Maumee · 1794",
     "latitude": 41.57298,
     "longitude": -83.62658,
-    "history": "British troops built Fort Miamis, also called Fort Miami, on the Maumee River in 1794. After the Battle of Fallen Timbers on August 20, the British garrison kept its gates shut to retreating confederacy warriors.\n\nThe site is near Maumee, Lucas County, Ohio, north of Kentucky. The pin marks the Fort Miamis historical marker on River Road; earthworks remain at the fort site.",
+    "history": "In 1794, the British garrison at Fort Miami on the Maumee River shut its gates to retreating confederacy warriors.\n\nBritish troops built Fort Miamis, also called Fort Miami, that year. The warriors retreated there after the Battle of Fallen Timbers on August 20.\n\nThe site is near Maumee, Lucas County, Ohio, north of Kentucky. The pin marks the Fort Miamis historical marker on River Road; earthworks remain at the fort site.",
     "source_date": "2026-12-29",
     "marker_title": "The Formidable Fort Miamis",
     "geocode_source": "hmdb-173282",
@@ -5577,8 +5576,7 @@
     "website": "https://www.hmdb.org/m.asp?m=173282",
     "sources": [
       "https://www.hmdb.org/m.asp?m=173282",
-      "https://grokipedia.com/page/fort_miami_ohio",
-      "https://en.wikipedia.org/wiki/Fort_Miami_(Ohio)"
+      "https://grokipedia.com/page/fort_miami_ohio"
     ],
     "year_start": 1794,
     "year_end": 1794

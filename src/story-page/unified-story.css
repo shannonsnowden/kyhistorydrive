@@ -962,6 +962,11 @@ html[data-theme="dark"] .usp-map-edge {
   right: 14px;
 }
 
+.usp-pin-label-left .usp-pin-tag {
+  left: auto;
+  right: 14px;
+}
+
 .usp-railmap-foot {
   margin-top: 0.55rem;
   display: flex;

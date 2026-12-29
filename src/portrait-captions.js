@@ -42,7 +42,7 @@ export const PORTRAIT_ALTS = {
   'david-rice': 'AI illustration of Father David Rice, Presbyterian minister and founder of Concord Church in Danville, about 1792',
   'walker-daniel': "AI illustration of Walker Daniel, Danville lawyer and Kentucky's first attorney general, about 1784",
   // Portrait sweep batch 1 (canonical faces).
-  'thomas-marshall-col': 'AI illustration of Col. Thomas Marshall, Virginia surveyor and Buck Pond founder, about 1795; no known likeness exists',
+  'thomas-marshall-col': 'Portrait of Col. Thomas Marshall, Virginia surveyor and Buck Pond founder, painted in the 1790s, with graying hair, a dark coat, and a white cravat',
   'hugh-mcgary': 'AI illustration of Hugh McGary, Harrodsburg frontiersman, about 1782',
   'hugh-forbes': 'AI illustration of Hugh Forbes, Scottish-born founder of Mount Sterling, about 1790',
   'daniel-boone': "AI illustration of Daniel Boone in old age, after Chester Harding's 1820 portrait",
@@ -51,11 +51,11 @@ export const PORTRAIT_ALTS = {
   'john-bradford': 'AI illustration of John Bradford, printer of the Kentucke Gazette',
   moluntha: 'AI illustration of Moluntha, elderly Mekoche Shawnee civil chief, about 1786',
   blackfish: 'AI illustration of Blackfish, Chillicothe Shawnee war chief, about 1778',
-  'blue-jacket': 'AI illustration of Blue Jacket (Weyapiersenwah), Shawnee war chief, about 1787',
+  'blue-jacket': 'AI illustration of Blue Jacket (Weyapiersenwah), Shawnee war chief, about 1787; no known likeness exists',
   egushawa: 'AI illustration of Egushawa, Odawa war leader, about 1780',
   'robert-johnson': "AI illustration of Robert Johnson, founder of Johnson's Station, about 1783",
   // Item 69: related-box people and Jack Jouett.
-  'john-todd': "AI illustration of John Todd, Kentucky militia colonel, about 1782",
+  'john-todd': "AI illustration of John Todd, Kentucky militia colonel, about 1782; no known likeness exists",
   'levi-todd': "AI illustration of Levi Todd, Lexington co-founder and militia officer: a young man with tied-back hair in a brown coat and ruffled shirt, about 1782",
   'john-finley': "AI illustration of John Finley, trader and long hunter who guided Daniel Boone, about 1769",
   'john-hardin': "AI illustration of Col. John Hardin, Kentucky militia officer, about 1790",

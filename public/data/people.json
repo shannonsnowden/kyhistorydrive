@@ -5287,18 +5287,19 @@
       "name": "Col. Thomas Marshall",
       "dates": "1730–1802",
       "image": {
-        "webp": "/people/portraits/thomas-marshall-col__ai-portrait-v1-512.webp",
-        "jpg": "/people/portraits/thomas-marshall-col__ai-portrait-v1-512.jpg"
+        "webp": "/people/portraits/thomas-marshall-col-512.webp",
+        "jpg": "/people/portraits/thomas-marshall-col-512.jpg"
       },
-      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
-      "ai": true,
-      "license": "Original AI illustration",
+      "credit": "Unknown artist · Public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
       "licenseUrl": null,
       "stories": [
         "col-thomas-marshall-at-buck-pond",
         "humphrey-marshall-surveyor-senator-and-kentucky-historian"
       ],
-      "sourceFile": null
+      "sourceFile": "Portrait of Thomas Marshall, Father of CJ John Marshall.jpg",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Thomas_Marshall,_Father_of_CJ_John_Marshall.jpg"
     },
     {
       "id": "john-spurlock",
@@ -8721,7 +8722,7 @@
         "webp": "/people/portraits/t-w-samuels__photo-512.webp",
         "jpg": "/people/portraits/t-w-samuels__photo-512.jpg"
       },
-      "credit": "Nineteenth-century photograph of T. W. Samuels · published by The Samuels House · public domain",
+      "credit": "The Samuels House · public domain",
       "ai": false,
       "license": "Public domain",
       "licenseUrl": null,

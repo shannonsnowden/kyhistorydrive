@@ -48,6 +48,10 @@ function snippetFrom(...parts) {
 const FULL_SENTENCE_PLACE_SNIPPETS = new Set([
   'morgans-station-montgomery-1789-1793',
   'elkton-public-square-todd-1820-1843',
+  'battle-of-fallen-timbers-maumee-lucas-ohio-1794',
+  'fort-miami-maumee-lucas-ohio-1794',
+  't-w-samuels-distillery-deatsville-nelson-1844-1943',
+  'humphrey-marshall-glen-willis-frankfort-1782-1841',
 ])
 
 function fullSentenceSnippet(part) {

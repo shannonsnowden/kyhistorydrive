@@ -7238,15 +7238,17 @@
       "role": "Virginia surveyor general of military lands, Buck Pond founder",
       "native": false,
       "likeness": "portrait",
-      "timing": "uncertain",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Portrait_of_Thomas_Marshall%2C_Father_of_CJ_John_Marshall.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "timing": "contemporary",
+      "image": "https://commons.wikimedia.org/wiki/File:Portrait_of_Thomas_Marshall,_Father_of_CJ_John_Marshall.jpg",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Portrait_of_Thomas_Marshall,_Father_of_CJ_John_Marshall.jpg",
-      "license": "Original AI illustration",
+      "license": "Public domain",
       "licenseUrl": null,
-      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "credit": "Unknown artist · Public domain · via Wikimedia Commons",
       "freeToUse": true,
       "verified": true,
-      "notes": "Commons: the only known portrait of Thomas Marshall, reproduced in Albert J. Beveridge's Life of John Marshall. Canonical face: AI illustration (Oct 2026), modeled on Portrait of Thomas Marshall, unknown artist, the only known portrait (reproduced in Beveridge's Life of John Marshall), public domain, https://commons.wikimedia.org/wiki/File:Portrait_of_Thomas_Marshall,_Father_of_CJ_John_Marshall.jpg."
+      "notes": "Real portrait of Col. Thomas Marshall (1730–1802), father of Chief Justice John Marshall and founder of Buck Pond near Versailles, Kentucky. Painted 1790–1800 by an unknown artist; reproduced in Albert J. Beveridge, The Life of John Marshall (1916), vol. 1. Public domain, Wikimedia Commons. Replaced the AI portrait on Dec 29, 2026. Fresh crop of the Commons original with midtones lightened for readability.",
+      "ai": false,
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Portrait_of_Thomas_Marshall,_Father_of_CJ_John_Marshall.jpg"
     },
     {
       "id": "john-spurlock",
@@ -11738,7 +11740,7 @@
       "stories": [
         "bourbon-series-t-w-samuels-and-the-deatsville-distillery"
       ],
-      "role": "Nelson County high sheriff and founder of the Deatsville commercial distillery (1821–1898)",
+      "role": "Nelson County high sheriff and founder of the Deatsville commercial distillery",
       "native": false,
       "likeness": "photo",
       "timing": "contemporary",
@@ -11746,7 +11748,7 @@
       "sourcePage": "https://www.thesamuelshouse.com/samuels-family-legacy",
       "license": "Public domain",
       "licenseUrl": null,
-      "credit": "Nineteenth-century photograph of T. W. Samuels · published by The Samuels House · public domain",
+      "credit": "The Samuels House · public domain",
       "freeToUse": true,
       "verified": true,
       "ai": false,
