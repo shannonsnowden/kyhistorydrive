@@ -1239,6 +1239,7 @@ Object.assign(NOV6_PIN_NAMES, {
   'elkton-major-john-grays-sun-angled-square': 'Elkton Public Square (Todd County)',
   'bourbon-series-t-w-samuels-and-the-deatsville-distillery': 'T. W. Samuels Distillery (Deatsville)',
   'morgans-station-montgomery-county-raid-1793': "Morgan's Station (KHS Marker #115)",
+  'battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami': 'Battle of Fallen Timbers (1794)',
 })
 for (const [slug, matchName] of Object.entries(NOV6_PIN_NAMES)) {
   const pin = STORY_PIN_OVERRIDES[slug]

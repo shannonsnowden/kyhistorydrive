@@ -44,4 +44,16 @@ assert.equal(rec.creditUrl, mary.sourcePage)
 assert.equal(rec.ai, false)
 assert.equal(rec.sourceFile, null)
 
+// T. W. Samuels: real nineteenth-century photograph, public domain by age (Dec 29 2026 pack).
+const samuels = byId['t-w-samuels']
+assert.equal(samuels.provenance, 'published source')
+assert.equal(samuels.sourcePage, 'https://www.thesamuelshouse.com/samuels-family-legacy')
+assert.equal(samuels.license, 'Public domain')
+assert.match(samuels.notes, /Public domain in the US by age/)
+assert.equal(samuels.ai, false)
+assert.equal(shipsLocalPhoto(samuels), true, 'T. W. Samuels real photo ships')
+assert.ok(fs.existsSync(path.join(root, 'public/people/portraits/t-w-samuels__photo-512.jpg')))
+assert.equal(fs.readdirSync(path.join(root, 'public/people/portraits')).some((name) => name.startsWith('t-w-samuels__ai-portrait')), false)
+assert.equal(publicRecord(samuels, { webp: '/people/portraits/t-w-samuels__photo-512.webp', jpg: '/people/portraits/t-w-samuels__photo-512.jpg' }, false).creditUrl, samuels.sourcePage)
+
 console.log('test-published-source-portrait: ok')

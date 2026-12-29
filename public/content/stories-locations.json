@@ -4,8 +4,8 @@
     "exact": 12,
     "fuzzy": 48,
     "county": 5,
-    "override": 199,
-    "none": 52
+    "override": 200,
+    "none": 51
   },
   "locations": {
     "crumps-sink-4-000-years-of-fire-on-the-big-barrens": {
@@ -1720,11 +1720,14 @@
     },
     "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami": {
       "slug": "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami",
-      "lat": null,
-      "lon": null,
-      "mapConfidence": null,
-      "matchedPlace": null,
-      "historyId": null
+      "lat": 41.54333,
+      "lon": -83.6966,
+      "mapConfidence": "override",
+      "matchedPlace": "Battle of Fallen Timbers (1794)",
+      "historyId": "battle-of-fallen-timbers-maumee-lucas-ohio-1794",
+      "alsoHistoryIds": [
+        "fort-miami-maumee-lucas-ohio-1794"
+      ]
     },
     "simpsonville-takes-shape-on-the-louisville-road": {
       "slug": "simpsonville-takes-shape-on-the-louisville-road",

@@ -5446,14 +5446,15 @@
     "subtitle": "Todd County · Public Square, Elkton · 1820–1843",
     "latitude": 36.80944,
     "longitude": -87.15417,
-    "history": "When the Kentucky General Assembly carved Todd County from Christian and Logan counties in 1820, stagecoach operator Major John Gray donated land for the county seat and named it Elkton for the elk herds at a nearby spring and salt lick.\n\nGray laid out the two-acre Public Square as a trapezoid—wider on the south than the north—so buildings on the east and west sides would catch more daylight, and helped fund the first courthouse in its center. Elkton was incorporated in 1843.\n\nThe pin marks the Historic Todd County Courthouse (1835) and Public Square in downtown Elkton.",
+    "history": "Major John Gray donated land for Elkton, the Todd County seat, in 1820.\n\nThe Kentucky General Assembly had carved Todd County from Christian and Logan counties that year, and Gray named the town Elkton for the elk herds at a nearby spring and salt lick.\n\nGray laid out the two-acre Public Square as a trapezoid—wider on the south than the north—so buildings on the east and west sides would catch more daylight, and helped fund the first courthouse in its center. Elkton was incorporated in 1843.\n\nThe pin marks the Historic Todd County Courthouse (1835) and Public Square in downtown Elkton.",
     "source_date": "2026-12-29",
     "marker_title": "County Named, 1819",
     "geocode_source": "nrhp-75000836",
     "geocode_note": "Old Todd County Courthouse & Elkton Commercial Historic District (NRHP 75000836 / 89001976), Public Square, Elkton, Todd County (36.80944, -87.15417).",
     "category": "towns",
-    "website": "https://grokipedia.com/page/elkton_kentucky",
+    "website": "https://history.ky.gov/markers/county-named-1819-2",
     "sources": [
+      "https://history.ky.gov/markers/county-named-1819-2",
       "https://grokipedia.com/page/elkton_kentucky",
       "https://grokipedia.com/page/Todd_County,_Kentucky"
     ],
@@ -5482,9 +5483,9 @@
     "geocode_source": "nrhp-88002047",
     "geocode_note": "T. W. Samuels Distillery Historic District (NRHP 88002047), junction of KY 523 and R.J. Corman Railroad tracks, Deatsville, Nelson County (37.90000, -85.55861).",
     "category": "bourbon",
-    "website": "http://www.pre-pro.com/midacore/view_distillery.php?did=BDS11673",
+    "website": "https://www.pre-pro.com/midacore/view_distillery.php?did=BDS11673",
     "sources": [
-      "http://www.pre-pro.com/midacore/view_distillery.php?did=BDS11673",
+      "https://www.pre-pro.com/midacore/view_distillery.php?did=BDS11673",
       "https://grokipedia.com/page/Nelson_County,_Kentucky"
     ],
     "year_start": 1844,
@@ -5494,7 +5495,7 @@
       "title": "Stacking bourbon barrels in a Nelson County rickhouse along the Lincoln Heritage Scenic Highway — a Nelson County warehouse stand-in; not the historic Deatsville distillery",
       "source_url": "https://commons.wikimedia.org/wiki/File:Lincoln_Heritage_Scenic_Highway_-_Stacking_Bourbon_Barrels_at_Heaven_Hill_Distillery_-_NARA_-_7720063.jpg",
       "source_label": "Wikimedia Commons (NARA)",
-      "attribution": "National Archives and Records Administration · Wikimedia Commons · public domain",
+      "attribution": "National Archives and Records Administration · public domain",
       "year": null,
       "credit": "National Archives and Records Administration",
       "license": "Public domain"
@@ -5503,10 +5504,10 @@
   {
     "id": "morgans-station-montgomery-1789-1793",
     "name": "Morgan's Station (KHS Marker #115)",
-    "subtitle": "Montgomery County · 2 mi. E of Mt. Sterling · 1789–1793",
+    "subtitle": "Montgomery County · Slate Creek, nearly east of Mount Sterling · 1789–1793",
     "latitude": 38.02875,
     "longitude": -83.82905,
-    "history": "Settled in 1789 about two miles east of present-day Mount Sterling, Morgan's Station was struck by a war party on April 1, 1793—nearly a year after Kentucky statehood—while the men were working in the fields.\n\nKentucky Historical Society marker #115 records that 19 women and children were captured, one woman hid in the springhouse to raise the alarm, and 12 of the prisoners were killed. Survivor John Wade Jr. later told collector John D. Shane that settlers crowded into a single blockhouse with one gun.\n\nThe pin marks the historic Morgan's Station locality east of Mount Sterling in Montgomery County.",
+    "history": "Morgan's Station, on Slate Creek nearly east of Mount Sterling, was settled in 1789 and attacked on April 1, 1793.\n\nThe war party struck nearly a year after Kentucky statehood, while the men were working in the fields.\n\nKentucky Historical Society marker #115 records that 19 women and children were captured, one woman hid in the springhouse to raise the alarm, and 12 of the prisoners were killed. Survivor John Wade Jr. later told collector John D. Shane that settlers crowded into a single blockhouse with one gun.\n\nThe pin marks the historic Morgan's Station locality on Slate Creek, nearly east of Mount Sterling in Montgomery County.",
     "source_date": "2026-12-29",
     "marker_title": "Morgan's Station",
     "geocode_source": "usgs-gnis-2491623",
@@ -5521,7 +5522,7 @@
     "year_end": 1793,
     "photo": {
       "image_url": "/content/photos/stories/morgans-station-montgomery-county-raid-1793.jpg",
-      "title": "Mount Sterling, the Montgomery County seat two miles west of Morgan's Station (photographed 2005)",
+      "title": "Downtown Mount Sterling, the Montgomery County seat (photographed 2005)",
       "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_Mount_Sterling,_Kentucky.JPG",
       "source_label": "Wikimedia Commons",
       "attribution": "Publichall · Wikimedia Commons · public domain",
@@ -5529,5 +5530,57 @@
       "credit": "Publichall",
       "license": "Public domain"
     }
+  },
+  {
+    "id": "battle-of-fallen-timbers-maumee-lucas-ohio-1794",
+    "name": "Battle of Fallen Timbers (1794)",
+    "subtitle": "Lucas County, Ohio · near Maumee · 1794",
+    "latitude": 41.54333,
+    "longitude": -83.6966,
+    "history": "On August 20, 1794, Gen. Anthony Wayne's Legion of the United States and mounted Kentucky volunteers under Gen. Charles Scott defeated the Western confederacy among storm-felled trees near the Maumee River.\n\nThe site is near Maumee, Lucas County, Ohio, north of Kentucky. The pin marks the Fallen Timbers Battle Monument in Fallen Timbers State Park.",
+    "source_date": "2026-12-29",
+    "marker_title": "Fallen Timbers Battle Monument",
+    "geocode_source": "hmdb-8175",
+    "geocode_note": "HMDB marker 8175 (Fallen Timbers Battle Monument), Fallen Timbers State Park, Maumee, Lucas County, Ohio (41°32.6′N 83°41.796′W = 41.54333, -83.6966). Out-of-state pin.",
+    "category": "battle",
+    "website": "https://www.hmdb.org/m.asp?m=8175",
+    "sources": [
+      "https://www.hmdb.org/m.asp?m=8175",
+      "https://grokipedia.com/page/Battle_of_Fallen_Timbers",
+      "https://en.wikipedia.org/wiki/Battle_of_Fallen_Timbers"
+    ],
+    "year_start": 1794,
+    "year_end": 1795,
+    "photo": {
+      "image_url": "/content/photos/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami.jpg",
+      "title": "Charge of General Anthony Wayne's troops at the Battle of Fallen Timbers, illustrated by R. F. Zogbaum (1895)",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Fallen_timbers.jpg",
+      "source_label": "Wikimedia Commons",
+      "attribution": "R. F. Zogbaum (1895) · Wikimedia Commons · public domain",
+      "year": 1895,
+      "credit": "R. F. Zogbaum (1895)",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "fort-miami-maumee-lucas-ohio-1794",
+    "name": "Fort Miami on the Maumee (1794)",
+    "subtitle": "Lucas County, Ohio · near Maumee · 1794",
+    "latitude": 41.57298,
+    "longitude": -83.62658,
+    "history": "British troops built Fort Miamis, also called Fort Miami, on the Maumee River in 1794. After the Battle of Fallen Timbers on August 20, the British garrison kept its gates shut to retreating confederacy warriors.\n\nThe site is near Maumee, Lucas County, Ohio, north of Kentucky. The pin marks the Fort Miamis historical marker on River Road; earthworks remain at the fort site.",
+    "source_date": "2026-12-29",
+    "marker_title": "The Formidable Fort Miamis",
+    "geocode_source": "hmdb-173282",
+    "geocode_note": "HMDB marker 173282 (The Formidable Fort Miamis), River Road, Maumee, Lucas County, Ohio (41°34.379′N 83°37.595′W = 41.57298, -83.62658). Out-of-state pin.",
+    "category": "frontier",
+    "website": "https://www.hmdb.org/m.asp?m=173282",
+    "sources": [
+      "https://www.hmdb.org/m.asp?m=173282",
+      "https://grokipedia.com/page/fort_miami_ohio",
+      "https://en.wikipedia.org/wiki/Fort_Miami_(Ohio)"
+    ],
+    "year_start": 1794,
+    "year_end": 1794
   }
 ]

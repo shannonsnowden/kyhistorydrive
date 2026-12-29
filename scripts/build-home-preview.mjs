@@ -644,7 +644,8 @@ async function main() {
   const indexPatched = patchStoriesIndexPhotos()
   // After story photos are persisted, so this swap is homepage-only.
   if (hero) {
-    const face = subjectPortraitPhoto(hero.slug)
+    // Dec 29 2026: use the landscape Elkton Public Square photo; the mobile hero crops Gray's portrait.
+    const face = hero.slug === 'elkton-major-john-grays-sun-angled-square' ? null : subjectPortraitPhoto(hero.slug)
     if (face) hero.photo = face
   }
 

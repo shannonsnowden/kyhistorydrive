@@ -1687,7 +1687,7 @@
       "county": "Nelson"
     },
     "morgans-station-montgomery-county-raid-1793": {
-      "reason": "Dec 29 2026: Pin KHS marker #115 (Morgan's Station), 2 mi. E of Mt. Sterling, Montgomery County; KHS JSON lacks lat/lon so coordinate is USGS GNIS Morgans Station Meeting House (historical) (38.02875, -83.82905). Years 1789 (settled)–1793 (April 1 raid). County Montgomery.",
+      "reason": "Dec 29 2026: Pin the historic Morgan's Station locality on Slate Creek, nearly east of Mount Sterling, Montgomery County, using USGS GNIS Morgans Station Meeting House (historical) (38.02875, -83.82905). KHS directional marker #115 (\"Morgan's Station - 6 Miles\") stands 2 mi. E of Mt. Sterling; KHS JSON lacks lat/lon. Years 1789 (settled)–1793 (April 1 raid). County Montgomery.",
       "date": "2026-12-29",
       "historyId": "morgans-station-montgomery-1789-1793",
       "lat": 38.02875,
@@ -1697,11 +1697,17 @@
       "county": "Montgomery"
     },
     "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami": {
-      "reason": "Dec 29 2026: Intentionally unpinned. The Battle of Fallen Timbers and Fort Miami stood on the Maumee River in northwest Ohio, not on Kentucky soil; explicit no-place.",
+      "reason": "Dec 29 2026: pin HMDB marker 8175 (Fallen Timbers Battle Monument), Fallen Timbers State Park, near Maumee, Lucas County, Ohio (41.54333, -83.6966); also HMDB marker 173282 (The Formidable Fort Miamis), River Road, near Maumee (41.57298, -83.62658). Out-of-state pins.",
       "date": "2026-12-29",
+      "historyId": "battle-of-fallen-timbers-maumee-lucas-ohio-1794",
+      "lat": 41.54333,
+      "lon": -83.6966,
       "yearStart": 1794,
       "yearEnd": 1795,
-      "county": ""
+      "county": "Lucas County, Ohio",
+      "alsoHistoryIds": [
+        "fort-miami-maumee-lucas-ohio-1794"
+      ]
     }
   }
 }

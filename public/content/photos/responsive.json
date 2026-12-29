@@ -1728,6 +1728,156 @@
           "w": 1280
         }
       ]
+    },
+    "/content/photos/stories/elkton-major-john-grays-sun-angled-square.jpg": {
+      "sha256": "e643d25e58a5eb2ee59ff6826a1f39f27037e1df0ae3650c6aaa95a84f2a7965",
+      "width": 1920,
+      "height": 1080,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/elkton-major-john-grays-sun-angled-square-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/elkton-major-john-grays-sun-angled-square-1600.avif",
+          "w": 1600
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/elkton-major-john-grays-sun-angled-square-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/elkton-major-john-grays-sun-angled-square-1600.webp",
+          "w": 1600
+        }
+      ]
+    },
+    "/content/photos/stories/bourbon-series-t-w-samuels-and-the-deatsville-distillery.jpg": {
+      "sha256": "b480ef52735b7dd3aed82f24eabf97f63592dce7ee9d9be57a16b9e498b2f7cb",
+      "width": 1533,
+      "height": 1022,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/bourbon-series-t-w-samuels-and-the-deatsville-distillery-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/bourbon-series-t-w-samuels-and-the-deatsville-distillery-1533.avif",
+          "w": 1533
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/bourbon-series-t-w-samuels-and-the-deatsville-distillery-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/bourbon-series-t-w-samuels-and-the-deatsville-distillery-1533.webp",
+          "w": 1533
+        }
+      ]
+    },
+    "/content/photos/stories/morgans-station-montgomery-county-raid-1793.jpg": {
+      "sha256": "f24f45c987a6759bbdbd82a692a9ebaf28c6df344fffcff46e5f7cca4f74de43",
+      "width": 1920,
+      "height": 1440,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/morgans-station-montgomery-county-raid-1793-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/morgans-station-montgomery-county-raid-1793-1600.avif",
+          "w": 1600
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/morgans-station-montgomery-county-raid-1793-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/morgans-station-montgomery-county-raid-1793-1600.webp",
+          "w": 1600
+        }
+      ]
+    },
+    "/content/photos/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami.jpg": {
+      "sha256": "2185d22d5489cbbe7f014fdf175ff2e8ada8cd1ef10e88cdc2b23229af295b22",
+      "width": 1920,
+      "height": 1271,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami-1600.avif",
+          "w": 1600
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami-1360.webp",
+          "w": 1360
+        }
+      ]
+    },
+    "/content/photos/stories/humphrey-marshall-surveyor-senator-and-kentucky-historian.jpg": {
+      "sha256": "d562a36aba0c1538b8eedb754498bc522679264ccb650d519bd453825ecdf149",
+      "width": 1920,
+      "height": 1280,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/humphrey-marshall-surveyor-senator-and-kentucky-historian-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/humphrey-marshall-surveyor-senator-and-kentucky-historian-1600.avif",
+          "w": 1600
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/humphrey-marshall-surveyor-senator-and-kentucky-historian-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/humphrey-marshall-surveyor-senator-and-kentucky-historian-1600.webp",
+          "w": 1600
+        }
+      ]
+    },
+    "/content/photos/stories/figures/culture-crumps-sink-archaic-fire__ai-v1-1280.jpg": {
+      "sha256": "369023453587afc59a859248dbc2359d98cc92409f14d652a09263c90f982853",
+      "width": 1280,
+      "height": 720,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-crumps-sink-archaic-fire__ai-v1-1280-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-crumps-sink-archaic-fire__ai-v1-1280-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-crumps-sink-archaic-fire__ai-v1-1280-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-crumps-sink-archaic-fire__ai-v1-1280-1280.webp",
+          "w": 1280
+        }
+      ]
     }
   }
 }

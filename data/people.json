@@ -7243,7 +7243,7 @@
       "sourcePage": "https://commons.wikimedia.org/wiki/File:Portrait_of_Thomas_Marshall,_Father_of_CJ_John_Marshall.jpg",
       "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": "AI illustration · Kentucky History Drive",
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "freeToUse": true,
       "verified": true,
       "notes": "Commons: the only known portrait of Thomas Marshall, reproduced in Albert J. Beveridge's Life of John Marshall. Canonical face: AI illustration (Oct 2026), modeled on Portrait of Thomas Marshall, unknown artist, the only known portrait (reproduced in Beveridge's Life of John Marshall), public domain, https://commons.wikimedia.org/wiki/File:Portrait_of_Thomas_Marshall,_Father_of_CJ_John_Marshall.jpg."
@@ -11734,24 +11734,26 @@
       "aliases": [
         "T. W. Samuels"
       ],
-      "lifeDates": "1822–1898",
+      "lifeDates": "1821–1898",
       "stories": [
         "bourbon-series-t-w-samuels-and-the-deatsville-distillery"
       ],
-      "role": "Nelson County high sheriff and founder of the Deatsville commercial distillery (1822–1898)",
+      "role": "Nelson County high sheriff and founder of the Deatsville commercial distillery (1821–1898)",
       "native": false,
-      "likeness": "none-known",
-      "timing": null,
-      "image": null,
-      "sourcePage": null,
-      "license": "Original AI illustration",
+      "likeness": "photo",
+      "timing": "contemporary",
+      "image": "/people/portraits/t-w-samuels__photo-512.jpg",
+      "sourcePage": "https://www.thesamuelshouse.com/samuels-family-legacy",
+      "license": "Public domain",
       "licenseUrl": null,
-      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "credit": "Nineteenth-century photograph of T. W. Samuels · published by The Samuels House · public domain",
       "freeToUse": true,
       "verified": true,
-      "ai": true,
+      "ai": false,
       "county": "Nelson",
-      "notes": "Turned his father's Deatsville farm still into T. W. Samuels & Son (RD #145, 5th District) in 1844; served as Nelson County high sheriff. No known likeness. Studio AI portrait v1 (frontal gaze, Dec 29 2026 pack)."
+      "notes": "Founded the Deatsville commercial distillery (T. W. Samuels & Son, RD #145, 5th District) in 1844; served as Nelson County high sheriff. Born January 9, 1821, died January 25, 1898 (Find a Grave memorial 6876156; WikiTree Samuels-1430; 1850 census age 29). Real nineteenth-century lifetime photograph published by The Samuels House (alt 'TW Samuels'); Find a Grave cites this page as the source of its photo. Public domain in the US by age: the sitter died in 1898. No AI portrait. Local files t-w-samuels__photo-{512,96}.{jpg,webp}, square crop of the published image.",
+      "provenance": "published source",
+      "creditUrl": "https://www.thesamuelshouse.com/samuels-family-legacy"
     },
     {
       "id": "w-i-samuels",

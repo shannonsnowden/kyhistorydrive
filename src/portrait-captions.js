@@ -42,7 +42,7 @@ export const PORTRAIT_ALTS = {
   'david-rice': 'AI illustration of Father David Rice, Presbyterian minister and founder of Concord Church in Danville, about 1792',
   'walker-daniel': "AI illustration of Walker Daniel, Danville lawyer and Kentucky's first attorney general, about 1784",
   // Portrait sweep batch 1 (canonical faces).
-  'thomas-marshall-col': 'AI illustration of Col. Thomas Marshall, Virginia surveyor and Buck Pond founder, about 1795',
+  'thomas-marshall-col': 'AI illustration of Col. Thomas Marshall, Virginia surveyor and Buck Pond founder, about 1795; no known likeness exists',
   'hugh-mcgary': 'AI illustration of Hugh McGary, Harrodsburg frontiersman, about 1782',
   'hugh-forbes': 'AI illustration of Hugh Forbes, Scottish-born founder of Mount Sterling, about 1790',
   'daniel-boone': "AI illustration of Daniel Boone in old age, after Chester Harding's 1820 portrait",
@@ -270,7 +270,7 @@ export const PORTRAIT_ALTS = {
   // Dec 29 2026 pack. AI portraits v1. None-known.
   'major-john-gray': "AI illustration of Major John Gray, stagecoach operator who laid out Elkton's trapezoid public square in 1820, in an early 1820s wool tailcoat and buff waistcoat; no known likeness exists",
   'robert-samuels': "AI illustration of Robert Samuels, Revolutionary War veteran and pioneer Nelson County distiller, in an early 1800s dark wool coat and linen shirt; no known likeness exists",
-  't-w-samuels': "AI illustration of Taylor William Samuels, Nelson County high sheriff and founder of the Deatsville commercial distillery in 1844, in an 1870s dark frock coat and silk tie; no known likeness exists",
+  't-w-samuels': "Nineteenth-century photograph of Taylor William Samuels, Nelson County high sheriff and founder of the Deatsville commercial distillery, an older man with thinning light hair and a white beard, in a dark suit and white shirt",
   'w-i-samuels': "AI illustration of W. I. Samuels, partner in T. W. Samuels & Son at Deatsville, in a late 1800s wool sack coat and waistcoat; no known likeness exists",
   'leslie-b-samuels': "AI illustration of Leslie B. Samuels, manager of the Deatsville distillery through the 1909 fire and 1933 rebuild, in an early 1900s dark wool suit; no known likeness exists",
   'john-wade-jr': "AI illustration of John Wade Jr., survivor of the April 1, 1793 Morgan's Station raid in Montgomery County, in an early 1800s homespun wool coat; no known likeness exists",

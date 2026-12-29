@@ -5290,7 +5290,7 @@
         "webp": "/people/portraits/thomas-marshall-col__ai-portrait-v1-512.webp",
         "jpg": "/people/portraits/thomas-marshall-col__ai-portrait-v1-512.jpg"
       },
-      "credit": "AI illustration · Kentucky History Drive",
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "ai": true,
       "license": "Original AI illustration",
       "licenseUrl": null,
@@ -8716,19 +8716,20 @@
     {
       "id": "t-w-samuels",
       "name": "Taylor William Samuels",
-      "dates": "1822–1898",
+      "dates": "1821–1898",
       "image": {
-        "webp": "/people/portraits/t-w-samuels__ai-portrait-v1-512.webp",
-        "jpg": "/people/portraits/t-w-samuels__ai-portrait-v1-512.jpg"
+        "webp": "/people/portraits/t-w-samuels__photo-512.webp",
+        "jpg": "/people/portraits/t-w-samuels__photo-512.jpg"
       },
-      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
-      "ai": true,
-      "license": "Original AI illustration",
+      "credit": "Nineteenth-century photograph of T. W. Samuels · published by The Samuels House · public domain",
+      "ai": false,
+      "license": "Public domain",
       "licenseUrl": null,
       "stories": [
         "bourbon-series-t-w-samuels-and-the-deatsville-distillery"
       ],
-      "sourceFile": null
+      "sourceFile": null,
+      "creditUrl": "https://www.thesamuelshouse.com/samuels-family-legacy"
     },
     {
       "id": "w-i-samuels",

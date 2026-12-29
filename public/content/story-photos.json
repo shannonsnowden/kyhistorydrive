@@ -3377,7 +3377,7 @@
     },
     "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami": {
       "slug": "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami",
-      "historyId": null,
+      "historyId": "battle-of-fallen-timbers-maumee-lucas-ohio-1794",
       "photo": {
         "image_url": "/content/photos/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami.jpg",
         "title": "Charge of General Anthony Wayne's troops at the Battle of Fallen Timbers, illustrated by R. F. Zogbaum (1895)",
@@ -3397,7 +3397,7 @@
         "title": "Stacking bourbon barrels in a Nelson County rickhouse along the Lincoln Heritage Scenic Highway — a Nelson County warehouse stand-in; not the historic Deatsville distillery",
         "source_url": "https://commons.wikimedia.org/wiki/File:Lincoln_Heritage_Scenic_Highway_-_Stacking_Bourbon_Barrels_at_Heaven_Hill_Distillery_-_NARA_-_7720063.jpg",
         "source_label": "Wikimedia Commons (NARA)",
-        "attribution": "National Archives and Records Administration · Wikimedia Commons · public domain",
+        "attribution": "National Archives and Records Administration · public domain",
         "year": null,
         "credit": "National Archives and Records Administration",
         "license": "Public domain"
@@ -3437,7 +3437,7 @@
       "historyId": "morgans-station-montgomery-1789-1793",
       "photo": {
         "image_url": "/content/photos/stories/morgans-station-montgomery-county-raid-1793.jpg",
-        "title": "Mount Sterling, the Montgomery County seat two miles west of Morgan's Station (photographed 2005)",
+        "title": "Downtown Mount Sterling, the Montgomery County seat (photographed 2005)",
         "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_Mount_Sterling,_Kentucky.JPG",
         "source_label": "Wikimedia Commons",
         "attribution": "Publichall · Wikimedia Commons · public domain",
@@ -6152,7 +6152,7 @@
         "title": "Stacking bourbon barrels in a Nelson County rickhouse along the Lincoln Heritage Scenic Highway — a Nelson County warehouse stand-in; not the historic Deatsville distillery",
         "source_url": "https://commons.wikimedia.org/wiki/File:Lincoln_Heritage_Scenic_Highway_-_Stacking_Bourbon_Barrels_at_Heaven_Hill_Distillery_-_NARA_-_7720063.jpg",
         "source_label": "Wikimedia Commons (NARA)",
-        "attribution": "National Archives and Records Administration · Wikimedia Commons · public domain",
+        "attribution": "National Archives and Records Administration · public domain",
         "year": null,
         "credit": "National Archives and Records Administration",
         "license": "Public domain"
@@ -6192,12 +6192,26 @@
       "historyId": "morgans-station-montgomery-1789-1793",
       "photo": {
         "image_url": "/content/photos/stories/morgans-station-montgomery-county-raid-1793.jpg",
-        "title": "Mount Sterling, the Montgomery County seat two miles west of Morgan's Station (photographed 2005)",
+        "title": "Downtown Mount Sterling, the Montgomery County seat (photographed 2005)",
         "source_url": "https://commons.wikimedia.org/wiki/File:Downtown_Mount_Sterling,_Kentucky.JPG",
         "source_label": "Wikimedia Commons",
         "attribution": "Publichall · Wikimedia Commons · public domain",
         "year": 2005,
         "credit": "Publichall",
+        "license": "Public domain"
+      }
+    },
+    "battle-of-fallen-timbers-maumee-lucas-ohio-1794": {
+      "slug": "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami",
+      "historyId": "battle-of-fallen-timbers-maumee-lucas-ohio-1794",
+      "photo": {
+        "image_url": "/content/photos/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami.jpg",
+        "title": "Charge of General Anthony Wayne's troops at the Battle of Fallen Timbers, illustrated by R. F. Zogbaum (1895)",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fallen_timbers.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "R. F. Zogbaum (1895) · Wikimedia Commons · public domain",
+        "year": 1895,
+        "credit": "R. F. Zogbaum (1895)",
         "license": "Public domain"
       }
     }
