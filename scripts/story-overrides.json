@@ -1747,12 +1747,12 @@
       "county": ""
     },
     "horse-series-keeneland-jack-keenes-private-track": {
-      "reason": "Jan 1 2027: pin Keeneland Race Course, Lexington, Fayette County (38.04555556, -84.61055556). Years 1933 (association incorporated)–1944 (November sale begins). County Fayette.",
+      "reason": "Jan 1 2027: pin Keeneland Race Course, Lexington, Fayette County (38.04555556, -84.61055556). Years 1935 (association incorporated)–1944 (November sale begins). County Fayette.",
       "date": "2027-01-01",
       "historyId": "keeneland-race-course-lexington-fayette-1933-1944",
       "lat": 38.04555556,
       "lon": -84.61055556,
-      "yearStart": 1933,
+      "yearStart": 1935,
       "yearEnd": 1944,
       "county": "Fayette"
     }

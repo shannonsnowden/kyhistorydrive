@@ -506,6 +506,24 @@ export function storyMapPins(story, matchedMarkers = []) {
     ]
   }
   const pins = []
+  // Design #466: these story pins sit away from the matched KHS marker, so the mini-map
+  // centers on the story pin itself with a short place label.
+  const storyPinLabels = {
+    'manchester-goose-creek-salt-works-county-seat': 'Goose Creek Salt Works',
+    'michael-cassidy-and-cassidy-station-near-flemingsburg': 'Cassidy Station',
+  }
+  if (Object.prototype.hasOwnProperty.call(storyPinLabels, story?.slug)) {
+    return [{
+      num: 1,
+      lat: geo.lat,
+      lon: geo.lon,
+      decimals: 4,
+      protectedStory: false,
+      label: storyPinLabels[story.slug],
+      title: story?.title || 'Story site',
+      county: story?.county || '',
+    }]
+  }
   for (const m of matchedMarkers || []) {
     const lat = roundStoryCoord(m?.lat, false)
     const lon = roundStoryCoord(m?.lon, false)
@@ -730,8 +748,8 @@ export function renderWhereItHappenedCard(story, matchedMarkers = [], variant = 
       const posClass = idx % 2 === 1 ? ' usp-pin-secondary' : ''
       const shortLabels = { 'battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami': 'Fallen Timbers', 'morgans-station-montgomery-county-raid-1793': "Morgan's Station", 'bourbon-series-t-w-samuels-and-the-deatsville-distillery': 'Samuels Distillery', 'kispoko-shawnee-division-war-leaders': 'Peckuwe, near Springfield, Ohio', 'horse-series-keeneland-jack-keenes-private-track': 'Keeneland' }
       const useShort = idx === 0 && Object.prototype.hasOwnProperty.call(shortLabels, story.slug)
-      const narrowLabel = story.slug === 'kispoko-shawnee-division-war-leaders'
-      return `<div class="usp-pin${useShort ? ' usp-pin-label-left' : posClass}${narrowLabel ? ' usp-pin-label-narrow' : ''}" style="left:${leftPct}%;top:${topPct}%"><span class="usp-pin-dot" aria-hidden="true"></span><span class="usp-pin-tag">${escapeHtml(useShort ? shortLabels[story.slug] : p.label)}</span></div>`
+      const narrowLabel = story.slug === 'kispoko-shawnee-division-war-leaders' || story.slug === 'manchester-goose-creek-salt-works-county-seat'
+      return `<div class="usp-pin${useShort ? ' usp-pin-label-left' : posClass}${narrowLabel ? ' usp-pin-label-narrow' : ''}${story.slug === 'manchester-goose-creek-salt-works-county-seat' ? ' usp-pin-wrap-label' : ''}" style="left:${leftPct}%;top:${topPct}%"><span class="usp-pin-dot" aria-hidden="true"></span><span class="usp-pin-tag">${escapeHtml(useShort ? shortLabels[story.slug] : p.label)}</span></div>`
     })
     .join('')
 
@@ -740,7 +758,7 @@ export function renderWhereItHappenedCard(story, matchedMarkers = [], variant = 
   const placeSummary = formatCountiesBadge(counties) || story.matchedPlace || 'Kentucky'
   const mapAlt = geo.protectedStory
     ? `Approximate location map for ${story.title} in ${placeSummary}`
-    : `Map showing ${projectedPins.length > 1 ? `${projectedPins.length} locations` : 'location'} for ${story.title} in ${placeSummary}`
+    : `Map showing ${projectedPins.length > 1 ? `${projectedPins.length} locations` : 'location'} for ${story.title}${String(story.title || '').includes(placeSummary) ? '' : ` in ${placeSummary}`}`
 
   const latStr = geo.lat.toFixed(geo.decimals)
   const lonStr = geo.lon.toFixed(geo.decimals)

@@ -2,7 +2,9 @@
 /**
  * Story pages must not put AI face or culture-figure art in social or structured data.
  * Fails when a dist/stories page has og:image, twitter:image, or a JSON-LD ImageObject
- * whose URL contains `__ai` or `/figures/`. The visible hero may still use that file.
+ * whose URL contains `__ai` or `/figures/`, or whose story photo metadata (credit, license,
+ * attribution, title, alt, or ai: true) marks it as AI art even under a plain filename.
+ * The visible hero may still use that file.
  *
  *   node scripts/check-no-ai-og.mjs --self-test
  *   node scripts/check-no-ai-og.mjs            # scan dist/stories
@@ -16,6 +18,58 @@ const AI_ART = /__ai|\/figures\//
 
 export function aiArtUrl(url) {
   return AI_ART.test(String(url || ''))
+}
+
+/** True when a story photo's own metadata marks it as AI art, whatever its filename. */
+export function photoIsAi(photo) {
+  if (!photo || typeof photo !== 'object') return false
+  if (photo.ai === true) return true
+  const meta = ['credit', 'license', 'attribution', 'title', 'alt', 'source_label']
+    .map((k) => String(photo[k] ?? ''))
+    .join(' | ')
+  return /\bAI[ -](illustration|generated|image|art)\b|Original AI illustration/i.test(meta)
+}
+
+/** Basename stem of an image URL, ignoring directories, extension, and responsive size suffixes. */
+function imageStem(url) {
+  const clean = String(url || '').split(/[?#]/)[0]
+  const base = clean.slice(clean.lastIndexOf('/') + 1)
+  return base.replace(/\.[a-z0-9]+$/i, '').replace(/-(?:96|112|320|480|640|800|960|1120|1280|1600|1920)$/i, '')
+}
+
+/** Stems of every story photo whose metadata marks it as AI art. */
+export function aiPhotoUrls(photos) {
+  const stems = new Set()
+  for (const photo of photos) {
+    if (!photoIsAi(photo)) continue
+    for (const k of ['image_url', 'webp', 'jpg']) if (photo[k]) stems.add(imageStem(photo[k]))
+  }
+  return stems
+}
+
+/** Story photos from public/content/stories/*.json and public/content/story-photos.json. */
+export function loadStoryPhotos(base = root) {
+  const photos = []
+  const dir = path.join(base, 'public/content/stories')
+  if (fs.existsSync(dir)) {
+    for (const name of fs.readdirSync(dir)) {
+      if (!name.endsWith('.json')) continue
+      try {
+        const story = JSON.parse(fs.readFileSync(path.join(dir, name), 'utf8'))
+        if (story.photo) photos.push(story.photo)
+      } catch {}
+    }
+  }
+  const index = path.join(base, 'public/content/story-photos.json')
+  if (fs.existsSync(index)) {
+    try {
+      const data = JSON.parse(fs.readFileSync(index, 'utf8'))
+      for (const group of ['bySlug', 'byHistoryId']) {
+        for (const entry of Object.values(data[group] || {})) if (entry?.photo) photos.push(entry.photo)
+      }
+    } catch {}
+  }
+  return photos
 }
 
 function metaContent(html, re) {
@@ -58,8 +112,8 @@ export function socialImageUrls(html) {
   return urls
 }
 
-export function aiSocialHits(html) {
-  return socialImageUrls(html).filter(aiArtUrl)
+export function aiSocialHits(html, aiStems = new Set()) {
+  return socialImageUrls(html).filter((url) => aiArtUrl(url) || aiStems.has(imageStem(url)))
 }
 
 function storyPages(dir) {
@@ -92,6 +146,19 @@ ${body}`
   if (aiSocialHits(twitterOnly).length === 0) problems.push('self-test: twitter:image __ai was allowed')
   const omitted = `<meta property="og:image" content="${logo}" /><meta name="twitter:image" content="${logo}" /><img src="${ai}">`
   if (aiSocialHits(omitted).length !== 0) problems.push('self-test: logo fallback with no ImageObject was flagged')
+  // SEO #466: an AI story photo saved under a plain filename (no __ai, not in /figures/) is still AI art.
+  // Its story photo metadata (credit, license, attribution, title, alt, or ai: true) says so.
+  const plainAi = 'https://kyhistorydrive.com/content/photos/stories/plain-name-ai-scene.jpg'
+  const aiMeta = { image_url: '/content/photos/stories/plain-name-ai-scene.jpg', credit: 'AI illustration · Kentucky History Drive; no known likeness exists', license: 'Original AI illustration' }
+  if (!photoIsAi(aiMeta)) problems.push('self-test: photo with AI credit/license metadata was not recognised as AI')
+  if (!photoIsAi({ image_url: '/x.jpg', ai: true })) problems.push('self-test: photo with ai: true was not recognised as AI')
+  if (photoIsAi({ image_url: '/content/photos/stories/elkton.jpg', credit: 'Nyttend', license: 'Public domain' })) problems.push('self-test: public-domain photo was treated as AI')
+  const aiUrls = aiPhotoUrls([aiMeta, { image_url: '/content/photos/stories/elkton.jpg', credit: 'Nyttend' }])
+  if (aiSocialHits(page(plainAi), aiUrls).length === 0) problems.push('self-test: plain-filename AI story photo in og/ImageObject was allowed')
+  const variant = page(logo).replace(logo, 'https://kyhistorydrive.com/content/photos/opt/stories/plain-name-ai-scene-1280.webp')
+  if (aiSocialHits(variant, aiUrls).length === 0) problems.push('self-test: responsive variant of a plain-filename AI story photo was allowed')
+  if (aiSocialHits(page(logo), aiUrls).length !== 0) problems.push('self-test: logo fallback was flagged by metadata check')
+  if (aiSocialHits(page('https://kyhistorydrive.com/content/photos/stories/elkton.jpg'), aiUrls).length !== 0) problems.push('self-test: non-AI story photo was flagged by metadata check')
   if (problems.length) {
     for (const p of problems) console.error(p)
     process.exit(1)
@@ -106,9 +173,10 @@ function scanDist() {
     console.error('check-no-ai-og: dist/stories has no story pages')
     process.exit(1)
   }
+  const aiStems = aiPhotoUrls(loadStoryPhotos())
   const hits = []
   for (const file of files) {
-    const bad = aiSocialHits(fs.readFileSync(file, 'utf8'))
+    const bad = aiSocialHits(fs.readFileSync(file, 'utf8'), aiStems)
     if (bad.length) hits.push(`${path.relative(root, file)}: ${[...new Set(bad)].join(', ')}`)
   }
   if (hits.length) {

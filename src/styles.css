@@ -5782,6 +5782,10 @@ html[data-hp-theme="light"] .about-seal-btn::after {
     height: 220px;
     flex: 0 0 220px;
   }
+  /* Design #466: anchor the crop at the top so the top of the head is not cut off at 390. */
+  .hp-lead-story.has-headshot .hp-lead-media-link picture img.hp-mag-hero-img.is-headshot {
+    object-position: 50% 0%;
+  }
   .hp-lead-story.has-headshot .hp-mag-hero-shade { display: none; }
   .hp-lead-story.has-headshot .hp-lead-title {
     position: static;

@@ -442,13 +442,7 @@
       "lat": 38.0733,
       "lon": -83.9511,
       "mapConfidence": "fuzzy",
-      "matchedPlace": "Gaitskill Mound",
-      "photo": {
-        "image_url": "/content/photos/stories/figures/culture-adena__ai-v1-1280.jpg",
-        "title": "AI illustration: Adena people near a conical burial mound; reconstructed from archaeological evidence",
-        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
-        "license": "Original AI illustration"
-      }
+      "matchedPlace": "Gaitskill Mound"
     },
     {
       "slug": "lost-john-the-miner-under-the-boulder-in-mammoth-cave",
@@ -2767,7 +2761,7 @@
       "briefDate": "2027-01-01",
       "county": "",
       "photo": {
-        "image_url": "/content/photos/stories/kispoko-shawnee-division-war-leaders.jpg",
+        "image_url": "/content/photos/stories/kispoko-shawnee-division-war-leaders__ai-v1.jpg",
         "title": "AI illustration of a Shawnee town on a riverbank in the Ohio country in the late 1700s, with bark-covered houses and families at daily work; not a view of Peckuwe; no known likeness exists",
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
@@ -5775,7 +5769,8 @@
         "attribution": "University of Pittsburgh Library System · Internet Archive · public domain",
         "year": 1799,
         "credit": "University of Pittsburgh Library System",
-        "license": "Public domain"
+        "license": "Public domain",
+        "fit": "contain"
       },
       "lat": 38.21113,
       "lon": -84.11874,
@@ -6209,8 +6204,8 @@
       "briefDate": "2027-01-01",
       "county": "Clay",
       "photo": {
-        "image_url": "/content/photos/stories/manchester-goose-creek-salt-works-county-seat.jpg",
-        "title": "AI illustration of an early 1800s salt works beside a creek in the eastern Kentucky mountains, with rows of iron kettles over furnaces and flatboats at the bank; not a view of the Goose Creek Salt Works",
+        "image_url": "/content/photos/stories/manchester-goose-creek-salt-works-county-seat__ai-v1.jpg",
+        "title": "AI illustration of an early 1800s salt works beside a creek in the eastern Kentucky mountains, with rows of iron kettles over furnaces and flatboats at the bank; not a view of the Goose Creek Salt Works; no known likeness exists",
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration"
       },
@@ -9472,7 +9467,7 @@
       "publishedDate": "2027-01-01",
       "summary": "After Lexington's Kentucky Association track closed in 1933, breeders bought Jack Keene's private track and opened Keeneland in 1936.",
       "proseChars": 2917,
-      "yearStart": 1933,
+      "yearStart": 1935,
       "yearEnd": 1944,
       "era": "modern",
       "tags": [

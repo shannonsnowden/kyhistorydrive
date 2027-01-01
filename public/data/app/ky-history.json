@@ -2506,8 +2506,8 @@
     "photo": {
       "image_url": "/people/portraits/blue-jacket__ai-portrait-v1-512.jpg",
       "webp": "/people/portraits/blue-jacket__ai-portrait-v1-512.webp",
-      "title": "AI illustration of Blue Jacket (Weyapiersenwah), Shawnee war chief, about 1787",
-      "alt": "AI illustration of Blue Jacket (Weyapiersenwah), Shawnee war chief, about 1787",
+      "title": "AI illustration of Blue Jacket (Weyapiersenwah), Shawnee war chief, about 1787; no known likeness exists",
+      "alt": "AI illustration of Blue Jacket (Weyapiersenwah), Shawnee war chief, about 1787; no known likeness exists",
       "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "license": "Original AI illustration",
       "fit": "contain"
@@ -5507,7 +5507,7 @@
     "subtitle": "Montgomery County · Slate Creek, east of Mount Sterling · 1789–1793",
     "latitude": 38.02875,
     "longitude": -83.82905,
-    "history": "Morgan's Station, on Slate Creek, east of present-day Mount Sterling, was settled in 1789 and attacked on April 1, 1793.\n\nThe war party struck nearly a year after Kentucky statehood, while the men were working in the fields.\n\nKentucky Historical Society marker #115 records that 19 women and children were captured, one woman hid in the springhouse to raise the alarm, and 12 of the prisoners were killed. Survivor John Wade Jr. later told collector John D. Shane that settlers crowded into a single blockhouse with one gun.\n\nThe pin marks the historic Morgan's Station locality on Slate Creek, nearly east of Mount Sterling in Montgomery County.",
+    "history": "Morgan's Station, on Slate Creek, east of present-day Mount Sterling, was settled in 1789 and attacked on April 1, 1793.\n\nThe war party struck nearly a year after Kentucky statehood, while the men were working in the fields.\n\nKentucky Historical Society marker #115 records that 19 women and children were captured, one woman hid in the springhouse to raise the alarm, and 12 of the prisoners were killed. Survivor John Wade Jr. later told collector John D. Shane that settlers crowded into a single blockhouse with one gun.\n\nThe pin marks the historic Morgan's Station locality on Slate Creek, east of Mount Sterling in Montgomery County.",
     "source_date": "2026-12-29",
     "marker_title": "Morgan's Station",
     "geocode_source": "usgs-gnis-2491623",
@@ -5623,7 +5623,7 @@
     "geocode_source": "hmdb-87858",
     "geocode_note": "HMdb marker 87858 (This Site is Birth Place of Local History), south end of Riverside Park, Manchester, Clay County (37°8.767′N 83°45.667′W = 37.146117, -83.761117). KHS marker #531 is about the 1862 destruction and stands at a different spot, so it is not the pin.",
     "category": "industry",
-    "website": "https://history.ky.gov/markers/goose-creek-salt-works",
+    "website": "https://www.hmdb.org/m.asp?m=87858",
     "sources": [
       "https://history.ky.gov/markers/goose-creek-salt-works",
       "https://www.hmdb.org/m.asp?m=87858",
@@ -5632,8 +5632,8 @@
     "year_start": 1790,
     "year_end": 1862,
     "photo": {
-      "image_url": "/content/photos/stories/manchester-goose-creek-salt-works-county-seat.jpg",
-      "title": "AI illustration of an early 1800s salt works beside a creek in the eastern Kentucky mountains, with rows of iron kettles over furnaces and flatboats at the bank; not a view of the Goose Creek Salt Works",
+      "image_url": "/content/photos/stories/manchester-goose-creek-salt-works-county-seat__ai-v1.jpg",
+      "title": "AI illustration of an early 1800s salt works beside a creek in the eastern Kentucky mountains, with rows of iron kettles over furnaces and flatboats at the bank; not a view of the Goose Creek Salt Works; no known likeness exists",
       "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
       "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
       "license": "Original AI illustration"
@@ -5659,7 +5659,7 @@
     "year_start": 1759,
     "year_end": 1782,
     "photo": {
-      "image_url": "/content/photos/stories/kispoko-shawnee-division-war-leaders.jpg",
+      "image_url": "/content/photos/stories/kispoko-shawnee-division-war-leaders__ai-v1.jpg",
       "title": "AI illustration of a Shawnee town on a riverbank in the Ohio country in the late 1700s, with bark-covered houses and families at daily work; not a view of Peckuwe; no known likeness exists",
       "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
       "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
@@ -5669,7 +5669,7 @@
   {
     "id": "keeneland-race-course-lexington-fayette-1933-1944",
     "name": "Keeneland Race Course (Lexington)",
-    "subtitle": "Fayette County · Versailles Rd., Lexington · Keeneland Association 1933 · opened October 15, 1936",
+    "subtitle": "Fayette County · Versailles Rd., Lexington · Keeneland Association 1935 · opened October 15, 1936",
     "latitude": 38.04555556,
     "longitude": -84.61055556,
     "history": "After the Kentucky Association track closed in 1933, breeders formed the Keeneland Association and bought Jack Keene's private track. Hal Price Headley served as president until 1951.\n\nKeeneland opened on October 15, 1936. The first Blue Grass Stakes, in April 1937, was won by Fencing, and the November Breeding Stock Sale has run since 1944.\n\nThe pin marks Keeneland Race Course in Lexington.",
@@ -5682,7 +5682,7 @@
     "sources": [
       "https://grokipedia.com/page/Keeneland"
     ],
-    "year_start": 1933,
+    "year_start": 1935,
     "year_end": 1944,
     "photo": {
       "image_url": "/content/photos/stories/horse-series-keeneland-jack-keenes-private-track.jpg",
