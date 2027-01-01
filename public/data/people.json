@@ -219,12 +219,12 @@
       "name": "George Rogers Clark",
       "dates": null,
       "image": {
-        "webp": "/people/portraits/george-rogers-clark__ai-portrait-v2-512.webp",
-        "jpg": "/people/portraits/george-rogers-clark__ai-portrait-v2-512.jpg"
+        "webp": "/people/portraits/george-rogers-clark-512.webp",
+        "jpg": "/people/portraits/george-rogers-clark-512.jpg"
       },
-      "credit": "AI illustration · Kentucky History Drive",
-      "ai": true,
-      "license": "Original AI illustration",
+      "credit": "James B. Longacre, after John Wesley Jarvis · Public domain · via Wikimedia Commons",
+      "ai": false,
+      "license": "Public domain",
       "licenseUrl": null,
       "stories": [
         "bland-w-ballard-of-tick-creek",
@@ -255,9 +255,10 @@
         "isaac-ruddell-and-the-guns-at-ruddells-station",
         "fort-jefferson-clarks-fort-on-chickasaw-ground",
         "isaac-hite-of-cave-spring",
-        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed"
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed",
+        "kispoko-shawnee-division-war-leaders"
       ],
-      "sourceFile": null
+      "sourceFile": "George Rogers Clark.jpg"
     },
     {
       "id": "richard-henderson",
@@ -2142,7 +2143,8 @@
         "capt-thomas-bullitts-1773-survey-party",
         "mount-washington-grows-from-the-crossroads",
         "pontiacs-war-and-the-proclamation-line-of-1763",
-        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
+        "michael-cassidy-and-cassidy-station-near-flemingsburg"
       ],
       "sourceFile": "Gilbert Stuart Williamstown Portrait of George Washington.jpg"
     },
@@ -8799,6 +8801,177 @@
         "morgans-station-montgomery-county-raid-1793"
       ],
       "sourceFile": null
+    },
+    {
+      "id": "michael-cassidy",
+      "name": "Michael Cassidy",
+      "dates": "1755–1829",
+      "image": {
+        "webp": "/people/portraits/michael-cassidy__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/michael-cassidy__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "michael-cassidy-and-cassidy-station-near-flemingsburg"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "dorinda-cassidy",
+      "name": "Dorinda Cassidy",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/dorinda-cassidy__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/dorinda-cassidy__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "michael-cassidy-and-cassidy-station-near-flemingsburg"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "abraham-leforge",
+      "name": "Abraham LeForge",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/abraham-leforge__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/abraham-leforge__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "michael-cassidy-and-cassidy-station-near-flemingsburg"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "ayres-leforge",
+      "name": "Ayres LeForge",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/ayres-leforge__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/ayres-leforge__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "michael-cassidy-and-cassidy-station-near-flemingsburg"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "hugh-white",
+      "name": "Hugh White",
+      "dates": "1776–1856",
+      "image": {
+        "webp": "/people/portraits/hugh-white__photo-512.webp",
+        "jpg": "/people/portraits/hugh-white__photo-512.jpg"
+      },
+      "credit": "Matthew Harris Jouett · Public domain · via Find a Grave",
+      "ai": false,
+      "license": "Public domain",
+      "licenseUrl": null,
+      "stories": [
+        "manchester-goose-creek-salt-works-county-seat"
+      ],
+      "sourceFile": null,
+      "creditUrl": "https://www.findagrave.com/memorial/78182695/hugh-lowry-white"
+    },
+    {
+      "id": "james-cambron",
+      "name": "James Cambron",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/james-cambron__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/james-cambron__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "savage-cave-15lo11-logan-county-shelter"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "puckeshinwau",
+      "name": "Puckeshinwau",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/puckeshinwau__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/puckeshinwau__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "kispoko-shawnee-division-war-leaders"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "jack-keene",
+      "name": "Jack Keene",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/jack-keene__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/jack-keene__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-keeneland-jack-keenes-private-track"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "hal-price-headley",
+      "name": "Hal Price Headley",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/hal-price-headley__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/hal-price-headley__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-keeneland-jack-keenes-private-track"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "fencing-horse",
+      "name": "Fencing",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/fencing-horse__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/fencing-horse__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-keeneland-jack-keenes-private-track"
+      ],
+      "sourceFile": null
     }
   ],
   "storySubjects": {
@@ -8817,7 +8990,6 @@
     "black-hoof-the-shawnee-warrior-who-chose-peace": "black-hoof",
     "evan-williams-on-the-louisville-wharf": "evan-williams",
     "mary-draper-ingles-escapes-through-kentucky-1755": "mary-draper-ingles",
-    "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor": "john-adair",
     "col-william-russell-iii": "william-russell-iii",
     "bland-w-ballard-of-tick-creek": "bland-ballard",
     "pontiacs-war-and-the-proclamation-line-of-1763": "pontiac",
@@ -8851,26 +9023,26 @@
     "gen-green-clay-the-surveyor-who-built-clermont": "green-clay",
     "isaac-shelby-old-kings-mountain": "isaac-shelby",
     "squire-boones-painted-stone": "squire-boone",
-    "thomas-metcalfe-old-stone-hammer-and-forest-retreat": "thomas-metcalfe",
     "jack-jouett-kentuckys-midnight-rider": "jack-jouett",
     "walker-daniel-danvilles-namesake": "walker-daniel",
     "william-hoy-and-hoys-station": "william-hoy",
     "capt-james-estill-estills-defeat": "james-estill",
     "col-john-holder-at-lower-howards-creek": "john-holder",
-    "humphrey-marshall-surveyor-senator-and-kentucky-historian": "humphrey-marshall",
     "alexander-scott-bullitt-from-a-shelby-county-claim-to-oxmoor": "alexander-scott-bullitt",
     "capt-billy-bush-and-the-bush-settlement": "william-bush",
     "col-thomas-marshall-at-buck-pond": "thomas-marshall-col",
     "father-david-rice-and-kentuckys-first-presbyterian-churches": "david-rice",
+    "humphrey-marshall-surveyor-senator-and-kentucky-historian": "humphrey-marshall",
     "harry-innes": "harry-innes",
-    "james-garrard-bourbon-county-minister-and-kentuckys-second-governor": "james-garrard",
     "john-filson-kentucke-1784": "john-filson",
     "gen-james-wilkinson-kentuckys-agent-13": "james-wilkinson",
     "basil-haydens-high-rye-trail": "basil-hayden",
     "gen-charles-scott-and-petersburg": "charles-scott",
+    "james-garrard-bourbon-county-minister-and-kentuckys-second-governor": "james-garrard",
     "col-john-hardin-of-pleasant-run": "john-hardin",
     "moluntha-and-logans-raid-1786": "moluntha",
     "blue-jacket-weyapiersenwah": "blue-jacket",
+    "michael-cassidy-and-cassidy-station-near-flemingsburg": "michael-cassidy",
     "john-bradford-and-the-kentucke-gazette": "john-bradford",
     "william-whitley-sportsmans-hill": "william-whitley",
     "col-james-smith-captive-scout-and-cane-ridge-elder": "james-smith",
@@ -8879,7 +9051,6 @@
     "jacob-spears-early-bourbon-whiskey": "jacob-spears",
     "little-turtle-and-hardins-defeat-1790": "little-turtle",
     "capt-william-hubbells-ohio-flatboat-stand-1791": "william-hubbell",
-    "benjamin-sebastian-the-judge-on-spains-payroll": "benjamin-sebastian",
     "john-breckinridge-of-cabells-dale": "john-breckinridge",
     "peter-cartwright-the-backwoods-preacher-from-logan-county": "peter-cartwright",
     "jacob-beam-on-hardin-creek": "jacob-beam",
@@ -8888,23 +9059,27 @@
     "campbellsville-from-buckhorn-creek-to-county-seat": "andrew-campbell",
     "tecumseh-falls-at-the-thames-oct-5-1813": "tecumseh",
     "catherine-spears-carpenter-1818-casey-county-sweet-mash-and-sour-mash-recipes": "catherine-spears-carpenter",
-    "elkton-major-john-grays-sun-angled-square": "major-john-gray",
     "james-crow-on-glenns-creek": "james-c-crow",
     "j-w-dant-runs-it-on-a-log-1836": "j-w-dant",
+    "elkton-major-john-grays-sun-angled-square": "major-john-gray",
     "denmark-and-gaines-denmark-the-saddlebreds-foundation": "denmark-1839",
-    "bourbon-series-t-w-samuels-and-the-deatsville-distillery": "t-w-samuels",
     "lexington-blind-hero-of-woodburn": "lexington-stallion",
     "horse-series-mambrino-chief-the-trotter-who-came-to-ashland": "mambrino-chief",
     "henry-mckennas-fairfield-sour-mash": "henry-mckenna",
-    "bourbon-series-jack-beam-and-early-times": "jack-beam",
-    "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner": "isaac-murphy",
     "i-w-bernheim-from-peddler-to-i-w-harper": "isaac-w-bernheim",
     "george-garvin-brown-and-old-forester": "george-garvin-brown",
-    "bourbon-series-mary-dowling-and-waterfill-and-frazier": "mary-dowling",
     "aristides-winner-of-the-first-kentucky-derby": "aristides-horse",
+    "bourbon-series-t-w-samuels-and-the-deatsville-distillery": "t-w-samuels",
     "frederick-stitzels-barrel-racks-1879": "frederick-stitzel",
     "e-h-taylor-jr-and-the-bottled-in-bond-act-1897": "e-h-taylor-jr",
+    "horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner": "isaac-murphy",
     "the-woman-from-short-cave": "woman-from-short-cave",
+    "horse-series-keeneland-jack-keenes-private-track": "jack-keene",
+    "benjamin-sebastian-the-judge-on-spains-payroll": "benjamin-sebastian",
+    "bourbon-series-jack-beam-and-early-times": "jack-beam",
+    "thomas-metcalfe-old-stone-hammer-and-forest-retreat": "thomas-metcalfe",
+    "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor": "john-adair",
+    "bourbon-series-mary-dowling-and-waterfill-and-frazier": "mary-dowling",
     "zanes-trace-ends-at-maysville": "ebenezer-zane",
     "greenville-a-hilltop-seat-on-william-campbells-land": "william-campbell-muhlenberg"
   }

@@ -493,7 +493,28 @@
     "battle-of-fallen-timbers-maumee-lucas-ohio-1794",
     "fort-miami-maumee-lucas-ohio-1794",
     "thomas-marshall-col",
-    "culture-crumps-sink-archaic-fire"
+    "culture-crumps-sink-archaic-fire",
+    "michael-cassidy",
+    "dorinda-cassidy",
+    "abraham-leforge",
+    "ayres-leforge",
+    "hugh-white",
+    "james-cambron",
+    "puckeshinwau",
+    "jack-keene",
+    "hal-price-headley",
+    "fencing-horse",
+    "cassidy-station-fleming-1780s-1829",
+    "goose-creek-salt-works-manchester-clay-1790s-1862",
+    "peckuwe-battle-of-piqua-near-springfield-ohio-1780",
+    "keeneland-race-course-lexington-fayette-1933-1944",
+    "culture-savage-cave-archaic-shelter",
+    "michael-cassidy-and-cassidy-station-near-flemingsburg",
+    "manchester-goose-creek-salt-works-county-seat",
+    "savage-cave-15lo11-logan-county-shelter",
+    "kispoko-shawnee-division-war-leaders",
+    "horse-series-keeneland-jack-keenes-private-track",
+    "george-rogers-clark"
   ],
   "storyFiles": [
     "sweet-lick-knob-fort-ancient-gathering-place.json",
@@ -605,6 +626,11 @@
     "elkton-major-john-grays-sun-angled-square.json",
     "bourbon-series-t-w-samuels-and-the-deatsville-distillery.json",
     "morgans-station-montgomery-county-raid-1793.json",
-    "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami.json"
+    "battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami.json",
+    "michael-cassidy-and-cassidy-station-near-flemingsburg.json",
+    "manchester-goose-creek-salt-works-county-seat.json",
+    "savage-cave-15lo11-logan-county-shelter.json",
+    "kispoko-shawnee-division-war-leaders.json",
+    "horse-series-keeneland-jack-keenes-private-track.json"
   ]
 }

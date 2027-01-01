@@ -305,20 +305,22 @@
         "isaac-ruddell-and-the-guns-at-ruddells-station",
         "fort-jefferson-clarks-fort-on-chickasaw-ground",
         "isaac-hite-of-cave-spring",
-        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed"
+        "treaty-of-fort-finney-1786-the-shawnee-peace-that-failed",
+        "kispoko-shawnee-division-war-leaders"
       ],
       "role": "Revolutionary general, Illinois campaign",
       "native": false,
       "likeness": "portrait",
       "timing": "uncertain",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/George_Rogers_Clark.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "image": "/people/portraits/george-rogers-clark-512.jpg",
       "sourcePage": "https://commons.wikimedia.org/wiki/File:George_Rogers_Clark.jpg",
-      "license": "Original AI illustration",
+      "license": "Public domain",
       "licenseUrl": null,
-      "credit": "AI illustration · Kentucky History Drive",
+      "credit": "James B. Longacre, after John Wesley Jarvis · Public domain · via Wikimedia Commons",
       "freeToUse": true,
       "verified": true,
-      "notes": "Canonical face: AI illustration (Oct 2026), modeled on portrait of George Rogers Clark by C. D. Cook, c. 1810 (NPG.69.48; library likeness after Jarvis), public domain, https://commons.wikimedia.org/wiki/File:George_Rogers_Clark.jpg."
+      "notes": "Public-domain portrait of George Rogers Clark, engraved by James B. Longacre after John Wesley Jarvis, 1825. Wikimedia Commons File:George_Rogers_Clark.jpg, credited to the National Portrait Gallery. Replaced the AI illustration on Jan 1 2027 because a public-domain likeness exists. Local files george-rogers-clark-{512,96}.{jpg,webp}.",
+      "ai": false
     },
     {
       "id": "richard-henderson",
@@ -2800,7 +2802,8 @@
         "capt-thomas-bullitts-1773-survey-party",
         "mount-washington-grows-from-the-crossroads",
         "pontiacs-war-and-the-proclamation-line-of-1763",
-        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town"
+        "kenapacomaqua-1791-kentuckys-raid-on-the-eel-river-town",
+        "michael-cassidy-and-cassidy-station-near-flemingsburg"
       ],
       "role": "President (mention)",
       "native": false,
@@ -11853,12 +11856,256 @@
       "ai": true,
       "county": "Fayette",
       "notes": "Lexington-based Presbyterian minister who interviewed Kentucky pioneers including Morgan's Station survivor John Wade Jr. No known likeness. Studio AI portrait v1 (3/4 right gaze, Dec 29 2026 pack)."
+    },
+    {
+      "id": "michael-cassidy",
+      "name": "Michael Cassidy",
+      "aliases": [],
+      "lifeDates": "1755–1829",
+      "stories": [
+        "michael-cassidy-and-cassidy-station-near-flemingsburg"
+      ],
+      "role": "Irish-born Revolutionary War veteran, founder of Cassidy Station, and Fleming County's first state senator (1755–1829)",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "county": "Fleming",
+      "notes": "Built Cassidy Station near Flemingsburg in the later 1780s. No known likeness found on Commons, Find a Grave (gravestone and marker only), or the marker page. Studio AI portrait v1 (3/4 left gaze, Jan 1 2027 pack)."
+    },
+    {
+      "id": "dorinda-cassidy",
+      "name": "Dorinda Cassidy",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "michael-cassidy-and-cassidy-station-near-flemingsburg"
+      ],
+      "role": "Daughter of Michael Cassidy; married Ayres LeForge",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "county": "Fleming",
+      "notes": "Daughter of Michael Cassidy who married Ayres LeForge. No known likeness. Studio AI portrait v1 (3/4 right gaze, Jan 1 2027 pack)."
+    },
+    {
+      "id": "abraham-leforge",
+      "name": "Abraham LeForge",
+      "aliases": [
+        "Abraham LaForge"
+      ],
+      "lifeDates": null,
+      "stories": [
+        "michael-cassidy-and-cassidy-station-near-flemingsburg"
+      ],
+      "role": "Fleming County miller; had a gristmill on Fleming Creek by 1798",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "county": "Fleming",
+      "notes": "Father of Ayres LeForge. No known likeness. Studio AI portrait v1 (3/4 left gaze, Jan 1 2027 pack)."
+    },
+    {
+      "id": "ayres-leforge",
+      "name": "Ayres LeForge",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "michael-cassidy-and-cassidy-station-near-flemingsburg"
+      ],
+      "role": "Son of Abraham LeForge; married Dorinda Cassidy",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "county": "Fleming",
+      "notes": "Married Dorinda Cassidy, linking the Cassidy and LeForge families. No known likeness. Studio AI portrait v1 (turned gaze, Jan 1 2027 pack)."
+    },
+    {
+      "id": "hugh-white",
+      "name": "Hugh White",
+      "aliases": [
+        "Hugh Lowry White",
+        "Gen. Hugh White"
+      ],
+      "lifeDates": "1776–1856",
+      "stories": [
+        "manchester-goose-creek-salt-works-county-seat"
+      ],
+      "role": "Salt maker who opened a store at the Goose Creek Salt Works in 1806",
+      "native": false,
+      "likeness": "portrait",
+      "timing": "contemporary",
+      "image": "/people/portraits/hugh-white__photo-512.jpg",
+      "sourcePage": "https://www.findagrave.com/memorial/78182695/hugh-lowry-white",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "credit": "Matthew Harris Jouett · Public domain · via Find a Grave",
+      "freeToUse": true,
+      "verified": true,
+      "ai": false,
+      "county": "Clay",
+      "notes": "Gen. Hugh Lowry White (1776–1856) of Manchester, Clay County, salt maker and militia brigadier general. Find a Grave memorial 78182695 identifies the portrait as 'Portrait of Gen. White by Matthew Harris Jouette.' Jouett died in 1827, so the painting is public domain. The memorial says he came to Clay County after his brother bought the Collins/Outlaw salt works in 1804, sat as assistant circuit judge at the first county court on April 13, 1807, and helped donate land for the county seat first named Greenville and renamed Manchester in December 1807. Local files hugh-white__photo-{512,96}.{jpg,webp}. Replaced the AI portrait before the Jan 1 2027 pack commit.",
+      "creditUrl": "https://www.findagrave.com/memorial/78182695/hugh-lowry-white"
+    },
+    {
+      "id": "james-cambron",
+      "name": "James Cambron",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "savage-cave-15lo11-logan-county-shelter"
+      ],
+      "role": "Avocational archaeologist who named the Savage Cave point in 1975",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "county": "Logan",
+      "notes": "Named the Savage Cave point in 1975 for its type site, Savage Cave in Logan County. No known likeness verified. Studio AI portrait v1 (turned gaze, Jan 1 2027 pack)."
+    },
+    {
+      "id": "puckeshinwau",
+      "name": "Puckeshinwau",
+      "aliases": [
+        "Pucksinwah",
+        "Puckesinwa"
+      ],
+      "lifeDates": null,
+      "stories": [
+        "kispoko-shawnee-division-war-leaders"
+      ],
+      "role": "Kispoko Shawnee war chief, father of Tecumseh; killed at Point Pleasant in 1774",
+      "native": true,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "county": null,
+      "notes": "Kispoko war chief killed at the Battle of Point Pleasant on October 10, 1774. No known likeness. Studio AI portrait v1 (3/4 left gaze, Jan 1 2027 pack)."
+    },
+    {
+      "id": "jack-keene",
+      "name": "Jack Keene",
+      "aliases": [
+        "J. O. Keene",
+        "J.O. \"Jack\" Keene"
+      ],
+      "lifeDates": null,
+      "stories": [
+        "horse-series-keeneland-jack-keenes-private-track"
+      ],
+      "role": "Horseman who built the private track and clubhouse that became Keeneland",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "county": "Fayette",
+      "notes": "J. O. \"Jack\" Keene built a private track on his farm named Keeneland; the Keeneland Association bought 147½ acres in 1933. No verified public-domain likeness found. Studio AI portrait v1 (3/4 right gaze, Jan 1 2027 pack)."
+    },
+    {
+      "id": "hal-price-headley",
+      "name": "Hal Price Headley",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "horse-series-keeneland-jack-keenes-private-track"
+      ],
+      "role": "Lexington breeder and first president of the Keeneland Association, until 1951",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "county": "Fayette",
+      "notes": "President of the Keeneland Association until 1951. Commons has his house, not a portrait. Studio AI portrait v1 (turned gaze, Jan 1 2027 pack)."
+    },
+    {
+      "id": "fencing-horse",
+      "name": "Fencing",
+      "aliases": [],
+      "lifeDates": null,
+      "stories": [
+        "horse-series-keeneland-jack-keenes-private-track"
+      ],
+      "role": "Thoroughbred owned by Maxwell Howard; won the first Blue Grass Stakes at Keeneland in April 1937",
+      "native": false,
+      "likeness": "none-known",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "county": "Fayette",
+      "notes": "Won the first Blue Grass Stakes at Keeneland in April 1937. No public-domain picture of the horse found. Studio AI illustration v1 (Jan 1 2027 pack)."
     }
   ],
   "storySubjects": {
     "john-adair-mercer-county-soldier-and-kentuckys-eighth-governor": "john-adair",
     "bourbon-series-mary-dowling-and-waterfill-and-frazier": "mary-dowling",
     "humphrey-marshall-surveyor-senator-and-kentucky-historian": "humphrey-marshall",
-    "bourbon-series-t-w-samuels-and-the-deatsville-distillery": "t-w-samuels"
+    "bourbon-series-t-w-samuels-and-the-deatsville-distillery": "t-w-samuels",
+    "michael-cassidy-and-cassidy-station-near-flemingsburg": "michael-cassidy",
+    "horse-series-keeneland-jack-keenes-private-track": "jack-keene"
   }
 }

@@ -47,7 +47,7 @@ export const PORTRAIT_ALTS = {
   'hugh-forbes': 'AI illustration of Hugh Forbes, Scottish-born founder of Mount Sterling, about 1790',
   'daniel-boone': "AI illustration of Daniel Boone in old age, after Chester Harding's 1820 portrait",
   'benjamin-logan': 'AI illustration of Benjamin Logan, Kentucky pioneer and militia general',
-  'george-rogers-clark': 'AI illustration of George Rogers Clark, after his c. 1810 portrait by C. D. Cook',
+  'george-rogers-clark': 'Portrait of George Rogers Clark, engraved by James B. Longacre after John Wesley Jarvis, 1825',
   'john-bradford': 'AI illustration of John Bradford, printer of the Kentucke Gazette',
   moluntha: 'AI illustration of Moluntha, elderly Mekoche Shawnee civil chief, about 1786',
   blackfish: 'AI illustration of Blackfish, Chillicothe Shawnee war chief, about 1778',
@@ -275,6 +275,17 @@ export const PORTRAIT_ALTS = {
   'leslie-b-samuels': "AI illustration of Leslie B. Samuels, manager of the Deatsville distillery through the 1909 fire and 1933 rebuild, in an early 1900s dark wool suit; no known likeness exists",
   'john-wade-jr': "AI illustration of John Wade Jr., survivor of the April 1, 1793 Morgan's Station raid in Montgomery County, in an early 1800s homespun wool coat; no known likeness exists",
   'john-d-shane': "AI illustration of Reverend John D. Shane, Presbyterian minister and collector of Kentucky frontier oral histories, in a mid-1800s clerical frock coat; no known likeness exists",
+  // Jan 1 2027 pack. AI portraits v1. None-known.
+  'michael-cassidy': "AI illustration of Michael Cassidy, Irish-born Revolutionary War veteran and founder of Cassidy Station near Flemingsburg, in a late 1780s dark wool coat and linen neck cloth; no known likeness exists",
+  'dorinda-cassidy': "AI illustration of Dorinda Cassidy, daughter of Michael Cassidy, in an early 1800s high-waisted dress and shawl; no known likeness exists",
+  'abraham-leforge': "AI illustration of Abraham LeForge, Fleming County miller who had a gristmill on Fleming Creek by 1798, in a dark coat and waistcoat; no known likeness exists",
+  'ayres-leforge': "AI illustration of Ayres LeForge, son of Abraham LeForge and husband of Dorinda Cassidy, in an early 1800s brown wool coat; no known likeness exists",
+  'hugh-white': "Portrait of Gen. Hugh White of Manchester, Clay County, by Matthew Harris Jouett",
+  'james-cambron': "AI illustration of James Cambron, avocational archaeologist who named the Savage Cave point in 1975, in a 1970s khaki shirt; no known likeness exists",
+  'puckeshinwau': "AI illustration of Puckeshinwau, Kispoko Shawnee war chief and father of Tecumseh, with roached hair and a trade-cloth shirt; no known likeness exists",
+  'jack-keene': "AI illustration of Jack Keene, horseman who built the private track that became Keeneland, in a 1920s tweed suit and flat cap; no known likeness exists",
+  'hal-price-headley': "AI illustration of Hal Price Headley, first president of the Keeneland Association, in a 1930s double-breasted suit; no known likeness exists",
+  'fencing-horse': "AI illustration of Fencing, the Thoroughbred that won the first Blue Grass Stakes at Keeneland in April 1937, a bay horse standing in a paddock; no known likeness exists",
 }
 
 export function portraitAlt(person) {

@@ -1687,7 +1687,7 @@
       "county": "Nelson"
     },
     "morgans-station-montgomery-county-raid-1793": {
-      "reason": "Dec 29 2026: Pin the historic Morgan's Station locality on Slate Creek, nearly east of Mount Sterling, Montgomery County, using USGS GNIS Morgans Station Meeting House (historical) (38.02875, -83.82905). KHS directional marker #115 (\"Morgan's Station - 6 Miles\") stands 2 mi. E of Mt. Sterling; KHS JSON lacks lat/lon. Years 1789 (settled)–1793 (April 1 raid). County Montgomery.",
+      "reason": "Dec 29 2026: Pin the historic Morgan's Station locality on Slate Creek, east of Mount Sterling, Montgomery County, using USGS GNIS Morgans Station Meeting House (historical) (38.02875, -83.82905). KHS directional marker #115 (\"Morgan's Station - 6 Miles\") stands 2 mi. E of Mt. Sterling; KHS JSON lacks lat/lon. Years 1789 (settled)–1793 (April 1 raid). County Montgomery.",
       "date": "2026-12-29",
       "historyId": "morgans-station-montgomery-1789-1793",
       "lat": 38.02875,
@@ -1708,6 +1708,53 @@
       "alsoHistoryIds": [
         "fort-miami-maumee-lucas-ohio-1794"
       ]
+    },
+    "michael-cassidy-and-cassidy-station-near-flemingsburg": {
+      "reason": "Jan 1 2027: pin the approximate Cassidy Station site one mile south of KHS marker #1388 at KY 32 & Cassidy Rd., west of Flemingsburg, Fleming County (38.406885, -83.767933). The marker is directional and the precise site is uncertain. Years later 1780s (station)–1829 (death). County Fleming.",
+      "date": "2027-01-01",
+      "historyId": "cassidy-station-fleming-1780s-1829",
+      "lat": 38.406885,
+      "lon": -83.767933,
+      "yearStart": 1785,
+      "yearEnd": 1829,
+      "county": "Fleming"
+    },
+    "manchester-goose-creek-salt-works-county-seat": {
+      "reason": "Jan 1 2027: pin HMdb marker 87858 at the Goose Creek Salt Works Pioneer Village, south end of Riverside Park, Manchester, Clay County (37.146117, -83.761117). Not KHS marker #531, which marks the 1862 destruction at a different spot. Years mid-1790s–1862. County Clay.",
+      "date": "2027-01-01",
+      "historyId": "goose-creek-salt-works-manchester-clay-1790s-1862",
+      "lat": 37.146117,
+      "lon": -83.761117,
+      "yearStart": 1790,
+      "yearEnd": 1862,
+      "county": "Clay"
+    },
+    "savage-cave-15lo11-logan-county-shelter": {
+      "reason": "Jan 1 2027: protected archaeological site with human remains (NRHP address restricted; 2026 NAGPRA notice); unpinned. No History pin and no county-level point. County-level wording only (Logan County). Years -5000 to 652: Early Archaic occupation from about 7,000 years ago (Savage Cave point, 7,000–6,000 B.P.) through Middle Woodland radiocarbon dates ending AD 428–652, not the excavation or listing dates.",
+      "date": "2027-01-01",
+      "yearStart": -5000,
+      "yearEnd": 652,
+      "county": "Logan"
+    },
+    "kispoko-shawnee-division-war-leaders": {
+      "reason": "Jan 1 2027: out-of-state pin, near Springfield, Ohio. Peckuwe, home of the Pekowi and Kispoko divisions, at HMdb marker 35171 (The Battle of Piqua), George Rogers Clark Memorial Park, Clark County, Ohio (39.90835, -83.911367). No honest Kentucky place for the division. County blank.",
+      "date": "2027-01-01",
+      "historyId": "peckuwe-battle-of-piqua-near-springfield-ohio-1780",
+      "lat": 39.90835,
+      "lon": -83.911367,
+      "yearStart": 1759,
+      "yearEnd": 1782,
+      "county": ""
+    },
+    "horse-series-keeneland-jack-keenes-private-track": {
+      "reason": "Jan 1 2027: pin Keeneland Race Course, Lexington, Fayette County (38.04555556, -84.61055556). Years 1933 (association incorporated)–1944 (November sale begins). County Fayette.",
+      "date": "2027-01-01",
+      "historyId": "keeneland-race-course-lexington-fayette-1933-1944",
+      "lat": 38.04555556,
+      "lon": -84.61055556,
+      "yearStart": 1933,
+      "yearEnd": 1944,
+      "county": "Fayette"
     }
   }
 }

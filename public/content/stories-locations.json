@@ -4,8 +4,8 @@
     "exact": 12,
     "fuzzy": 48,
     "county": 5,
-    "override": 200,
-    "none": 51
+    "override": 204,
+    "none": 52
   },
   "locations": {
     "crumps-sink-4-000-years-of-fire-on-the-big-barrens": {
@@ -2551,6 +2551,46 @@
       "mapConfidence": null,
       "matchedPlace": null,
       "historyId": null
+    },
+    "savage-cave-15lo11-logan-county-shelter": {
+      "slug": "savage-cave-15lo11-logan-county-shelter",
+      "lat": null,
+      "lon": null,
+      "mapConfidence": null,
+      "matchedPlace": null,
+      "historyId": null
+    },
+    "kispoko-shawnee-division-war-leaders": {
+      "slug": "kispoko-shawnee-division-war-leaders",
+      "lat": 39.90835,
+      "lon": -83.911367,
+      "mapConfidence": "override",
+      "matchedPlace": "Peckuwe, Battle of Piqua (near Springfield, Ohio)",
+      "historyId": "peckuwe-battle-of-piqua-near-springfield-ohio-1780"
+    },
+    "michael-cassidy-and-cassidy-station-near-flemingsburg": {
+      "slug": "michael-cassidy-and-cassidy-station-near-flemingsburg",
+      "lat": 38.406885,
+      "lon": -83.767933,
+      "mapConfidence": "override",
+      "matchedPlace": "Cassidy Station (near Flemingsburg)",
+      "historyId": "cassidy-station-fleming-1780s-1829"
+    },
+    "manchester-goose-creek-salt-works-county-seat": {
+      "slug": "manchester-goose-creek-salt-works-county-seat",
+      "lat": 37.146117,
+      "lon": -83.761117,
+      "mapConfidence": "override",
+      "matchedPlace": "Goose Creek Salt Works (Manchester)",
+      "historyId": "goose-creek-salt-works-manchester-clay-1790s-1862"
+    },
+    "horse-series-keeneland-jack-keenes-private-track": {
+      "slug": "horse-series-keeneland-jack-keenes-private-track",
+      "lat": 38.04555556,
+      "lon": -84.61055556,
+      "mapConfidence": "override",
+      "matchedPlace": "Keeneland Race Course (Lexington)",
+      "historyId": "keeneland-race-course-lexington-fayette-1933-1944"
     }
   }
 }

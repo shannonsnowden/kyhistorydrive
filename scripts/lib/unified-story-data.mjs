@@ -728,9 +728,10 @@ export function renderWhereItHappenedCard(story, matchedMarkers = [], variant = 
       const leftPct = Math.max(12, Math.min(88, ((p.x - vx) / vw) * 100)).toFixed(1)
       const topPct = Math.max(14, Math.min(86, ((p.y - vy) / vh) * 100)).toFixed(1)
       const posClass = idx % 2 === 1 ? ' usp-pin-secondary' : ''
-      const shortLabels = { 'battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami': 'Fallen Timbers', 'morgans-station-montgomery-county-raid-1793': "Morgan's Station" }
+      const shortLabels = { 'battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami': 'Fallen Timbers', 'morgans-station-montgomery-county-raid-1793': "Morgan's Station", 'bourbon-series-t-w-samuels-and-the-deatsville-distillery': 'Samuels Distillery', 'kispoko-shawnee-division-war-leaders': 'Peckuwe, near Springfield, Ohio', 'horse-series-keeneland-jack-keenes-private-track': 'Keeneland' }
       const useShort = idx === 0 && Object.prototype.hasOwnProperty.call(shortLabels, story.slug)
-      return `<div class="usp-pin${useShort ? ' usp-pin-label-left' : posClass}" style="left:${leftPct}%;top:${topPct}%"><span class="usp-pin-dot" aria-hidden="true"></span><span class="usp-pin-tag">${escapeHtml(useShort ? shortLabels[story.slug] : p.label)}</span></div>`
+      const narrowLabel = story.slug === 'kispoko-shawnee-division-war-leaders'
+      return `<div class="usp-pin${useShort ? ' usp-pin-label-left' : posClass}${narrowLabel ? ' usp-pin-label-narrow' : ''}" style="left:${leftPct}%;top:${topPct}%"><span class="usp-pin-dot" aria-hidden="true"></span><span class="usp-pin-tag">${escapeHtml(useShort ? shortLabels[story.slug] : p.label)}</span></div>`
     })
     .join('')
 

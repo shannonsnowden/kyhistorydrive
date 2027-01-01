@@ -2,6 +2,206 @@
   "generatedAt": "2026-11-13T10:44:01.684Z",
   "maxBytes": 204800,
   "images": {
+    "/content/photos/stories/manchester-goose-creek-salt-works-county-seat.jpg": {
+      "sha256": "9a8419646df91132b130d78bf24af1814fea5fd4363fb7a0eb1f9b38b7767b8c",
+      "width": 1280,
+      "height": 720,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/manchester-goose-creek-salt-works-county-seat-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/manchester-goose-creek-salt-works-county-seat-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/manchester-goose-creek-salt-works-county-seat-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/manchester-goose-creek-salt-works-county-seat-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/figures/culture-savage-cave-archaic-shelter__ai-v1-1280.jpg": {
+      "sha256": "4d0b456cbc41ebe0a1148ee28b2f26b9a5c06ad8767c74d8121416aea2bb0206",
+      "width": 1280,
+      "height": 720,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-savage-cave-archaic-shelter__ai-v1-1280-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-savage-cave-archaic-shelter__ai-v1-1280-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-savage-cave-archaic-shelter__ai-v1-1280-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-savage-cave-archaic-shelter__ai-v1-1280-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/kispoko-shawnee-division-war-leaders.jpg": {
+      "sha256": "b838480ebed78a979299c72118cbb9a0221911c977fa92b451196c104ddaf61a",
+      "width": 1280,
+      "height": 720,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/kispoko-shawnee-division-war-leaders-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/kispoko-shawnee-division-war-leaders-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/kispoko-shawnee-division-war-leaders-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/kispoko-shawnee-division-war-leaders-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/horse-series-keeneland-jack-keenes-private-track.jpg": {
+      "sha256": "dec066d7315e974c12060b98458a24922b3f3afa6bce0f98d03e8290af70ee44",
+      "width": 1920,
+      "height": 881,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/horse-series-keeneland-jack-keenes-private-track-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/horse-series-keeneland-jack-keenes-private-track-1600.avif",
+          "w": 1600
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/horse-series-keeneland-jack-keenes-private-track-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/horse-series-keeneland-jack-keenes-private-track-1600.webp",
+          "w": 1600
+        }
+      ]
+    },
+    "/content/photos/stories/figures/culture-ramey-mound__ai-v1-1280.jpg": {
+      "sha256": "f7ca612b64c3d0e47a6e255a5dc4879c1ddf1dbbe2b741f22278dad32894be1c",
+      "width": 1280,
+      "height": 720,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-ramey-mound__ai-v1-1280-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-ramey-mound__ai-v1-1280-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-ramey-mound__ai-v1-1280-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-ramey-mound__ai-v1-1280-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/figures/culture-treaty-of-hopewell__ai-v1-1280.jpg": {
+      "sha256": "b1a91633166b9902c7061d38bc4d26a0cf1b1b653ee3fd6bd174b50ec8d82649",
+      "width": 1280,
+      "height": 720,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-treaty-of-hopewell__ai-v1-1280-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-treaty-of-hopewell__ai-v1-1280-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-treaty-of-hopewell__ai-v1-1280-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-treaty-of-hopewell__ai-v1-1280-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami.jpg": {
+      "sha256": "2185d22d5489cbbe7f014fdf175ff2e8ada8cd1ef10e88cdc2b23229af295b22",
+      "width": 1920,
+      "height": 1271,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami-1600.avif",
+          "w": 1600
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami-1360.webp",
+          "w": 1360
+        }
+      ]
+    },
+    "/content/photos/stories/bourbon-series-t-w-samuels-and-the-deatsville-distillery.jpg": {
+      "sha256": "b480ef52735b7dd3aed82f24eabf97f63592dce7ee9d9be57a16b9e498b2f7cb",
+      "width": 1533,
+      "height": 1022,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/bourbon-series-t-w-samuels-and-the-deatsville-distillery-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/bourbon-series-t-w-samuels-and-the-deatsville-distillery-1533.avif",
+          "w": 1533
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/bourbon-series-t-w-samuels-and-the-deatsville-distillery-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/bourbon-series-t-w-samuels-and-the-deatsville-distillery-1533.webp",
+          "w": 1533
+        }
+      ]
+    },
     "/content/photos/stories/barbourville-the-knox-county-seat-on-the-cumberland.jpg": {
       "sha256": "a5b47c71e967ade6f4be9141c6a8ec1db73236ede0610107cf20665635ae4b05",
       "width": 1280,
@@ -1612,56 +1812,6 @@
         }
       ]
     },
-    "/content/photos/stories/figures/culture-ramey-mound__ai-v1-1280.jpg": {
-      "sha256": "f7ca612b64c3d0e47a6e255a5dc4879c1ddf1dbbe2b741f22278dad32894be1c",
-      "width": 1280,
-      "height": 720,
-      "avif": [
-        {
-          "src": "/content/photos/opt/stories/figures/culture-ramey-mound__ai-v1-1280-800.avif",
-          "w": 800
-        },
-        {
-          "src": "/content/photos/opt/stories/figures/culture-ramey-mound__ai-v1-1280-1280.avif",
-          "w": 1280
-        }
-      ],
-      "webp": [
-        {
-          "src": "/content/photos/opt/stories/figures/culture-ramey-mound__ai-v1-1280-800.webp",
-          "w": 800
-        },
-        {
-          "src": "/content/photos/opt/stories/figures/culture-ramey-mound__ai-v1-1280-1280.webp",
-          "w": 1280
-        }
-      ]
-    },
-    "/content/photos/stories/figures/culture-treaty-of-hopewell__ai-v1-1280.jpg": {
-      "sha256": "b1a91633166b9902c7061d38bc4d26a0cf1b1b653ee3fd6bd174b50ec8d82649",
-      "width": 1280,
-      "height": 720,
-      "avif": [
-        {
-          "src": "/content/photos/opt/stories/figures/culture-treaty-of-hopewell__ai-v1-1280-800.avif",
-          "w": 800
-        },
-        {
-          "src": "/content/photos/opt/stories/figures/culture-treaty-of-hopewell__ai-v1-1280-1280.avif",
-          "w": 1280
-        }
-      ],
-      "webp": [
-        {
-          "src": "/content/photos/opt/stories/figures/culture-treaty-of-hopewell__ai-v1-1280-800.webp",
-          "w": 800
-        },
-        {
-          "src": "/content/photos/opt/stories/figures/culture-treaty-of-hopewell__ai-v1-1280-1280.webp",
-          "w": 1280
-        }
-      ]
-    },
     "/content/photos/stories/horse-series-isaac-burns-murphy-first-three-time-kentucky-derby-winner.jpg": {
       "sha256": "d2ed00fc7b3fd74017cfa780ef868dcc2c55e8e28982f2a061dd5a1bcfe93adc",
       "width": 1200,
@@ -1754,31 +1904,6 @@
         }
       ]
     },
-    "/content/photos/stories/bourbon-series-t-w-samuels-and-the-deatsville-distillery.jpg": {
-      "sha256": "b480ef52735b7dd3aed82f24eabf97f63592dce7ee9d9be57a16b9e498b2f7cb",
-      "width": 1533,
-      "height": 1022,
-      "avif": [
-        {
-          "src": "/content/photos/opt/stories/bourbon-series-t-w-samuels-and-the-deatsville-distillery-800.avif",
-          "w": 800
-        },
-        {
-          "src": "/content/photos/opt/stories/bourbon-series-t-w-samuels-and-the-deatsville-distillery-1533.avif",
-          "w": 1533
-        }
-      ],
-      "webp": [
-        {
-          "src": "/content/photos/opt/stories/bourbon-series-t-w-samuels-and-the-deatsville-distillery-800.webp",
-          "w": 800
-        },
-        {
-          "src": "/content/photos/opt/stories/bourbon-series-t-w-samuels-and-the-deatsville-distillery-1533.webp",
-          "w": 1533
-        }
-      ]
-    },
     "/content/photos/stories/morgans-station-montgomery-county-raid-1793.jpg": {
       "sha256": "f24f45c987a6759bbdbd82a692a9ebaf28c6df344fffcff46e5f7cca4f74de43",
       "width": 1920,
@@ -1801,31 +1926,6 @@
         {
           "src": "/content/photos/opt/stories/morgans-station-montgomery-county-raid-1793-1600.webp",
           "w": 1600
-        }
-      ]
-    },
-    "/content/photos/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami.jpg": {
-      "sha256": "2185d22d5489cbbe7f014fdf175ff2e8ada8cd1ef10e88cdc2b23229af295b22",
-      "width": 1920,
-      "height": 1271,
-      "avif": [
-        {
-          "src": "/content/photos/opt/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami-800.avif",
-          "w": 800
-        },
-        {
-          "src": "/content/photos/opt/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami-1600.avif",
-          "w": 1600
-        }
-      ],
-      "webp": [
-        {
-          "src": "/content/photos/opt/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami-800.webp",
-          "w": 800
-        },
-        {
-          "src": "/content/photos/opt/stories/battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami-1360.webp",
-          "w": 1360
         }
       ]
     },
@@ -1876,6 +1976,31 @@
         {
           "src": "/content/photos/opt/stories/figures/culture-crumps-sink-archaic-fire__ai-v1-1280-1280.webp",
           "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/michael-cassidy-and-cassidy-station-near-flemingsburg.jpg": {
+      "sha256": "aaa9d797382dc58a2e0af11103e672b70e24a3210f0510be3f01e304f03c3b4d",
+      "width": 1920,
+      "height": 1080,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/michael-cassidy-and-cassidy-station-near-flemingsburg-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/michael-cassidy-and-cassidy-station-near-flemingsburg-1600.avif",
+          "w": 1600
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/michael-cassidy-and-cassidy-station-near-flemingsburg-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/michael-cassidy-and-cassidy-station-near-flemingsburg-1600.webp",
+          "w": 1600
         }
       ]
     }

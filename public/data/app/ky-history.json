@@ -5580,5 +5580,119 @@
     ],
     "year_start": 1794,
     "year_end": 1794
+  },
+  {
+    "id": "cassidy-station-fleming-1780s-1829",
+    "name": "Cassidy Station (near Flemingsburg)",
+    "subtitle": "Fleming County · about one mile south of KY 32 & Cassidy Rd., west of Flemingsburg · later 1780s–1829",
+    "latitude": 38.406885,
+    "longitude": -83.767933,
+    "history": "Michael Cassidy (1755–1829), an Irish-born Revolutionary veteran, built Cassidy Station near present-day Flemingsburg in the later 1780s. The Kentucky Historical Society marker calls him a fearless Indian fighter in over 30 battles.\n\nFleming County later sent him to Frankfort as its first state senator (1800–06), and he served several terms as a representative. He died in 1829.\n\nKentucky Historical Society marker #1388 stands at the junction of KY 32 and Cassidy Road, two miles west of Flemingsburg, and says the station site lies one mile south. The precise site is uncertain, so the pin marks that approximate station site, not the marker.",
+    "source_date": "2027-01-01",
+    "marker_title": "Michael Cassidy (1755-1829)",
+    "geocode_source": "khs-marker-1388-one-mile-south",
+    "geocode_note": "Approximate station site one mile south of KHS marker #1388 (HMdb 83496 marker position 38°25.282′N 83°46.076′W = 38.421367, -83.767933). The marker text says the site is one mile south. KYGenWeb says the precise site is uncertain.",
+    "category": "frontier",
+    "website": "https://history.ky.gov/markers/michael-cassidy-1755-1829",
+    "sources": [
+      "https://history.ky.gov/markers/michael-cassidy-1755-1829",
+      "https://kygenweb.net/kyfrontier/sites/virginia/bourbon-county/bourbon-county-michael-cassidys-station.html"
+    ],
+    "year_start": 1785,
+    "year_end": 1829,
+    "photo": {
+      "image_url": "/content/photos/stories/michael-cassidy-and-cassidy-station-near-flemingsburg.jpg",
+      "title": "The Thomas W. Fleming House, built in 1819 on West Water Street in Flemingsburg, Fleming County",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_W._Fleming_House_in_Flemingsburg.jpg",
+      "source_label": "Wikimedia Commons",
+      "attribution": "Nyttend · Wikimedia Commons · public domain",
+      "year": 2014,
+      "credit": "Nyttend",
+      "license": "Public domain"
+    }
+  },
+  {
+    "id": "goose-creek-salt-works-manchester-clay-1790s-1862",
+    "name": "Goose Creek Salt Works (Manchester)",
+    "subtitle": "Clay County · Goose Creek Salt Works Pioneer Village, Riverside Park, Manchester · mid-1790s–1862",
+    "latitude": 37.146117,
+    "longitude": -83.761117,
+    "history": "The Goose Creek Salt Works, known in the mid-1790s as the Langford Works, stood where the Warriors' Path followed Goose Creek. Brine was boiled in two rows of iron kettles, and salt went out on sixty-foot flatboats during the winter and spring salt tides.\n\nBy 1806 the village was called the Goose Creek Salt Works. On April 13, 1807, the first Clay County courts met there. The nearby town, first called Greenville, was renamed Manchester in December 1807. Union troops destroyed the salt works in October 1862.\n\nThe pin marks the pioneer village marker at the south end of Riverside Park in Manchester, where the salt works, the county, and the town began.",
+    "source_date": "2027-01-01",
+    "marker_title": "This Site is Birth Place of Local History",
+    "geocode_source": "hmdb-87858",
+    "geocode_note": "HMdb marker 87858 (This Site is Birth Place of Local History), south end of Riverside Park, Manchester, Clay County (37°8.767′N 83°45.667′W = 37.146117, -83.761117). KHS marker #531 is about the 1862 destruction and stands at a different spot, so it is not the pin.",
+    "category": "industry",
+    "website": "https://history.ky.gov/markers/goose-creek-salt-works",
+    "sources": [
+      "https://history.ky.gov/markers/goose-creek-salt-works",
+      "https://www.hmdb.org/m.asp?m=87858",
+      "https://grokipedia.com/page/Manchester,_Kentucky"
+    ],
+    "year_start": 1790,
+    "year_end": 1862,
+    "photo": {
+      "image_url": "/content/photos/stories/manchester-goose-creek-salt-works-county-seat.jpg",
+      "title": "AI illustration of an early 1800s salt works beside a creek in the eastern Kentucky mountains, with rows of iron kettles over furnaces and flatboats at the bank; not a view of the Goose Creek Salt Works",
+      "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "license": "Original AI illustration"
+    }
+  },
+  {
+    "id": "peckuwe-battle-of-piqua-near-springfield-ohio-1780",
+    "name": "Peckuwe, Battle of Piqua (near Springfield, Ohio)",
+    "subtitle": "Clark County, Ohio · near Springfield, Ohio · George Rogers Clark Park · Kispoko and Pekowi town · August 8, 1780",
+    "latitude": 39.90835,
+    "longitude": -83.911367,
+    "history": "Peckuwe, a Shawnee village near present-day Springfield, Ohio, was home to the Pekowi and Kispoko divisions in the late 18th century. The Kispoko supplied the Shawnee hereditary war chiefs, including Puckeshinwau, who was killed at Point Pleasant in 1774, and his son Tecumseh.\n\nOn August 8, 1780, George Rogers Clark led Kentucky soldiers against the town in the Battle of Piqua. After the fighting, Clark's men burned the buildings and destroyed the crops before returning to Kentucky.\n\nThe pin sits outside Kentucky, near Springfield, Ohio, at the Battle of Piqua marker in George Rogers Clark Park.",
+    "source_date": "2027-01-01",
+    "marker_title": "The Battle of Piqua",
+    "geocode_source": "hmdb-35171",
+    "geocode_note": "HMdb marker 35171 (The Battle of Piqua), George Rogers Clark Memorial Park, approximately three miles west of Springfield, Clark County, Ohio (39°54.501′N 83°54.682′W = 39.90835, -83.911367). Out-of-state pin.",
+    "category": "native-history",
+    "website": "https://www.hmdb.org/m.asp?m=35171",
+    "sources": [
+      "https://www.hmdb.org/m.asp?m=35171",
+      "https://grokipedia.com/page/kispoko"
+    ],
+    "year_start": 1759,
+    "year_end": 1782,
+    "photo": {
+      "image_url": "/content/photos/stories/kispoko-shawnee-division-war-leaders.jpg",
+      "title": "AI illustration of a Shawnee town on a riverbank in the Ohio country in the late 1700s, with bark-covered houses and families at daily work; not a view of Peckuwe; no known likeness exists",
+      "attribution": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "license": "Original AI illustration"
+    }
+  },
+  {
+    "id": "keeneland-race-course-lexington-fayette-1933-1944",
+    "name": "Keeneland Race Course (Lexington)",
+    "subtitle": "Fayette County · Versailles Rd., Lexington · Keeneland Association 1933 · opened October 15, 1936",
+    "latitude": 38.04555556,
+    "longitude": -84.61055556,
+    "history": "After the Kentucky Association track closed in 1933, breeders formed the Keeneland Association and bought Jack Keene's private track. Hal Price Headley served as president until 1951.\n\nKeeneland opened on October 15, 1936. The first Blue Grass Stakes, in April 1937, was won by Fencing, and the November Breeding Stock Sale has run since 1944.\n\nThe pin marks Keeneland Race Course in Lexington.",
+    "source_date": "2027-01-01",
+    "marker_title": "Keeneland",
+    "geocode_source": "wikipedia-keeneland",
+    "geocode_note": "Keeneland Race Course, Lexington, Fayette County, Wikipedia coordinates (38.04555556, -84.61055556). KHS marker #2 at Keeneland commemorates Lafayette's 1825 visit and is not used as the pin website.",
+    "category": "horses",
+    "website": "https://grokipedia.com/page/Keeneland",
+    "sources": [
+      "https://grokipedia.com/page/Keeneland"
+    ],
+    "year_start": 1933,
+    "year_end": 1944,
+    "photo": {
+      "image_url": "/content/photos/stories/horse-series-keeneland-jack-keenes-private-track.jpg",
+      "title": "The tote board and infield of Keeneland Race Course in Lexington, photographed in April 2018",
+      "source_url": "https://commons.wikimedia.org/wiki/File:%22Back_to_Our_Roots%22_in_Kentucky_(20180406-OSEC-LSC-0787).jpg",
+      "source_label": "Wikimedia Commons",
+      "attribution": "U.S. Department of Agriculture · Wikimedia Commons · public domain",
+      "year": 2018,
+      "credit": "U.S. Department of Agriculture",
+      "license": "Public domain"
+    }
   }
 ]

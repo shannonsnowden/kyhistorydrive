@@ -52,6 +52,10 @@ const FULL_SENTENCE_PLACE_SNIPPETS = new Set([
   'fort-miami-maumee-lucas-ohio-1794',
   't-w-samuels-distillery-deatsville-nelson-1844-1943',
   'humphrey-marshall-glen-willis-frankfort-1782-1841',
+  'cassidy-station-fleming-1780s-1829',
+  'goose-creek-salt-works-manchester-clay-1790s-1862',
+  'peckuwe-battle-of-piqua-near-springfield-ohio-1780',
+  'keeneland-race-course-lexington-fayette-1933-1944',
 ])
 
 function fullSentenceSnippet(part) {
