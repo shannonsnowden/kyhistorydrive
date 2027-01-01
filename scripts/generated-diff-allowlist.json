@@ -515,7 +515,9 @@
     "savage-cave-15lo11-logan-county-shelter",
     "kispoko-shawnee-division-war-leaders",
     "horse-series-keeneland-jack-keenes-private-track",
-    "george-rogers-clark"
+    "george-rogers-clark",
+    "kentucky-association-race-course-lexington-fayette-1826-1933",
+    "kentucky-association-1826-lexington-race-course"
   ],
   "storyFiles": [
     "sweet-lick-knob-fort-ancient-gathering-place.json",
@@ -632,6 +634,7 @@
     "manchester-goose-creek-salt-works-county-seat.json",
     "savage-cave-15lo11-logan-county-shelter.json",
     "kispoko-shawnee-division-war-leaders.json",
-    "horse-series-keeneland-jack-keenes-private-track.json"
+    "horse-series-keeneland-jack-keenes-private-track.json",
+    "kentucky-association-1826-lexington-race-course.json"
   ]
 }

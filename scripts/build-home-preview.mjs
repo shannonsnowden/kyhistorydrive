@@ -21,6 +21,7 @@ import { HomepageStructure } from '../src/homepage-structure.js'
 import { storyBlocksAutoPhoto } from '../src/no-auto-story-photos.js'
 import { storySubject, hasSafePortrait, portraitCreditText, portraitAlt } from '../src/related-people.js'
 import { parseBriefOrder } from './lib/brief-order.mjs'
+import { omitIndexPhoto, indexedStoryPhoto, preserveIndexOrder } from './lib/story-index-photos.mjs'
 import { MD_LINK_RE } from '../src/markdown-links.js'
 
 const HERO_DECK_OVERRIDES_FILE = path.join(path.dirname(fileURLToPath(import.meta.url)), 'hero-deck-overrides.json')
@@ -455,8 +456,8 @@ function writeStoryPhoto(slug, photo) {
 
 function writeStoryPhotoIndex(locations) {
   const dir = path.join(ROOT, 'public/content/stories')
-  const bySlug = {}
-  const byHistoryId = {}
+  let bySlug = {}
+  let byHistoryId = {}
   if (!fs.existsSync(dir)) return
   for (const name of fs.readdirSync(dir)) {
     if (!name.endsWith('.json')) continue
@@ -466,16 +467,20 @@ function writeStoryPhotoIndex(locations) {
     const row = {
       slug: raw.slug,
       historyId: loc.historyId || null,
-      photo: raw.photo,
+      photo: indexedStoryPhoto(raw.photo),
     }
-    bySlug[raw.slug] = row
-    if (loc.historyId) byHistoryId[loc.historyId] = row
+    if (!omitIndexPhoto(raw.slug, raw.photo, 'bySlug')) bySlug[raw.slug] = row
+    if (loc.historyId && !omitIndexPhoto(raw.slug, raw.photo, 'byHistoryId', loc.historyId)) byHistoryId[loc.historyId] = row
   }
   const out = path.join(ROOT, 'public/content/story-photos.json')
-  fs.writeFileSync(
-    out,
-    `${JSON.stringify({ generatedAt: new Date().toISOString(), bySlug, byHistoryId }, null, 2)}\n`,
-  )
+  const previous = fs.existsSync(out) ? JSON.parse(fs.readFileSync(out, 'utf8')) : {}
+  bySlug = preserveIndexOrder(previous.bySlug || {}, bySlug)
+  byHistoryId = preserveIndexOrder(previous.byHistoryId || {}, byHistoryId)
+  const unchanged = previous.generatedAt &&
+    JSON.stringify(previous.bySlug) === JSON.stringify(bySlug) &&
+    JSON.stringify(previous.byHistoryId) === JSON.stringify(byHistoryId)
+  const next = { generatedAt: unchanged ? previous.generatedAt : new Date().toISOString(), bySlug, byHistoryId }
+  fs.writeFileSync(out, JSON.stringify(next, null, 2) + '\n')
   return { slugCount: Object.keys(bySlug).length, historyCount: Object.keys(byHistoryId).length }
 }
 
@@ -487,11 +492,19 @@ function patchStoriesIndexPhotos() {
   for (const row of index.stories || []) {
     const full = loadStory(row.slug)
     if (!full?.photo?.image_url) continue
-    if (JSON.stringify(row.photo || null) === JSON.stringify(full.photo)) continue
-    row.photo = full.photo
+    if (omitIndexPhoto(row.slug, full.photo, 'index')) {
+      if (row.photo) {
+        delete row.photo
+        n += 1
+      }
+      continue
+    }
+    const photo = indexedStoryPhoto(full.photo)
+    if (JSON.stringify(row.photo || null) === JSON.stringify(photo)) continue
+    row.photo = photo
     n += 1
   }
-  if (n) fs.writeFileSync(indexPath, `${JSON.stringify(index, null, 2)}\n`)
+  if (n) fs.writeFileSync(indexPath, JSON.stringify(index, null, 2) + '\n')
   return n
 }
 

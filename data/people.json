@@ -12051,7 +12051,7 @@
       "verified": true,
       "ai": true,
       "county": "Fayette",
-      "notes": "J. O. \"Jack\" Keene built a private track on his farm named Keeneland; the Keeneland Association bought 147½ acres in 1933. No verified public-domain likeness found. Studio AI portrait v1 (3/4 right gaze, Jan 1 2027 pack)."
+      "notes": "J. O. \"Jack\" Keene built a private track on his farm named Keeneland; the Keeneland Association bought 147½ acres in 1935. No verified public-domain likeness found. Studio AI portrait v1 (3/4 right gaze, Jan 1 2027 pack)."
     },
     {
       "id": "hal-price-headley",
@@ -12111,18 +12111,18 @@
       ],
       "role": "Thoroughbred owned by Maxwell Howard; won the first Blue Grass Stakes at Keeneland in April 1937",
       "native": false,
-      "likeness": "none-known",
+      "likeness": "photo",
       "timing": null,
       "image": null,
       "sourcePage": null,
       "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "credit": "AI illustration · Kentucky History Drive",
       "freeToUse": true,
       "verified": true,
       "ai": true,
       "county": "Fayette",
-      "notes": "Won the first Blue Grass Stakes at Keeneland in April 1937. No public-domain picture of the horse found. Studio AI illustration v1 (Jan 1 2027 pack)."
+      "notes": "Won the first Blue Grass Stakes at Keeneland in April 1937. No public-domain picture of the horse found; a 1937 photograph of Fencing exists, but this illustration was not modeled on it. Studio AI illustration v1 (Jan 1 2027 pack)."
     }
   ],
   "storySubjects": {
