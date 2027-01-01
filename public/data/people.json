@@ -8944,10 +8944,27 @@
       "name": "Hal Price Headley",
       "dates": null,
       "image": {
-        "webp": "/people/portraits/hal-price-headley__ai-portrait-v1-512.webp",
-        "jpg": "/people/portraits/hal-price-headley__ai-portrait-v1-512.jpg"
+        "webp": "/people/portraits/hal-price-headley__ai-portrait-v2-512.webp",
+        "jpg": "/people/portraits/hal-price-headley__ai-portrait-v2-512.jpg"
       },
-      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "credit": "AI illustration · Kentucky History Drive",
+      "ai": true,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "stories": [
+        "horse-series-keeneland-jack-keenes-private-track"
+      ],
+      "sourceFile": null
+    },
+    {
+      "id": "jack-westrope",
+      "name": "Jack Westrope",
+      "dates": null,
+      "image": {
+        "webp": "/people/portraits/jack-westrope__ai-portrait-v1-512.webp",
+        "jpg": "/people/portraits/jack-westrope__ai-portrait-v1-512.jpg"
+      },
+      "credit": "AI illustration · Kentucky History Drive",
       "ai": true,
       "license": "Original AI illustration",
       "licenseUrl": null,

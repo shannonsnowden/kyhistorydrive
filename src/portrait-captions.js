@@ -284,7 +284,8 @@ export const PORTRAIT_ALTS = {
   'james-cambron': "AI illustration of James Cambron, avocational archaeologist who named the Savage Cave point in 1975, in a 1970s khaki shirt; no known likeness exists",
   'puckeshinwau': "AI illustration of Puckeshinwau, Kispoko Shawnee war chief and father of Tecumseh, with roached hair and a trade-cloth shirt; no known likeness exists",
   'jack-keene': "AI illustration of Jack Keene, horseman who built the private track that became Keeneland, in a 1920s tweed suit and flat cap; no known likeness exists",
-  'hal-price-headley': "AI illustration of Hal Price Headley, first president of the Keeneland Association, in a 1930s double-breasted suit; no known likeness exists",
+  'hal-price-headley': "AI illustration of Hal Price Headley, first president of the Keeneland Association, an older man with glasses in a dark suit, based on a 1960 photograph",
+  'jack-westrope': "AI illustration of Jack Westrope, the jockey who rode Fencing to win the first Blue Grass Stakes at Keeneland in 1937, smiling in a jockey cap and racing silks, based on a 1937 photograph",
   'fencing-horse': "AI illustration of Fencing, the Thoroughbred that won the first Blue Grass Stakes at Keeneland in April 1937, a bay horse standing in a paddock; no known likeness exists",
 }
 

@@ -12063,18 +12063,43 @@
       ],
       "role": "Lexington breeder and first president of the Keeneland Association, until 1951",
       "native": false,
-      "likeness": "none-known",
+      "likeness": "photo",
       "timing": null,
       "image": null,
       "sourcePage": null,
       "license": "Original AI illustration",
       "licenseUrl": null,
-      "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+      "credit": "AI illustration · Kentucky History Drive",
       "freeToUse": true,
       "verified": true,
       "ai": true,
       "county": "Fayette",
-      "notes": "President of the Keeneland Association until 1951. Commons has his house, not a portrait. Studio AI portrait v1 (turned gaze, Jan 1 2027 pack)."
+      "notes": "President of the Keeneland Association until 1951. Modeled on the 1960 Keeneland Library photograph \"25th Anniversary Celebration at Keeneland\" (copyrighted; used only as a reference, not published). Studio AI portrait v2 (Jan 1 2027 pack)."
+    },
+    {
+      "id": "jack-westrope",
+      "name": "Jack Westrope",
+      "aliases": [
+        "Jackie Westrope"
+      ],
+      "lifeDates": null,
+      "stories": [
+        "horse-series-keeneland-jack-keenes-private-track"
+      ],
+      "role": "Jockey who rode Fencing to win the first Blue Grass Stakes at Keeneland in April 1937",
+      "native": false,
+      "likeness": "photo",
+      "timing": null,
+      "image": null,
+      "sourcePage": null,
+      "license": "Original AI illustration",
+      "licenseUrl": null,
+      "credit": "AI illustration · Kentucky History Drive",
+      "freeToUse": true,
+      "verified": true,
+      "ai": true,
+      "county": "Fayette",
+      "notes": "Rode Fencing in the 1937 Blue Grass Stakes. Modeled on the 1937 Keeneland Library photograph \"Jack Westrope aboard Fencing\" (copyrighted; used only as a reference, not published). Studio AI portrait v1 (Jan 1 2027 pack)."
     },
     {
       "id": "fencing-horse",

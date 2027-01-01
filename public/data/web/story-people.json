@@ -5797,11 +5797,17 @@
           "id": "fencing-horse",
           "name": "Fencing",
           "href": "/people/#fencing-horse"
+        },
+        {
+          "id": "jack-westrope",
+          "name": "Jack Westrope",
+          "href": "/people/#jack-westrope"
         }
       ],
       "portraits": [
         "hal-price-headley",
-        "fencing-horse"
+        "fencing-horse",
+        "jack-westrope"
       ]
     },
     "kispoko-shawnee-division-war-leaders": {
