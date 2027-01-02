@@ -3,7 +3,7 @@
   "count": 316,
   "briefDateRange": {
     "start": "2026-08-27",
-    "end": "2026-12-29"
+    "end": "2027-01-01"
   },
   "eras": [
     "early-commonwealth",
@@ -42,6 +42,36 @@
       "lon": -86.7,
       "mapConfidence": "exact",
       "matchedPlace": "Carlston Annis Shell Mound"
+    },
+    {
+      "slug": "savage-cave-15lo11-logan-county-shelter",
+      "title": "Savage Cave (15Lo11) — Logan County's deep-time shelter",
+      "seoTitle": "Savage Cave (15Lo11): Logan County's Deep-Time Shelter",
+      "publishedDate": "2027-01-01",
+      "summary": "Savage Cave in Logan County sheltered Native people from the Archaic period into the Woodland period and named the Savage Cave point.",
+      "proseChars": 3486,
+      "yearStart": -5000,
+      "yearEnd": 652,
+      "era": "prehistoric",
+      "tags": [
+        "prehistoric",
+        "kentucky",
+        "archaeology",
+        "caves"
+      ],
+      "source": "KY History Morning Update",
+      "briefDate": "2027-01-01",
+      "county": "Logan",
+      "photo": {
+        "image_url": "/content/photos/stories/figures/culture-savage-cave-archaic-shelter__ai-v1-1280.jpg",
+        "title": "AI illustration of Archaic people working stone and tending a fire at a limestone cave shelter in south-central Kentucky, reconstructed from archaeological evidence; not a view of Savage Cave; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      },
+      "lat": null,
+      "lon": null,
+      "mapConfidence": null,
+      "matchedPlace": null
     },
     {
       "slug": "chiggerville-15oh1",
@@ -2709,6 +2739,37 @@
       "lon": null,
       "mapConfidence": null,
       "matchedPlace": null
+    },
+    {
+      "slug": "kispoko-shawnee-division-war-leaders",
+      "title": "The Kispoko — the Shawnee division that led in war",
+      "seoTitle": "The Kispoko: The Shawnee Division That Led in War",
+      "publishedDate": "2027-01-01",
+      "summary": "The Kispoko, one of five Shawnee divisions in Ohio, supplied hereditary war chiefs, including Puckeshinwau and his son Tecumseh.",
+      "proseChars": 3152,
+      "yearStart": 1759,
+      "yearEnd": 1782,
+      "era": "native",
+      "tags": [
+        "native",
+        "kentucky",
+        "native-history",
+        "shawnee",
+        "frontier-war"
+      ],
+      "source": "KY History Morning Update",
+      "briefDate": "2027-01-01",
+      "county": "",
+      "photo": {
+        "image_url": "/content/photos/stories/kispoko-shawnee-division-war-leaders__ai-v1.jpg",
+        "title": "AI illustration of a Shawnee town on a riverbank in the Ohio country in the late 1700s, with bark-covered houses and families at daily work; not a view of Peckuwe; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      },
+      "lat": 39.90835,
+      "lon": -83.911367,
+      "mapConfidence": "override",
+      "matchedPlace": "Peckuwe, Battle of Piqua (near Springfield, Ohio)"
     },
     {
       "slug": "capt-will-the-hunting-ground",
@@ -5508,8 +5569,8 @@
       "photo": {
         "image_url": "/people/portraits/blue-jacket__ai-portrait-v1-512.jpg",
         "webp": "/people/portraits/blue-jacket__ai-portrait-v1-512.webp",
-        "title": "AI illustration of Blue Jacket (Weyapiersenwah), Shawnee war chief, about 1787",
-        "alt": "AI illustration of Blue Jacket (Weyapiersenwah), Shawnee war chief, about 1787",
+        "title": "AI illustration of Blue Jacket (Weyapiersenwah), Shawnee war chief, about 1787; no known likeness exists",
+        "alt": "AI illustration of Blue Jacket (Weyapiersenwah), Shawnee war chief, about 1787; no known likeness exists",
         "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
         "license": "Original AI illustration",
         "fit": "contain"
@@ -5518,6 +5579,41 @@
       "lon": -83.76211,
       "mapConfidence": "override",
       "matchedPlace": "Blue Jacket at Limestone (Maysville)"
+    },
+    {
+      "slug": "michael-cassidy-and-cassidy-station-near-flemingsburg",
+      "title": "Michael Cassidy — the cabin boy who held Fleming County",
+      "seoTitle": "Michael Cassidy and Cassidy Station near Flemingsburg",
+      "publishedDate": "2027-01-01",
+      "summary": "Michael Cassidy came from Ireland as a cabin boy, fought at Yorktown, and built Cassidy Station near Flemingsburg in the later 1780s.",
+      "proseChars": 3214,
+      "yearStart": 1785,
+      "yearEnd": 1829,
+      "era": "frontier",
+      "tags": [
+        "frontier",
+        "kentucky",
+        "forts-and-stations",
+        "revolutionary-war",
+        "ky-history"
+      ],
+      "source": "KY History Morning Update",
+      "briefDate": "2027-01-01",
+      "county": "Fleming",
+      "photo": {
+        "image_url": "/content/photos/stories/michael-cassidy-and-cassidy-station-near-flemingsburg.jpg",
+        "title": "The Thomas W. Fleming House, built in 1819 on West Water Street in Flemingsburg, Fleming County",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Thomas_W._Fleming_House_in_Flemingsburg.jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "Nyttend · Wikimedia Commons · public domain",
+        "year": 2014,
+        "credit": "Nyttend",
+        "license": "Public domain"
+      },
+      "lat": 38.406885,
+      "lon": -83.767933,
+      "mapConfidence": "override",
+      "matchedPlace": "Cassidy Station (near Flemingsburg)"
     },
     {
       "slug": "flemingsburg-stocktons-town",
@@ -5967,7 +6063,7 @@
       "seoTitle": "Morgan's Station Raid, Montgomery County (April 1, 1793)",
       "publishedDate": "2026-12-29",
       "summary": "Morgan's Station, on Slate Creek, east of present-day Mount Sterling, was settled in 1789 and raided by a war party in 1793.",
-      "proseChars": 4005,
+      "proseChars": 3991,
       "yearStart": 1789,
       "yearEnd": 1793,
       "era": "frontier",
@@ -6085,6 +6181,38 @@
       "lon": -85.18682,
       "mapConfidence": "override",
       "matchedPlace": "Carrollton (Port William) at the Kentucky–Ohio confluence"
+    },
+    {
+      "slug": "manchester-goose-creek-salt-works-county-seat",
+      "title": "Manchester — a county seat boiled out of Goose Creek",
+      "seoTitle": "Manchester, Kentucky: The Goose Creek Salt Works",
+      "publishedDate": "2027-01-01",
+      "summary": "Manchester, the Clay County seat, grew up around the Goose Creek Salt Works, where brine was boiled and floated to the Bluegrass.",
+      "proseChars": 3381,
+      "yearStart": 1790,
+      "yearEnd": 1862,
+      "era": "frontier",
+      "tags": [
+        "frontier",
+        "kentucky",
+        "town-founding",
+        "salt",
+        "county-seats",
+        "ky-history"
+      ],
+      "source": "KY History Morning Update",
+      "briefDate": "2027-01-01",
+      "county": "Clay",
+      "photo": {
+        "image_url": "/content/photos/stories/manchester-goose-creek-salt-works-county-seat__ai-v1.jpg",
+        "title": "AI illustration of an early 1800s salt works beside a creek in the eastern Kentucky mountains, with rows of iron kettles over furnaces and flatboats at the bank; not a view of the Goose Creek Salt Works; no known likeness exists",
+        "credit": "AI illustration · Kentucky History Drive; no known likeness exists",
+        "license": "Original AI illustration"
+      },
+      "lat": 37.146117,
+      "lon": -83.761117,
+      "mapConfidence": "override",
+      "matchedPlace": "Goose Creek Salt Works (Manchester)"
     },
     {
       "slug": "kickapoo-on-the-kentucky-frontier",
@@ -7784,7 +7912,7 @@
       "seoTitle": "Kentucky Association & Lexington’s 1826 Race Course",
       "publishedDate": "2026-10-09",
       "summary": "On July 23, 1826, Bluegrass horsemen formed the Kentucky Association to promote the breeding and racing of Thoroughbreds. Its founders included Henry Clay, Jesse…",
-      "proseChars": 1690,
+      "proseChars": 1676,
       "yearStart": 1826,
       "yearEnd": 1933,
       "era": "early-commonwealth",
@@ -8578,7 +8706,7 @@
       "title": "Bourbon Series: T. W. Samuels and the Deatsville distillery",
       "seoTitle": "T. W. Samuels and the Deatsville Distillery (1844–1943)",
       "publishedDate": "2026-12-29",
-      "summary": "T. W. Samuels founded a commercial distillery at Deatsville in Nelson County in 1844, and his family carried on the trade for a century.",
+      "summary": "T. W. Samuels founded a commercial distillery at Deatsville in Nelson County in 1844, and the Samuels family ran it until 1943.",
       "proseChars": 3441,
       "yearStart": 1844,
       "yearEnd": 1943,
@@ -9331,6 +9459,42 @@
       "lon": -88,
       "mapConfidence": "override",
       "matchedPlace": "Tinsley Hill (15Ly18), Lyon County (approximate)"
+    },
+    {
+      "slug": "horse-series-keeneland-jack-keenes-private-track",
+      "title": "Horse Series: Keeneland — Jack Keene's private dream goes public",
+      "seoTitle": "Horse Series: Keeneland, Jack Keene's Track in Lexington",
+      "publishedDate": "2027-01-01",
+      "summary": "Founded in 1935, the Keeneland Association bought Jack Keene's private track in Lexington and opened Keeneland for racing in 1936.",
+      "proseChars": 3024,
+      "yearStart": 1935,
+      "yearEnd": 1944,
+      "era": "modern",
+      "tags": [
+        "modern",
+        "kentucky",
+        "horses",
+        "horse-racing",
+        "horse-series",
+        "ky-history"
+      ],
+      "source": "KY History Morning Update",
+      "briefDate": "2027-01-01",
+      "county": "Fayette",
+      "photo": {
+        "image_url": "/content/photos/stories/horse-series-keeneland-jack-keenes-private-track.jpg",
+        "title": "The tote board and infield of Keeneland Race Course in Lexington, photographed in April 2018",
+        "source_url": "https://commons.wikimedia.org/wiki/File:%22Back_to_Our_Roots%22_in_Kentucky_(20180406-OSEC-LSC-0787).jpg",
+        "source_label": "Wikimedia Commons",
+        "attribution": "U.S. Department of Agriculture · Wikimedia Commons · public domain",
+        "year": 2018,
+        "credit": "U.S. Department of Agriculture",
+        "license": "Public domain"
+      },
+      "lat": 38.04555556,
+      "lon": -84.61055556,
+      "mapConfidence": "override",
+      "matchedPlace": "Keeneland Race Course (Lexington)"
     },
     {
       "slug": "wyandot-name-kah-ten-tah-teh-fair-land-of-tomorrow",

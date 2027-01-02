@@ -33,6 +33,7 @@ import {
 } from './gtag-snippet.mjs'
 import { faviconLinksHtml, sealRotationScriptHtml, siteChromeScriptHtml, siteFooterHtml, siteHeaderHtml } from './site-chrome.mjs'
 import { contactLineHtml } from './contact-reveal.mjs'
+import { photoIsAi } from './check-no-ai-og.mjs'
 import { storyDrives } from './story-drives-lib.mjs'
 import { takeADriveHtml } from '../src/take-a-drive.js'
 import { gitFileDates, gitStoryTextDates, storyStoredDate } from './story-dates.mjs'
@@ -1515,6 +1516,12 @@ class PrerenderPages {
     return v.includes('/figures/') || v.includes('__ai')
   }
 
+  /** SEO #466: AI story photos saved under a plain filename are AI art too, per their metadata. */
+  static isAiSocialPhoto(photo) {
+    if (!photo) return false
+    return PrerenderPages.isAiArtUrl(photo.image_url) || photoIsAi(photo)
+  }
+
   /** "Photo: Name / Wikimedia Commons, " (license follows), or "Illustration: Kentucky History Drive, " for AI art. */
   static peopleCreditName(person) {
     const raw = String(person.credit || '')
@@ -2103,7 +2110,7 @@ class PrerenderPages {
     const appHref = '/#timeline'
     const photo = story.photo?.image_url ? story.photo : null
     // Visible hero can be AI art. Social and schema images cannot.
-    const socialPhoto = photo && !PrerenderPages.isAiArtUrl(photo.image_url) ? photo : null
+    const socialPhoto = photo && !PrerenderPages.isAiSocialPhoto(photo) ? photo : null
     const image = socialPhoto ? PrerenderPages.photoAbsolute(socialPhoto.image_url) : PrerenderPages.LOGO
     const imageAlt = socialPhoto ? PrerenderPages.photoAlt(socialPhoto, story.title) : 'Kentucky History Drive official seal'
     const describeStory = (slug) => {
@@ -3787,7 +3794,7 @@ class PrerenderPages {
     }
     const rawUrl = story.photo?.image_url || ''
     const photo = rawUrl ? PrerenderPages.photoAbsolute(rawUrl) : ''
-    const socialPhoto = photo && !PrerenderPages.isAiArtUrl(rawUrl) ? photo : ''
+    const socialPhoto = photo && !PrerenderPages.isAiArtUrl(rawUrl) && !photoIsAi(story.photo) ? photo : ''
     const route = routeBySlug(story.slug)
     const expectedImage = socialPhoto || (route ? absoluteUrl(route.files.fullPng) : PrerenderPages.LOGO)
     const expectedKind = socialPhoto ? 'story photo' : route ? '1600 route map' : 'story photo or logo fallback'

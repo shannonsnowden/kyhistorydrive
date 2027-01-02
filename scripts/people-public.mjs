@@ -44,7 +44,6 @@ export const AI_IDS = [
   'hugh-forbes',
   'daniel-boone',
   'benjamin-logan',
-  'george-rogers-clark',
   'john-bradford',
   'moluntha',
   'robert-johnson',

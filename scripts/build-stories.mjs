@@ -3,6 +3,7 @@
 import fs from 'node:fs'
 import path from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { omitIndexPhoto, indexedStoryPhoto } from './lib/story-index-photos.mjs'
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url))
 const ROOT = path.resolve(__dirname, '..')
@@ -28,7 +29,7 @@ for (const f of files) {
     briefDate: raw.briefDate,
     // Optional card-header county override ("" = show no county label, e.g. out-of-state or unpinned stories).
     ...(typeof raw.county === 'string' ? { county: raw.county } : {}),
-    ...(raw.photo?.image_url ? { photo: raw.photo } : {}),
+    ...(raw.photo?.image_url && !omitIndexPhoto(raw.slug, raw.photo, 'index') ? { photo: indexedStoryPhoto(raw.photo) } : {}),
     // Web-only territory pointer (tribal territory test). Small; polygons live in public/data/web/territories/.
     ...(raw.territory?.ref ? { territory: raw.territory } : {}),
   })

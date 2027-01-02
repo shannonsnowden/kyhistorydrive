@@ -235,6 +235,8 @@ const MANUAL_OVERRIDES = {
   'kentucky-stone-serpent-mound-15bd6-in-boyd-county': {},
   // Dec 15 2026: Crumps Sink is a protected Archaic site. Explicit no-place: no History pin, no county-level point. Do not fuzzy-match any Warren County pin.
   'crumps-sink-4-000-years-of-fire-on-the-big-barrens': {},
+  // Jan 1 2027: Savage Cave (15Lo11) is a protected site with human remains. Explicit no-place: no History pin, no county-level point. Do not fuzzy-match any Logan County pin.
+  'savage-cave-15lo11-logan-county-shelter': {},
   // #346: Grokipedia link swaps let fuzzy body matching attach these to Newport / Lower Shawneetown
   // (a protected site). v2 has them unpinned with historyId null; keep that explicitly.
   'covington-at-the-point': {},
@@ -1240,6 +1242,13 @@ Object.assign(NOV6_PIN_NAMES, {
   'bourbon-series-t-w-samuels-and-the-deatsville-distillery': 'T. W. Samuels Distillery (Deatsville)',
   'morgans-station-montgomery-county-raid-1793': "Morgan's Station (KHS Marker #115)",
   'battle-of-fallen-timbers-1794-kentucky-horsemen-and-fort-miami': 'Battle of Fallen Timbers (1794)',
+})
+// Jan 1 2027 pins live in story-overrides.json too.
+Object.assign(NOV6_PIN_NAMES, {
+  'michael-cassidy-and-cassidy-station-near-flemingsburg': 'Cassidy Station (near Flemingsburg)',
+  'manchester-goose-creek-salt-works-county-seat': 'Goose Creek Salt Works (Manchester)',
+  'kispoko-shawnee-division-war-leaders': 'Peckuwe, Battle of Piqua (near Springfield, Ohio)',
+  'horse-series-keeneland-jack-keenes-private-track': 'Keeneland Race Course (Lexington)',
 })
 for (const [slug, matchName] of Object.entries(NOV6_PIN_NAMES)) {
   const pin = STORY_PIN_OVERRIDES[slug]

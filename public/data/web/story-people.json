@@ -5780,6 +5780,112 @@
         "john-wade-jr",
         "john-d-shane"
       ]
+    },
+    "horse-series-keeneland-jack-keenes-private-track": {
+      "links": [
+        {
+          "id": "jack-keene",
+          "name": "Jack Keene",
+          "href": "/people/#jack-keene"
+        },
+        {
+          "id": "hal-price-headley",
+          "name": "Hal Price Headley",
+          "href": "/people/#hal-price-headley"
+        },
+        {
+          "id": "fencing-horse",
+          "name": "Fencing",
+          "href": "/people/#fencing-horse"
+        },
+        {
+          "id": "jack-westrope",
+          "name": "Jack Westrope",
+          "href": "/people/#jack-westrope"
+        }
+      ],
+      "portraits": [
+        "hal-price-headley",
+        "fencing-horse",
+        "jack-westrope"
+      ]
+    },
+    "kispoko-shawnee-division-war-leaders": {
+      "links": [
+        {
+          "id": "puckeshinwau",
+          "name": "Puckeshinwau",
+          "href": "/people/#puckeshinwau"
+        },
+        {
+          "id": "george-rogers-clark",
+          "name": "George Rogers Clark",
+          "href": "/stories/george-rogers-clark/"
+        }
+      ],
+      "portraits": [
+        "puckeshinwau",
+        "george-rogers-clark"
+      ]
+    },
+    "manchester-goose-creek-salt-works-county-seat": {
+      "links": [
+        {
+          "id": "hugh-white",
+          "name": "Hugh White",
+          "href": "/people/#hugh-white"
+        }
+      ],
+      "portraits": [
+        "hugh-white"
+      ]
+    },
+    "michael-cassidy-and-cassidy-station-near-flemingsburg": {
+      "links": [
+        {
+          "id": "michael-cassidy",
+          "name": "Michael Cassidy",
+          "href": "/people/#michael-cassidy"
+        },
+        {
+          "id": "george-washington",
+          "name": "George Washington",
+          "href": "/people/#george-washington"
+        },
+        {
+          "id": "dorinda-cassidy",
+          "name": "Dorinda Cassidy",
+          "href": "/people/#dorinda-cassidy"
+        },
+        {
+          "id": "ayres-leforge",
+          "name": "Ayres LeForge",
+          "href": "/people/#ayres-leforge"
+        },
+        {
+          "id": "abraham-leforge",
+          "name": "Abraham LeForge",
+          "href": "/people/#abraham-leforge"
+        }
+      ],
+      "portraits": [
+        "george-washington",
+        "dorinda-cassidy",
+        "ayres-leforge",
+        "abraham-leforge"
+      ]
+    },
+    "savage-cave-15lo11-logan-county-shelter": {
+      "links": [
+        {
+          "id": "james-cambron",
+          "name": "James Cambron",
+          "href": "/people/#james-cambron"
+        }
+      ],
+      "portraits": [
+        "james-cambron"
+      ]
     }
   }
 }

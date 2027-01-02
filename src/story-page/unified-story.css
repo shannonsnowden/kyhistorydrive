@@ -967,6 +967,12 @@ html[data-theme="dark"] .usp-map-edge {
   right: 14px;
 }
 
+/* Jan 1 2027: the Peckuwe pin sits mid-map on a narrow mini-map; a narrower label stays inside at 1280 and 320. */
+.usp-pin-label-narrow .usp-pin-tag {
+  max-width: 6.6rem;
+  transform: translateY(calc(-50% + 7px));
+}
+
 .usp-railmap-foot {
   margin-top: 0.55rem;
   display: flex;
@@ -1280,4 +1286,10 @@ html[data-theme="dark"] .usp-map-edge {
     position: absolute; width: 1px; height: 1px; overflow: hidden;
     clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
   }
+}
+
+/* Design #466: the Manchester mini-map label "Goose Creek Salt Works" wraps to two lines so it stays inside at 1280 and 320. */
+.usp-pin-label-narrow.usp-pin-wrap-label .usp-pin-tag {
+  max-width: 5.2rem;
+  transform: translateY(-50%);
 }

@@ -1878,6 +1878,131 @@
           "w": 1280
         }
       ]
+    },
+    "/content/photos/stories/manchester-goose-creek-salt-works-county-seat__ai-v1.jpg": {
+      "sha256": "9a8419646df91132b130d78bf24af1814fea5fd4363fb7a0eb1f9b38b7767b8c",
+      "width": 1280,
+      "height": 720,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/manchester-goose-creek-salt-works-county-seat__ai-v1-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/manchester-goose-creek-salt-works-county-seat__ai-v1-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/manchester-goose-creek-salt-works-county-seat__ai-v1-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/manchester-goose-creek-salt-works-county-seat__ai-v1-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/figures/culture-savage-cave-archaic-shelter__ai-v1-1280.jpg": {
+      "sha256": "4d0b456cbc41ebe0a1148ee28b2f26b9a5c06ad8767c74d8121416aea2bb0206",
+      "width": 1280,
+      "height": 720,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-savage-cave-archaic-shelter__ai-v1-1280-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-savage-cave-archaic-shelter__ai-v1-1280-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/figures/culture-savage-cave-archaic-shelter__ai-v1-1280-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/figures/culture-savage-cave-archaic-shelter__ai-v1-1280-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/kispoko-shawnee-division-war-leaders__ai-v1.jpg": {
+      "sha256": "b838480ebed78a979299c72118cbb9a0221911c977fa92b451196c104ddaf61a",
+      "width": 1280,
+      "height": 720,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/kispoko-shawnee-division-war-leaders__ai-v1-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/kispoko-shawnee-division-war-leaders__ai-v1-1280.avif",
+          "w": 1280
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/kispoko-shawnee-division-war-leaders__ai-v1-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/kispoko-shawnee-division-war-leaders__ai-v1-1280.webp",
+          "w": 1280
+        }
+      ]
+    },
+    "/content/photos/stories/horse-series-keeneland-jack-keenes-private-track.jpg": {
+      "sha256": "dec066d7315e974c12060b98458a24922b3f3afa6bce0f98d03e8290af70ee44",
+      "width": 1920,
+      "height": 881,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/horse-series-keeneland-jack-keenes-private-track-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/horse-series-keeneland-jack-keenes-private-track-1600.avif",
+          "w": 1600
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/horse-series-keeneland-jack-keenes-private-track-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/horse-series-keeneland-jack-keenes-private-track-1600.webp",
+          "w": 1600
+        }
+      ]
+    },
+    "/content/photos/stories/michael-cassidy-and-cassidy-station-near-flemingsburg.jpg": {
+      "sha256": "aaa9d797382dc58a2e0af11103e672b70e24a3210f0510be3f01e304f03c3b4d",
+      "width": 1920,
+      "height": 1080,
+      "avif": [
+        {
+          "src": "/content/photos/opt/stories/michael-cassidy-and-cassidy-station-near-flemingsburg-800.avif",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/michael-cassidy-and-cassidy-station-near-flemingsburg-1600.avif",
+          "w": 1600
+        }
+      ],
+      "webp": [
+        {
+          "src": "/content/photos/opt/stories/michael-cassidy-and-cassidy-station-near-flemingsburg-800.webp",
+          "w": 800
+        },
+        {
+          "src": "/content/photos/opt/stories/michael-cassidy-and-cassidy-station-near-flemingsburg-1600.webp",
+          "w": 1600
+        }
+      ]
     }
   }
 }

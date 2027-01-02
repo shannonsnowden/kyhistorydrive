@@ -320,6 +320,15 @@ export const ITEMS = [
     terms: ['Bowling Green', 'Smiths Grove', 'Oakland', 'Rockfield', 'Woodburn', 'Barren River', 'Drakes Creek', 'Gasper River', 'Lost River', 'Sinkhole Plain'],
     ownOnly: true,
   },
+  {
+    name: 'Savage Cave',
+    names: ['Savage Cave'],
+    slugs: ['savage-cave-15lo11-logan-county-shelter'],
+    // Jan 1 2027: protected cave site with human remains. The story names only Logan County; it is unpinned and has no History pin.
+    ids: [],
+    terms: ['Adairville', 'Russellville', 'Auburn', 'Lewisburg', 'Olmstead', 'Keysburg', 'Red River', 'Mud River', 'Whippoorwill', 'entrance'],
+    ownOnly: true,
+  },
 ]
 
 /** Required credit URLs that may keep a term. Keep this list specific. */
@@ -714,10 +723,10 @@ function selfTest() {
   assert(hitsIn('Portsmouth Earthworks in the research file.', oldFort, { research: true }).includes('Portsmouth'), 'a shortened official title in research still fails')
   assert(findLocators('A square earthwork in Greenup County. Portsmouth.').length === 0, 'bare Portsmouth is not a generic pattern')
   assert(findLocators('A square earthwork in Greenup County. Portsmouth.', oldFort.slugs[0]).some((h) => h.match === 'Portsmouth'), 'Old Fort term catches bare Portsmouth')
-  assert(protectedStoryCount() === 48, `generic pass covers all 48 protected stories (got ${protectedStoryCount()})`)
+  assert(protectedStoryCount() === 49, `generic pass covers all 49 protected stories (got ${protectedStoryCount()})`)
   const storyFiles = fs.readdirSync(path.join(ROOT, 'public/content/stories')).filter((f) => f.endsWith('.json'))
   const protFiles = storyFiles.filter((f) => isProtectedStory(JSON.parse(fs.readFileSync(path.join(ROOT, 'public/content/stories', f), 'utf8'))))
-  assert(protFiles.length === 48, `protected story files: ${protFiles.length}`)
+  assert(protFiles.length === 49, `protected story files: ${protFiles.length}`)
   const planted = []
   scanGeneric({ slug: oldFort.slugs[0], summary: 'A square earthwork in Greenup County. Portsmouth.' }, `content/stories/${oldFort.slugs[0]}.json`, planted)
   const bare = planted.filter((h) => h.match === 'Portsmouth')
